@@ -4422,6 +4422,20 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 **r42** There are gaps across the opening У and the thin stems of the digits in the lower left code.
 
 
+## Lenin Kichi · 1952-01-21 · file page 1
+
+**r14** A pale fragmented vertical and angular impression occupies the gap between 우리의 and 스승 in line 1. It does not form a clear additional syllable. The left frame also fades out beside the opening lines.
+
+**r19** In line 11 the left outline of the initial immediately after 그때 is open, leaving only the top and right curve with the vowel.
+
+- [r19 · line 11 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-01-21-1/r19/1) `행하는 그때⟦에?⟧, 그들이 자기`
+**r22** The initial following 투쟁 in line 15 is open on the left. Parts of the third cross in the second separator are very thin.
+
+- [r22 · line 15 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-01-21-1/r22/1) `철사에 얽히운 나라의 인민을 투쟁⟦에?⟧ 부를제`
+**r25** The two low quotation strokes before 이. 위. in the last line touch and are partly filled.
+
+- [r25 · line 19 · ⟦„?⟧](../viewer/index.html#lenin_kichi-1952-01-21-1/r25/1) `딸린의 우정“, ⟦„?⟧이. 위. 쓰딸`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

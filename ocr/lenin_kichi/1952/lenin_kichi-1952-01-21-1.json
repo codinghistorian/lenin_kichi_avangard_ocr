@@ -1,0 +1,399 @@
+{
+  "counts": {
+    "a": 25,
+    "b": 25,
+    "disputed": 13,
+    "final": 25,
+    "nontext": 1,
+    "paired": 25,
+    "tentative": 3,
+    "text": 25
+  },
+  "date": "1952-01-21",
+  "frame": 1,
+  "git_blob": "2f8a20d3e4791b8b54372287c3faa24195caaab1",
+  "height": 4596,
+  "id": "lenin_kichi-1952-01-21-1",
+  "image": "reviewed/lenin_kichi-1952-01-21-1.png",
+  "image_sha256": "9715c537156783070f3ab99e7a7acf62f745589242c3d5d5423fef304bf63c6e",
+  "page": 1,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        348,
+        77,
+        757,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계 쁘롤레따리들은 단합하라 !"
+    },
+    {
+      "bbox": [
+        1230,
+        78,
+        263,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "발행 제 15년"
+    },
+    {
+      "bbox": [
+        31,
+        145,
+        1103,
+        323
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌기치"
+    },
+    {
+      "bbox": [
+        272,
+        475,
+        681,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "ЛЕНИН КИЧИ"
+    },
+    {
+      "bbox": [
+        1217,
+        172,
+        280,
+        342
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 16(1968)\n1 9 5 2 년\n정월 21 일\n월 요 일"
+    },
+    {
+      "bbox": [
+        66,
+        575,
+        666,
+        166
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "imprint",
+      "marks": [],
+      "text": "카사흐쓰딴 공산당(볼) 크슬오\n르다 주위원회 및 시위원회, 로\n력자 대의원 주쏘베트 기관지"
+    },
+    {
+      "bbox": [
+        797,
+        581,
+        708,
+        160
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Орган Кзыл-Ординского обкома,\nгоркома КП(б)К и облсовета депутатов\nтрудящихся"
+    },
+    {
+      "bbox": [
+        62,
+        746,
+        301,
+        40
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "header",
+      "marks": [],
+      "text": "15-й год издания"
+    },
+    {
+      "bbox": [
+        552,
+        749,
+        586,
+        44
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "header",
+      "marks": [],
+      "text": "21 января 1952 г.   Понедельник"
+    },
+    {
+      "bbox": [
+        1273,
+        760,
+        226,
+        40
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "header",
+      "marks": [],
+      "text": "цена 20 коп."
+    },
+    {
+      "bbox": [
+        1619,
+        198,
+        1563,
+        440
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "레닌의 기치를 들고 쓰딸린의\n령도하에서 공산주의 승리에루\n향하여 앞으루 !"
+    },
+    {
+      "bbox": [
+        443,
+        2382,
+        340,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "caption",
+      "marks": [],
+      "text": "브. 이. 레닌"
+    },
+    {
+      "bbox": [
+        1277,
+        909,
+        564,
+        1367
+      ],
+      "damage": "A pale fragmented vertical and angular impression occupies the gap between 우리의 and 스승 in line 1. It does not form a clear additional syllable. The left frame also fades out beside the opening lines.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "우리의 스승, 우\n리의 수령 일리이츠\n를 추억하며 사랑하\n며 연구하라.\n일리이츠 처럼 투\n쟁하며 내부와 외부\n의 원쑤를 타승하라.\n새 생활, 새 풍\n습, 새 문화를 일리\n이츠 처럼 건설하라.\n일에서 적은것이\n라하여 언제던지 거\n절하지말라, 웨 그러\n냐하면 적은것으로부\n터 큰것이 일우어지\n는것이다. 즉 여기에\n일리이츠의 중요한\n유언중 하나가 있는\n것이다."
+    },
+    {
+      "bbox": [
+        1516,
+        2295,
+        285,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "byline",
+      "marks": [],
+      "text": "이. 쓰딸린"
+    },
+    {
+      "bbox": [
+        455,
+        2501,
+        968,
+        105
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "레닌 서거 이십팔주년"
+    },
+    {
+      "bbox": [
+        19,
+        2617,
+        619,
+        1945
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "혁명의 위대한 영재이며\n전세계 근로대중의 스승이며\n볼세위크당의 창건자이오 쏘\n베트 국가의 창립자인 블라\n지미르 일리이츠 레닌이 돌\n아가신 1924년 정월 21일부\n터 28개년이 지나갓다.\n레닌이 돌아가신 시일이 과\n거로 점점 더 멀어 갈사록 그\n의 용모는 우리의 생활에서\n더욱더 뚜렷하게 나타난다.\nXX세기 상반기는 맑쓰—레닌\n주의의 위대한 사상이 승리\n하여 나감을 표증하는 시기\n로 되엿다.\n쏘베트 인민은 레닌의 기치\n를 높이들고 십월혁명에서 승\n리하엿고 공민전쟁에서 백파\n도당들과 미영 제국주의자들\n을 수반으로한 외국 무력간\n섭자들을 타승하엿다.\n쏘베트 인민들은 레닌의\n기치를 높이들고 쓰딸린의 령\n도하에서 우리 나라를 대공\n업 국가로, 대규모의 농업국\n가로, 세계에서 가장 문명한\n국가로 만들엇다.\n쏘베트 인민은 레닌의\n기치를 높이들고 쓰딸린 동\n무의 령도하에서 조국전에서\n파쇼독일과 일본 제국주의\n를 승리하엿다.\n전세계상 평화와 민주주\n의 및 사회주의의 튼튼한 성\n색인 쏘베트 련맹은 레닌의\n유언을 직히면서 볼세위크당\n과 쓰딸린의 령도하에서 장\n성 공고해지엇다."
+    },
+    {
+      "bbox": [
+        660,
+        2617,
+        616,
+        1945
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "공업이 더 새로 발전되\n며 현대 쏘베트 기술로 장\n비된 농업이 점점 더 향상된\n다. 공산주의 생산기술적\n바사를 축조하는 굉대한 쓰딸\n린적 강령이 실행된다.꾸이븨\n세브, 쓰딸린그라드, 까홉까\n수력발전소 건축이 속도있게\n나간다. 뚜르크메니야, 남우\n크라이나, 북크림 대운하 건\n축공사가 확장된다. 월가—\n돈 항행대운하가 거의 준공\n된다. 쓰딸린적 자연개조 사\n업이 역시 전개된다.\n레닌의 기치는 믿음있는\n손——쓰딸린의 손에 튼튼히\n쥐엿기때문에 우리는 승리하\n엿으며 또 앞으로도 승리할\n것이다.\n„레닌의 기치를 들고 우\n리는 십월혁명을 위한 투쟁\n에서 승리하엿다.\n레닌의 기치를 들고 우\n리는 사회주의 건설의 승리\n를 위한 투쟁에서 결정적\n승리를 달성하엿다.\n역시 이 기치를 들고 전\n세계 쁘롤레따리야 혁명에서\n승리할것이다“ 이렇게 쓰딸린\n동무가 일즉히 말씀하엿다.\n외국 침략자들과 봉건,\n자본가들의 기반하에서 해방\n된 위대한 중국 인민들이 레\n닌이 가르친 길로 나아간다.\n예브로빠의 새 민주주의 국\n가들이 볼세위크당과 쏘베트\n인민이 쌓아놓은 경험을 본\n받아 사회주의 길로 자신있"
+    },
+    {
+      "bbox": [
+        1294,
+        2617,
+        613,
+        1945
+      ],
+      "damage": "In line 11 the left outline of the initial immediately after 그때 is open, leaving only the top and right curve with the vowel.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦에?⟧",
+          "offset": 146
+        }
+      ],
+      "text": "게 나아간다.\n중국 혁명의 승리, 신민\n주 국가들의 출현, 식민지\n국가들에서 해방운동의 장성\n—이 모든것은 제국주의 환\n을 더욱더 쇠약하게 한다.\n레닌은 일즉 말씀하기\n를, „영미 제국주의는 그들\n이 자체를 정치적 파열에까\n지 이르게하는 그런 모험을\n행하는 그때⟦에?⟧, 그들이 자기\n군대를 전 구라파의 살륙자\n와 헌병들의 처지에 이르게\n하는 그때에 자체를 매장하\n게 될것이다“라고 하엿다.\n미제국주의자들을 수반으\n로한 세계 제국주의자들은 가\n즌 수단, 가즌 음모를 다 부\n리면서 새 전쟁을 열광적으\n로 준비한다. 그들은 조선인\n민을 학살하며 중국과 신민\n주국들을 반대하여 로골적으\n로 나섯다.\n그러나 쏘련을 선두로한\n평화력량, 민주력량, 사회주\n의 력량은 점점 더 공고 장\n성된다. 영미 제국주의자들은\n이 위대한 력량의 앞에서\n자체를 매장하게 될것이다.\n영생불멸의 레닌기치는\n우리에게 공산주의 길을 밝\n혀준다. 쏘련 인민은 레닌의\n기치하에서, 쓰딸린의 령도하\n에서 공산주의를 향하여 매\n진한다.\n인류해방의 백전백승의\n기치—레닌의 기치 만세 !"
+    },
+    {
+      "bbox": [
+        2151,
+        878,
+        153,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "byline",
+      "marks": [],
+      "text": "잠 불"
+    },
+    {
+      "bbox": [
+        2186,
+        968,
+        722,
+        105
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "headline",
+      "marks": [],
+      "text": "레닌에 대한 노래"
+    },
+    {
+      "bbox": [
+        2012,
+        1118,
+        1102,
+        1078
+      ],
+      "damage": "The initial following 투쟁 in line 15 is open on the left. Parts of the third cross in the second separator are very thin.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦에?⟧",
+          "offset": 300
+        }
+      ],
+      "text": "골물인양 고품치는 너의 목소리 듯노라, 우리.\n바위를 맛아 쪼악돌 뿌려치는 폭포인양 그목소리\n북으루, 남으루… 방방곡곡으루 흘러가며\n절벽이라도 못찌른다—만능하고 우렁찬 그 목소리\n듯노라 우리, 인류의 장수—레닌이여 !\n×   ×   ×\n정채가 흐르는 네눈을 보노니 : 그는\n하월의 햇살인양 전시에 우리심장 덥힌다.\n그를 본 부자놈 안정치 못하며\n교살자놈들은 무서워 벌벌 떤다.\n우리는 진격한다, 너의 유언대로, 레닌이여 !\n×   ×   ×\n위대하고 영생불멸할 너의 영재\n망망한 대양인양 힘있게 용솟음처\n철사에 얽히운 나라의 인민을 투쟁⟦에?⟧ 부를제\n노예들은 닐어난다, 폭군은 떤다—\n기폭에 쓰인 레닌의 존명 읽으며 떤다, 떤다 !\n×   ×   ×"
+    },
+    {
+      "bbox": [
+        2012,
+        2211,
+        1164,
+        1010
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "너의 불길은 솟아오른다 : 이쓰빠니야 투사의 용감성도,\n싸호는 중국 병사들의 영웅성도\n흑색 파시슴을 공격하는 용사들의 대담성도\n눈살로 철창을 녹여내는 인민 투사의 강직성도\n투쟁에 고취하는 그 불길로 솟아오른다.\n×   ×   ×\n너의 용모는 영원히 살리라 ! 만민은\n고결한 열심에 날뛰며 네용모 모방한다.\n잠시라도 닛지못할 사랑하는 레닌이여 !\n너는 공장과 전원에서 영웅들을 길럿나니\n네용모 아르삭인 훈장은 그들의 앞가슴 빛낸다.\n×   ×   ×\n너의 용모는 영원히 살리라 ! 맹렬한 투쟁에서.\n전등이 꽃피고 강철빛 흐르는 내나라\n인민의 노래와 행운에서 살고 살리라.\n세상에 너같이 영재로운 사람은 쓰딸린 ! —\n아버지라, 운전수라 부르는 그한테 네용모 뚜렷하다."
+    },
+    {
+      "bbox": [
+        2221,
+        3374,
+        655,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "레닌의 서거 28주년 기념"
+    },
+    {
+      "bbox": [
+        1928,
+        3490,
+        616,
+        1078
+      ],
+      "damage": "The two low quotation strokes before 이. 위. in the last line touch and are partly filled.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦„?⟧",
+          "offset": 284
+        }
+      ],
+      "text": "시내 로력자들은 영재적\n혁명가며 전세계 근로대중의\n수령이며 스승이며 친우이며\n공산당과 쏘베트 국가의 창\n건자인 블라지미르 일리이츠\n레닌을 성심으로 추도한다.\n브. 이. 레닌의 서거 28\n주년에 제하여 시내 각 기\n업소, 학교, 병원, 기관들에\n서 추도회가 진행되엿다.\n시당위원회는 레닌 서거\n기념일에 제하여 80여명의 보\n고자와 강사들을 선발하엿\n다. 그들은 시내 로력자들\n속에서 „레닌 없이 28년\n간 쓰딸린의 령도하에서 레\n닌의 길대로“, „레닌은 류배\n지에서“, „브. 이. 레닌과 쓰\n딸린의 우정“, ⟦„?⟧이. 위. 쓰딸"
+    },
+    {
+      "bbox": [
+        2562,
+        3490,
+        617,
+        1078
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "린——이는 오늘의 레닌“ 및\n기타 제재로 보고, 강연 및\n담화를 진행하엿다.\n시당위원회 당교양실과\n막씸 고리끼 주도서관에서는\n레닌의 생애와 혁명적 활동,\n레닌과 쓰딸린의 우정에 관\n한 서적 전람회를 열엇다.\n여기에는 위대한 레닌의\n생애와 혁명적 활동을 반영\n한 신문, 잡지, 서적, 기타\n각종 문건들이 진렬되엿다.\n수천명의 로력자들이 도\n서관을 방문하엿다. 그들은\n주의 깊게 레닌의 생애와 그\n의 혁명적 활동, 레닌과 쓰\n딸린의 깊은 우정에 대한 재\n료를 고람하엿다."
+    }
+  ],
+  "sha256": "8cad3ea16845084d37389f820e21da8321898f1cc1113676f204283d787a43f3",
+  "source": "lenin_kichi/1952/1952-01-21-01.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3210
+}
