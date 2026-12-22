@@ -1699,6 +1699,39 @@ Several dark punctures along the left edge and a horizontal fold near mid-height
 - [r43 · line 1 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-24-3/r43/1) `⟦?⟧⟦?⟧`
 - [r43 · line 1 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-24-3/r43/2) `⟦?⟧⟦?⟧`
 
+## Seonbong · 1932-01-24 · file page 4
+
+Dark irregular marks along the outer right edge and a cracked patch in the left margin remain outside the body columns.
+
+**r07** The 6 after the comma in 545,60 and the 2 after the 9 in 535,92 are lightly printed.
+
+**r12** Patchy dark ink obscures the lower strokes around 문부를 in line 7.
+
+**r13** Thin diagonal marks cross the middle lines and the small final strokes of the block after 원들의 run together.
+
+- [r13 · line 7 · ⟦낳?⟧](../viewer/index.html#seonbong-1932-01-24-4/r13/1) `⟦낳?⟧타내이여야 법적으로 처치`
+- [r13 · line 14 · ⟦얗?⟧](../viewer/index.html#seonbong-1932-01-24-4/r13/2) `원들의⟦얗?⟧분문제를 해결하는데`
+**r30** The top right block in line 1 is crowded against the rule. The block immediately after 정일을 in line 29 has heavy joined strokes.
+
+- [r30 · line 1 · ⟦뽑?⟧](../viewer/index.html#seonbong-1932-01-24-4/r30/1) `하바롭쓰크시구역 오쏘⟦뽑?⟧`
+- [r30 · line 29 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-24-4/r30/2) `정일을 ⟦?⟧은사람들로써힘있게`
+**r31** A pale horizontal streak cuts through the line beginning 용 in the large name list.
+
+- [r35 · line 2 · ⟦늘?⟧](../viewer/index.html#seonbong-1932-01-24-4/r35/1) `츰⟦늘?⟧“꼴호즈회원45명은 12월`
+**r36** Fine diagonal scratches run through the lower lines near the left of 목재전선.
+
+- [r36 · line 11 · ⟦늘?⟧](../viewer/index.html#seonbong-1932-01-24-4/r36/1) `이상과같이„아츰⟦늘?⟧„로농`
+- [r38 · line 1 · ⟦늘?⟧](../viewer/index.html#seonbong-1932-01-24-4/r38/1) `—아츰⟦늘?⟧—`
+**r41** A dark branching crease runs across the quoted heading through 만 and 비판, crossing the last four blocks of line 28. The background darkens toward the right edge and strokes break up near 통.
+
+- [r41 · line 25 · ⟦만?⟧](../viewer/index.html#seonbong-1932-01-24-4/r41/1) `하는가？—⟦만?⟧있으며 한아는제`
+- [r41 · line 27 · ⟦붙?⟧](../viewer/index.html#seonbong-1932-01-24-4/r41/2) `도없이 쓰여⟦붙?⟧이엿으며 기타`
+- [r41 · line 28 · ⟦붓?⟧](../viewer/index.html#seonbong-1932-01-24-4/r41/3) `한아는 식당문에나 ⟦붓?⟧어부⟦일?⟧`
+- [r41 · line 28 · ⟦일?⟧](../viewer/index.html#seonbong-1932-01-24-4/r41/4) `한아는 식당문에나 ⟦붓?⟧어부⟦일?⟧`
+**r55** Ink fills the small abbreviation before -лит. and the number signs in the lower line.
+
+- [r55 · line 1 · ⟦и?⟧](../viewer/index.html#seonbong-1932-01-24-4/r55/1) `г. Хабаровск, Дальполиграфтрест, ⟦и?⟧.-лит. № 2, ул. Льва Толстого`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.

@@ -2,13 +2,13 @@
 
 329 tracked scans across 103 issue dates. 6 scans are in the pilot.
 
-329 source files have released images. 67 of 329 released frames have a current coverage check.
+329 source files have released images. 68 of 329 released frames have a current coverage check.
 
 ## Source coverage
 
 | Newspaper | Year | Files | OCR reviewed | Dates | Dates with page gaps |
 |---|---|---:|---:|---:|---:|
-| Seonbong | 1932 | 68 | 33 | 17 | 0 |
+| Seonbong | 1932 | 68 | 34 | 17 | 0 |
 | Lenin Kichi | 1952 | 235 | 33 | 71 | 30 |
 | Lenin Kichi | 1953 | 26 | 1 | 15 | 13 |
 
@@ -49,7 +49,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | seonbong-1932-01-24-1 | reviewed | 41 | 41 | 41 | 41 | 21 / 41 | 9 | 0 | 0 |
 | seonbong-1932-01-24-2 | reviewed | 50 | 50 | 50 | 50 | 29 / 50 | 13 | 1 | 1 |
 | seonbong-1932-01-24-3 | reviewed | 43 | 43 | 43 | 43 | 25 / 43 | 10 | 2 | 0 |
-| seonbong-1932-01-24-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
+| seonbong-1932-01-24-4 | reviewed | 55 | 55 | 55 | 55 | 24 / 55 | 11 | 1 | 0 |
 | seonbong-1932-01-26-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | seonbong-1932-01-26-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | seonbong-1932-01-26-3 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
@@ -347,8 +347,8 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1953-07-19-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-09-23-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-11-07-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
-| Total | — | 1925 | 1925 | 1925 | 1925 | 1136 / 1925 | 1078 | 63 | 112 |
+| Total | — | 1980 | 1980 | 1980 | 1980 | 1160 / 1980 | 1089 | 64 | 112 |
 
-Readings differ on 59.0% of paired regions. This measures disagreement, not transcription accuracy.
+Readings differ on 58.6% of paired regions. This measures disagreement, not transcription accuracy.
 
 Page files include only reconciled passages. Issue and newspaper text includes only pages with a current coverage check. A changed check requires a new visual review.

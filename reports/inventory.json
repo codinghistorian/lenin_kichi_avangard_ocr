@@ -3595,8 +3595,15 @@
     },
     {
       "counts": {
+        "a": 55,
+        "b": 55,
+        "disputed": 24,
+        "final": 55,
         "nontext": 0,
-        "text": 0
+        "paired": 55,
+        "tentative": 11,
+        "text": 55,
+        "unreadable": 1
       },
       "frame": 1,
       "id": "seonbong-1932-01-24-4",
@@ -3604,7 +3611,7 @@
       "sha256": "039f504423796b382c9c8cf148647807eaaa14b39fef23c4659c85506f6c7811",
       "source": "seonbong/1932.01.24-4.jpg",
       "stale": false,
-      "status": "prepared"
+      "status": "reviewed"
     },
     {
       "counts": {
@@ -7789,7 +7796,7 @@
     "ocr/seonbong/1932/1932-01-18.txt": "692347bf4de241c719c7d9f781dfac3c20d1a20a6522c4bb058d3da9bfe8abe3",
     "ocr/seonbong/1932/1932-01-20.txt": "c63ef208218bb2256609d886094c36dce5e9631df7f65dfdd489651e52f1db5b",
     "ocr/seonbong/1932/1932-01-22.txt": "e5cb0509006529a3dd105163d1992d99b29fd5486495e763eef9bdfbe758a3a5",
-    "ocr/seonbong/1932/1932-01-24.txt": "dbf1a2cdd2a21d72577bf097eb5b49c29a2991c17143b2bec6c3e6f28b78f515",
+    "ocr/seonbong/1932/1932-01-24.txt": "5a08cbcb1056c7a6372394715e70d41061f4bf149230bcdeec2f50f76147b8cd",
     "ocr/seonbong/1932/1932-02-08.txt": "189da2f448779c022bfb351abc27915175d98d9b592fcb43373ab461fb18e891",
     "ocr/seonbong/1932/1932-04-18.txt": "1e92d3f6c76b9c0a83d3f2b19ad644b83797156583cca50e20798b66bea6fea2",
     "ocr/seonbong/1932/seonbong-1932-01-10-1.json": "0ddbebcb59751b287554ebd460986a60554540cdc73d7fccfcad0058f7d2fc5c",
@@ -7854,11 +7861,13 @@
     "ocr/seonbong/1932/seonbong-1932-01-24-2.txt": "7b03231198301851d01247659ddccad02c9a16a91de57a370c1c0c1cd840342c",
     "ocr/seonbong/1932/seonbong-1932-01-24-3.json": "72e4ca47ee1a851e4bdb1b34a0f021eba9cf9f640c790ed9a891f9a83c785a65",
     "ocr/seonbong/1932/seonbong-1932-01-24-3.txt": "8874e3d899e179a95ddf4db6936af83bef7e1c933586bc5bbb190ef2ac23f30e",
+    "ocr/seonbong/1932/seonbong-1932-01-24-4.json": "ca898c1a49a4d3ca80b8c0ea4d09c312174836ce05262c77dbae3ec033756571",
+    "ocr/seonbong/1932/seonbong-1932-01-24-4.txt": "42d55d627c00f367c49e916fda1fb0fbf2c39a77ab88a8ddb414858d3c2e8b78",
     "ocr/seonbong/1932/seonbong-1932-02-08-2.json": "d34e936f2623580e7cc40decf28f619b09ea2ec44dcf0729e7abc97776ba3d41",
     "ocr/seonbong/1932/seonbong-1932-02-08-2.txt": "189da2f448779c022bfb351abc27915175d98d9b592fcb43373ab461fb18e891",
     "ocr/seonbong/1932/seonbong-1932-04-18-4.json": "8013c25a56ad1fc163a68acd12bca908d51269eac622ebc250668c89aba0d668",
     "ocr/seonbong/1932/seonbong-1932-04-18-4.txt": "1e92d3f6c76b9c0a83d3f2b19ad644b83797156583cca50e20798b66bea6fea2",
-    "ocr/seonbong/seonbong.txt": "4c0903fdb5be4434d8409ecd76ccb8e37dd1f2be0ed8b52bbe7ba860803fbf33"
+    "ocr/seonbong/seonbong.txt": "d0f001a6a5307664f5935759bff57392af1e82566e6072e9fec9b61f475bccb5"
   },
   "issues": [
     {
