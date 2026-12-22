@@ -2480,6 +2480,61 @@ The black upper left corner, several small right-edge holes and lower margin spe
 - [r60 · line 1 · ⟦т?⟧](../viewer/index.html#seonbong-1932-02-10-4/r60/1) `г. Хабаровск, Дальполиграфтрест, ⟦т?⟧-лит. № 2, ул. Льва Толстого`
 - [r60 · line 2 · ⟦54?⟧](../viewer/index.html#seonbong-1932-02-10-4/r60/2) `№ ⟦54?⟧ Заказ № 4256. Дальлит № 1. Тираж 11.600`
 
+## Seonbong · 1932-02-12 · file page 1
+
+**r06** Heavy inking fills the counters of the small price units at the right edge.
+
+- [r06 · line 2 · ⟦원?⟧](../viewer/index.html#seonbong-1932-02-12-1/r06/1) `일 년 . . . . . 6⟦원?⟧`
+- [r06 · line 3 · ⟦원?⟧](../viewer/index.html#seonbong-1932-02-12-1/r06/2) `반 년 . . . . . 3⟦원?⟧`
+- [r06 · line 4 · ⟦전?⟧](../viewer/index.html#seonbong-1932-02-12-1/r06/3) `한 달 . . . . . 50⟦전?⟧`
+**r07** Pale broken impression at the left end of the bottom Korean imprint line.
+
+- [r07 · line 3 · ⟦와?⟧](../viewer/index.html#seonbong-1932-02-12-1/r07/1) `⟦와?⟧ 직업동맹원동변강쏘베트`
+**r12** A diagonal scratch meets the horizontal fold around 위원회 and 춘긔파종, thinning several letters across lines 26–29.
+
+- [r12 · line 26 · ⟦원?⟧](../viewer/index.html#seonbong-1932-02-12-1/r12/1) `위⟦원?⟧회와 구역꼴호즈동맹들앞`
+- [r12 · line 27 · ⟦에?⟧](../viewer/index.html#seonbong-1932-02-12-1/r12/2) `⟦에?⟧ 춘긔파종을 어⟦떻?⟧게준비하`
+- [r12 · line 27 · ⟦떻?⟧](../viewer/index.html#seonbong-1932-02-12-1/r12/3) `⟦에?⟧ 춘긔파종을 어⟦떻?⟧게준비하`
+- [r12 · line 44 · ⟦긔?⟧](../viewer/index.html#seonbong-1932-02-12-1/r12/4) `획을 실행하노라고 ⟦긔?⟧경도하`
+- [r12 · line 48 · ⟦켜?⟧](../viewer/index.html#seonbong-1932-02-12-1/r12/5) `를불⟦켜?⟧ 건전치못한통계를 구`
+**r13** A dark horizontal band runs through 튼튼히 and 투쟁 on line 26.
+
+- [r13 · line 11 · ⟦붙?⟧](../viewer/index.html#seonbong-1932-02-12-1/r13/1) `종으로⟦붙?⟧어 모든부문을 책임`
+- [r13 · line 19 · ⟦대?⟧](../viewer/index.html#seonbong-1932-02-12-1/r13/2) `높인⟦대?⟧까로 상을줄것이며 수`
+**r19** The fold crosses the penultimate line and nearly erases the block after 의견.
+
+- [r19 · line 18 · ⟦과?⟧](../viewer/index.html#seonbong-1932-02-12-1/r19/1) `력군중의 넓은의견⟦과?⟧있는가능`
+**r21** Small pale patches after 준비 on line 8 and 그 on line 28. A horizontal streak crosses the percentage line.
+
+- [r21 · line 4 · ⟦까?⟧](../viewer/index.html#seonbong-1932-02-12-1/r21/1) `우차쓰크에⟦까?⟧지,또는각부리가`
+- [r21 · line 8 · ⟦를?⟧](../viewer/index.html#seonbong-1932-02-12-1/r21/2) `준비⟦를?⟧ 다하엿으며 곡종선택`
+- [r21 · line 28 · ⟦를?⟧](../viewer/index.html#seonbong-1932-02-12-1/r21/3) `나 참가하엿는가?또는그⟦를?⟧몇`
+- [r21 · line 32 · ⟦하?⟧](../viewer/index.html#seonbong-1932-02-12-1/r21/4) `결⟦하?⟧엿다면그조건들이 상당한`
+- [r21 · line 34 · ⟦선?⟧](../viewer/index.html#seonbong-1932-02-12-1/r21/5) `몇%나 자발적으로 선⟦선?⟧하엿`
+**r22** The block between 파 and 준 on line 29 is almost blank. The fold fragments the line beginning 용 and the end of the 100% line is faint.
+
+- [r22 · line 29 · ⟦종?⟧](../viewer/index.html#seonbong-1932-02-12-1/r22/1) `비크적 춘긔파⟦종?⟧준비에 조`
+- [r22 · line 33 · ⟦서없?⟧](../viewer/index.html#seonbong-1932-02-12-1/r22/2) `용⟦서없?⟧이함으⟦로?⟧써 파종깜빠니`
+- [r22 · line 33 · ⟦로?⟧](../viewer/index.html#seonbong-1932-02-12-1/r22/3) `용⟦서없?⟧이함으⟦로?⟧써 파종깜빠니`
+- [r22 · line 35 · ⟦치게?⟧](../viewer/index.html#seonbong-1932-02-12-1/r22/4) `종계획을 100%로,또는넘⟦치게?⟧`
+**r25** Broken ink in the block before 긔하는 and in the time expression after the colon on line 16.
+
+- [r25 · line 4 · ⟦군?⟧](../viewer/index.html#seonbong-1932-02-12-1/r25/1) `체의 조직적임무를 ⟦군?⟧준히실`
+- [r25 · line 6 · ⟦궐?⟧](../viewer/index.html#seonbong-1932-02-12-1/r25/2) `적열성을 ⟦궐?⟧긔하는 과제에력`
+- [r25 · line 16 · ⟦흘?⟧](../viewer/index.html#seonbong-1932-02-12-1/r25/3) `행되나니: 몃⟦흘?⟧에한번식 조련`
+- [r25 · line 17 · ⟦원?⟧](../viewer/index.html#seonbong-1932-02-12-1/r25/4) `하거나 ⟦원?⟧연금수입을 얼마나`
+- [r25 · line 31 · ⟦붙?⟧](../viewer/index.html#seonbong-1932-02-12-1/r25/5) `위선발동긔화에 대한긔술⟦붙?⟧어`
+- [r25 · line 33 · ⟦선?⟧](../viewer/index.html#seonbong-1932-02-12-1/r25/6) `대한과학적해석을 넓히⟦선?⟧개하`
+**r26** Pale impression between 로 and 군중 on line 26 and at the right edge after 제대된.
+
+- [r26 · line 17 · ⟦자?⟧](../viewer/index.html#seonbong-1932-02-12-1/r26/1) `있는 붉은군대에서 제대된 ⟦자?⟧`
+- [r26 · line 26 · ⟦력?⟧](../viewer/index.html#seonbong-1932-02-12-1/r26/2) `단체들은 광대한 로⟦력?⟧군중을`
+**r27** Light patches after 국제환 and between 실 and 함 reduce those blocks to partial strokes.
+
+- [r27 · line 5 · ⟦가?⟧](../viewer/index.html#seonbong-1932-02-12-1/r27/1) `상지적한방향대로 나아⟦가?⟧야된`
+- [r27 · line 6 · ⟦경?⟧](../viewer/index.html#seonbong-1932-02-12-1/r27/2) `다더군다나 국제환⟦경?⟧이 새전`
+- [r27 · line 30 · ⟦행?⟧](../viewer/index.html#seonbong-1932-02-12-1/r27/3) `하는일을시급히 실⟦행?⟧함으로써`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`

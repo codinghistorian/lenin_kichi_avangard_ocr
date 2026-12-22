@@ -1,0 +1,1 @@
+Line 2 uses even display spacing throughout, one continuous run like line 1, with no larger word intervals.
