@@ -1,0 +1,1 @@
+The distance from 의 to 쎄 matches the regular spacing from 회 to 의 and 쎄 to 씨. No extra word space.

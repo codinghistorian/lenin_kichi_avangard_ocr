@@ -576,6 +576,88 @@ The introduction mentions 19 districts. Only 18 data rows are visible below the 
 - [r17 · line 1 · ⟦긔?⟧](../viewer/index.html#seonbong-1932-01-14-2/r17/1) `⟦긔?⟧자—활⟦색?⟧—`
 - [r17 · line 1 · ⟦색?⟧](../viewer/index.html#seonbong-1932-01-14-2/r17/2) `⟦긔?⟧자—활⟦색?⟧—`
 
+## Seonbong · 1932-01-14 · file page 3
+
+**r04** Ink fills the small year sign just after 二.
+
+- [r04 · line 1 · ⟦년?⟧](../viewer/index.html#seonbong-1932-01-14-3/r04/1) `一九三二⟦년?⟧一월一四일`
+**r08** A large irregular pale area cuts into the left column from the margin around y=2060–2560. It removes line beginnings beneath the chemical works list. A diagonal dark fissure crosses 꾸즈 and the parenthesis below. The leading figure before 845 is faint.
+
+- [r08 · line 3 · ⟦기?⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/1) `에대한 새성과들의⟦기?⟧호아래에`
+- [r08 · line 14 · ⟦2?⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/2) `해에⟦2?⟧.845밀리온루블리치일대`
+- [r08 · line 26 · ⟦꼽?⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/3) `⟦꼽?⟧쓰코화학꼼비나트긔타)들의`
+- [r08 · line 28 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/4) `⟦…⟧⟦베?⟧트 공업적긔간트—마그`
+- [r08 · line 28 · ⟦베?⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/5) `⟦…⟧⟦베?⟧트 공업적긔간트—마그`
+- [r08 · line 29 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/6) `⟦…⟧설과 꾸즈네쯔크건축이`
+- [r08 · line 30 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/7) `⟦…⟧도록 (우랄, 꾸즈바즈,`
+- [r08 · line 31 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/8) `⟦…⟧⟦타?⟧)에 능력잇는 새석`
+- [r08 · line 31 · ⟦타?⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/9) `⟦…⟧⟦타?⟧)에 능력잇는 새석`
+- [r08 · line 32 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/10) `⟦…⟧⟦속?⟧ 근거지를 창조함에`
+- [r08 · line 32 · ⟦속?⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/11) `⟦…⟧⟦속?⟧ 근거지를 창조함에`
+- [r08 · line 33 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/12) `⟦…⟧사업은 힘잇는속도로 실`
+- [r08 · line 34 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/13) `⟦…⟧된다。`
+- [r08 · line 36 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/14) `⟦…⟧농—중농경리를 당과쏘베트`
+- [r08 · line 38 · ⟦에?⟧](../viewer/index.html#seonbong-1932-01-14-3/r08/15) `주는 꼴호즈⟦에?⟧망라시키는방면`
+**r10** The left edge of the percentage on line 8 is blotted across the first two digits.
+
+- [r10 · line 8 · ⟦8?⟧](../viewer/index.html#seonbong-1932-01-14-3/r10/1) `2⟦8?⟧,5%가장성되엿다。`
+- [r10 · line 19 · ⟦루?⟧](../viewer/index.html#seonbong-1932-01-14-3/r10/2) `산을 가장높은긔술적수준에⟦루?⟧`
+**r11** Pale vertical streaks break the first digit of the pay percentage and parts of the school enrolment figures near the bottom, especially between 3 and 천.
+
+- [r11 · line 45 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-14-3/r11/1) `이많이향상되엿나니 평균⟦1?⟧8%`
+- [r11 · line 54 · ⟦다?⟧](../viewer/index.html#seonbong-1932-01-14-3/r11/2) `시와로동⟦다?⟧구역들에서는 칠년`
+- [r11 · line 61 · ⟦다?⟧](../viewer/index.html#seonbong-1932-01-14-3/r11/3) `되엿나니 ⟦다?⟧게쓰단쓰크아쎄쎄`
+- [r11 · line 67 · ⟦8?⟧](../viewer/index.html#seonbong-1932-01-14-3/r11/4) `1931년도에1.⟦8?⟧79천명의장성되`
+- [r11 · line 68 · ⟦5?⟧](../viewer/index.html#seonbong-1932-01-14-3/r11/5) `엿나니 즉⟦5?⟧4%가장성되엿다。`
+- [r11 · line 71 · ⟦.?⟧](../viewer/index.html#seonbong-1932-01-14-3/r11/6) `엿든대신에3⟦.?⟧6⟦35?⟧천명의아동을`
+- [r11 · line 71 · ⟦35?⟧](../viewer/index.html#seonbong-1932-01-14-3/r11/7) `엿든대신에3⟦.?⟧6⟦35?⟧천명의아동을`
+**r12** The first zero after 8 is nearly white. A diagonal black scratch crosses the lines about opposition, with pale print on either side of the column.
+
+- [r12 · line 8 · ⟦0?⟧](../viewer/index.html#seonbong-1932-01-14-3/r12/1) `에는 학생수효가8⟦0?⟧0000명수자`
+- [r12 · line 17 · ⟦옳?⟧](../viewer/index.html#seonbong-1932-01-14-3/r12/2) `이당의총방향을 튼튼히또는⟦옳?⟧`
+- [r12 · line 18 · ⟦게?⟧](../viewer/index.html#seonbong-1932-01-14-3/r12/3) `⟦게?⟧진행함으로 자본의남아지들`
+- [r12 · line 23 · ⟦돌?⟧](../viewer/index.html#seonbong-1932-01-14-3/r12/4) `에⟦돌?⟧리엿는결과에서 이성과들`
+**r14** Broken ink in the year at line 10 and before the percent sign on line 30. A washed patch at lower left affects the quarter and productivity figures.
+
+- [r14 · line 10 · ⟦2?⟧](../viewer/index.html#seonbong-1932-01-14-3/r14/1) `전로집행위원회는 193⟦2?⟧년`
+- [r14 · line 12 · ⟦간?⟧](../viewer/index.html#seonbong-1932-01-14-3/r14/2) `에대한 검정수자들을 담과⟦간?⟧`
+- [r14 · line 23 · ⟦는?⟧](../viewer/index.html#seonbong-1932-01-14-3/r14/3) `는3.100밀리온원으로정하⟦는?⟧것`
+- [r14 · line 30 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-14-3/r14/4) `1931년도에비하여 3⟦6?⟧,2%가장`
+- [r14 · line 41 · ⟦번째?⟧](../viewer/index.html#seonbong-1932-01-14-3/r14/5) `⟦번째?⟧꼬⟦와?⟧르따르에비하여7%를`
+- [r14 · line 41 · ⟦와?⟧](../viewer/index.html#seonbong-1932-01-14-3/r14/6) `⟦번째?⟧꼬⟦와?⟧르따르에비하여7%를`
+- [r14 · line 45 · ⟦5?⟧](../viewer/index.html#seonbong-1932-01-14-3/r14/7) `19,⟦5?⟧%를향상시키며,산물의원`
+**r15** The second digit after the line beginning 이중에서 is fragmentary between 8 and the percent sign.
+
+- [r15 · line 18 · ⟦3?⟧](../viewer/index.html#seonbong-1932-01-14-3/r15/1) `8⟦3?⟧%를 차지할것이다。 곡물에`
+**r16** Local bleaching at the end of the phrase just before 즉21.2% obscures the last syllable.
+
+- [r16 · line 28 · ⟦니?⟧](../viewer/index.html#seonbong-1932-01-14-3/r16/1) `개에니르게할것이⟦니?⟧ 즉21.2%`
+**r19** Uneven dark background across the quotation and commune paragraphs. Ink drops out after 뜨락 and in the final two lines above 결은.
+
+- [r19 · line 3 · ⟦앓?⟧](../viewer/index.html#seonbong-1932-01-14-3/r19/1) `⟦앓?⟧분문제들을 옳게해결하여주`
+- [r19 · line 11 · ⟦엇?⟧](../viewer/index.html#seonbong-1932-01-14-3/r19/2) `시오크라인 글로쓰이⟦엇?⟧으니그`
+- [r19 · line 16 · ⟦이?⟧](../viewer/index.html#seonbong-1932-01-14-3/r19/3) `국들은⟦이?⟧렇게 대답하엿다 『첫`
+- [r19 · line 17 · ⟦원?⟧](../viewer/index.html#seonbong-1932-01-14-3/r19/4) `째로번역⟦원?⟧이없으며 둘제로돈`
+- [r19 · line 23 · ⟦또?⟧](../viewer/index.html#seonbong-1932-01-14-3/r19/5) `쏩호즈에서 뜨락⟦또?⟧르를계약대`
+- [r19 · line 25 · ⟦하?⟧](../viewer/index.html#seonbong-1932-01-14-3/r19/6) `이지못⟦하?⟧여 벼160겍따르에서`
+- [r19 · line 30 · ⟦토?⟧](../viewer/index.html#seonbong-1932-01-14-3/r19/7) `3. 씬두힌예초꼴호즈의⟦토?⟧`
+- [r19 · line 33 · ⟦이?⟧](../viewer/index.html#seonbong-1932-01-14-3/r19/8) `한뜨로이쯔까 농장에투⟦이?⟧주시`
+- [r19 · line 35 · ⟦되?⟧](../viewer/index.html#seonbong-1932-01-14-3/r19/9) `속히해결⟦되?⟧여야 건축계획도앞`
+- [r19 · line 36 · ⟦나?⟧](../viewer/index.html#seonbong-1932-01-14-3/r19/10) `적히실행될것이⟦나?⟧ 그러나해`
+**r20** Local pale patches after 없엇으며 and in the isolated rightmost sort after 잇는. The last byline block nearby has pooled ink.
+
+- [r20 · line 1 · ⟦장?⟧](../viewer/index.html#seonbong-1932-01-14-3/r20/1) `오다가 지금와서는법⟦장?⟧해결을`
+- [r20 · line 11 · ⟦잘?⟧](../viewer/index.html#seonbong-1932-01-14-3/r20/2) `에 긔계를⟦잘?⟧주지않기때문에쏩`
+- [r20 · line 14 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-14-3/r20/3) `완전한해결이없엇으며 ⟦?⟧는그`
+- [r20 · line 20 · ⟦적?⟧](../viewer/index.html#seonbong-1932-01-14-3/r20/4) `6. 씬두힌까에잇는 ⟦적?⟧`
+- [r20 · line 21 · ⟦건?⟧](../viewer/index.html#seonbong-1932-01-14-3/r20/5) `소는꼴호즈,어장, ⟦건?⟧치공장,`
+- [r20 · line 24 · ⟦산?⟧](../viewer/index.html#seonbong-1932-01-14-3/r20/6) `일인⟦산?⟧파일인 의월급만주고제`
+- [r20 · line 28 · ⟦한?⟧](../viewer/index.html#seonbong-1932-01-14-3/r20/7) `긔관에 원만⟦한?⟧해결을요구한지`
+- [r20 · line 31 · ⟦앓?⟧](../viewer/index.html#seonbong-1932-01-14-3/r20/8) `의⟦앓?⟧분문제를 이리저리로 끄`
+**r22** The bottom of the last character is filled through the centre.
+
+- [r22 · line 1 · ⟦놈?⟧](../viewer/index.html#seonbong-1932-01-14-3/r22/1) `어리발⟦놈?⟧`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
