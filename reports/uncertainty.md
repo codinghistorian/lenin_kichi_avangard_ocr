@@ -1620,6 +1620,46 @@ The date box prints January 20 in both languages.
 
 - [r38 · line 10 · ⟦밥?⟧](../viewer/index.html#seonbong-1932-01-24-1/r38/1) `공문을상⟦밥?⟧이에넣고 군중화시`
 
+## Seonbong · 1932-01-24 · file page 2
+
+**r03** Ink fills the small type immediately before the closing parenthesis.
+
+**r08** Pale reversed impressions overlap the left ends of the last paragraph and the line following (半).
+
+- [r08 · line 30 · ⟦찍?⟧](../viewer/index.html#seonbong-1932-01-24-2/r08/1) `않니라 입을⟦찍?⟧어놓아야 할것`
+- [r08 · line 37 · ⟦값?⟧](../viewer/index.html#seonbong-1932-01-24-2/r08/2) `니다。 그러나 이⟦값?⟧으로그들을`
+- [r09 · line 29 · ⟦쵸쩬?⟧](../viewer/index.html#seonbong-1932-01-24-2/r09/1) `을 ⟦쵸쩬?⟧트리즘과불란끼경향에`
+**r13** Faint reversed type above and behind the large left-hand title.
+
+**r14** Extensive reverse-side show-through and uneven impression obscure the opening four lines, the cell before 선 on line 6 and parts of the numbered items.
+
+- [r14 · line 4 · ⟦환긔?⟧](../viewer/index.html#seonbong-1932-01-24-2/r14/1) `상을⟦환긔?⟧하엿다。`
+- [r14 · line 6 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-24-2/r14/2) `군중의 련⟦?⟧선으로, 쏘베트사`
+- [r14 · line 15 · ⟦충?⟧](../viewer/index.html#seonbong-1932-01-24-2/r14/3) `일하며 당의총방침을 ⟦충?⟧々히`
+**r15** Faint overlapping marks near the left rule affect the start of lines 17–20 and the last paragraph.
+
+- [r15 · line 17 · ⟦답?⟧](../viewer/index.html#seonbong-1932-01-24-2/r15/1) `볼세비끼적춘긔파종에대한 ⟦답?⟧`
+- [r15 · line 18 · ⟦역?⟧](../viewer/index.html#seonbong-1932-01-24-2/r15/2) `⟦역?⟧검정수자를 원만히 실현하`
+**r26** Darkening toward the bottom right, with thin and broken strokes near the last two lines.
+
+**r27** A black fissure passes through the first name block after the dash.
+
+- [r27 · line 1 · ⟦송?⟧](../viewer/index.html#seonbong-1932-01-24-2/r27/1) `긔자—⟦송?⟧생—`
+**r28** A descending fissure touches the final 다.
+
+**r30** Branching tears run through the first line and down the right edge of the next lines. The end of line 1 is disrupted.
+
+- [r30 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-24-2/r30/1) `모지도없이 자연에방임하⟦…⟧`
+- [r41 · line 1 · ⟦찌?⟧](../viewer/index.html#seonbong-1932-01-24-2/r41/1) `비로비드산쓰크구역 ⟦찌?⟧호`
+**r46** Patchy impression around the place name at the right of line 1 and near the start of line 2.
+
+- [r46 · line 1 · ⟦쯥?⟧](../viewer/index.html#seonbong-1932-01-24-2/r46/1) `우ㅅ수이푼구역 일리⟦쯥?⟧까식`
+- [r46 · line 2 · ⟦광?⟧](../viewer/index.html#seonbong-1932-01-24-2/r46/2) `탄⟦광?⟧에서일하는 최남강동무는`
+**r50** Both tiny square impressions have heavily filled interiors.
+
+- [r50 · line 1 · ⟦國?⟧](../viewer/index.html#seonbong-1932-01-24-2/r50/1) `⟦國?⟧⟦圖?⟧`
+- [r50 · line 1 · ⟦圖?⟧](../viewer/index.html#seonbong-1932-01-24-2/r50/2) `⟦國?⟧⟦圖?⟧`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.

@@ -1,0 +1,812 @@
+{
+  "counts": {
+    "a": 50,
+    "b": 50,
+    "disputed": 29,
+    "final": 50,
+    "nontext": 0,
+    "paired": 50,
+    "spans": 1,
+    "tentative": 13,
+    "text": 50,
+    "unreadable": 1
+  },
+  "date": "1932-01-24",
+  "frame": 1,
+  "git_blob": "38fb0e1e563282e613aa9c8ea062e742f808431e",
+  "height": 4653,
+  "id": "seonbong-1932-01-24-2",
+  "image": "reviewed/seonbong-1932-01-24-2.png",
+  "image_sha256": "c5f1b3b0140a7fafb3d30388bfba29f722732bee21ecebc03f6e3db7cec6c4b1",
+  "page": 2,
+  "page_note": "",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        266,
+        226,
+        471,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "一九三二년一월二四일"
+    },
+    {
+      "bbox": [
+        1607,
+        223,
+        295,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "선 봉"
+    },
+    {
+      "bbox": [
+        2589,
+        218,
+        333,
+        61
+      ],
+      "damage": "Ink fills the small type immediately before the closing parenthesis.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "12(제六九七호)"
+    },
+    {
+      "bbox": [
+        3104,
+        219,
+        133,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "—2—"
+    },
+    {
+      "bbox": [
+        298,
+        318,
+        465,
+        78
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r05",
+      "kind": "byline",
+      "marks": [],
+      "text": "이. ㅂ。 쓰딸린"
+    },
+    {
+      "bbox": [
+        266,
+        409,
+        1744,
+        130
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "볼세비즘력사의어떤문제에대하여"
+    },
+    {
+      "bbox": [
+        267,
+        539,
+        1722,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "잡지 “쁘롤레따리야혁명„ 의편즙부에보낸편지.(„선봉“제11호의계속)"
+    },
+    {
+      "bbox": [
+        178,
+        614,
+        622,
+        2161
+      ],
+      "damage": "Pale reversed impressions overlap the left ends of the last paragraph and the line following (半).",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦찍?⟧",
+          "offset": 446
+        },
+        {
+          "mark": "⟦값?⟧",
+          "offset": 547
+        }
+      ],
+      "text": "2. 쓸루쯔끼는 레닌과 볼\n세비끼들을 이들이 게르마니\n야사회민주당내의 좌익을결정\n적으로 또는확정하게 방조하\n지아니엿으며, 이들이 다만신\n중한약속아래에서 그들을방조\n하엿으며 프락쪄야적사고가좌\n익을끝까지 방조하는 일에있\n어서 이들에게 방해를주엇다\n고질책합니다。 당신들은 이과\n대적또는 확연한거즛질책을반\n대하여 토의하려합니다。 그러\n나 여긔에토의하여야할 특별\n한것이 무엇입니까? 쓸루쯔\n끼가여긔에서 긔동적수단을취\n하며 레닌과 볼세비끼들을반\n대하는 거즛질책으로써 게르\n마니야 좌익의진지내에있는실\n제적얼룩을 은페하려는것이명\n백하지안습니까? 볼세비끼들\n이 게르마니야에서의 좌익과,\n볼세비즘과 멘세비즘사이에서\n동요하는자들의 사업을 로동\n계급과그의혁명에 반역하지말\n도록 신중한약속이없이, 그들\n의실수에대한 신중한비판이없\n이 방조할수없은것이 명백하\n지않습니까? 교활한긔동수단\n을 토의거리로 내여놓을것이\n않니라 입을⟦찍?⟧어놓아야 할것\n입니다。\n볼세비끼들은 게르마니야\n사회민주당내의 좌익을그들의\n반 (半) 멘세비끼적 실수들을\n비판하면서 다만명확하고 신\n중한약속아래에서 방조하엿음\n니다。 그러나 이⟦값?⟧으로그들을\n질책할것이아니라 환영하여야\n할것입니다。\n이에대하여 의심을가지는\n사람들이있습니까?"
+    },
+    {
+      "bbox": [
+        807,
+        614,
+        627,
+        2161
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦쵸쩬?⟧",
+          "offset": 417
+        }
+      ],
+      "text": "력사의제일 명확한사실들\n을봅시다。\nㄱ) 1903년에 로씨야내볼\n세비끼와 멘세비끼들사이에는\n당원에대한문제에서 신중한분\n규가있엇읍니다。볼세비끼들은\n자긔의주장으로써 비쁘롤레따\n리아적 요소들이 당으루들어\n오는일을반대하여 조직적굴게\n를 만들려하엿읍니다。 로씨야\n혁명의부루수아 민주주의적성\n질로말미암아 이런요소들이당\n으로 들어올위험은 보다더실\n제적이엇읍니다。멘세비끼들은\n비쁘롤레따리아적 요소들의게\n당의문을넓히 열어주는 반대\n되는견지를 주장하엿읍니다。\n세계혁명운동에 대하여 로씨\n야혁명문제가 중요하기때문에\n서유로빠사회민주주의자들은\n이사업을 간섭하기로결정하엿\n다。 게르마니야 사회민주당의\n좌익,그때에좌익의 수령들이\n던 빠르부쓰, 로자 륙쎔부르\n그들까지 간섭하엿읍니다。 그\n래어찌되엿읍니까? 이들은 둘\n다볼세비끼들을 반대하여 나\n섯읍니다。 딸아서 볼세비끼들\n을 ⟦쵸쩬?⟧트리즘과불란끼경향에\n몰게되엿읍니다。 그후에이하\n품의, 소시인적명사를 멘세비\n끼들이 잡아쥐엇으며, 전세계\n에 산파되엿읍니다。\nㄴ) 1905년에 로씨야내볼\n세비끼와 멘세비끼들사이에는\n로씨야혁명의 성질에대하여분\n규가 전개되엿읍니다。 볼세비\n끼들은 쁘롤레따리아트 게게\n모니야 아래에서 로동계급과\n농민이동맹함에대한 리상을주"
+    },
+    {
+      "bbox": [
+        1441,
+        614,
+        621,
+        2092
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "장하엿읍니다。 볼세비끼들은\n부루수아민주주의 혁명으로붙\n어 인차농촌빈농으로붙어방조\n를보장하면서 사회혁명으로넘\n어가기위하여 사업을쁘롤레따\n리아와농민의독재에로 진행하\n여야될것을 시인하엿읍니다。\n로씨야에서 멘세비끼들은 부\n르수아민주주의혁명에서의 쁘\n롤레따리아의 게게모니야에대\n한 리상을부인하엿으며, 로동\n계급이 농민으로더부러 동맹\n하는정책에있어서 자유주의적\n부르수아지야들로더부러 협의\n할것을 예상하고 쁘롤레따리\n아와 농민의 혁명—민주주의\n적독재는부르수아 혁명의발전\n에 모순되는 반동적 불란끼\n주의적 고안으로 선언하엿읍\n니다。 이론쟁에대하여 게르만\n니야 사회민주당내의 좌익분\n자 빠르부쓰와 로자 륙쎔부\n르그는 어떤관계를가지엇읍니\n까?그들은 로동계급이 농민\n으로더부러동맹하는정책을 반\n대하는 멘세비끼들의사상이관\n통된 부단적혁명의 공상적또\n는반멘세비끼적 고안 (맑쓰의\n혁명적교안을못쓰게악화한것)\n을생각하여내엿으며,그를보통\n계급과농민의 혁명민주주의적\n독재에대한 볼세비끼들의고안\n에 대치시키엇읍니다。 그후로\n는 부단적혁명에대한 이반멘\n세비끼적고안을 뜨로쯔끼 (얼\n마는마르또브) 가 잡아쥐엇으\n며, 또는 레닌니즘을 반대하\n는 투쟁의무긔로 전환되엿읍\n니다。"
+    },
+    {
+      "bbox": [
+        1660,
+        2708,
+        289,
+        63
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "notice",
+      "marks": [],
+      "text": "(담호에계속)"
+    },
+    {
+      "bbox": [
+        1023,
+        2820,
+        905,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "제 17차 당꼰페렌찌야를 앞에두고"
+    },
+    {
+      "bbox": [
+        180,
+        2903,
+        1853,
+        136
+      ],
+      "damage": "Faint reversed type above and behind the large left-hand title.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "오쏘아비아힘단체들의당면과업에대하야"
+    },
+    {
+      "bbox": [
+        177,
+        3045,
+        624,
+        1465
+      ],
+      "damage": "Extensive reverse-side show-through and uneven impression obscure the opening four lines, the cell before 선 on line 6 and parts of the numbered items.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦환긔?⟧",
+          "offset": 45
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 73
+        },
+        {
+          "mark": "⟦충?⟧",
+          "offset": 214
+        }
+      ],
+      "text": "17차당꼰페렌찌야의준비\n로동자들과 넓은로력대중의생\n산적및정치적열성의 거대한향\n상을⟦환긔?⟧하엿다。\n오쏘아비아힘은 당과로력\n군중의 련⟦?⟧선으로, 쏘베트사\n회의선전대로 되여있으면서17\n차당대회의 볼세비끼적준비사\n업에반듯이 들어서야할것이다\n이와련계하야 오쏘아비아\n힘단체들의앞에나서는 투쟁적\n과업들은 대체로담과같다:\n1. 과업의주위에서 오쏘\n아비아힘회원대중의 주의를통\n일하며 당의총방침을 ⟦충?⟧々히\n실현하는 일의긔초우에서 사\n업과지도에서 정치적결백을위\n한각정파투쟁을 보다더 힘있\n게할것이다。\n출판물에서 자긔비판을전\n개하며 신호와지시를 제때에\n받고리해하는일은 특별한의의\n를가지고있다。\n2. 오쏘아비아힘단체앞에\n서고있는 아조복잡하고 중요\n한과업들을 해결하는일은 지\n도자들과 일선자들은 맑쓰—\n레닌주의적으로 단련시키는일\n을 계통적으로, 힘있게하여야"
+    },
+    {
+      "bbox": [
+        808,
+        3045,
+        625,
+        1465
+      ],
+      "damage": "Faint overlapping marks near the left rule affect the start of lines 17–20 and the last paragraph.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦답?⟧",
+          "offset": 247
+        },
+        {
+          "mark": "⟦역?⟧",
+          "offset": 252
+        }
+      ],
+      "text": "할것을 요구하며 모든회원군\n중의앞에 그들의정치교양사업\n을 아조힘있게하여야할요구를\n내세운다。\n3. 17차당대회의주위에서\n오쏘아비아힘회원대중의 정치\n적열성의 높은향상을 무엇보\n다도먼저 사회주의건설의모든\n전선에서 쓰딸린동무의 여섯\n가지훈시를 실현하기위한투쟁\n으로, 오년계획맞으막해의 볼\n세비끼적향응계획을 조직하는\n일루, 꼴호즈를 조직및경제상\n으로 튼튼히하기위한투쟁으로\n곡물매수를 신속히완성하기위\n한투쟁으로, 목재준비와제삼차\n볼세비끼적춘긔파종에대한 ⟦답?⟧\n⟦역?⟧검정수자를 원만히 실현하\n기위한투쟁으로 향하게하여야\n될것이다。\n4. 이모든사업을 반듯이\n군사화사업을 결정적으로개조\n하기위한 힘있는투쟁으로 더\n부러 련계시키어야할것이니군\n사화사업,생산적방위, 로력녀\n자들사이에서의사업,공산청년\n회사이에서의 군사화사업에대\n한맞으막전동맹 오쏘아비아힘\n협의회의재료들에 긔초하여긔"
+    },
+    {
+      "bbox": [
+        1441,
+        3045,
+        623,
+        1402
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "술을취득하는일에서까지 결정\n적전환을 보장할것이다。\n5. 17차당꼰페렌찌야의준\n비저시는 사회주의적비긔와공\n격운동방식을 넓히적용하면서\n오쏘아비아힘단체앞에 서고있\n는과업을해결하며,사업의중심\n을오하급야체이까에 넘구어놓\n며지도사업에 사회를끄을어들\n이는일로써 사업과지도를개조\n하는일을 완성하며, 사업을정\n긔적으로열성화시키는 목적에\n넓히리용되여야 할것이다。\n6. 17차당꼰페렌찌야의준\n비는 반듯이오쏘아비아힘의오\n년계획맞으막해의 향응계획을\n연구하며 둘재오년계획의 긔\n초적모멘트들을 토의하는의미\n아래에서 진행되여야할것이다\n오쏘아비아힘 모든하급단\n체들은 반듯이 17차당꼰페렌\n찌야 준비시긔에 내세운과업\n들의주위에서 조직및선동의군\n중적깜빠니야를 전개하는일루\n모든회원군중의 력량을동원하\n여야할것이다。\n국제및국내환경의 특징은\n이방면에서 우리에게 높은요"
+    },
+    {
+      "bbox": [
+        1441,
+        4447,
+        316,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "구를내놓는다。"
+    },
+    {
+      "bbox": [
+        1870,
+        4447,
+        156,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "byline",
+      "marks": [],
+      "text": "빨리신"
+    },
+    {
+      "bbox": [
+        2961,
+        315,
+        256,
+        123
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "header",
+      "marks": [],
+      "text": "당생활"
+    },
+    {
+      "bbox": [
+        2211,
+        439,
+        993,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "공장에서도망한후보당원"
+    },
+    {
+      "bbox": [
+        2078,
+        548,
+        616,
+        961
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "하바롭쓰크시 국영재봉공\n장에서 1927년도붙어 로동하\n던 신올리가동무는 31년도에\n후보당원의일홈마저가지엇다。\n그런데신동무는 로력을회피하\n여이리저리로단니는 전봉준이\n란자와 연애가있던바 당야체\n이까나 공장당국에 아모말도\n없이 전봉준을딸아도망하엿다\n그래서 공장내 당야체이\n까에서는 신올리가동무를긔계\n적으로 출당시키엇으며직업회\n에서도 역시제명하게되엿다。\n신올리가동무는 전봉준과의\n연애한때로붙어 로동시간에바\n로출근하지않엇으며 또는로동\n규률을위반한여러가지의 범과\n가있엇던것이다。 그리고„고려\n인로동자“비행긔건조비 10원"
+    },
+    {
+      "bbox": [
+        2707,
+        548,
+        621,
+        902
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "도내지않고도망하엿다 신동무\n는오란로동리력과 후보당원의\n책임을 연애에희생하고말앗으\n니그는튼튼하지못한의식에 전\n봉준의수단에 동요된듯하다。\n만일 다른곳으로가더래도\n당야체이까,공장당국에청원하\n여허가를얻은뒤에 이동수속을\n완전히하여가지고 단니는규측\n은신동무가잘아는바이다 뿐만\n아니라 지금재봉공장에로동력\n이부족하며 더욱히로동력류동\n과의투쟁하는 당의지시를반대\n한것이아닌가? 신동무가후보\n당증,직업회원증들을그양가지\n고갓으니 그가있는곧에서는그\n증서들을신임하지말고 구역긔\n관으로붙어 압수하여야된다。"
+    },
+    {
+      "bbox": [
+        2859,
+        1450,
+        332,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—김현순—"
+    },
+    {
+      "bbox": [
+        2175,
+        1529,
+        1041,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "새전환이요구되는공청회야체이까"
+    },
+    {
+      "bbox": [
+        2077,
+        1617,
+        617,
+        456
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "하바롭쓰크시구역 안반촌공청\n회야체이까사업은 이개월동안\n이나설계가없이사업한다 이런\n까닭에 공청회사업이지금까지\n새방식으로 전환되지못하엿으\n며 회원교양사업을 잘하지못\n함으로써 일반회원들은 사업\n의취미를얻지못하엿으며 사업\n에서멀리떨어져는 회원들이많"
+    },
+    {
+      "bbox": [
+        2706,
+        1617,
+        623,
+        400
+      ],
+      "damage": "Darkening toward the bottom right, with thin and broken strokes near the last two lines.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "은것이다。 이상의결점을퇴치\n함에집행부는 진정한열성을사\n업에들리며 무계획적사업을속\n히퇴치하고 사업을새방식으로\n전환하여 당교양사업을힘있게\n전개하여야되겟다。 구역간부\n는 이야체이까사업에 구체적\n지도를주라고제의한다。"
+    },
+    {
+      "bbox": [
+        2881,
+        2017,
+        279,
+        54
+      ],
+      "damage": "A black fissure passes through the first name block after the dash.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦송?⟧",
+          "offset": 3
+        }
+      ],
+      "text": "긔자—⟦송?⟧생—"
+    },
+    {
+      "bbox": [
+        2410,
+        2094,
+        628,
+        82
+      ],
+      "damage": "A descending fissure touches the final 다.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "headline",
+      "marks": [],
+      "text": "급한수술이요구된다"
+    },
+    {
+      "bbox": [
+        2078,
+        2180,
+        616,
+        407
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "우ㅅ수이푼구역 제2대전\n재 삐오네르사업은 3개월동\n안에 전대소집이 한번도없엇\n으며 대원들의풍습상태와 질\n서는 문란한형편에있고 지금\n중대한재정모집에있어 공채보\n급및페물수집사업에 잘자고있\n으나 공청회야체이까에서는아"
+    },
+    {
+      "bbox": [
+        2706,
+        2180,
+        625,
+        355
+      ],
+      "damage": "Branching tears run through the first line and down the right edge of the next lines. The end of line 1 is disrupted.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 12
+        }
+      ],
+      "text": "모지도없이 자연에방임하⟦…⟧\n엇으며 당야체이까에서도 아\n모대책이없으니 이삐오네르대\n를이상태대루둔다면 미구에해\n산될위험이있다。지방당,공청\n회단체들은 정신을좀차리여야\n되겟다。"
+    },
+    {
+      "bbox": [
+        2973,
+        2535,
+        199,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "byline",
+      "marks": [],
+      "text": "—엄생—"
+    },
+    {
+      "bbox": [
+        2367,
+        2607,
+        686,
+        84
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "headline",
+      "marks": [],
+      "text": "용 서 못 할 협 군 잡"
+    },
+    {
+      "bbox": [
+        2077,
+        2697,
+        619,
+        378
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "스빠쓰크구역남볼호리 꼴\n호즈회장 한길용동무는공산청\n년회원으로 공청회구역간부의\n도장을 도적하여 글쓰지아닌\n조회25장에찍어 감추엇다가사\n실이발각되여 구역공청회간부\n에서 협잡도장찍은조회들을압"
+    },
+    {
+      "bbox": [
+        2708,
+        2697,
+        625,
+        325
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "수하고 동시에그의공청회원증\n을압수하고 법적대책을강구하\n는중에있다。 그런데 남볼호리\n꼴호즈에서는 협잡군한길용을\n시급히 꼴호즈회장의책임에서\n면임시키어야되겟다。"
+    },
+    {
+      "bbox": [
+        2752,
+        3022,
+        513,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "byline",
+      "marks": [],
+      "text": "스빠쓰크공청회구역간부"
+    },
+    {
+      "bbox": [
+        2348,
+        3096,
+        694,
+        81
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "headline",
+      "marks": [],
+      "text": "녀자대표사업이잘될터"
+    },
+    {
+      "bbox": [
+        2079,
+        3187,
+        617,
+        270
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "body",
+      "marks": [],
+      "text": "하바롭쓰크구역 자유촌녀\n자대표원은 20여명으로 개선\n되엿는데 당석에서 자원적으\n로 적십자대에등록한동무가17\n명이며 남은대표열성자들중에"
+    },
+    {
+      "bbox": [
+        2708,
+        3187,
+        622,
+        219
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "body",
+      "marks": [],
+      "text": "서2인은후보당원,4인은공청회\n에받을만하다고 해당한야체이\n까에소개하엿으니 그끋녀자사\n업이 잘진행될것이다。"
+    },
+    {
+      "bbox": [
+        2909,
+        3406,
+        199,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "byline",
+      "marks": [],
+      "text": "—박춘—"
+    },
+    {
+      "bbox": [
+        2221,
+        3479,
+        968,
+        85
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "headline",
+      "marks": [],
+      "text": "리이노껜지는입당할자격이없다"
+    },
+    {
+      "bbox": [
+        2079,
+        3566,
+        620,
+        431
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r41",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦찌?⟧",
+          "offset": 10
+        }
+      ],
+      "text": "비로비드산쓰크구역 ⟦찌?⟧호\n니까야 벽돌공장내 당야체이\n까에소속된후보당원 리이노껜\n지동무는 이미하바롭쓰크구역\n다반촌야체이까에서 출당맞은\n자로서 자긔의리력을속이고벽\n돌공장야체이까에서 후보당원\n이되엿으니 실로의울한사실이"
+    },
+    {
+      "bbox": [
+        2710,
+        3566,
+        623,
+        379
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r42",
+      "kind": "body",
+      "marks": [],
+      "text": "다。그때에출당맞은조건들은:\n리동무가 미성년된자긔의누에\n를 강제매혼한일과 국경으로\n넘나든죄와 자긔의아부지로하\n여곰 꼴호즈의감자를도적한일\n들이엇다。벽돌공장야체이까에\n서는 리이노껜지에게 상당한"
+    },
+    {
+      "bbox": [
+        2710,
+        3945,
+        423,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r43",
+      "kind": "body",
+      "marks": [],
+      "text": "대책을세우어야된다"
+    },
+    {
+      "bbox": [
+        3136,
+        3945,
+        129,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r44",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자S"
+    },
+    {
+      "bbox": [
+        2438,
+        4028,
+        562,
+        84
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r45",
+      "kind": "headline",
+      "marks": [],
+      "text": "공채비긔에나오라"
+    },
+    {
+      "bbox": [
+        2080,
+        4117,
+        621,
+        394
+      ],
+      "damage": "Patchy impression around the place name at the right of line 1 and near the start of line 2.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r46",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦쯥?⟧",
+          "offset": 10
+        },
+        {
+          "mark": "⟦광?⟧",
+          "offset": 18
+        }
+      ],
+      "text": "우ㅅ수이푼구역 일리⟦쯥?⟧까식\n탄⟦광?⟧에서일하는 최남강동무는\n공채30원에치를사면서 미하일\n놉까구역꼰쓰곤사호드에 거주\n하는김락선 리춘식동무들을사\n회주의적비긔에불은다 최남강\n스빠쓰크구역 세레브란크일"
+    },
+    {
+      "bbox": [
+        2713,
+        4117,
+        625,
+        336
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r47",
+      "kind": "body",
+      "marks": [],
+      "text": "급학교학생58명은 공채31원에\n치를사고 삐오네르오뜨랴드에\n서25원에치를사면서 체르니곱\n까구역태양촌 일급학교학생들\n과 동구역부장동삐오네르오뜨\n랴드를 사회주의적비긔에 부"
+    },
+    {
+      "bbox": [
+        2713,
+        4453,
+        134,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r48",
+      "kind": "body",
+      "marks": [],
+      "text": "른다。"
+    },
+    {
+      "bbox": [
+        2983,
+        4453,
+        152,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r49",
+      "kind": "byline",
+      "marks": [],
+      "text": "박태용"
+    },
+    {
+      "bbox": [
+        3532,
+        4393,
+        54,
+        107
+      ],
+      "damage": "Both tiny square impressions have heavily filled interiors.",
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r50",
+      "kind": "marginalia",
+      "marks": [
+        {
+          "mark": "⟦國?⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦圖?⟧",
+          "offset": 4
+        }
+      ],
+      "text": "⟦國?⟧⟦圖?⟧"
+    }
+  ],
+  "sha256": "e2b4910dd02b9762bdcd91cea1d599df162440ee943a5c8db8ac8cbe8a99977f",
+  "source": "seonbong/1932.01.24-2.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3593
+}
