@@ -1,0 +1,178 @@
+[
+  {
+    "bbox": [
+      166,
+      45,
+      545,
+      80
+    ],
+    "direction": "horizontal-tb",
+    "id": "r01",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      1698,
+      66,
+      305,
+      69
+    ],
+    "direction": "horizontal-tb",
+    "id": "r02",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      2705,
+      78,
+      340,
+      73
+    ],
+    "direction": "horizontal-tb",
+    "id": "r03",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      3920,
+      83,
+      214,
+      74
+    ],
+    "direction": "horizontal-tb",
+    "id": "r04",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      264,
+      210,
+      2016,
+      317
+    ],
+    "direction": "horizontal-tb",
+    "id": "r05",
+    "kind": "headline"
+  },
+  {
+    "bbox": [
+      181,
+      554,
+      488,
+      80
+    ],
+    "direction": "horizontal-tb",
+    "id": "r06",
+    "kind": "notice"
+  },
+  {
+    "bbox": [
+      14,
+      653,
+      839,
+      5385
+    ],
+    "direction": "horizontal-tb",
+    "id": "r07",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      874,
+      563,
+      834,
+      5472
+    ],
+    "direction": "horizontal-tb",
+    "id": "r08",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      1728,
+      575,
+      830,
+      5455
+    ],
+    "direction": "horizontal-tb",
+    "id": "r09",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      2792,
+      230,
+      378,
+      85
+    ],
+    "direction": "horizontal-tb",
+    "id": "r10",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      2833,
+      383,
+      1242,
+      145
+    ],
+    "direction": "horizontal-tb",
+    "id": "r11",
+    "kind": "headline"
+  },
+  {
+    "bbox": [
+      2587,
+      541,
+      1664,
+      177
+    ],
+    "direction": "horizontal-tb",
+    "id": "r12",
+    "kind": "bibliography"
+  },
+  {
+    "bbox": [
+      2587,
+      719,
+      1664,
+      177
+    ],
+    "direction": "horizontal-tb",
+    "id": "r13",
+    "kind": "bibliography"
+  },
+  {
+    "bbox": [
+      2568,
+      908,
+      835,
+      5125
+    ],
+    "direction": "horizontal-tb",
+    "id": "r14",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      3415,
+      907,
+      838,
+      5025
+    ],
+    "direction": "horizontal-tb",
+    "id": "r15",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      3620,
+      5960,
+      476,
+      74
+    ],
+    "direction": "horizontal-tb",
+    "id": "r16",
+    "kind": "notice"
+  }
+]

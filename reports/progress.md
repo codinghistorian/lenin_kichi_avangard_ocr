@@ -2,14 +2,14 @@
 
 329 tracked scans across 103 issue dates. 6 scans are in the pilot.
 
-329 source files have released images. 110 of 329 released frames have a current coverage check.
+329 source files have released images. 111 of 329 released frames have a current coverage check.
 
 ## Source coverage
 
 | Newspaper | Year | Files | OCR reviewed | Dates | Dates with page gaps |
 |---|---|---:|---:|---:|---:|
 | Seonbong | 1932 | 68 | 55 | 17 | 0 |
-| Lenin Kichi | 1952 | 235 | 54 | 71 | 30 |
+| Lenin Kichi | 1952 | 235 | 55 | 71 | 30 |
 | Lenin Kichi | 1953 | 26 | 1 | 15 | 13 |
 
 Gaps describe numbers absent from filenames between page 1 and the greater of 4 or the highest supplied page. Actual issue lengths are unverified.
@@ -139,7 +139,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1952-01-19-3 | reviewed | 13 | 13 | 13 | 13 | 7 / 13 | 1 | 0 | 0 |
 | lenin_kichi-1952-01-20-1 | reviewed | 35 | 35 | 35 | 35 | 12 / 35 | 1 | 0 | 0 |
 | lenin_kichi-1952-01-20-2 | reviewed | 13 | 13 | 13 | 13 | 4 / 13 | 6 | 0 | 0 |
-| lenin_kichi-1952-01-20-3 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
+| lenin_kichi-1952-01-20-3 | reviewed | 16 | 16 | 16 | 16 | 9 / 16 | 3 | 0 | 0 |
 | lenin_kichi-1952-01-20-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-01-21-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-01-21-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
@@ -347,7 +347,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1953-07-19-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-09-23-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-11-07-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
-| Total | — | 3465 | 3465 | 3465 | 3465 | 1927 / 3465 | 1688 | 94 | 122 |
+| Total | — | 3481 | 3481 | 3481 | 3481 | 1936 / 3481 | 1691 | 94 | 122 |
 
 Readings differ on 55.6% of paired regions. This measures disagreement, not transcription accuracy.
 

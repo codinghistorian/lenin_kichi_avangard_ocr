@@ -4255,6 +4255,16 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 - [r12 · line 24 · ⟦당?⟧](../viewer/index.html#lenin_kichi-1952-01-20-2/r12/2) `⟦당?⟧지게된다면, 그의 활동과`
 - [r12 · line 29 · ⟦견?⟧](../viewer/index.html#lenin_kichi-1952-01-20-2/r12/3) `„⟦견?⟧지“와 제안들이 낡아빠진`
 
+## Lenin Kichi · 1952-01-20 · file page 3
+
+**r07** Black blot joins the left ends of lines 11 and 12 and hides most of the first block of line 12. A diagonal smear crosses 모든 and the second block of line 28. Smaller streaks reach 리해 on line 48 and the start of line 70.
+
+- [r07 · line 12 · ⟦는?⟧](../viewer/index.html#lenin_kichi-1952-01-20-3/r07/1) `⟦는?⟧것이다.`
+- [r07 · line 28 · ⟦일?⟧](../viewer/index.html#lenin_kichi-1952-01-20-3/r07/2) `함⟦일?⟧것이다.`
+**r09** Broken fine strokes in 써 near the top and crowded ink at the vowel in 엄폐 near the bottom. The last syllable of 문제들을 on line 32 is heavily inked.
+
+- [r09 · line 69 · ⟦폐?⟧](../viewer/index.html#lenin_kichi-1952-01-20-3/r09/1) `시킴을 엄⟦폐?⟧하는 말공부의`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
