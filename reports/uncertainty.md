@@ -2283,6 +2283,58 @@ The printed page number appears to be 3. The source filename ends in -2, which i
 - [r27 · line 1 · ⟦?⟧](../viewer/index.html#seonbong-1932-02-08-4/r27/1) `임시 책임주필 김 ⟦?⟧⟦정?⟧`
 - [r27 · line 1 · ⟦정?⟧](../viewer/index.html#seonbong-1932-02-08-4/r27/2) `임시 책임주필 김 ⟦?⟧⟦정?⟧`
 
+## Seonbong · 1932-02-10 · file page 1
+
+Dark triangular upper right corner, scattered narrow marks along the left margin, and a horizontal crease near midpage.
+
+**r08** The price labels have filled counters and a diagonal streak crosses the second dotted leader.
+
+- [r08 · line 1 · ⟦일?⟧](../viewer/index.html#seonbong-1932-02-10-1/r08/1) `⟦일?⟧년 · · · · · 6원`
+- [r08 · line 3 · ⟦한?⟧](../viewer/index.html#seonbong-1932-02-10-1/r08/2) `⟦한?⟧달 · · · · · 50전`
+**r14** A diagonal crease cuts across the corner quotes and the beginning of line 22. A pale band weakens the rest of that line.
+
+- [r14 · line 4 · ⟦인?⟧](../viewer/index.html#seonbong-1932-02-10-1/r14/1) `점이없지안⟦인?⟧것이다。 그실례`
+- [r14 · line 22 · ⟦익계의?⟧](../viewer/index.html#seonbong-1932-02-10-1/r14/2) `⟦익계의?⟧을 옹호하는것이엿음으`
+- [r14 · line 46 · ⟦몰?⟧](../viewer/index.html#seonbong-1932-02-10-1/r14/3) `은 글자로써⟦몰?⟧은 출판물을발`
+**r15** A horizontal streak cuts through the line ending below 이우에말한 기술, particularly at the right rule.
+
+- [r15 · line 19 · ⟦락?⟧](../viewer/index.html#seonbong-1932-02-10-1/r15/1) `기사용과 ⟦락?⟧전, 수전에서큰편`
+- [r15 · line 23 · ⟦이?⟧](../viewer/index.html#seonbong-1932-02-10-1/r15/2) `적편리를 얻지못할것이다。 ⟦이?⟧`
+**r17** The first type before 까 and the type between 비 and 에 have broken strokes.
+
+- [r17 · line 2 · ⟦둠?⟧](../viewer/index.html#seonbong-1932-02-10-1/r17/1) `⟦둠?⟧까 „삼일“ 꼴호즈는 변강꼴`
+- [r17 · line 6 · ⟦리?⟧](../viewer/index.html#seonbong-1932-02-10-1/r17/2) `즈를사회주의적비⟦리?⟧에 부르며`
+**r26** The fifth digit before 원14전 is much paler than the preceding 5389.
+
+**r27** Loss of ink in the lower paragraph affects 수 in 수확 and the stop area before 그러나.
+
+- [r29 · line 1 · ⟦권?⟧](../viewer/index.html#seonbong-1932-02-10-1/r29/1) `박진⟦권?⟧`
+**r31** A horizontal fold runs through the short line 이다 and its stop.
+
+**r32** The fold crosses the opening of the line with 열성을발휘.
+
+- [r42 · line 16 · ⟦서?⟧](../viewer/index.html#seonbong-1932-02-10-1/r42/1) `자등록을 가는즉⟦서?⟧으로하여보`
+**r45** The first two blocks of the penultimate district are patchy, especially along the bottom.
+
+- [r45 · line 13 · ⟦뽐?⟧](../viewer/index.html#seonbong-1932-02-10-1/r45/1) `⟦뽐?⟧벤쓰크구역 리백윤`
+- [r49 · line 1 · ⟦전?⟧](../viewer/index.html#seonbong-1932-02-10-1/r49/1) `김⟦전?⟧`
+**r51** Dense ink merges strokes at the right edge after 빈농 and at the start of 배속 across the line break.
+
+- [r51 · line 2 · ⟦민?⟧](../viewer/index.html#seonbong-1932-02-10-1/r51/1) `은십월“ 조합은 순전한빈농⟦민?⟧`
+**r55** The second block after the break at 어 is faint along its base. The Cyrillic т and following dot are pale.
+
+- [r55 · line 6 · ⟦적?⟧](../viewer/index.html#seonbong-1932-02-10-1/r55/1) `민⟦적?⟧대인만큼 국가에서대부하`
+- [r55 · line 7 · ⟦택?⟧](../viewer/index.html#seonbong-1932-02-10-1/r55/2) `여준금액이200여천원이며기⟦택?⟧`
+- [r55 · line 9 · ⟦맡?⟧](../viewer/index.html#seonbong-1932-02-10-1/r55/3) `с 에서 넘기여⟦맡?⟧은건축과뜨락`
+**r58** Ink spreads across the two place names in the first line and the last character of the penultimate line is rubbed.
+
+- [r58 · line 1 · ⟦훈?⟧](../viewer/index.html#seonbong-1932-02-10-1/r58/1) `우ㅅ수이⟦훈?⟧구역 ⟦퐁?⟧디성촌`
+- [r58 · line 1 · ⟦퐁?⟧](../viewer/index.html#seonbong-1932-02-10-1/r58/2) `우ㅅ수이⟦훈?⟧구역 ⟦퐁?⟧디성촌`
+- [r58 · line 10 · ⟦한평?⟧](../viewer/index.html#seonbong-1932-02-10-1/r58/3) `행세하는모양이다 ⟦한평?⟧생산당`
+**r60** The closing parenthesis and adjacent type are abraded.
+
+- [r60 · line 1 · ⟦비?⟧](../viewer/index.html#seonbong-1932-02-10-1/r60/1) `(기자—⟦비?⟧판)`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
