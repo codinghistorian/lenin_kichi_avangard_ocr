@@ -1,0 +1,706 @@
+{
+  "counts": {
+    "a": 39,
+    "b": 39,
+    "disputed": 17,
+    "final": 39,
+    "nontext": 0,
+    "paired": 39,
+    "tentative": 24,
+    "text": 39,
+    "unreadable": 1
+  },
+  "date": "1932-01-26",
+  "frame": 1,
+  "git_blob": "29db24d240b463fa1eeed4da5a472d2ec3a863be",
+  "height": 4680,
+  "id": "seonbong-1932-01-26-1",
+  "image": "reviewed/seonbong-1932-01-26-1.png",
+  "image_sha256": "441acd1e5bf452a53384093df26a09380f3c97245952254f6a4222101f565480",
+  "page": 1,
+  "page_note": "",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        255,
+        301,
+        655,
+        94
+      ],
+      "damage": "Dark spread fills the middle blocks of the slogan, while the first block is partly missing.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r01",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦온?⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦쟈는?⟧",
+          "offset": 9
+        }
+      ],
+      "text": "⟦온?⟧ 세계무산⟦쟈는?⟧단결하라"
+    },
+    {
+      "bbox": [
+        1323,
+        303,
+        180,
+        49
+      ],
+      "damage": "Ink fills the first two small characters above the short rule.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r02",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦발행?⟧",
+          "offset": 0
+        }
+      ],
+      "text": "⟦발행?⟧제구년"
+    },
+    {
+      "bbox": [
+        235,
+        374,
+        793,
+        98
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "先 „АВАНГАРД“ 鋒"
+    },
+    {
+      "bbox": [
+        264,
+        502,
+        733,
+        377
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "선 봉"
+    },
+    {
+      "bbox": [
+        1110,
+        396,
+        347,
+        124
+      ],
+      "damage": "Closing parenthesis after 698 is very pale.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 13(698)\n1932년 1월26일"
+    },
+    {
+      "bbox": [
+        1118,
+        551,
+        295,
+        116
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "26 Января\n1932 г"
+    },
+    {
+      "bbox": [
+        1112,
+        693,
+        337,
+        175
+      ],
+      "damage": "Annual price and central leader dots are faded. The term labels run together internally.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "table",
+      "marks": [
+        {
+          "mark": "⟦일년?⟧",
+          "offset": 5
+        },
+        {
+          "mark": "⟦6원?⟧",
+          "offset": 15
+        },
+        {
+          "mark": "⟦반년?⟧",
+          "offset": 21
+        },
+        {
+          "mark": "⟦원?⟧",
+          "offset": 32
+        }
+      ],
+      "text": "신문대금\n⟦일년?⟧.....⟦6원?⟧\n⟦반년?⟧.....3⟦원?⟧\n한달.....50전"
+    },
+    {
+      "bbox": [
+        266,
+        914,
+        599,
+        152
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "imprint",
+      "marks": [],
+      "text": "발 행 긔 관\n전동맹공산당원동변강위원회\n와 직업동맹원동변강쏘베트"
+    },
+    {
+      "bbox": [
+        882,
+        918,
+        610,
+        146
+      ],
+      "damage": "The small Russian heading is mottled and the final Ф in the lower line has a broken bowl.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Корейская газета\nДАЛЬКРАЙКОМА ВКП(б\nи ДАЛЬКРАЙСОВПРОФА"
+    },
+    {
+      "bbox": [
+        1524,
+        280,
+        1880,
+        436
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "headline",
+      "marks": [],
+      "text": "전동맹볼세비끼공산당원동변강간부\n정월쁠레늄의결정은\n볼세비끼적진격의강령이다"
+    },
+    {
+      "bbox": [
+        1605,
+        789,
+        488,
+        127
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "1932년을"
+    },
+    {
+      "bbox": [
+        2134,
+        747,
+        1177,
+        280
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "headline",
+      "marks": [],
+      "text": "사회주의건설의모든전선에서\n결정적전환을가지어오는\n해로전환시키자"
+    },
+    {
+      "bbox": [
+        345,
+        1091,
+        2940,
+        133
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "당의총방향을위하여, 당의조직적및리상적결백을위하여!"
+    },
+    {
+      "bbox": [
+        490,
+        1231,
+        347,
+        118
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "결정서"
+    },
+    {
+      "bbox": [
+        339,
+        1352,
+        1115,
+        151
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "headline",
+      "marks": [],
+      "text": "원동변강인민경제의검정수자에대한\n크루또브동무의보고에의하여"
+    },
+    {
+      "bbox": [
+        226,
+        1531,
+        634,
+        3033
+      ],
+      "damage": "A diagonal scar runs through 그러나 and the start of the following line. Left ends are darkened. The syllable between 선 and 장 near the foot is very faint.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦롭?⟧",
+          "offset": 343
+        },
+        {
+          "mark": "⟦공?⟧",
+          "offset": 762
+        }
+      ],
+      "text": "1. 지나간오년계획의결정\n적제삼년에 변강경제의근본적\n부분: 수출,어업,산림업,석탄\n채굴,농촌경리에대한결함들을\n퇴치하엿다。 이것은 1932년도\n변강경제건설에도 명백하게반\n영된다。 결함에대한근본리유\n들은 변강에있는단체들의자체\n에있는것이니 긔관들은 원만\n치못하게또는 민첩지못하게지\n도하엿으며,쓰딸린동무의지시\n대로 사업을 새롭게개조할줄\n몰랏다。\n그러나이것은 지나간오년\n계획의삼년동안에 변강의거대\n한장성에대한 담과같은위대한\n로동력을 감소시키지아니한다\nㄱ)변강산업에서의산물은\n많이 장성되엿으며(석탄은—\n150%, 원유는—164%, 목재\n는—139%,어업은—90%)그의\n긔본자본은 440%까지장성되\n엿다。 생산및전긔화에대한새\n⟦롭?⟧은긔초들을쌓는일에 착수하\n엿다。\nㄴ)농촌경리에대하여는—\n변강경리의 60%와80%의파종\n면적이 단합화되엿나니: 파종\n면적은12%가장성되엿으며,긔\n술작물은두곱이나확장되엿다.\n긔계힘은몇배나확장되엿으며,\n가축들이감소되는일을 퇴치하\n엿나니 소들과도야지들은 확\n장되기시작한다。 전변강을망\n라하여 사회—문화상형편도 퍽\n장성되엿다。\n2. 원동변강에있는당단체\n들의앞에는1932년도에 더큰범\n위에서 속도를높이며, 산물의\n질적가치를 향상시키어야할과\n업이 더욱나서는것이니이것은\n1932년도투재액이 지나간삼년\n동안투자액과 거이같은것만큼\n더욱긴장된힘을요구한다。\n변강에서1932년도의 근본\n적경제과업은 담과같은것이라\n고쁠레늄은 인정하는것이니:\n앞으로 공업—수출에대한능력\n과금광을 발전시키며, 식료부\n족을신속히퇴치하며,농촌경리\n원천의 근거지를확장시키며,\n건축재료준비,긔선⟦공?⟧장건축,\n및 새석탄광의설치를힘있게하\n며,새석탄구역을소유하며, 생\n산행정을 긔계화시키며, 시경\n리,무엇보담도먼저주택건축을\n발전시키며또는 앞으로민족구\n역들의 문화건설과이구역들을\n경제적으로 튼튼케하는일을확\n장시킬것등이다。"
+    },
+    {
+      "bbox": [
+        880,
+        1531,
+        617,
+        163
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "이과업들주위에서 변강당\n간부쁠레늄은 담과같이 결정\n한다:"
+    },
+    {
+      "bbox": [
+        1145,
+        1696,
+        52,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "I"
+    },
+    {
+      "bbox": [
+        869,
+        1767,
+        630,
+        784
+      ],
+      "damage": "The central digit of 522 and second digit after the housing dash are washed out to different degrees.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦6?⟧",
+          "offset": 131
+        }
+      ],
+      "text": "1932년 원동변강인민경제\n에넣는총투자액은522,5밀리온\n원으로정할것이니 이중에는:\nㄱ)산업과전긔화에—215;\nㄴ)농촌경리와이주시키는\n일에—133,8;\nㄷ)운수,통신,상업에는—\n107,9;\nㄹ)변강의사회—문화상대\n책 시및 주택경리에—6⟦6?⟧,1과\n전로중앙집행위원회가 원동변\n강에대한보고에의하여 레쎄페\n쎄르인민위원쏘베트의 검정수\n자이상 첨부적으로지불한30밀\n리온루블리를넣는다。"
+    },
+    {
+      "bbox": [
+        1140,
+        2552,
+        66,
+        67
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "II"
+    },
+    {
+      "bbox": [
+        860,
+        2622,
+        631,
+        1943
+      ],
+      "damage": "A vertical streak crosses the opening line. A block after 산업에 and the last digit before 천겍따르 have substantial ink loss.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦괴?⟧",
+          "offset": 126
+        },
+        {
+          "mark": "⟦대?⟧",
+          "offset": 424
+        },
+        {
+          "mark": "⟦쯤?⟧",
+          "offset": 487
+        },
+        {
+          "mark": "⟦7?⟧",
+          "offset": 585
+        }
+      ],
+      "text": "이에맛후어 각부분에대한\n사업의 담과같은근본적표시점\n을 시인할것이다:\nㄱ)산업: 산물의총장성은\n1931년도에확실이 실현한산물\n에비하여 65—70%로정할것이\n다。 고기는—4.500천쩬트네르\n를 잡을것이며, 꼰쎄르브는—\n1.887천⟦괴?⟧를생산할것이며, 석\n탄은—4.050천똔을채굴할것이\n니이중에서„원동석탄“이3.200\n똔을 채굴할것이며, 긔계의힘\n으로1.900천똔을채굴할것이다\n목재는 — 10.550천입방메뜨르\n를준비할것이니 이중에서원동\n목재산업경리가—5.260천입방\n메뜨르를 준비할것이다。 쩨멘\n트는265천버지깨,벽돌은—150\n밀리온개,회는—110천똔을 생\n산할것이며,원유는 300천똔을\n채굴할것이며,원동공정에서는\n25밀리온루블리, 금속업—4,8\n밀리온루블리,원동농업긔계공\n장4,3밀리온루블리, 수공업생\n산동맹 86밀리온 루블리치의\n산물을 생산할것이다。\n산업에⟦대?⟧한 원가의락하는\n1931년도 확실한원가락하에\n비하여 7%를시길것이며 생\n산력은 22%까지향상시길것이\n다。알⟦쯤?⟧수력발전소에 쓸재정\n을원만이내달라고 정부앞에요\n구할것이니 그리하여첨에예정\n한긔한에 이수력발전소가일하\n게하는일을 보장할것이다。\nㄴ)농촌경리 모든곡물에\n대한 파종면적은131⟦7?⟧천겍따르"
+    },
+    {
+      "bbox": [
+        1501,
+        1226,
+        635,
+        1324
+      ],
+      "damage": "Only a fragment remains between 도야 and 치기 on line 7.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦지?⟧",
+          "offset": 95
+        }
+      ],
+      "text": "까지달성할것이며,변강에 긔\n계—뜨락또르지정소를 28.450\n느르의총힘을 가진55개소까지\n확장할것이다。 곡물의평균수\n확고는 한겍따르에 8,5쩬트네\n르까지달성케할것이다。\n도야⟦지?⟧치기쏩호즈—25천\n머리,염소치기쏩호즈—56천머\n리.우유트레쓰트40천머리, 사\n슴치기 트레쓰트—93천머리,\n꼴호즈상품페르마에서는 뿔가\n진 굵은가축들—50천머리, 도\n야지—90천머리,염소는20천머\n리까지달성할것이다。\nㄷ)로력과이주에대하여는\n담과같은 표시점으로 할것이\n니: 농촌경리에 18.000가족을\n이주시길것이며,유태인들은—\n500가족을 이주시길것이다。\n산업에는 27.100가족을 이주\n시길것이니 자본은모다164,8\n밀리온루블리를 지불할것이다\nㄹ)쏘베트상업과공동식사\n산매망과 사회화쎅또르의범위\n는 담과같이정할것이다:"
+    },
+    {
+      "bbox": [
+        1502,
+        2551,
+        628,
+        409
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "table",
+      "marks": [],
+      "text": "상품류통, 상업망\n국가상업 117밀리온\n원에치 541\n소비꼬뻬라 425밀리온\n찌 야 원에치 3730\n꼴호즈, 산\n업 꼬 뻬라 37밀리온\n찌 야 원에치 210"
+    },
+    {
+      "bbox": [
+        1491,
+        2961,
+        636,
+        1613
+      ],
+      "damage": "One digit between 6 and 5 in the school count is reduced to a pale loop.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 352
+        }
+      ],
+      "text": "주야로687천그릇식당에서\n조리하며 820똔까지긔계로떡\n굽는일을달성할것이다。\n산업꼬뻬라찌야의 시부근\n경리를 23 000겍따르까지전개\n할것이며,꼬뻬라찌야페르마에\n서젓짜는소의수효는—5.846머\n리. 색기치는 도야지수효는—\n3.500머리까지달성할것이다。\nㅁ)운수와통신 하물유통\n에대한 담과같은표시점을시인\n할것이니: 우쑤리철도—10,2\n밀리온똔, 강하운수—1,3밀리\n온똔, 바다운수—7,3밀리온똔\nㅂ)사회—문화에대한대책\n도시와농촌에서 7년제전반적\n의무교육을실시할것이며,성년\n자들가운데서의 문맹퇴치를끝\n맺을것이니이와동시에 소식자\n들의 학업을확장할것이다。\n대학생수효—8.570명, 로\n동학원학생수효—9.240명, 전\n문학교학생수효 — 20.6⟦?⟧5명까\n지달성할것이다。\n3100개의병자들이눕는 상\n으로불어4100개의상과 1000개\n의임시로쓰는 상까지되게 치\n료소망을전개할것이다。\n변강학무부,변강위생부및"
+    },
+    {
+      "bbox": [
+        2142,
+        1227,
+        629,
+        551
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "경제긔관들은 새건축처소와근\n본적로동자구역에 자긔의사업\n을 전개하는일에 특별한주의\n를 돌리어야할책임을내세운다\nㅅ)시경리와주택건축, 근\n본적주의는 근본적재정들은주\n택건축에 리용함으로 도시와\n첫차례로 석탄산업에있는로동\n자구역을안전하게설치함에(전\n긔,물,목욕칸,세탁소)에 돌릴\n것이다。"
+    },
+    {
+      "bbox": [
+        2413,
+        1779,
+        84,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "III"
+    },
+    {
+      "bbox": [
+        2135,
+        1857,
+        635,
+        654
+      ],
+      "damage": "The block immediately after 20일 is abraded along its base.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦전?⟧",
+          "offset": 93
+        }
+      ],
+      "text": "변강경제에 대한이검정수\n자들로붙어출발하여 변강집행\n위원회는 로동력, 건축재료들\n을 공격적건축, 첫차례로할건\n축,담에할건축사업들을헤아리\n어가지고 공급하기위하여정월\n20일⟦전?⟧으로 건축사업에대한선\n후차를 정하라고 변강간부는\n위임한다。\n쁠레늄은 모든힘과재정을\n어떤경우에서던지 흐터널지말\n고결정적우차스뜨까에 집중하\n여야할 필요성을지적한다。"
+    },
+    {
+      "bbox": [
+        2405,
+        2512,
+        83,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "headline",
+      "marks": [],
+      "text": "IV"
+    },
+    {
+      "bbox": [
+        2129,
+        2585,
+        634,
+        1193
+      ],
+      "damage": "Light printing affects the block after 간 and the initial of the group ending 리화.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦력?⟧",
+          "offset": 134
+        },
+        {
+          "mark": "⟦정?⟧",
+          "offset": 258
+        },
+        {
+          "mark": "⟦엇?⟧",
+          "offset": 364
+        }
+      ],
+      "text": "쁠레늄은 변강에있는모든\n단체들의 특별한주의를 지방또\n는새건축재료를 최고한도로발\n전시키는일에돌린다。 이사업\n에모든시쏘베트,구역집행위원\n회,수공업알쩰리, 꼴호즈들을\n참가시키되 이들에게 재정으\n로나면제조건으로 방조를줄것\n이다。 1932년붙어는 간⟦력?⟧한주\n택을건축하는일루 결정적으로\n넘어갈것이다。 부족되는건축\n재료들은 생산하는단체들이자\n긔힘으로준비한 건축재료들을\n다른요구에 쓰지말것이다。 건\n축재료생산을 힘있게할목적으\n로갓갑은장래에 재정모집과건\n축사업을하는단체들을 ⟦정?⟧리화\n시킴에대한설계안을 작성하라\n고원동변강집행위원에 위임\n한다。\n건축사업에 부족되는건축\n재료들을 지방재료로보충하는\n일은 변강의중요한건축에대한\n계획을 성과있게실현하는일에\n결정적의의를가지⟦엇?⟧다。"
+    },
+    {
+      "bbox": [
+        2416,
+        3779,
+        60,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "headline",
+      "marks": [],
+      "text": "V"
+    },
+    {
+      "bbox": [
+        2127,
+        3852,
+        632,
+        723
+      ],
+      "damage": "The final strokes of the block between 강 and 에 on line 8 merge.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦밖?⟧",
+          "offset": 102
+        }
+      ],
+      "text": "이러한범위로 반듯이로동\n력에대한문제에 접근할것이다\n이러한목적으로:\nㄱ)변강로력부는 꼴호즈\n동맹,원동변강인민경제최고쏘\n베트및 직업동맹과협의하여로\n동력요구에대한발란쓰와 변강\n내에서와및변강⟦밖?⟧에서의 로동\n력모집에대한계획을 작성할것\n이니 이사업실현에 이월1일전\n으로착수할것이다。\nㄴ)변강꼴호즈동맹은 경\n제단체들로더부러 꼴호즈들이\n건축사업에 로동력을공급함에"
+    },
+    {
+      "bbox": [
+        2774,
+        1229,
+        635,
+        788
+      ],
+      "damage": "The right side of the bottom cluster at the start of line 6 is faded.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦옮?⟧",
+          "offset": 76
+        }
+      ],
+      "text": "대한 계약깜빠니야를 전개할\n것이며(이것은이월15일까지끝\n을맺을것이다)농촌경리단체들\n의건축에있어서는 근본적으로\n농촌경리내부에있는 일군들을\n⟦옮?⟧겨리용함으로 이들을건축사\n업에 리용할것이다。\n변강간부쁠레늄은 경제—\n문화건설에대한계획실현은 최\n고한도로 물질및재정모집즉부\n분적으로 경제긔관의내부에서\n의저축사업을진행하며 (리익,\n긔본적건축을위한자금)주민들\n의재정을동원하여야할것을 요\n구한다고 인정한다。"
+    },
+    {
+      "bbox": [
+        3048,
+        2018,
+        82,
+        65
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "headline",
+      "marks": [],
+      "text": "VI"
+    },
+    {
+      "bbox": [
+        2767,
+        2081,
+        637,
+        478
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "원동변강당간부는 생각하\n기를 중요한건축에대한계획실\n현의 중추되는것은 산물의질\n적가치를 위하는일(원가의락\n하,생산력의향상, 건축재료의\n절약,합리화등)이니 이에대한\n실현은 구체적사업에서 당의\n정책을 진행하며 이것을위하\n여투쟁함에대한각단체,각일군\n들의능력으로결정된다。"
+    },
+    {
+      "bbox": [
+        3038,
+        2559,
+        98,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "headline",
+      "marks": [],
+      "text": "VII"
+    },
+    {
+      "bbox": [
+        2765,
+        2630,
+        638,
+        786
+      ],
+      "damage": "Uneven gray shading and weak strokes around the syllable following 두번.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "body",
+      "marks": [],
+      "text": "당의수령쓰딸린동무의 여\n섯가지훈시는 반듯이 질적가\n치를위한사업,또는변강인민경\n제의 1932년도총계획의 긔초\n우에세우어야할것이다。\n변강에있는당단체들은 변\n강에서경제과업의 주위에로동\n자,꼴호즈회원들을 동원시키\n며,이들중에서 사회주의적대\n기와 공격운동을발전시키면서\n1932년도를 꾸준히향상의해,\n변강을 결함으로붙어끌어내오\n는해,사회주의건설의더욱거대\n한전개—두번재오년계획을 준\n비하는해로 전환시키어야 하\n겟다。"
+    },
+    {
+      "bbox": [
+        3039,
+        3416,
+        125,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "headline",
+      "marks": [],
+      "text": "VIII"
+    },
+    {
+      "bbox": [
+        2761,
+        3487,
+        636,
+        1033
+      ],
+      "damage": "A pale diagonal patch interrupts the names on lines 5–7. Several lower strokes after the parenthesis are indistinct.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r38",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦라?⟧",
+          "offset": 67
+        },
+        {
+          "mark": "⟦쏠?⟧",
+          "offset": 74
+        },
+        {
+          "mark": "⟦헐달?⟧",
+          "offset": 104
+        }
+      ],
+      "text": "긔만적탈을쓰고 당에반대\n되는„과학적객관“ 과 벌서공\n개적투쟁에서 파상된반혁명적\n뜨로츠끼사상을 수입하려는뜨\n로츠끼주의적깐드⟦라?⟧반드(⟦쏠?⟧루\n쯔끼,쁘레오브레센쓰끼, 볼로\n쎄위츠,꼬)의 ⟦헐달?⟧적또는수정\n적시험을 변강간부쁠레늄은결\n정적으로검토한다。\n원동변강단체들에도 이러\n한시험이있엇음을 지적하면서\n쁠레늄은 자긔의혁명적실지사\n업에서나또는학리에서 당적각\n성을높이라고 모든당원들을부\n른다。\n쁠레늄은 1931년도변강인\n민경제계획의성과있는실현은\n다만 앞으로당의총방향과 당\n의조직적및 이상적순결성을위\n한투쟁을 힘있게함으로라야할\n수있다고 결정적으로지적한다"
+    },
+    {
+      "bbox": [
+        3190,
+        4525,
+        67,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "footer",
+      "marks": [],
+      "text": "끝"
+    }
+  ],
+  "sha256": "e467fad969bbd6ca34197603dfe89844da343d6ca513de250c657e20cab080f5",
+  "source": "seonbong/1932.01.26-1.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3614
+}

@@ -1732,6 +1732,66 @@ Dark irregular marks along the outer right edge and a cracked patch in the left 
 
 - [r55 · line 1 · ⟦и?⟧](../viewer/index.html#seonbong-1932-01-24-4/r55/1) `г. Хабаровск, Дальполиграфтрест, ⟦и?⟧.-лит. № 2, ул. Льва Толстого`
 
+## Seonbong · 1932-01-26 · file page 1
+
+**r01** Dark spread fills the middle blocks of the slogan, while the first block is partly missing.
+
+- [r01 · line 1 · ⟦온?⟧](../viewer/index.html#seonbong-1932-01-26-1/r01/1) `⟦온?⟧ 세계무산⟦쟈는?⟧단결하라`
+- [r01 · line 1 · ⟦쟈는?⟧](../viewer/index.html#seonbong-1932-01-26-1/r01/2) `⟦온?⟧ 세계무산⟦쟈는?⟧단결하라`
+**r02** Ink fills the first two small characters above the short rule.
+
+- [r02 · line 1 · ⟦발행?⟧](../viewer/index.html#seonbong-1932-01-26-1/r02/1) `⟦발행?⟧제구년`
+**r05** Closing parenthesis after 698 is very pale.
+
+**r07** Annual price and central leader dots are faded. The term labels run together internally.
+
+- [r07 · line 2 · ⟦일년?⟧](../viewer/index.html#seonbong-1932-01-26-1/r07/1) `⟦일년?⟧.....⟦6원?⟧`
+- [r07 · line 2 · ⟦6원?⟧](../viewer/index.html#seonbong-1932-01-26-1/r07/2) `⟦일년?⟧.....⟦6원?⟧`
+- [r07 · line 3 · ⟦반년?⟧](../viewer/index.html#seonbong-1932-01-26-1/r07/3) `⟦반년?⟧.....3⟦원?⟧`
+- [r07 · line 3 · ⟦원?⟧](../viewer/index.html#seonbong-1932-01-26-1/r07/4) `⟦반년?⟧.....3⟦원?⟧`
+**r09** The small Russian heading is mottled and the final Ф in the lower line has a broken bowl.
+
+**r16** A diagonal scar runs through 그러나 and the start of the following line. Left ends are darkened. The syllable between 선 and 장 near the foot is very faint.
+
+- [r16 · line 24 · ⟦롭?⟧](../viewer/index.html#seonbong-1932-01-26-1/r16/1) `⟦롭?⟧은긔초들을쌓는일에 착수하`
+- [r16 · line 52 · ⟦공?⟧](../viewer/index.html#seonbong-1932-01-26-1/r16/2) `건축재료준비,긔선⟦공?⟧장건축,`
+**r19** The central digit of 522 and second digit after the housing dash are washed out to different degrees.
+
+- [r19 · line 10 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-26-1/r19/1) `책 시및 주택경리에—6⟦6?⟧,1과`
+**r21** A vertical streak crosses the opening line. A block after 산업에 and the last digit before 천겍따르 have substantial ink loss.
+
+- [r21 · line 9 · ⟦괴?⟧](../viewer/index.html#seonbong-1932-01-26-1/r21/1) `1.887천⟦괴?⟧를생산할것이며, 석`
+- [r21 · line 27 · ⟦대?⟧](../viewer/index.html#seonbong-1932-01-26-1/r21/2) `산업에⟦대?⟧한 원가의락하는`
+- [r21 · line 31 · ⟦쯤?⟧](../viewer/index.html#seonbong-1932-01-26-1/r21/3) `다。알⟦쯤?⟧수력발전소에 쓸재정`
+- [r21 · line 37 · ⟦7?⟧](../viewer/index.html#seonbong-1932-01-26-1/r21/4) `대한 파종면적은131⟦7?⟧천겍따르`
+**r22** Only a fragment remains between 도야 and 치기 on line 7.
+
+- [r22 · line 7 · ⟦지?⟧](../viewer/index.html#seonbong-1932-01-26-1/r22/1) `도야⟦지?⟧치기쏩호즈—25천`
+**r24** One digit between 6 and 5 in the school count is reduced to a pale loop.
+
+- [r24 · line 23 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-26-1/r24/1) `문학교학생수효 — 20.6⟦?⟧5명까`
+**r27** The block immediately after 20일 is abraded along its base.
+
+- [r27 · line 7 · ⟦전?⟧](../viewer/index.html#seonbong-1932-01-26-1/r27/1) `20일⟦전?⟧으로 건축사업에대한선`
+**r29** Light printing affects the block after 간 and the initial of the group ending 리화.
+
+- [r29 · line 9 · ⟦력?⟧](../viewer/index.html#seonbong-1932-01-26-1/r29/1) `이다。 1932년붙어는 간⟦력?⟧한주`
+- [r29 · line 17 · ⟦정?⟧](../viewer/index.html#seonbong-1932-01-26-1/r29/2) `축사업을하는단체들을 ⟦정?⟧리화`
+- [r29 · line 25 · ⟦엇?⟧](../viewer/index.html#seonbong-1932-01-26-1/r29/3) `결정적의의를가지⟦엇?⟧다。`
+**r31** The final strokes of the block between 강 and 에 on line 8 merge.
+
+- [r31 · line 8 · ⟦밖?⟧](../viewer/index.html#seonbong-1932-01-26-1/r31/1) `내에서와및변강⟦밖?⟧에서의 로동`
+**r32** The right side of the bottom cluster at the start of line 6 is faded.
+
+- [r32 · line 6 · ⟦옮?⟧](../viewer/index.html#seonbong-1932-01-26-1/r32/1) `⟦옮?⟧겨리용함으로 이들을건축사`
+**r36** Uneven gray shading and weak strokes around the syllable following 두번.
+
+**r38** A pale diagonal patch interrupts the names on lines 5–7. Several lower strokes after the parenthesis are indistinct.
+
+- [r38 · line 5 · ⟦라?⟧](../viewer/index.html#seonbong-1932-01-26-1/r38/1) `로츠끼주의적깐드⟦라?⟧반드(⟦쏠?⟧루`
+- [r38 · line 5 · ⟦쏠?⟧](../viewer/index.html#seonbong-1932-01-26-1/r38/2) `로츠끼주의적깐드⟦라?⟧반드(⟦쏠?⟧루`
+- [r38 · line 7 · ⟦헐달?⟧](../viewer/index.html#seonbong-1932-01-26-1/r38/3) `쎄위츠,꼬)의 ⟦헐달?⟧적또는수정`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
