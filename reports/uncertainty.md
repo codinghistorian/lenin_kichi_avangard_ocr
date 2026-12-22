@@ -2594,6 +2594,20 @@ Speckles and a dark angular mark below the left end of the header rule are clear
 - [r14 · line 27 · ⟦싸?⟧](../viewer/index.html#lenin_kichi-1952-01-12-3/r14/1) `에게 위⟦싸?⟧민 사초와 물만을 준`
 - [r14 · line 33 · ⟦싸?⟧](../viewer/index.html#lenin_kichi-1952-01-12-3/r14/2) `⟦싸?⟧뜻한 물에 (7—8리뜨르)`
 
+## Lenin Kichi · 1952-01-12 · file page 4
+
+**r16** The middle of 늘 in 오늘 is heavily blackened on line 2. The initial after 위 on line 6 is irregular and the strokes after 네 on line 9 merge.
+
+- [r16 · line 6 · ⟦똘?⟧](../viewer/index.html#lenin_kichi-1952-01-12-4/r16/1) `시되엿다. 피고석에는 위⟦똘?⟧`
+- [r16 · line 9 · ⟦짜?⟧](../viewer/index.html#lenin_kichi-1952-01-12-4/r16/2) `알프레드 빨라네⟦짜?⟧등이 앉`
+**r18** The middle of 늘 in 오늘 on line 2 is filled with dark ink.
+
+**r22** At the right edge dark wedges cross 공식적 on line 11, 관하여 on line 27 and 난관에 on line 47. Several outer vertical strokes print faintly.
+
+**r25** A black wedge and diagonal streak obscure the right and lower strokes of the last block on line 15 and extend into the space beside the last line.
+
+- [r25 · line 15 · ⟦행?⟧](../viewer/index.html#lenin_kichi-1952-01-12-4/r25/1) `엿다. 그들에게 „모욕적 ⟦행?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
