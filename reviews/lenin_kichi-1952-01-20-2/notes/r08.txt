@@ -1,0 +1,5 @@
+1 The continuous stroke after 를 occupies nearly two type widths like the broken pair before 원 in 3.
+23 Between 만 and 것 there is only one block 들, crossed by fine rules. No 는 fits.
+27 The first block after 대표 has two vertical vowel strokes and a bottom ㄹ, 벨.
+53 The top circle over ㅜ in 울 follows 한. The horizontal scratch touches the foot of the word 한울.
+71 The stem rises above the baseline in 모 after 아, giving 아모것에.

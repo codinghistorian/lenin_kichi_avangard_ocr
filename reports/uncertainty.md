@@ -4186,6 +4186,27 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r30 · line 7 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-20-1/r30/1) `목장 붉은 유르⟦따?⟧들에는 레`
 
+## Lenin Kichi · 1952-01-20 · file page 2
+
+**r07** Parallel dark and broken horizontal lines cross the headline at two heights, including the initials and their dots.
+
+**r08** Horizontal bands run through the election passage at lines 23–25 and the lower strokes of 한울 in 53.
+
+**r09** Horizontal interference cuts across the first consonant after 총참모부의 and through the last block of line 25.
+
+- [r09 · line 23 · ⟦지?⟧](../viewer/index.html#lenin_kichi-1952-01-20-2/r09/1) `미국군 총참모부의 ⟦지?⟧부일것`
+**r10** Broken ink in the block before 만한 on line 64. Multiple thin bands pass through the quotation on lines 23–27.
+
+- [r10 · line 64 · ⟦발?⟧](../viewer/index.html#lenin_kichi-1952-01-20-2/r10/1) `사령부에——물론 ⟦발?⟧만한`
+**r11** Closely spaced horizontal lines cross 보고싶다 and the following lines, and cut through the 47 and 369 passage below.
+
+- [r11 · line 28 · ⟦당?⟧](../viewer/index.html#lenin_kichi-1952-01-20-2/r11/1) `를 ⟦당?⟧지지 말아야할만큼까지`
+**r12** Speckled type in 어째하 at the right edge of line 20 and a dark stripe across the first block of line 24.
+
+- [r12 · line 19 · ⟦당?⟧](../viewer/index.html#lenin_kichi-1952-01-20-2/r12/1) `리지 말며 ⟦당?⟧지지 말라“ 고`
+- [r12 · line 24 · ⟦당?⟧](../viewer/index.html#lenin_kichi-1952-01-20-2/r12/2) `⟦당?⟧지게된다면, 그의 활동과`
+- [r12 · line 29 · ⟦견?⟧](../viewer/index.html#lenin_kichi-1952-01-20-2/r12/3) `„⟦견?⟧지“와 제안들이 낡아빠진`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
