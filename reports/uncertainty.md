@@ -871,6 +871,44 @@ A notch at the top edge and small edge fractures at the right lie outside the ty
 - [r14 · line 34 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-16-2/r14/9) `요한주의를 ⟦넝?⟧어야할것입니⟦?⟧`
 - [r14 · line 35 · ⟦설?⟧](../viewer/index.html#seonbong-1932-01-16-2/r14/10) `우리의재료에 의지하면⟦설?⟧`
 
+## Seonbong · 1932-01-16 · file page 3
+
+**r02** Ink fills the interior of the block immediately before 六.
+
+- [r02 · line 1 · ⟦제?⟧](../viewer/index.html#seonbong-1932-01-16-3/r02/1) `8 （⟦제?⟧六九三호）`
+**r07** Heavy ink on the opening block and abrasion through the left ends of lines 4 and 5.
+
+- [r07 · line 1 · ⟦갈?⟧](../viewer/index.html#seonbong-1932-01-16-3/r07/1) `⟦갈?⟧에대하여 아조값있는 이오`
+- [r07 · line 7 · ⟦불?⟧](../viewer/index.html#seonbong-1932-01-16-3/r07/2) `야에 참가할때에 거긔로⟦불?⟧어`
+**r10** A large pale torn area removes the beginnings of lines 13–21. A diagonal fracture crosses 확 and the surviving committee titles below it.
+
+- [r10 · line 6 · ⟦골?⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/1) `⟦골?⟧지도적성분이 긔관을 정밀`
+- [r10 · line 10 · ⟦관?⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/2) `용하며 이길에서 모든란⟦관?⟧을`
+- [r10 · line 13 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/3) `⟦…⟧니다。`
+- [r10 · line 14 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/4) `⟦…⟧⟦,?⟧인민위원부 관계에있`
+- [r10 · line 14 · ⟦,?⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/5) `⟦…⟧⟦,?⟧인민위원부 관계에있`
+- [r10 · line 15 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/6) `⟦…⟧민위원장 안드레예브`
+- [r10 · line 16 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/7) `⟦…⟧⟦경?⟧,⟦것이?⟧ 우리의경리긔`
+- [r10 · line 16 · ⟦경?⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/8) `⟦…⟧⟦경?⟧,⟦것이?⟧ 우리의경리긔`
+- [r10 · line 16 · ⟦것이?⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/9) `⟦…⟧⟦경?⟧,⟦것이?⟧ 우리의경리긔`
+- [r10 · line 17 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/10) `⟦…⟧ „원동목재“ 가 반듯`
+- [r10 · line 18 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/11) `⟦…⟧야할것입니다。 지금은`
+- [r10 · line 19 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/12) `⟦…⟧⟦오?⟧앗읍니다。 „원동목재“`
+- [r10 · line 19 · ⟦오?⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/13) `⟦…⟧⟦오?⟧앗읍니다。 „원동목재“`
+- [r10 · line 20 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/14) `⟦…⟧경깃븐때가 오앗읍니다`
+- [r10 · line 21 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/15) `⟦…⟧일그가 자긔의 긔관을교통`
+- [r10 · line 27 · ⟦틀?⟧](../viewer/index.html#seonbong-1932-01-16-3/r10/16) `온입방메⟦틀?⟧(그에게 6밀리온입`
+**r11** Pale patches across 을주던 and the beginning of 동맹 near the left rule.
+
+**r12** The digits and 년 in the first 1932년을 and the left ends immediately below are faded.
+
+**r18** Dark spread in the preparation phrase on line 51 and the last block of line 72. The block 품 in 상품페르마 is faint.
+
+- [r18 · line 51 · ⟦총온?⟧](../viewer/index.html#seonbong-1932-01-16-3/r18/1) `금불어 ⟦총온?⟧준비를진행하여가`
+**r19** Ink fills much of the second block of the last line, especially around its lower strokes.
+
+- [r19 · line 70 · ⟦방?⟧](../viewer/index.html#seonbong-1932-01-16-3/r19/1) `백⟦방?⟧으로동원하며;`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
