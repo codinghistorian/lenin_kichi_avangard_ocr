@@ -1650,6 +1650,33 @@ Long horizontal streaks continue across gutters at several heights. Short irregu
 **r35** The second zero of 1500 is thin and broken on the left.
 
 
+## Lenin Kichi · 1952-01-08 · file page 3
+
+**r01** Fine dark speckling around the year and month, especially around 년.
+
+**r07** Dark wedge in the upper left margin and another touching the beginnings of lines 19–20. Grain extends into the first few letters.
+
+**r08** Dark marginal streak across 서도 on line 2. A pale patch removes most of the block after 연 on line 7 and leaves only scattered marks after 예가 on line 8. Another dark patch obscures the start of line 22.
+
+- [r08 · line 7 · ⟦출?⟧](../viewer/index.html#lenin_kichi-1952-01-08-3/r08/1) `무용을 연⟦출?⟧한 무용가들의 기`
+- [r08 · line 8 · ⟦…⟧](../viewer/index.html#lenin_kichi-1952-01-08-3/r08/2) `예가 ⟦…⟧ 특이하엿다는것이다.`
+- [r08 · line 22 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-01-08-3/r08/3) `⟦에?⟧ 경탄할만치 특이하엿다.`
+**r09** Diagonal black streak through 상 on line 16. The final block on line 20 has merged upper strokes.
+
+- [r09 · line 20 · ⟦전?⟧](../viewer/index.html#lenin_kichi-1952-01-08-3/r09/1) `탄시키엇다. 이 무언극이 ⟦전?⟧`
+**r11** Broken horizontal ink traces in the indent before 각본 on line 8.
+
+**r15** Thin and broken strokes in the block after 무 on line 10 and in 훌륭 on line 13.
+
+- [r15 · line 10 · ⟦쎈?⟧](../viewer/index.html#lenin_kichi-1952-01-08-3/r15/1) `우 첸짜ㄴ, 지주 대리인 무⟦쎈?⟧`
+- [r16 · line 2 · ⟦계?⟧](../viewer/index.html#lenin_kichi-1952-01-08-3/r16/1) `쎄르⟦계?⟧이 게라씨모브`
+**r19** Heavy ink merges the left strokes in the first place name on line 12.
+
+- [r19 · line 12 · ⟦메?⟧](../viewer/index.html#lenin_kichi-1952-01-08-3/r19/1) `⟦메?⟧오시 (아웨론현) 제혁`
+**r20** Only a short low fragment of the opening quotation survives before 서부 on line 23.
+
+- [r20 · line 23 · ⟦„?⟧](../viewer/index.html#lenin_kichi-1952-01-08-3/r20/1) `그는 계속하여 쓰기를 ⟦„?⟧서부`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

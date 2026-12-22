@@ -1,0 +1,1 @@
+The widely spaced first line ends 인 민 and the indented second starts 민 주. Both occurrences of 민 are printed.
