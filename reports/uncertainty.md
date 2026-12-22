@@ -1730,6 +1730,39 @@ Long horizontal streaks continue across gutters at several heights. Short irregu
 
 - [r20 · line 23 · ⟦„?⟧](../viewer/index.html#lenin_kichi-1952-01-08-3/r20/1) `그는 계속하여 쓰기를 ⟦„?⟧서부`
 
+## Lenin Kichi · 1952-01-08 · file page 4
+
+**r06** Thin broken strokes in 략 on line 27. A narrow irregular ink patch follows 을 on line 22.
+
+**r09** A partial hook and detached low dot occupy the gap before 기 on line 8.
+
+- [r09 · line 8 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-08-4/r09/1) `분을 말살시키고 반전쟁⟦?⟧기`
+**r19** The small ornament before 사진에는 is fragmentary. Flecks and short strokes fill part of the gap after 군대에.
+
+- [r19 · line 1 · ⟦☞?⟧](../viewer/index.html#lenin_kichi-1952-01-08-4/r19/1) `⟦☞?⟧사진에는 : 농민들이 식량`
+**r21** Partial upright and bracket-like ink traces appear in the spaces after 이딸리야 and 인민의 on lines 2 and 3.
+
+- [r21 · line 31 · ⟦찌?⟧](../viewer/index.html#lenin_kichi-1952-01-08-4/r21/1) `쏘베트 대표 ⟦찌?⟧모페예브`
+**r29** A horizontal black edge streak meets the final 트 on line 13.
+
+**r31** The middle of 략 in 침략적 on line 3 has dropped out in places.
+
+**r32** The rightmost vertical strokes of 제 on line 11 are broken. A dark crease crosses the top of 예 on line 15.
+
+- [r32 · line 11 · ⟦제?⟧](../viewer/index.html#lenin_kichi-1952-01-08-4/r32/1) `국 병정들은 뽀르트—푸하⟦제?⟧`
+**r35** The right side of the zero in 10 is mottled and the right ends of several lines are faint.
+
+**r38** The last syllable on line 4 is partly covered by a dark mark extending down to the rule.
+
+**r43** The narrow digit between 0 and 4 is broken in the middle.
+
+**r44** The first letters of the printing-house line are faint and interrupted.
+
+**r45** Much of the upper half of the order label and first digit is absent.
+
+- [r45 · line 1 · ⟦Заказ?⟧](../viewer/index.html#lenin_kichi-1952-01-08-4/r45/1) `⟦Заказ?⟧ № ⟦5?⟧1`
+- [r45 · line 1 · ⟦5?⟧](../viewer/index.html#lenin_kichi-1952-01-08-4/r45/2) `⟦Заказ?⟧ № ⟦5?⟧1`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

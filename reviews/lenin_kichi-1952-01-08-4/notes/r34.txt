@@ -1,0 +1,1 @@
+L6 the interval from ) to 루 is about 20 pixels, close to the gap on the other side of the parenthesis. The word break before 온 is more than twice that wide. Kept )루 together.
