@@ -3596,6 +3596,25 @@ Scattered pinpoints and small breaks in column rules. The lower imprint rises sl
 
 - [r28 · line 8 · ⟦의?⟧](../viewer/index.html#lenin_kichi-1952-01-16-4/r28/1) `지않는데 대하여 유감⟦의?⟧ 뜻`
 
+## Lenin Kichi · 1952-01-18 · file page 1
+
+**r02** A pointed dark streak joins the top left of the first large masthead letter.
+
+**r15** A wedge from the left margin obscures the upper part of the first syllable on line 2. Another streak crosses 생 in 생산을 on line 17.
+
+- [r15 · line 2 · ⟦부?⟧](../viewer/index.html#lenin_kichi-1952-01-18-1/r15/1) `⟦부?⟧들의 앞에는, 농작물의 수`
+**r16** A diagonal streak through the lower part of 표 extends into 시 on line 17. Both outlines remain legible.
+
+**r17** A dark fan-shaped mark at the left edge touches 여 in 여야 on line 17.
+
+**r29** The upright at the right edge of 듸 is broken in the middle on line 4.
+
+**r31** A tiny broken loop and short horizontal flecks appear low in the space before 대한 on line 18, much smaller than the surrounding type.
+
+**r34** A narrow broken vertical patch of ink follows 큰 on line 1. Only flecks survive in the space before 大環.
+
+- [r34 · line 1 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-18-1/r34/1) `모쓰크와. 지하철도의 큰⟦?⟧고리 大環).`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

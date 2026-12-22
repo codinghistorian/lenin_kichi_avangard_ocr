@@ -1,0 +1,1 @@
+L4 has nearly a character width of white on each side of 요 in the centered weekday.
