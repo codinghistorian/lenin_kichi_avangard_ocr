@@ -1166,6 +1166,59 @@ Irregular paper edges, a top-center abrasion, and a broad shadow along the right
 - [r33 · line 1 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-18-3/r33/1) `⟦?⟧`
 - [r33 · line 2 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-18-3/r33/2) `⟦?⟧`
 
+## Seonbong · 1932-01-18 · file page 4
+
+**r03** The digit after 제 is reduced to an incomplete loop with almost no tail.
+
+- [r03 · line 1 · ⟦9?⟧](../viewer/index.html#seonbong-1932-01-18-4/r03/1) `제 ⟦9?⟧ (六九四호)`
+**r08** Patchy weak ink in the lower column, especially after 여름 and around the quotation marks.
+
+- [r08 · line 32 · ⟦붙?⟧](../viewer/index.html#seonbong-1932-01-18-4/r08/1) `주어부„사는 지난해여름⟦붙?⟧어`
+- [r09 · line 1 · ⟦새?⟧](../viewer/index.html#seonbong-1932-01-18-4/r09/1) `서 입⟦새?⟧풀이나도록, 귀에길이`
+**r10** Almost blank block between 있어 and 될 near the right rule.
+
+- [r10 · line 11 · ⟦야?⟧](../viewer/index.html#seonbong-1932-01-18-4/r10/1) `꾸르사업에 큰동원이있어⟦야?⟧될`
+- [r14 · line 8 · ⟦북써르?⟧](../viewer/index.html#seonbong-1932-01-18-4/r14/1) `로써 로력자를끄으는 ⟦북써르?⟧`
+- [r19 · line 9 · ⟦계?⟧](../viewer/index.html#seonbong-1932-01-18-4/r19/1) `기기로, 김현⟦계?⟧게대하야는 학`
+- [r20 · line 5 · ⟦붙?⟧](../viewer/index.html#seonbong-1932-01-18-4/r20/1) `붙어,학교로⟦붙?⟧어떠나고말엇다`
+**r23** A dark irregular blot covers a character before 높이며 and reaches into the line below.
+
+- [r23 · line 18 · ⟦들?⟧](../viewer/index.html#seonbong-1932-01-18-4/r23/1) `⟦들?⟧과의체결하고 32년정월일일`
+- [r23 · line 21 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-18-4/r23/2) `학생들의정치적수안⟦?⟧높이며`
+- [r31 · line 4 · ⟦쩌?⟧](../viewer/index.html#seonbong-1932-01-18-4/r31/1) `린뚠을 점령하엿다。 „반지⟦쩌?⟧`
+**r32** Dense black smear at the right end of the fourth line touches the next line.
+
+- [r32 · line 4 · ⟦는?⟧](../viewer/index.html#seonbong-1932-01-18-4/r32/1) `⟦는?⟧북평—봉천철도에서 벤죠⟦?⟧`
+- [r32 · line 4 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-18-4/r32/2) `⟦는?⟧북평—봉천철도에서 벤죠⟦?⟧`
+- [r32 · line 10 · ⟦찐?⟧](../viewer/index.html#seonbong-1932-01-18-4/r32/3) `않는 장교 ⟦찐?⟧죠소우사이에충`
+**r35** Gray discoloration and broken strokes through the middle line.
+
+- [r35 · line 2 · ⟦니러낫다?⟧](../viewer/index.html#seonbong-1932-01-18-4/r35/1) `돌이 ⟦니러낫다?⟧。 푸죠소우에전`
+**r36** Diagonal dark crack crosses the first character and underline.
+
+**r38** Small broken type fragment at the lower left above the advertisement rule.
+
+- [r38 · line 17 · ⟦니?⟧](../viewer/index.html#seonbong-1932-01-18-4/r38/1) `지난⟦니?⟧일에 열리엿던 당`
+- [r38 · line 31 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-18-4/r38/2) `⟦?⟧`
+**r39** Broad gray patch removes the ends of the first two lines and weakens the name on line four.
+
+- [r39 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-18-4/r39/1) `쩌브뷰료회의는 쁘로쎈⟦…⟧`
+- [r39 · line 2 · ⟦자?⟧](../viewer/index.html#seonbong-1932-01-18-4/r39/2) `견대로 그집을동방로동⟦자?⟧⟦…⟧`
+- [r39 · line 2 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-18-4/r39/3) `견대로 그집을동방로동⟦자?⟧⟦…⟧`
+- [r39 · line 4 · ⟦꼬?⟧](../viewer/index.html#seonbong-1932-01-18-4/r39/4) `또 익일만에 쁘로쎈⟦꼬?⟧동`
+- [r39 · line 15 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-18-4/r39/5) `⟦?⟧여죽어도일없다,만일밖으로`
+**r45** Right end of the second Cyrillic line is cut short.
+
+- [r45 · line 2 · ⟦Н?⟧](../viewer/index.html#seonbong-1932-01-18-4/r45/1) `Ред. т„АВА⟦Н?⟧`
+**r46** First capital partly erased and final letter clogged.
+
+- [r46 · line 1 · ⟦В?⟧](../viewer/index.html#seonbong-1932-01-18-4/r46/1) `⟦В?⟧рид.Отв.редактор.Ким Ди⟦в?⟧`
+- [r46 · line 1 · ⟦в?⟧](../viewer/index.html#seonbong-1932-01-18-4/r46/2) `⟦В?⟧рид.Отв.редактор.Ким Ди⟦в?⟧`
+**r48** Heavy ink bridges several small letters and order digits on the second line.
+
+- [r48 · line 1 · ⟦ч.?⟧](../viewer/index.html#seonbong-1932-01-18-4/r48/1) `г. Хабаровск, Дальполиграфтрест, ⟦ч.?⟧-лит. № 2, ул. Льва Толстого`
+- [r48 · line 2 · ⟦96?⟧](../viewer/index.html#seonbong-1932-01-18-4/r48/2) `№ 45. Заказ № 40⟦96?⟧. Дальлит № 1. Тираж 11.000`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
