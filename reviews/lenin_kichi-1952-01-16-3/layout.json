@@ -1,0 +1,156 @@
+[
+  {
+    "bbox": [
+      91,
+      36,
+      418,
+      55
+    ],
+    "direction": "horizontal-tb",
+    "id": "r01",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      1253,
+      46,
+      230,
+      53
+    ],
+    "direction": "horizontal-tb",
+    "id": "r02",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      2011,
+      47,
+      253,
+      52
+    ],
+    "direction": "horizontal-tb",
+    "id": "r03",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      2920,
+      40,
+      162,
+      54
+    ],
+    "direction": "horizontal-tb",
+    "id": "r04",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      749,
+      154,
+      1676,
+      111
+    ],
+    "direction": "horizontal-tb",
+    "id": "r05",
+    "kind": "headline"
+  },
+  {
+    "bbox": [
+      4,
+      291,
+      641,
+      4221
+    ],
+    "direction": "horizontal-tb",
+    "id": "r06",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      647,
+      296,
+      638,
+      4210
+    ],
+    "direction": "horizontal-tb",
+    "id": "r07",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      1288,
+      301,
+      633,
+      4191
+    ],
+    "direction": "horizontal-tb",
+    "id": "r08",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      1923,
+      302,
+      625,
+      2802
+    ],
+    "direction": "horizontal-tb",
+    "id": "r09",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      2558,
+      297,
+      643,
+      2741
+    ],
+    "direction": "horizontal-tb",
+    "id": "r10",
+    "kind": "byline"
+  },
+  {
+    "bbox": [
+      2787,
+      3041,
+      345,
+      64
+    ],
+    "direction": "horizontal-tb",
+    "id": "r11",
+    "kind": "headline"
+  },
+  {
+    "bbox": [
+      1950,
+      3206,
+      1230,
+      103
+    ],
+    "direction": "horizontal-tb",
+    "id": "r12",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      1943,
+      3344,
+      619,
+      1142
+    ],
+    "direction": "horizontal-tb",
+    "id": "r13",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      2576,
+      3340,
+      624,
+      1146
+    ],
+    "direction": "horizontal-tb",
+    "id": "r14",
+    "kind": "body"
+  }
+]

@@ -3447,6 +3447,17 @@ Scattered small ink spots, intermittent breaks in column rules and irregular dar
 - [r18 · line 3 · ⟦도?⟧](../viewer/index.html#lenin_kichi-1952-01-16-2/r18/1) `역농업부와 쏘ㄹ⟦도?⟧쮸베 및`
 - [r18 · line 9 · ⟦도?⟧](../viewer/index.html#lenin_kichi-1952-01-16-2/r18/2) `토론하엿다. 쏘ㄹ⟦도?⟧쮸베 엠떼`
 
+## Lenin Kichi · 1952-01-16 · file page 3
+
+A dark wedge below the top rule at left and faint background impressions flank the main heading.
+
+**r06** Dark streaks across the left edge touch 서로 on line 16, 리까 and 행로 on lines 32–33, 히는 on line 52 and 수적 on line 74.
+
+- [r09 · line 41 · ⟦아?⟧](../viewer/index.html#lenin_kichi-1952-01-16-3/r09/1) `생되엿다. 상⟦아?⟧안 근로자들`
+**r13** The first block after 를 in the last line has fused central strokes and small breaks above the left portion.
+
+- [r13 · line 21 · ⟦쎄?⟧](../viewer/index.html#lenin_kichi-1952-01-16-3/r13/1) `를 ⟦쎄?⟧서저서“ 이란 내정에`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
