@@ -1,0 +1,1 @@
+Line 3 leaves 30 pixels after 13 before 일, like the gap after 월.

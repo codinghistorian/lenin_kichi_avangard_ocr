@@ -2668,6 +2668,22 @@ Speckles and a dark angular mark below the left end of the header rule are clear
 
 - [r25 · line 15 · ⟦행?⟧](../viewer/index.html#lenin_kichi-1952-01-12-4/r25/1) `엿다. 그들에게 „모욕적 ⟦행?⟧`
 
+## Lenin Kichi · 1952-01-13 · file page 1
+
+- [r13 · line 4 · ⟦싸?⟧](../viewer/index.html#lenin_kichi-1952-01-13-1/r13/1) `하는 붉은 유르⟦싸?⟧ ; 조선 인민군 총`
+**r15** Broken lower right of the block before 로 in line 12. Heavy ink obscures the inside of the block after 결 on line 43.
+
+- [r15 · line 12 · ⟦세?⟧](../viewer/index.html#lenin_kichi-1952-01-13-1/r15/1) `장족의 ⟦세?⟧로 발전되는`
+- [r15 · line 43 · ⟦과?⟧](../viewer/index.html#lenin_kichi-1952-01-13-1/r15/2) `엿다. 결⟦과?⟧에 야늬꾸르간 엠`
+**r16** The small initial immediately after 밖 on line 22 has a broken left outline.
+
+**r27** Incomplete initial strokes after 때 on lines 12 and 14. A vertical ink scar appears between 에 and 착 on line 24.
+
+- [r27 · line 12 · ⟦세?⟧](../viewer/index.html#lenin_kichi-1952-01-13-1/r27/1) `잘 간호하엿으며 제때⟦세?⟧ 추`
+- [r27 · line 14 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-01-13-1/r27/2) `때⟦에?⟧ 저장하엿다.`
+**r28** Two narrow vertical ink traces between 들이 and 강습 on line 50 and stray marks beside 잘 and before 청강생 on lines 53 and 54.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
