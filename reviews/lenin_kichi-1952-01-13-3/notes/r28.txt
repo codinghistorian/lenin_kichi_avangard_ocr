@@ -1,0 +1,1 @@
+The opening and closing curves are each separated from the notice by about half a type width.

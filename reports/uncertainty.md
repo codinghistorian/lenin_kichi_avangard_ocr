@@ -2782,6 +2782,24 @@ Speckles and a dark angular mark below the left end of the header rule are clear
 **r28** Two narrow vertical ink traces between 들이 and 강습 on line 50 and stray marks beside 잘 and before 청강생 on lines 53 and 54.
 
 
+## Lenin Kichi · 1952-01-13 · file page 3
+
+**r05** A narrow broken stack of ink follows 익 in the upper headline.
+
+- [r05 · line 1 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-13-3/r05/1) `공유축산업의 거익⟦?⟧ 발전을`
+**r07** Small type just above 은 보 has a ragged left edge and densely filled right block.
+
+- [r07 · line 1 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-13-3/r07/1) `⟦?⟧ ⟦?⟧`
+- [r07 · line 1 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-13-3/r07/2) `⟦?⟧ ⟦?⟧`
+**r08** Dark diagonal marks cross the start of 하엿다 and the 다에는 / 구비 lines. The type before 뜨르 is ink-filled.
+
+- [r08 · line 28 · ⟦뾰?⟧](../viewer/index.html#lenin_kichi-1952-01-13-3/r08/1) `⟦뾰?⟧뜨르 동무 ) 가 꼴호스의 건`
+**r12** A dark streak crosses 그 in 그런데 and extends to the next line near 년.
+
+**r27** Two separated patches of partial strokes between 요구를 and 반대한 on line 12.
+
+- [r27 · line 12 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-13-3/r27/1) `그 요구를⟦?⟧반대한것이엇다.`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
