@@ -1,0 +1,1 @@
+Headline spaces the seven large blocks individually across the columns.

@@ -1792,6 +1792,104 @@ Dark irregular marks along the outer right edge and a cracked patch in the left 
 - [r38 · line 5 · ⟦쏠?⟧](../viewer/index.html#seonbong-1932-01-26-1/r38/2) `로츠끼주의적깐드⟦라?⟧반드(⟦쏠?⟧루`
 - [r38 · line 7 · ⟦헐달?⟧](../viewer/index.html#seonbong-1932-01-26-1/r38/3) `쎄위츠,꼬)의 ⟦헐달?⟧적또는수정`
 
+## Seonbong · 1932-01-26 · file page 2
+
+**r08** Vertical dark blemish through the middle lines. The first digit before 00 and the type before 게 are abraded.
+
+- [r08 · line 7 · ⟦로?⟧](../viewer/index.html#seonbong-1932-01-26-2/r08/1) `같은조건으⟦로?⟧써 사회주의적`
+- [r08 · line 8 · ⟦배겨?⟧](../viewer/index.html#seonbong-1932-01-26-2/r08/2) `⟦배겨?⟧계약을 체결하엿다。 그계`
+- [r08 · line 11 · ⟦채?⟧](../viewer/index.html#seonbong-1932-01-26-2/r08/3) `⟦채?⟧여실행할것이며 둘재어느한`
+- [r08 · line 21 · ⟦할?⟧](../viewer/index.html#seonbong-1932-01-26-2/r08/4) `대등과 화목준비를 원만히⟦할?⟧`
+- [r08 · line 25 · ⟦에?⟧](../viewer/index.html#seonbong-1932-01-26-2/r08/5) `격대원들⟦에?⟧게줄상급폰드로⟦3?⟧00`
+- [r08 · line 25 · ⟦3?⟧](../viewer/index.html#seonbong-1932-01-26-2/r08/6) `격대원들⟦에?⟧게줄상급폰드로⟦3?⟧00`
+- [r08 · line 27 · ⟦식?⟧](../viewer/index.html#seonbong-1932-01-26-2/r08/7) `원들의 공격⟦식?⟧분투는 목재와`
+**r12** Almost blank type before 구역 and broken ink at the parenthesis after 관.
+
+- [r12 · line 1 · ⟦스?⟧](../viewer/index.html#seonbong-1932-01-26-2/r12/1) `체르니꼽⟦스?⟧구역 신영동쏘`
+- [r12 · line 18 · ⟦(?⟧](../viewer/index.html#seonbong-1932-01-26-2/r12/2) `께 주동자리용관 ⟦(?⟧이자는요사`
+**r16** Pale patches interrupt 회원, the end of 실행하엿다 and the space before 국.
+
+- [r16 · line 2 · ⟦원?⟧](../viewer/index.html#seonbong-1932-01-26-2/r16/1) `즈 ㄴ삼일ㄱ은 꼴호즈회⟦원?⟧들을`
+- [r16 · line 4 · ⟦다?⟧](../viewer/index.html#seonbong-1932-01-26-2/r16/2) `넘치여실행하엿⟦다?⟧。 계약대로`
+- [r16 · line 10 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-26-2/r16/3) `고잇으니 꼴호즈⟦?⟧국의활동과`
+- [r17 · line 1 · ⟦빙?⟧](../viewer/index.html#seonbong-1932-01-26-2/r17/1) `긔자—⟦빙?⟧창호—`
+**r19** Scratch crosses the faint initial after 믿.
+
+- [r19 · line 11 · ⟦더?⟧](../viewer/index.html#seonbong-1932-01-26-2/r19/1) `집에대한재환경을 믿⟦더?⟧아니며`
+**r24** Diagonal abrasion across the hospital name, month and 붙어.
+
+- [r24 · line 1 · ⟦리?⟧](../viewer/index.html#seonbong-1932-01-26-2/r24/1) `우수이푼구역홍⟦리?⟧성당야`
+- [r24 · line 4 · ⟦을?⟧](../viewer/index.html#seonbong-1932-01-26-2/r24/2) `룡은 의사의증명⟦을?⟧ 협잡하여`
+- [r24 · line 6 · ⟦구?⟧](../viewer/index.html#seonbong-1932-01-26-2/r24/3) `돌아오앗다。 레닌⟦구?⟧역병원에`
+- [r24 · line 7 · ⟦2?⟧](../viewer/index.html#seonbong-1932-01-26-2/r24/4) `서는 그에게1⟦2?⟧월9일⟦붙?⟧어 동`
+- [r24 · line 7 · ⟦붙?⟧](../viewer/index.html#seonbong-1932-01-26-2/r24/5) `서는 그에게1⟦2?⟧월9일⟦붙?⟧어 동`
+**r25** Dark spot trails 나 into the next line and the sort before 3 is pale.
+
+- [r25 · line 6 · ⟦자?⟧](../viewer/index.html#seonbong-1932-01-26-2/r25/1) `리업⟦자?⟧3인을 수색하야얻어내`
+- [r25 · line 10 · ⟦를?⟧](../viewer/index.html#seonbong-1932-01-26-2/r25/2) `당적규률로써 엄중한처치⟦를?⟧주`
+- [r31 · line 20 · ⟦대?⟧](../viewer/index.html#seonbong-1932-01-26-2/r31/1) `시키기위하여,또는군⟦대?⟧형편을`
+**r40** A diagonal crease crosses the quantity and unit on line 3 and continues across 전개.
+
+- [r40 · line 3 · ⟦감?⟧](../viewer/index.html#seonbong-1932-01-26-2/r40/1) `는 국방후원금70원, ⟦감?⟧자50⟦푸?⟧`
+- [r40 · line 3 · ⟦푸?⟧](../viewer/index.html#seonbong-1932-01-26-2/r40/2) `는 국방후원금70원, ⟦감?⟧자50⟦푸?⟧`
+**r43** Type fades across 등록된것 and the following line.
+
+- [r43 · line 5 · ⟦것?⟧](../viewer/index.html#seonbong-1932-01-26-2/r43/1) `여명인데 명부에등록된⟦것?⟧은18`
+- [r43 · line 6 · ⟦에?⟧](../viewer/index.html#seonbong-1932-01-26-2/r43/2) `명밖⟦에?⟧없으⟦며?⟧ 그⟦들?⟧의군사화에`
+- [r43 · line 6 · ⟦며?⟧](../viewer/index.html#seonbong-1932-01-26-2/r43/3) `명밖⟦에?⟧없으⟦며?⟧ 그⟦들?⟧의군사화에`
+- [r43 · line 6 · ⟦들?⟧](../viewer/index.html#seonbong-1932-01-26-2/r43/4) `명밖⟦에?⟧없으⟦며?⟧ 그⟦들?⟧의군사화에`
+**r46** Single narrow trace between 24 and 원. Parts of both lower place names are almost absent.
+
+- [r46 · line 5 · ⟦‚?⟧](../viewer/index.html#seonbong-1932-01-26-2/r46/1) `부근에잇는 ⟦‚?⟧꾸바크 조합내`
+- [r46 · line 6 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-26-2/r46/2) `문맹퇴치소학생 8원 (24⟦1?⟧원48`
+- [r46 · line 9 · ⟦뿜?⟧](../viewer/index.html#seonbong-1932-01-26-2/r46/3) `오시⟦뿜?⟧까촌 „붉⟦은?⟧고려“조`
+- [r46 · line 9 · ⟦은?⟧](../viewer/index.html#seonbong-1932-01-26-2/r46/4) `오시⟦뿜?⟧까촌 „붉⟦은?⟧고려“조`
+- [r46 · line 12 · ⟦구?⟧](../viewer/index.html#seonbong-1932-01-26-2/r46/5) `수이푼⟦구?⟧역 차거우⟦송?⟧전모`
+- [r46 · line 12 · ⟦송?⟧](../viewer/index.html#seonbong-1932-01-26-2/r46/6) `수이푼⟦구?⟧역 차거우⟦송?⟧전모`
+**r49** Broken mark immediately after 209 and faint final zero in 3040.
+
+- [r49 · line 4 · ⟦~?⟧](../viewer/index.html#seonbong-1932-01-26-2/r49/1) `엿는데 봄파종을 209⟦~?⟧뜨락또`
+**r50** Ink thins markedly at the right end of the slogan.
+
+- [r50 · line 1 · ⟦말?⟧](../viewer/index.html#seonbong-1932-01-26-2/r50/1) `한쩬트네르의곡물도개인시장으로내보내지⟦말?⟧자`
+**r54** Almost erased block between 우 and 쓰.
+
+- [r54 · line 2 · ⟦아?⟧](../viewer/index.html#seonbong-1932-01-26-2/r54/1) `호즈제일호 우⟦아?⟧쓰크로동공격`
+**r57** Vertical streak cuts the amount after 선금. First digit before 14 and block before 700 are faint.
+
+- [r57 · line 2 · ⟦4?⟧](../viewer/index.html#seonbong-1932-01-26-2/r57/1) `곡물매수검정수자⟦4?⟧14쩬트네르`
+- [r57 · line 12 · ⟦자?⟧](../viewer/index.html#seonbong-1932-01-26-2/r57/2) `공채의검정수⟦자?⟧700원인데넘치`
+- [r57 · line 15 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-26-2/r57/3) `락또르선금3⟦?⟧0원을필봉하엿다`
+**r59** Uneven ink on repeated crop name and block after 해.
+
+- [r59 · line 4 · ⟦몬?⟧](../viewer/index.html#seonbong-1932-01-26-2/r59/1) `거우 인농호에서 ⟦몬?⟧은한이랑`
+- [r59 · line 5 · ⟦몬?⟧](../viewer/index.html#seonbong-1932-01-26-2/r59/2) `도심으지않이하엿으나 ⟦몬?⟧으로`
+- [r59 · line 7 · ⟦성?⟧](../viewer/index.html#seonbong-1932-01-26-2/r59/3) `다。 해⟦성?⟧에는 이와같은실착을`
+**r61** Broken digit after 233 and weak final block at lower right.
+
+- [r61 · line 1 · ⟦전?⟧](../viewer/index.html#seonbong-1932-01-26-2/r61/1) `스빠쓰크구역 „⟦전?⟧동“조합`
+- [r61 · line 4 · ⟦7?⟧](../viewer/index.html#seonbong-1932-01-26-2/r61/2) `수ㅅ자 233⟦7?⟧쩬트네르를 넘치`
+- [r61 · line 8 · ⟦응?⟧](../viewer/index.html#seonbong-1932-01-26-2/r61/3) `하고도 530쩬트네르는 향⟦응?⟧`
+**r62** Last decimal digit of tobacco amount incomplete.
+
+- [r62 · line 2 · ⟦7?⟧](../viewer/index.html#seonbong-1932-01-26-2/r62/1) `5,1⟦7?⟧쩬트네르는 검정수ㅅ자대`
+- [r62 · line 4 · ⟦전?⟧](../viewer/index.html#seonbong-1932-01-26-2/r62/2) `에 큰성과를 보이엿다。 „⟦전?⟧`
+**r65** Faint second block in place name and two traces after 12월경.
+
+- [r65 · line 1 · ⟦반?⟧](../viewer/index.html#seonbong-1932-01-26-2/r65/1) `깔리닌구역 갈⟦반?⟧목 „붉은“`
+- [r65 · line 3 · ⟦에?⟧](../viewer/index.html#seonbong-1932-01-26-2/r65/2) `12월경⟦에?⟧ 필하엿는데 총수확`
+**r69** Worn name and almost blank digit positions after 채밀 and 모밀.
+
+- [r69 · line 1 · ⟦곱?⟧](../viewer/index.html#seonbong-1932-01-26-2/r69/1) `비로비드산쓰크구역 나우⟦곱?⟧까`
+- [r69 · line 2 · ⟦일?⟧](../viewer/index.html#seonbong-1932-01-26-2/r69/2) `ㄴ삼⟦일?⟧ㄱ 조합에서는 곡물운반`
+- [r69 · line 7 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-26-2/r69/3) `80낄로와 채밀⟦?⟧쩬트네르는구`
+- [r69 · line 8 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-26-2/r69/4) `역으루운반하고 모밀⟦?⟧0쩬트네`
+- [r69 · line 11 · ⟦되?⟧](../viewer/index.html#seonbong-1932-01-26-2/r69/5) `하여주기로⟦되?⟧엿으니 곡물운반`
+**r72** Only a narrow stroke remains after 2 in the wheat quantity.
+
+- [r72 · line 1 · ⟦긴?⟧](../viewer/index.html#seonbong-1932-01-26-2/r72/1) `뿌르 다르⟦긴?⟧ „태평양별“`
+- [r72 · line 3 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-26-2/r72/2) `ㅅ자—채밀 2⟦1?⟧쩬트네르를그대`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.

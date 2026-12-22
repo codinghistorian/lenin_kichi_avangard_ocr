@@ -1,0 +1,1 @@
+A thin descending dash follows the closing parenthesis, shorter than either page-number rule.
