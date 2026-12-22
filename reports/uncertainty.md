@@ -2564,6 +2564,43 @@ Irregular upper edge with a broad scuffed patch above the masthead and small hol
 - [r13 · line 10 · ⟦해?⟧](../viewer/index.html#seonbong-1932-02-12-2/r13/3) `⟦엿?⟧읍니다。 목재,흑색금속, ⟦해?⟧`
 - [r13 · line 30 · ⟦낢?⟧](../viewer/index.html#seonbong-1932-02-12-2/r13/4) `준에 그양⟦낢?⟧어있엇읍니다。 여`
 
+## Seonbong · 1932-02-12 · file page 3
+
+**r11** Diagonal crease fades the middle of the lower lines around 기관들은 and the last 엿다.
+
+**r12** Dark diagonal fold and weak impression through 력조.
+
+**r13** Fold runs down left through the first three lines, largely erasing the second block of line 2.
+
+- [r13 · line 2 · ⟦기초?⟧](../viewer/index.html#seonbong-1932-02-12-3/r13/1) `⟦기초?⟧하여 새방식—부리가다제`
+**r16** Second digit after the second dash on line 5 has only weak side strokes.
+
+- [r16 · line 5 · ⟦0?⟧](../viewer/index.html#seonbong-1932-02-12-3/r16/1) `자—20—3⟦0?⟧명의 임금을 소위`
+**r19** The zero in the last price is smaller and faint at the top.
+
+- [r19 · line 5 · ⟦락령?⟧](../viewer/index.html#seonbong-1932-02-12-3/r19/1) `다는 ⟦락령?⟧뿐이고 이에대한 지`
+**r23** Very light impression on 면 at the right of the 100% line.
+
+**r26** Broken loops in the numeral before 0장 and heavy ink in the following name.
+
+- [r26 · line 6 · ⟦8?⟧](../viewer/index.html#seonbong-1932-02-12-3/r26/1) `번에60장⟦8?⟧0장식이나,한사람에`
+- [r26 · line 8 · ⟦몰?⟧](../viewer/index.html#seonbong-1932-02-12-3/r26/2) `⟦몰?⟧딘동무의 ⟦목개휴지?⟧는 „모르`
+- [r26 · line 8 · ⟦목개휴지?⟧](../viewer/index.html#seonbong-1932-02-12-3/r26/3) `⟦몰?⟧딘동무의 ⟦목개휴지?⟧는 „모르`
+**r27** Dark merged strokes at the end of the signature.
+
+- [r27 · line 1 · ⟦설?⟧](../viewer/index.html#seonbong-1932-02-12-3/r27/1) `„선봉“ 특파원 박이⟦설?⟧`
+**r29** Patch of missing ink before 듯이이것을 near bottom.
+
+- [r29 · line 29 · ⟦반?⟧](../viewer/index.html#seonbong-1932-02-12-3/r29/1) `는 ⟦반?⟧듯이이것을 72%까지향`
+- [r30 · line 6 · ⟦디?⟧](../viewer/index.html#seonbong-1932-02-12-3/r30/1) `⟦디?⟧탄채굴을 14밀리온똔까`
+**r31** Faint 금 in 희귀금속 and scratches across the lower column.
+
+**r32** Diagonal scratch crosses the year before 년강령, obscuring its third digit.
+
+- [r32 · line 12 · ⟦떡?⟧](../viewer/index.html#seonbong-1932-02-12-3/r32/1) `주의를 건설하기 ⟦떡?⟧쉽다고누`
+- [r32 · line 13 · ⟦온홀?⟧](../viewer/index.html#seonbong-1932-02-12-3/r32/2) `가말하엿읍니까? ⟦온홀?⟧붙어당,`
+- [r32 · line 15 · ⟦3?⟧](../viewer/index.html#seonbong-1932-02-12-3/r32/3) `부의지도아래에서 19⟦3?⟧2년강령`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`

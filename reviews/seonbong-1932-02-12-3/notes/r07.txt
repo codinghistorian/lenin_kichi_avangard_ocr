@@ -1,0 +1,1 @@
+Single line spans two columns, ending 보고서 above the narrower heading.
