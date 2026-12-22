@@ -1,0 +1,8 @@
+sha256 5cfbe55d18ccf42593abaf2f8ebace7ace8e615c565173037908715fdeba8b84
+I inspected the contrast overview of the 3534 by 4813 scan and the rendered uncovered mask at 1800 pixels, then checked the type in padded regions and overlapping column crops. The date, spaced 선 봉, issue mark and number, centered page numeral between rules, underlined party line, main headline and name line all fall within r01–r07. The inset above columns four and five has its own title and six body lines inside a double frame. Its lower rule separates it from the two columns below.
+
+I followed the column breaks including 조 / 직적대책들이, the line ending 년에 into 있은오착들을, 목재준비루 보내여야할것입니다。 into 변강당간부는, and 만 / 들어야. I checked the three-line crosshead in column two, the two-line headings in columns three and four, and the isolated 끝 and four-line editorial notice at the foot of column five. The visible rules in the gutters and around the inset carry no additional type.
+
+The mask leaves an irregular upper left corner, a rough patch above the running head, marks down both side margins, and a broad empty lower margin. The right edge has a dark band beside the accounting passage and two clipped black shapes near the foot at the extreme scan boundary. Enlargement there shows no legible character or independent line. I found no unassigned text, separate imprint, seal or caption requiring a new box.
+
+I compared the single pointed finals in the past-tense forms with the paired strokes in 있, checked low vowel bars in 긔 and 듸, and retained the different numeral and quotation styles. The issue symbol, weak digits and broken printing in the last column remain marked where unresolved. The 24 final regions preserve 371 printed lines.

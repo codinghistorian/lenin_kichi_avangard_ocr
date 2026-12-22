@@ -1,0 +1,1 @@
+Both thin centered strokes flanking 2 are about a character wide. Encoded as em dashes.

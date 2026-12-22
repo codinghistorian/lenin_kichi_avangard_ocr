@@ -1060,6 +1060,56 @@ Ragged upper edge with a shallow patch above the main headline. Dark rectangular
 
 - [r37 · line 1 · ⟦죠?⟧](../viewer/index.html#seonbong-1932-01-18-1/r37/1) `림⟦죠?⟧동`
 
+## Seonbong · 1932-01-18 · file page 2
+
+Irregular paper edges, a top-center abrasion, and a broad shadow along the right margin. The shadow reaches the fifth column.
+
+**r03** The small mark before the issue number is blurred into a broken loop.
+
+- [r03 · line 1 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-18-2/r03/1) `⟦?⟧(제六九四호)`
+**r08** Uneven inking at the start of line 17 and a nearly erased digit before the comma on line 59.
+
+- [r08 · line 4 · ⟦렇?⟧](../viewer/index.html#seonbong-1932-01-18-2/r08/1) `돌립니다。 그러나 이⟦렇?⟧게다른`
+- [r08 · line 17 · ⟦생혀?⟧](../viewer/index.html#seonbong-1932-01-18-2/r08/2) `⟦생혀?⟧많은것이니 이것은 날마`
+- [r08 · line 20 · ⟦전?⟧](../viewer/index.html#seonbong-1932-01-18-2/r08/3) `대한⟦전?⟧상은 목재산업이확실이`
+- [r08 · line 59 · ⟦9?⟧](../viewer/index.html#seonbong-1932-01-18-2/r08/4) `온입방메뜨르를채벌하며, ⟦9?⟧,5`
+- [r08 · line 63 · ⟦떻?⟧](../viewer/index.html#seonbong-1932-01-18-2/r08/5) `이어⟦떻?⟧케되엿읍니까？`
+**r09** Thin diagonal scratches cross the lower half, including the right end of the line with 몇부분. Several small lower strokes are weak.
+
+- [r09 · line 31 · ⟦곧?⟧](../viewer/index.html#seonbong-1932-01-18-2/r09/1) `우리가반듯이 물모리할⟦곧?⟧까`
+- [r09 · line 44 · ⟦럿?⟧](../viewer/index.html#seonbong-1932-01-18-2/r09/2) `을난호아야할것이니 그⟦럿?⟧지않`
+**r11** Ink merges the initial strokes of the block just before 년에 at the bottom right of the column.
+
+- [r11 · line 4 · ⟦딱?⟧](../viewer/index.html#seonbong-1932-01-18-2/r11/1) `년에우리가 적지않게 ⟦딱?⟧년에`
+**r12** The digit following 3 in line 7 is very pale. Almost all ink between 절 and 로 on line 36 is gone. A dark mark crosses 진행 below.
+
+- [r12 · line 7 · ⟦7?⟧](../viewer/index.html#seonbong-1932-01-18-2/r12/1) `에 여러가지강령을가진3⟦7?⟧목재`
+- [r12 · line 26 · ⟦물?⟧](../viewer/index.html#seonbong-1932-01-18-2/r12/2) `하여는 ⟦물?⟧론집이요구되엿읍니`
+- [r12 · line 35 · ⟦분식?⟧](../viewer/index.html#seonbong-1932-01-18-2/r12/3) `우리는목재소들에게 ⟦분식?⟧`
+- [r12 · line 36 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-18-2/r12/4) `적절⟦?⟧로,림업소의수효를 줄`
+**r14** The type after 어떻 on the opening line and after 아조 on line 7 is faint.
+
+- [r14 · line 7 · ⟦빠?⟧](../viewer/index.html#seonbong-1932-01-18-2/r14/1) `비를 아조⟦빠?⟧르게 하여야될것`
+**r17** Pale second digits in the opening labor total and the line with 나오앗읍니다. The percent sign after 40 is weak.
+
+- [r17 · line 1 · ⟦0?⟧](../viewer/index.html#seonbong-1932-01-18-2/r17/1) `우리가 8⟦0?⟧천명의보행로동`
+- [r17 · line 19 · ⟦5?⟧](../viewer/index.html#seonbong-1932-01-18-2/r17/2) `나오앗읍니다。 1⟦5?⟧천명이 부리`
+**r20** A diagonal fracture crosses the year after 1929 and continues through the next line. The dark right edge obscures line endings around 27–31, especially after 특별 on line 28.
+
+- [r20 · line 23 · ⟦않?⟧](../viewer/index.html#seonbong-1932-01-18-2/r20/1) `또한개의 ⟦않?⟧은문제가 있`
+- [r20 · line 25 · ⟦3?⟧](../viewer/index.html#seonbong-1932-01-18-2/r20/2) `제입니다。 1929—⟦3?⟧0년도의 결`
+- [r20 · line 27 · ⟦서?⟧](../viewer/index.html#seonbong-1932-01-18-2/r20/3) `우십이월27일에 오아⟦서?⟧야끝⟦내?⟧`
+- [r20 · line 27 · ⟦내?⟧](../viewer/index.html#seonbong-1932-01-18-2/r20/4) `우십이월27일에 오아⟦서?⟧야끝⟦내?⟧`
+- [r20 · line 28 · ⟦긔?⟧](../viewer/index.html#seonbong-1932-01-18-2/r20/5) `엇읍니다。 지금은 특별⟦긔?⟧⟦…⟧`
+- [r20 · line 28 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-18-2/r20/6) `엇읍니다。 지금은 특별⟦긔?⟧⟦…⟧`
+- [r20 · line 29 · ⟦니?⟧](../viewer/index.html#seonbong-1932-01-18-2/r20/7) `산을준비하는 일을하고있읍⟦니?⟧`
+**r22** Weak impression between 부 and 말 in the first line. Ink spreads across the initial block of the last line.
+
+**r24** A very faint block precedes 민 in the dateline. The vowel area of 까 in the quantity line is interrupted.
+
+- [r24 · line 1 · ⟦인?⟧](../viewer/index.html#seonbong-1932-01-18-2/r24/1) `모쓰크바。 ⟦인?⟧민⟦토?⟧지위원부는 1932년 원동변강내`
+- [r24 · line 1 · ⟦토?⟧](../viewer/index.html#seonbong-1932-01-18-2/r24/2) `모쓰크바。 ⟦인?⟧민⟦토?⟧지위원부는 1932년 원동변강내`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.

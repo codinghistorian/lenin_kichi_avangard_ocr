@@ -1,0 +1,1 @@
+The centered stroke between 르 and 나 spans one type body. Used an em dash with the same spacing as the names.
