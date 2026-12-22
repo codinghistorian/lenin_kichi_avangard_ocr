@@ -602,6 +602,28 @@ The lower photograph has a caption set vertically from right to left. The figure
 - [r26 · line 3 · ⟦그?⟧](../viewer/index.html#lenin_kichi-1952-01-04-1/r26/1) `그림에는: 축산학 강실. 교원 ⟦그?⟧. 이. 로쎄브가 제이`
 - [r26 · line 5 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-04-1/r26/2) `경.	⟦따?⟧쓰쁘레쓰글리세.`
 
+## Lenin Kichi · 1952-01-04 · file page 2
+
+Horizontal scan artifacts cross several columns. The wall behind each portrait has no visible type.
+
+**r08** Horizontal streaks and dark lines touch the opening and last paragraphs.
+
+**r10** Parallel lines cross the text on line 2.
+
+**r11** The opening of the credited name is blotted.
+
+- [r11 · line 2 · ⟦비?⟧](../viewer/index.html#lenin_kichi-1952-01-04-2/r11/1) `주임 우. ⟦비?⟧쎄ㅁ바예브`
+**r14** Ink fills the first letter.
+
+- [r14 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-04-2/r14/1) `⟦따?⟧스께ㄴ트주 하칠칙구역`
+**r19** Several thin lines run through the last credit.
+
+- [r19 · line 34 · ⟦베끼?⟧](../viewer/index.html#lenin_kichi-1952-01-04-2/r19/1) `뜨룩또르 ⟦베끼?⟧예브`
+- [r21 · line 6 · ⟦꿀찌?⟧](../viewer/index.html#lenin_kichi-1952-01-04-2/r21/1) `으며 30대의 파종기, ⟦꿀찌?⟧`
+**r23** Ink spreads over the central vowel in this credit.
+
+- [r23 · line 1 · ⟦레?⟧](../viewer/index.html#lenin_kichi-1952-01-04-2/r23/1) `이. 꿀⟦레?⟧예브`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

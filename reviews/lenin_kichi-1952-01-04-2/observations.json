@@ -1,0 +1,11 @@
+{
+  "page_note": "Horizontal scan artifacts cross several columns. The wall behind each portrait has no visible type.",
+  "damage": {
+    "r08": "Horizontal streaks and dark lines touch the opening and last paragraphs.",
+    "r10": "Parallel lines cross the text on line 2.",
+    "r11": "The opening of the credited name is blotted.",
+    "r14": "Ink fills the first letter.",
+    "r19": "Several thin lines run through the last credit.",
+    "r23": "Ink spreads over the central vowel in this credit."
+  }
+}
