@@ -1,0 +1,504 @@
+{
+  "counts": {
+    "a": 27,
+    "b": 27,
+    "disputed": 15,
+    "final": 27,
+    "nontext": 3,
+    "paired": 27,
+    "tentative": 19,
+    "text": 27
+  },
+  "date": "1932-01-22",
+  "frame": 1,
+  "git_blob": "fd7bff8ebf22885e4374c3fa238e1962362bdff1",
+  "height": 4656,
+  "id": "seonbong-1932-01-22-1",
+  "image": "reviewed/seonbong-1932-01-22-1.png",
+  "image_sha256": "114282c1d5df130dd1f0586b666baf822c531b873a4daee843362323b1007cbf",
+  "page": 1,
+  "page_note": "",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        174,
+        215,
+        396,
+        47
+      ],
+      "damage": "Heavy ink joins the small blocks immediately after 무, obscuring the vowel ticks.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r01",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦쟈?⟧",
+          "offset": 5
+        }
+      ],
+      "text": "전세계무산⟦쟈?⟧는단결하라"
+    },
+    {
+      "bbox": [
+        1241,
+        216,
+        180,
+        48
+      ],
+      "damage": "The last character is pale on its right beside the vertical rule.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r02",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦년?⟧",
+          "offset": 4
+        }
+      ],
+      "text": "발행제구⟦년?⟧"
+    },
+    {
+      "bbox": [
+        180,
+        282,
+        766,
+        103
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "先 „АВАНГАРД“ 鋒"
+    },
+    {
+      "bbox": [
+        180,
+        410,
+        743,
+        365
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "선봉"
+    },
+    {
+      "bbox": [
+        1023,
+        309,
+        351,
+        121
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 11(696)\n1932년 1월22일"
+    },
+    {
+      "bbox": [
+        1033,
+        460,
+        296,
+        118
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "22 Января\n1932 г"
+    },
+    {
+      "bbox": [
+        1081,
+        602,
+        235,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "header",
+      "marks": [],
+      "text": "신 문 대 금"
+    },
+    {
+      "bbox": [
+        1021,
+        659,
+        344,
+        116
+      ],
+      "damage": "Ink fills the lower parts of the two left blocks in the 50전 row. One leader is reduced to a slant.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "table",
+      "marks": [
+        {
+          "mark": "⟦한?⟧",
+          "offset": 34
+        },
+        {
+          "mark": "⟦달?⟧",
+          "offset": 39
+        }
+      ],
+      "text": "일 년 · · · · · 6원\n반 년 · · · · · 3원\n⟦한?⟧ ⟦달?⟧ · · · · · 50전"
+    },
+    {
+      "bbox": [
+        202,
+        825,
+        583,
+        151
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "imprint",
+      "marks": [],
+      "text": "발 행 기 관\n전쏘맹공산당원동변강위원회\n와 직업동맹원동변강쏘베트"
+    },
+    {
+      "bbox": [
+        816,
+        820,
+        618,
+        154
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Корейская газета\nДАЛЬКРАЙКОМА ВКП(б)\nи ДАЛЬКРАЙСОВПРОФА"
+    },
+    {
+      "bbox": [
+        1618,
+        190,
+        1601,
+        271
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "레닌은죽엇으나\n레닌의주의는살앗다"
+    },
+    {
+      "bbox": [
+        1758,
+        467,
+        1287,
+        328
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "headline",
+      "marks": [],
+      "text": "사회주의혁명과사회주의건설을\n레닌주의의긔빨아래에서\n완성하자 !"
+    },
+    {
+      "bbox": [
+        340,
+        1182,
+        195,
+        630
+      ],
+      "damage": "A fine fracture crosses the lower end of the curved inscription near the initial К.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "caption",
+      "marks": [],
+      "text": "КАРЛЪ МАРКСЪ"
+    },
+    {
+      "bbox": [
+        590,
+        1035,
+        484,
+        155
+      ],
+      "damage": "The relief outlines of the second pair of eights are broken by grain on the upper rim.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "caption",
+      "marks": [],
+      "text": "1818-1883"
+    },
+    {
+      "bbox": [
+        310,
+        2036,
+        963,
+        201
+      ],
+      "damage": "A branching crack runs from the medal frame through 수 and 레 and down beside 우.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "수령레닌이죽은8주년과\n우 리 의 과 업"
+    },
+    {
+      "bbox": [
+        165,
+        2239,
+        629,
+        2261
+      ],
+      "damage": "A pale transverse strip from the torn left margin cuts the start of lines 2 and 3. A second pale patch weakens the opening of line 31.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦십?⟧",
+          "offset": 13
+        },
+        {
+          "mark": "⟦롭?⟧",
+          "offset": 263
+        },
+        {
+          "mark": "⟦해?⟧",
+          "offset": 446
+        },
+        {
+          "mark": "⟦치?⟧",
+          "offset": 451
+        }
+      ],
+      "text": "국제공산당의 조직원이며\n⟦십?⟧월혁명의운전수이고 전세계\n로동계급과 피압박대중의 수\n령인 레닌동무는 8년전오늘\n(1924년 정월21일) 죽엇다。\n비록동무의몸은 죽엇으나 동\n무의주의는 전세계로동계급과\n피압박대중의혁명운동에 지남\n침이되엿으며 사회주의건설에\n군중적힘으로화하엿다。\n인류력사에 위인인 레닌\n동무가죽은 8주년긔념을 우\n리는 어떻게맞을가？일곱번지\n나간긔념때보다 말로에 다々\n른 제국주의자들의행동으로보\n와서 건설의토대를완성하는사\n회주의속도로 보와서 더군중\n을동원하며 더새⟦롭?⟧은 과업과\n구체적지도,위대한 힘으로써\n맞어야하겟다。\n그동안 레닌당은 수백만\n의로동자와로력군중으로써 당\n을장성시키엿으며 소불수아의\n급진주의를 대표한 „좌“ 경이\n나 소불수아의자유주의를 대\n표한—현계단에서 제일위험한\n우경과의투쟁—이 두전선에서\n투쟁하여 승리하엿으며 앞으\n로도 무자비한투쟁을 계속하\n여야될것이며 민족적 특성을\n⟦해?⟧이⟦치?⟧아니하며 민족평등의원\n측을깨트리며 민족적주권을청\n산하며 민족화의당정책을 파\n탄시키려는 대로시아애국주의\n와 자기민족의범위로써 봉쇄\n독입을하려고하며 자기민족사\n이의 계급적모순을가리우려하\n며 사회주의건설에서물너나서\n대로시아애국주의로붙어 자기\n를옹호하려고갈나지는 지방민\n족주의에 큰타격을주엇으며대\n체로보와 공업화의대회인14차\n당대회와 꼴호즈화의대회인15\n차당대회와 총진격의전선에서"
+    },
+    {
+      "bbox": [
+        810,
+        2234,
+        625,
+        331
+      ],
+      "damage": "Most of the upper part of the numeral before 년 on line 3 has faded.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦5?⟧",
+          "offset": 40
+        }
+      ],
+      "text": "로호를계급으로보아 청산하며\n전반적단합화를 실시하는16차\n당대회를 지낫고 ⟦5?⟧년계획을\n4년에 맞으막해로실행하며 둘\n제5년계획을 작성하는 17차당\n꼰페렌치야의 림긔에도달하엿"
+    },
+    {
+      "bbox": [
+        791,
+        4202,
+        633,
+        297
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "다。 생산에서 우승한공격대원\n들로써당과 공산청년회대렬을\n더장성시키며 당적훈련이튼々\n하고도 진정한공격대원인 레\n닌군으로써 지도사업에 끄어"
+    },
+    {
+      "bbox": [
+        1437,
+        4202,
+        625,
+        297
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "며로동계급의 독재권이튼々하\n여가는반면에 렬강의제국주의\n자본국가에서는 공업이나농업\n에서의 경제적대공황으로말미\n암아다시회복하지못할 정치적"
+    },
+    {
+      "bbox": [
+        1446,
+        831,
+        627,
+        1701
+      ],
+      "damage": "Several strokes on the third line are displaced or incomplete, particularly after 직 and between 사 and 과.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦남?⟧",
+          "offset": 31
+        },
+        {
+          "mark": "⟦상?⟧",
+          "offset": 47
+        }
+      ],
+      "text": "듸리는 동시에 레닌의가르친\n길—당의총방향을 위 하여아\n직⟦남?⟧아 있는„좌 ,우경의사⟦상?⟧과\n민족주의적 관념을 뿌리까지\n다뽑아버리는사업을 투쟁적으\n로 전개하여야되겟다。\n우리는 5년계획을 4년에\n성과있게실행한다。 그러나결\n정적제3년인 지난31년생산계\n획을부분적으로 원만히실행하\n지못하엿다。 로동력을 보장함\n과 로력조직을 옳게하지못하\n엿으며 수량님금제와등차님금\n제를 바로실시하지못하엿으며\n생산적긔술소유를위한 투쟁과\n이전낡은긔술자들을 해독자와\n찬성자의 두부분으로 명확히\n갈라세우지못하엿으며 경제자\n립을약하게하엿다。 경제건설\n의새환경에서 새과업이나서고\n있다。 이새환경에서 쓰딸린동\n무의여슷가지훈시대로 새롭게\n지도하며 새롭게일하는동시에\n당중앙간부 10월뿔레눔과전로\n중앙집행위원회 쎄씨야의결정\n과특별히 원동에있어서는 원\n동변강당간부 정월뿔레눔에대\n한결정을 힘있게실행하여야될\n것이다。\n쎄쎄쎄르에서 공업계나농\n업계의 사회주의건설이장성되"
+    },
+    {
+      "bbox": [
+        2082,
+        2719,
+        625,
+        808
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦닥?⟧",
+          "offset": 3
+        }
+      ],
+      "text": "위긔에⟦닥?⟧다랏다。 그들은 나아\n갈길을 침약전쟁에서찾으려고\n한다。 그래서 위선그들은쎄쎄\n쎄르를반대하며 전쟁에끄어듸\n리며진격하려고 밤낮애를쓰고\n있는것이다。 우리는 그의대답\n으로써 평화정책을 투쟁적으\n로실시하기위하여 사회주의건\n설을 공격적으로하는동시에국\n방을위하여 있는힘을 다하여\n야될것이며 자본국가내에서최\n고도로 발전되여있는 혁명적\n요소를 장해없이 튼々이하기"
+    },
+    {
+      "bbox": [
+        2717,
+        2720,
+        628,
+        1377
+      ],
+      "damage": "Horizontal smears cross the closing lines around the anniversary phrase and a dark rectangular mark follows the last stop.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦원?⟧",
+          "offset": 54
+        },
+        {
+          "mark": "⟦맞?⟧",
+          "offset": 320
+        }
+      ],
+      "text": "위하여 모쁘르사업—감옥에갇\n히여있는 혁명적투사들과 그\n들의가족에게 경제적으로,정\n신적으로 보다더 ⟦원?⟧만히후원\n하며 모쁘르회원들에게 국제\n교양사업을 높이어야될것이다\n로동자,꼴호즈회원과기타 로\n력자마다 맑쓰—레닌주의로써\n무장하는동시에 의무교육에학\n년된아동이 100%로 참가케\n하며 한사람의문맹자도없게하\n여야될것이다。\n레닌동무는 죽은지팔년이\n다。 그러나 동무의주의와훈시\n는 전세계로동계급의혁명에산\n힘이되여 점々더발전하고튼々\n하여지며 날마다 승리하고있\n다。 당의총방향을위하여,경제\n건설을위하여,세계혁명을위하\n여 이상에지적한과업을 원만\n히실행함으로써라야 레닌의죽\n은8주년긔념을 ⟦맞?⟧는본의며우\n리의과업이다。"
+    },
+    {
+      "bbox": [
+        2717,
+        4100,
+        604,
+        155
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "전세계혁명의총참모\n부인제3국제당만세！"
+    },
+    {
+      "bbox": [
+        2720,
+        4261,
+        610,
+        234
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "headline",
+      "marks": [],
+      "text": "쎄쎄쎄르사회주의건설\n에운전수인레닌의공산\n당만세！！"
+    },
+    {
+      "bbox": [
+        2443,
+        912,
+        512,
+        109
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "headline",
+      "marks": [],
+      "text": "레 닌 의 뜻"
+    },
+    {
+      "bbox": [
+        2675,
+        1029,
+        254,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "byline",
+      "marks": [],
+      "text": "—김준—"
+    },
+    {
+      "bbox": [
+        2234,
+        1108,
+        968,
+        1538
+      ],
+      "damage": "A pale horizontal streak weakens the upper strokes of the line starting 산숲을 in the last stanza.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦말?⟧",
+          "offset": 53
+        },
+        {
+          "mark": "⟦헤?⟧",
+          "offset": 217
+        },
+        {
+          "mark": "⟦삿?⟧",
+          "offset": 283
+        },
+        {
+          "mark": "⟦。?⟧",
+          "offset": 290
+        },
+        {
+          "mark": "⟦림?⟧",
+          "offset": 300
+        }
+      ],
+      "text": "레닌의앞에 죽음이 나사올때\n세계를버힌 칼을놓으면서\n만리의 먼나라 갈피진풀에도\n그는 굳은뜻을 남겨⟦말?⟧겻다。\n우리는 그뜻을 펼치나니\n죽어도,살아도 거긔서 움죽이네。\n★ ★ ★\n레닌의뜻이 움죽인다。\n사막과강언덕 초막속에도,\n그늘진 남극의얼음장속에도\n그뜻에몸단 백만의무리\n착취의 그물에 칼을거나니\n새힘에잠긴 레닌의맘。\n★ ★ ★\n레닌의뜻이 밤을헤친다。\n드네쁘라, 볼르호브—\n발전소에 니는전긔\n⟦헤?⟧지나간 동맹의 한울에\n나리는 달빗도 막으리니\n새나라 밤우에 레닌의맘。\n★ ★ ★\n레닌의뜻이 별을덮는다。\n산숲을 ⟦삿?⟧어드는⟦。?⟧ 날새\n점으⟦림?⟧길에도 쉬음찾는 전원에\n수만대 뜨락또르 흐터지고\n흙을다루는니 그뜻에 자라나니\n새나라 마을에 레닌의맘。"
+    }
+  ],
+  "sha256": "aaa4f42d9316070c427921e4a6cf065d00bc8a389c8a0d33f61f0802429f1038",
+  "source": "seonbong/1932.01.22-1.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3582
+}

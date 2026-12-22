@@ -1426,6 +1426,50 @@ Irregular upper edge with tears above the running head. Dark outer right edge, w
 
 - [r45 · line 1 · ⟦임?⟧](../viewer/index.html#seonbong-1932-01-20-4/r45/1) `⟦임?⟧ 시 책 임 주 필 김 진`
 
+## Seonbong · 1932-01-22 · file page 1
+
+**r01** Heavy ink joins the small blocks immediately after 무, obscuring the vowel ticks.
+
+- [r01 · line 1 · ⟦쟈?⟧](../viewer/index.html#seonbong-1932-01-22-1/r01/1) `전세계무산⟦쟈?⟧는단결하라`
+**r02** The last character is pale on its right beside the vertical rule.
+
+- [r02 · line 1 · ⟦년?⟧](../viewer/index.html#seonbong-1932-01-22-1/r02/1) `발행제구⟦년?⟧`
+**r08** Ink fills the lower parts of the two left blocks in the 50전 row. One leader is reduced to a slant.
+
+- [r08 · line 3 · ⟦한?⟧](../viewer/index.html#seonbong-1932-01-22-1/r08/1) `⟦한?⟧ ⟦달?⟧ · · · · · 50전`
+- [r08 · line 3 · ⟦달?⟧](../viewer/index.html#seonbong-1932-01-22-1/r08/2) `⟦한?⟧ ⟦달?⟧ · · · · · 50전`
+**r14** A fine fracture crosses the lower end of the curved inscription near the initial К.
+
+**r15** The relief outlines of the second pair of eights are broken by grain on the upper rim.
+
+**r16** A branching crack runs from the medal frame through 수 and 레 and down beside 우.
+
+**r17** A pale transverse strip from the torn left margin cuts the start of lines 2 and 3. A second pale patch weakens the opening of line 31.
+
+- [r17 · line 2 · ⟦십?⟧](../viewer/index.html#seonbong-1932-01-22-1/r17/1) `⟦십?⟧월혁명의운전수이고 전세계`
+- [r17 · line 18 · ⟦롭?⟧](../viewer/index.html#seonbong-1932-01-22-1/r17/2) `을동원하며 더새⟦롭?⟧은 과업과`
+- [r17 · line 31 · ⟦해?⟧](../viewer/index.html#seonbong-1932-01-22-1/r17/3) `⟦해?⟧이⟦치?⟧아니하며 민족평등의원`
+- [r17 · line 31 · ⟦치?⟧](../viewer/index.html#seonbong-1932-01-22-1/r17/4) `⟦해?⟧이⟦치?⟧아니하며 민족평등의원`
+**r18** Most of the upper part of the numeral before 년 on line 3 has faded.
+
+- [r18 · line 3 · ⟦5?⟧](../viewer/index.html#seonbong-1932-01-22-1/r18/1) `당대회를 지낫고 ⟦5?⟧년계획을`
+**r22** Several strokes on the third line are displaced or incomplete, particularly after 직 and between 사 and 과.
+
+- [r22 · line 3 · ⟦남?⟧](../viewer/index.html#seonbong-1932-01-22-1/r22/1) `직⟦남?⟧아 있는„좌 ,우경의사⟦상?⟧과`
+- [r22 · line 3 · ⟦상?⟧](../viewer/index.html#seonbong-1932-01-22-1/r22/2) `직⟦남?⟧아 있는„좌 ,우경의사⟦상?⟧과`
+- [r23 · line 1 · ⟦닥?⟧](../viewer/index.html#seonbong-1932-01-22-1/r23/1) `위긔에⟦닥?⟧다랏다。 그들은 나아`
+**r25** Horizontal smears cross the closing lines around the anniversary phrase and a dark rectangular mark follows the last stop.
+
+- [r25 · line 4 · ⟦원?⟧](../viewer/index.html#seonbong-1932-01-22-1/r25/1) `신적으로 보다더 ⟦원?⟧만히후원`
+- [r25 · line 22 · ⟦맞?⟧](../viewer/index.html#seonbong-1932-01-22-1/r25/2) `은8주년긔념을 ⟦맞?⟧는본의며우`
+**r30** A pale horizontal streak weakens the upper strokes of the line starting 산숲을 in the last stanza.
+
+- [r30 · line 4 · ⟦말?⟧](../viewer/index.html#seonbong-1932-01-22-1/r30/1) `그는 굳은뜻을 남겨⟦말?⟧겻다。`
+- [r30 · line 18 · ⟦헤?⟧](../viewer/index.html#seonbong-1932-01-22-1/r30/2) `⟦헤?⟧지나간 동맹의 한울에`
+- [r30 · line 23 · ⟦삿?⟧](../viewer/index.html#seonbong-1932-01-22-1/r30/3) `산숲을 ⟦삿?⟧어드는⟦。?⟧ 날새`
+- [r30 · line 23 · ⟦。?⟧](../viewer/index.html#seonbong-1932-01-22-1/r30/4) `산숲을 ⟦삿?⟧어드는⟦。?⟧ 날새`
+- [r30 · line 24 · ⟦림?⟧](../viewer/index.html#seonbong-1932-01-22-1/r30/5) `점으⟦림?⟧길에도 쉬음찾는 전원에`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.

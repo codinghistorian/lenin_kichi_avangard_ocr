@@ -2,13 +2,13 @@
 
 329 tracked scans across 103 issue dates. 6 scans are in the pilot.
 
-329 source files have released images. 53 of 329 released frames have a current coverage check.
+329 source files have released images. 54 of 329 released frames have a current coverage check.
 
 ## Source coverage
 
 | Newspaper | Year | Files | OCR reviewed | Dates | Dates with page gaps |
 |---|---|---:|---:|---:|---:|
-| Seonbong | 1932 | 68 | 26 | 17 | 0 |
+| Seonbong | 1932 | 68 | 27 | 17 | 0 |
 | Lenin Kichi | 1952 | 235 | 26 | 71 | 30 |
 | Lenin Kichi | 1953 | 26 | 1 | 15 | 13 |
 
@@ -42,7 +42,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | seonbong-1932-01-20-2 | reviewed | 58 | 58 | 58 | 58 | 38 / 58 | 21 | 0 | 0 |
 | seonbong-1932-01-20-3 | reviewed | 26 | 26 | 26 | 26 | 15 / 26 | 13 | 0 | 6 |
 | seonbong-1932-01-20-4 | reviewed | 46 | 46 | 46 | 46 | 28 / 46 | 16 | 0 | 5 |
-| seonbong-1932-01-22-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
+| seonbong-1932-01-22-1 | reviewed | 27 | 27 | 27 | 27 | 15 / 27 | 19 | 0 | 0 |
 | seonbong-1932-01-22-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | seonbong-1932-01-22-3 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | seonbong-1932-01-22-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
@@ -347,8 +347,8 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1953-07-19-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-09-23-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-11-07-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
-| Total | — | 1468 | 1468 | 1468 | 1468 | 885 / 1468 | 943 | 51 | 110 |
+| Total | — | 1495 | 1495 | 1495 | 1495 | 900 / 1495 | 962 | 51 | 110 |
 
-Readings differ on 60.3% of paired regions. This measures disagreement, not transcription accuracy.
+Readings differ on 60.2% of paired regions. This measures disagreement, not transcription accuracy.
 
 Page files include only reconciled passages. Issue and newspaper text includes only pages with a current coverage check. A changed check requires a new visual review.
