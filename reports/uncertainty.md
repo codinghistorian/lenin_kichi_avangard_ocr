@@ -1470,6 +1470,32 @@ Irregular upper edge with tears above the running head. Dark outer right edge, w
 - [r30 · line 23 · ⟦。?⟧](../viewer/index.html#seonbong-1932-01-22-1/r30/4) `산숲을 ⟦삿?⟧어드는⟦。?⟧ 날새`
 - [r30 · line 24 · ⟦림?⟧](../viewer/index.html#seonbong-1932-01-22-1/r30/5) `점으⟦림?⟧길에도 쉬음찾는 전원에`
 
+## Seonbong · 1932-01-22 · file page 2
+
+**r11** Pale patch across 연단 and uneven impression in the last paragraph around 편즙부.
+
+**r12** Ink fills part of the first syllable of line 59. The question mark on line 51 is broken.
+
+- [r12 · line 2 · ⟦쇄?⟧](../viewer/index.html#seonbong-1932-01-22-2/r12/1) `들의 호상관계로더부러 련⟦쇄?⟧`
+- [r12 · line 59 · ⟦결?⟧](../viewer/index.html#seonbong-1932-01-22-2/r12/2) `⟦결?⟧정한 볼세비끼라면 전쟁전`
+**r13** Dark mottling crosses the quotation on lines 44–47, especially the block following 거긔에. Ink fades in the bottom line.
+
+- [r13 · line 42 · ⟦친?⟧](../viewer/index.html#seonbong-1932-01-22-2/r13/1) `현, 긔변주의자들에게대한《⟦친?⟧`
+- [r13 · line 43 · ⟦목?⟧](../viewer/index.html#seonbong-1932-01-22-2/r13/2) `⟦목?⟧》의더러운그물에 사면으로`
+- [r13 · line 44 · ⟦휩?⟧](../viewer/index.html#seonbong-1932-01-22-2/r13/3) `⟦휩?⟧싸이움 모든게르마니야좌익`
+- [r13 · line 46 · ⟦서?⟧](../viewer/index.html#seonbong-1932-01-22-2/r13/4) `거긔에⟦서?⟧ 그는《분렬을겁내며,`
+**r14** Patchy impression after 하여 on line 15 and across the beginning of line 17.
+
+- [r14 · line 15 · ⟦리?⟧](../viewer/index.html#seonbong-1932-01-22-2/r14/1) `하여 ⟦리?⟧이치는것을 알기때문`
+**r15** Several pale blocks in the upper third, especially around 리쓰트 and 서방.
+
+**r17** A pale streak interrupts the second syllable of the first line.
+
+**r18** Branching dark cracks and a broad gray patch cross the livestock and freight entries, lines 16–26. First digit before 02 is very faint.
+
+- [r18 · line 19 · ⟦적?⟧](../viewer/index.html#seonbong-1932-01-22-2/r18/1) `사회주의⟦적?⟧ 목축업의상품`
+- [r18 · line 21 · ⟦5?⟧](../viewer/index.html#seonbong-1932-01-22-2/r18/2) `⟦5?⟧02밀리온똔의총하물유동`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
