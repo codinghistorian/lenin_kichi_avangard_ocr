@@ -2326,6 +2326,40 @@ Speckles and a dark angular mark below the left end of the header rule are clear
 - [r16 · line 9 · ⟦꿀?⟧](../viewer/index.html#lenin_kichi-1952-01-11-3/r16/1) `구리고 ⟦꿀?⟧어앉는다. 그들은`
 - [r16 · line 13 · ⟦염?⟧](../viewer/index.html#lenin_kichi-1952-01-11-3/r16/2) `에는 년로한 날⟦염?⟧ 로동자,`
 
+## Lenin Kichi · 1952-01-11 · file page 4
+
+**r07** Broken ink beside 데뽀 and between 그 and 감상. Several strokes merge in the office name on line 14.
+
+- [r07 · line 6 · ⟦„?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r07/1) `엿섯다. 얼마전세 ⟦„?⟧데뽀“로동`
+- [r07 · line 14 · ⟦락?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r07/2) `즉 종업원들이 관⟦락?⟧구 사무`
+- [r07 · line 31 · ⟦포?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r07/3) `을 표현하면서 그는 무르⟦포?⟧`
+**r08** Very pale horizontal strokes before 호지마 on line 7.
+
+- [r08 · line 13 · ⟦꾀?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r08/1) `으로 그를 자기에게 ⟦꾀?⟧이엇`
+- [r08 · line 40 · ⟦틀?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r08/2) `지고 단단히 ⟦틀?⟧여쥐엇다.`
+- [r15 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r15/1) `(베이루트,정월 9일발 ⟦따?⟧`
+- [r15 · line 4 · ⟦곁?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r15/2) `이루트시 전기회사 건물⟦곁?⟧에`
+**r16** The block after 침 on line 11 has lost most of its ink.
+
+- [r16 · line 11 · ⟦략?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r16/1) `운동자들은 침⟦략?⟧주의를 반대`
+- [r18 · line 16 · ⟦곧?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r18/1) `하는 길가에 나왓다. 그⟦곧?⟧`
+**r24** Distorted forms immediately after 다고 and 신화사 on consecutive lines 19 and 20.
+
+- [r24 · line 19 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r24/1) `다고⟦?⟧하엿다.`
+- [r24 · line 20 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r24/2) `신화사⟦?⟧보도에 계속하여`
+**r25** Right edge type thins out. Dark wedges cross the ends of lines 18–19 and 35.
+
+- [r25 · line 20 · ⟦첨?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r25/1) `다. 아모러한 ⟦첨?⟧부적 조건이`
+- [r25 · line 39 · ⟦떨?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r25/2) `들의 압도적 다수를 그냥 ⟦떨?⟧`
+**r28** Ink fills the opening block of the town name. Rightmost strokes break up in 국가 and 방.
+
+- [r28 · line 3 · ⟦뻬?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r28/1) `근자에 ⟦뻬?⟧삐얀 (동 삐레네이`
+**r31** Right ends of lines 3–7 are faint. A dark triangular mark runs into the double rule below.
+
+**r37** Top of the first order digit almost entirely absent.
+
+- [r37 · line 1 · ⟦1?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r37/1) `Заказ № ⟦1?⟧0`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
