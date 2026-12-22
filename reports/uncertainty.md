@@ -1110,6 +1110,62 @@ Irregular paper edges, a top-center abrasion, and a broad shadow along the right
 - [r24 · line 1 · ⟦인?⟧](../viewer/index.html#seonbong-1932-01-18-2/r24/1) `모쓰크바。 ⟦인?⟧민⟦토?⟧지위원부는 1932년 원동변강내`
 - [r24 · line 1 · ⟦토?⟧](../viewer/index.html#seonbong-1932-01-18-2/r24/2) `모쓰크바。 ⟦인?⟧민⟦토?⟧지위원부는 1932년 원동변강내`
 
+## Seonbong · 1932-01-18 · file page 3
+
+**r02** Ink thins to flecks between 四 and the closing parenthesis.
+
+- [r02 · line 1 · ⟦호?⟧](../viewer/index.html#seonbong-1932-01-18-3/r02/1) `9 (제六九四⟦호?⟧)`
+**r09** A dark rectangular patch with a sloping right edge cuts across the left ends of lines 28–34. Parts of the year before 57.900 are obscured. A pale band below also weakens the start of line 37.
+
+- [r09 · line 6 · ⟦증?⟧](../viewer/index.html#seonbong-1932-01-18-3/r09/1) `르륙차쏘베트대회의 ⟦증?⟧모에대`
+- [r09 · line 28 · ⟦절?⟧](../viewer/index.html#seonbong-1932-01-18-3/r09/2) `⟦절?⟧반이상을 꼴호즈파종면적이`
+- [r09 · line 29 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-18-3/r09/3) `⟦…⟧하라고한 쎄쎄쎄르륙차쏘`
+- [r09 · line 30 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-18-3/r09/4) `⟦…⟧대회의 ⟦증?⟧모에대하여 다`
+- [r09 · line 30 · ⟦증?⟧](../viewer/index.html#seonbong-1932-01-18-3/r09/5) `⟦…⟧대회의 ⟦증?⟧모에대하여 다`
+- [r09 · line 31 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-18-3/r09/6) `⟦…⟧페쎄르에있는 꼴호즈회`
+- [r09 · line 32 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-18-3/r09/7) `⟦…⟧⟦ㅣ?⟧1930년도에 23.100천`
+- [r09 · line 32 · ⟦ㅣ?⟧](../viewer/index.html#seonbong-1932-01-18-3/r09/8) `⟦…⟧⟦ㅣ?⟧1930년도에 23.100천`
+- [r09 · line 33 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-18-3/r09/9) `⟦…⟧를 파종하엿든 대신에`
+- [r09 · line 34 · ⟦19?⟧](../viewer/index.html#seonbong-1932-01-18-3/r09/10) `⟦19?⟧⟦…⟧년도에는 57.900천겍따르`
+- [r09 · line 34 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-18-3/r09/11) `⟦19?⟧⟦…⟧년도에는 57.900천겍따르`
+- [r09 · line 37 · ⟦주?⟧](../viewer/index.html#seonbong-1932-01-18-3/r09/12) `⟦주?⟧권의결정을 ⟦진?⟧행하는긔초우`
+- [r09 · line 37 · ⟦진?⟧](../viewer/index.html#seonbong-1932-01-18-3/r09/13) `⟦주?⟧권의결정을 ⟦진?⟧행하는긔초우`
+**r10** Weak impression around 표시 on line 15 and ink spread in the vowel immediately after 들 on line 18.
+
+- [r10 · line 18 · ⟦애?⟧](../viewer/index.html#seonbong-1932-01-18-3/r10/1) `들⟦애?⟧게보이엇다。`
+**r11** A dark streak lies above 생산. A thin diagonal crosses the faint 잇 near the end of line 21.
+
+- [r11 · line 20 · ⟦담?⟧](../viewer/index.html#seonbong-1932-01-18-3/r11/1) `서 일정한책임자없는일과 ⟦담?⟧`
+**r14** Patchy ink in the first syllable before 관적 and in 내여 near the right edge.
+
+**r15** The area between 몰은다 and 라는 is nearly blank. The start of 있 in line 13 is pale.
+
+**r19** The middle of 해사건 and the left side of 있 are faint.
+
+**r22** The block after 공리 is very pale between much heavier letters.
+
+- [r22 · line 7 · ⟦사?⟧](../viewer/index.html#seonbong-1932-01-18-3/r22/1) `류표돌(공리⟦사?⟧의책임점원) ,`
+**r24** The small block after the closing parenthesis on line 4 and parts of the type before 악감 on line 9 are washed out.
+
+- [r24 · line 4 · ⟦가?⟧](../viewer/index.html#seonbong-1932-01-18-3/r24/1) `긔사(재료)⟦가?⟧ 한모퉁이식나오`
+- [r24 · line 6 · ⟦찻?⟧](../viewer/index.html#seonbong-1932-01-18-3/r24/2) `실이고,또사실이아닌것은 ⟦찻?⟧`
+- [r24 · line 7 · ⟦흠론?⟧](../viewer/index.html#seonbong-1932-01-18-3/r24/3) `⟦흠론?⟧조할성하고 그모퉁이들붙`
+**r26** The first letter after the opening low quote on line 23 is crossed by a fine diagonal streak.
+
+- [r26 · line 24 · ⟦돕?⟧](../viewer/index.html#seonbong-1932-01-18-3/r26/1) `우재글을 배호아준다면 ⟦돕?⟧아`
+**r27** The 에 before 까지 is faint beside a diagonal streak.
+
+**r29** Uneven ink weakens the final under 이 in lines 13 and 24.
+
+**r31** Ink merges below 거 after 동호를 and in the block preceding 은뒤에.
+
+- [r31 · line 6 · ⟦것?⟧](../viewer/index.html#seonbong-1932-01-18-3/r31/1) `동호를⟦것?⟧이어„선봉“ 에비판된`
+- [r31 · line 26 · ⟦찍?⟧](../viewer/index.html#seonbong-1932-01-18-3/r31/2) `는결론을 ⟦찍?⟧은뒤에 오긔석이`
+**r33** Both small marginal forms are heavily filled in, especially the upper one.
+
+- [r33 · line 1 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-18-3/r33/1) `⟦?⟧`
+- [r33 · line 2 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-18-3/r33/2) `⟦?⟧`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
