@@ -1890,6 +1890,113 @@ Dark irregular marks along the outer right edge and a cracked patch in the left 
 - [r72 · line 1 · ⟦긴?⟧](../viewer/index.html#seonbong-1932-01-26-2/r72/1) `뿌르 다르⟦긴?⟧ „태평양별“`
 - [r72 · line 3 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-26-2/r72/2) `ㅅ자—채밀 2⟦1?⟧쩬트네르를그대`
 
+## Seonbong · 1932-01-26 · file page 3
+
+**r02** Uneven inking inside the first character in parentheses.
+
+- [r02 · line 1 · ⟦兩?⟧](../viewer/index.html#seonbong-1932-01-26-3/r02/1) `13 (⟦兩?⟧六九八號)`
+**r05** The third block is much paler than the other three.
+
+**r07** Dark nick beside the start of line two and weak ink in the sixth line.
+
+- [r07 · line 9 · ⟦엔?⟧](../viewer/index.html#seonbong-1932-01-26-3/r07/1) `⟦엔?⟧이급당학교 제일회졸업생들`
+**r09** The two particles following 교 are partly washed out.
+
+- [r09 · line 1 · ⟦레?⟧](../viewer/index.html#seonbong-1932-01-26-3/r09/1) `⟦레?⟧닌구역올니야늡까 로력`
+- [r09 · line 2 · ⟦에?⟧](../viewer/index.html#seonbong-1932-01-26-3/r09/2) `학교⟦에?⟧있는 김진세는 안반학`
+- [r09 · line 3 · ⟦에?⟧](../viewer/index.html#seonbong-1932-01-26-3/r09/3) `교⟦에?⟧있는 원희순동무의 부름`
+**r12** Middle digit of the bond amount and the name after 강 are very pale.
+
+- [r12 · line 2 · ⟦9?⟧](../viewer/index.html#seonbong-1932-01-26-3/r12/1) `공채1⟦9?⟧5원에치를사면서 한까`
+- [r12 · line 3 · ⟦알?⟧](../viewer/index.html#seonbong-1932-01-26-3/r12/2) `이구역집행위원회 강⟦알?⟧⟦렉?⟧세이`
+- [r12 · line 3 · ⟦렉?⟧](../viewer/index.html#seonbong-1932-01-26-3/r12/3) `이구역집행위원회 강⟦알?⟧⟦렉?⟧세이`
+**r16** The quoted name breaks across two lines with weak strokes at both edges.
+
+- [r16 · line 2 · ⟦닢?⟧](../viewer/index.html#seonbong-1932-01-26-3/r16/1) `⟦닢?⟧으넥흐트“ 오뜨랴드와 학생`
+**r22** A diagonal crease crosses the percentage and the first numbered entry. Several later amounts lose single digits almost entirely.
+
+- [r22 · line 5 · ⟦%?⟧](../viewer/index.html#seonbong-1932-01-26-3/r22/1) `23484원 27전이니—54,12⟦%?⟧이`
+- [r22 · line 9 · ⟦7?⟧](../viewer/index.html#seonbong-1932-01-26-3/r22/2) `31년치263원에서 45원5⟦7?⟧전,`
+- [r22 · line 10 · ⟦5?⟧](../viewer/index.html#seonbong-1932-01-26-3/r22/3) `31—32년도치 2497원 ⟦5?⟧2전에`
+- [r22 · line 16 · ⟦3?⟧](../viewer/index.html#seonbong-1932-01-26-3/r22/4) `서 1239원⟦3?⟧9전을 수봉하엿으`
+- [r22 · line 17 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-26-3/r22/5) `며 농촌단일세 229⟦6?⟧원3⟦7?⟧전에`
+- [r22 · line 17 · ⟦7?⟧](../viewer/index.html#seonbong-1932-01-26-3/r22/6) `며 농촌단일세 229⟦6?⟧원3⟦7?⟧전에`
+- [r22 · line 21 · ⟦4?⟧](../viewer/index.html#seonbong-1932-01-26-3/r22/7) `금 2252원23전에서2⟦4?⟧원89전을`
+**r23** Patchy light vertical bands interrupt the amounts before 전 and the word before 선금.
+
+- [r23 · line 5 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-26-3/r23/1) `2⟦1?⟧전, 뜨락또르선금 9785원에`
+- [r23 · line 6 · ⟦7?⟧](../viewer/index.html#seonbong-1932-01-26-3/r23/2) `서3⟦7?⟧25원⟦7?⟧5전, ⟦귀?⟧⟦대?⟧선금 593원`
+- [r23 · line 6 · ⟦7?⟧](../viewer/index.html#seonbong-1932-01-26-3/r23/3) `서3⟦7?⟧25원⟦7?⟧5전, ⟦귀?⟧⟦대?⟧선금 593원`
+- [r23 · line 6 · ⟦귀?⟧](../viewer/index.html#seonbong-1932-01-26-3/r23/4) `서3⟦7?⟧25원⟦7?⟧5전, ⟦귀?⟧⟦대?⟧선금 593원`
+- [r23 · line 6 · ⟦대?⟧](../viewer/index.html#seonbong-1932-01-26-3/r23/5) `서3⟦7?⟧25원⟦7?⟧5전, ⟦귀?⟧⟦대?⟧선금 593원`
+- [r23 · line 7 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-26-3/r23/6) `에서 205원⟦1?⟧0전을 수봉하엿`
+- [r23 · line 12 · ⟦4?⟧](../viewer/index.html#seonbong-1932-01-26-3/r23/7) `564원에서。 121원⟦4?⟧1전, 식료`
+- [r23 · line 13 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-26-3/r23/8) `폰드 338원에서 376원⟦6?⟧3전,`
+- [r23 · line 16 · ⟦5?⟧](../viewer/index.html#seonbong-1932-01-26-3/r23/9) `쓰 427원25전에서 98⟦5?⟧원을수`
+- [r23 · line 20 · ⟦0?⟧](../viewer/index.html#seonbong-1932-01-26-3/r23/10) `하다。이제앞으로 1⟦0?⟧0%를다`
+**r26** Only traces remain in the space between 파 and 준.
+
+- [r26 · line 1 · ⟦종?⟧](../viewer/index.html#seonbong-1932-01-26-3/r26/1) `춘긔파⟦종?⟧준비`
+**r28** The block just before 으 in line nine is almost blank.
+
+- [r28 · line 9 · ⟦없?⟧](../viewer/index.html#seonbong-1932-01-26-3/r28/1) `료가 이제한달먹을것밖에⟦없?⟧으`
+- [r28 · line 20 · ⟦놓?⟧](../viewer/index.html#seonbong-1932-01-26-3/r28/2) `로흣터⟦놓?⟧이우고 그중에로써아`
+**r29** A dense round blot covers the block after 문제들. A much lighter break occurs before 크 on line eight.
+
+- [r29 · line 8 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-26-3/r29/1) `까다⟦?⟧크 켜리, 이치기10켜리`
+- [r29 · line 10 · ⟦없?⟧](../viewer/index.html#seonbong-1932-01-26-3/r29/2) `로력자들의 의복과신발이⟦없?⟧음`
+- [r29 · line 12 · ⟦꼴?⟧](../viewer/index.html#seonbong-1932-01-26-3/r29/3) `로 재정문제이니⟦꼴?⟧호즈의자립`
+- [r29 · line 17 · ⟦을?⟧](../viewer/index.html#seonbong-1932-01-26-3/r29/4) `이상문제들⟦을?⟧신속히 해결`
+**r34** Dark stain overlaps 문화 in the fifth line.
+
+**r35** A pale horizontal band cuts the lower lines around 대로시아.
+
+**r37** The first block of the school name is nearly gone at the top, clearer where repeated below.
+
+- [r37 · line 2 · ⟦징?⟧](../viewer/index.html#seonbong-1932-01-26-3/r37/1) `교는⟦징?⟧은지가오람으로 퇴락된`
+**r39** Light patches break the strokes of 학교 and 준비.
+
+**r42** Only the bottom box is strong after 결 in the second line.
+
+- [r42 · line 2 · ⟦점?⟧](../viewer/index.html#seonbong-1932-01-26-3/r42/1) `교는 열니엿으나 결⟦점?⟧들이있`
+**r44** The middle of 수공실 is faint and a horizontal light streak crosses 몰아넣고.
+
+**r47** The last cell following 지금까 is nearly blank beside the rule.
+
+- [r47 · line 12 · ⟦지?⟧](../viewer/index.html#seonbong-1932-01-26-3/r47/1) `밤을 새이고있으나 지금까⟦지?⟧`
+**r50** A diagonal mark runs through the last character of the final line toward the signature.
+
+- [r50 · line 15 · ⟦객?⟧](../viewer/index.html#seonbong-1932-01-26-3/r50/1) `대하엿어는 민족주의적으로⟦객?⟧`
+**r53** The character after 너무 has broken lower strokes.
+
+- [r53 · line 13 · ⟦해?⟧](../viewer/index.html#seonbong-1932-01-26-3/r53/1) `사업을 구역으로붙어 영영⟦해?⟧`
+**r56** Several light patches affect 문화일군 and 지도. Dark ink fills part of 비판.
+
+- [r56 · line 7 · ⟦일?⟧](../viewer/index.html#seonbong-1932-01-26-3/r56/1) `문화⟦일?⟧군에는 모든 사업발전`
+- [r56 · line 15 · ⟦도?⟧](../viewer/index.html#seonbong-1932-01-26-3/r56/2) `셰위끼적 든든한 지⟦도?⟧가 없`
+- [r56 · line 16 · ⟦없?⟧](../viewer/index.html#seonbong-1932-01-26-3/r56/3) `은것이다。이모든 결함들을⟦없?⟧`
+**r60** Faint lower strokes in 힘있게 and at the end of 표하지아니는.
+
+- [r60 · line 7 · ⟦는?⟧](../viewer/index.html#seonbong-1932-01-26-3/r60/1) `는 감사를 표하지아니⟦는?⟧ 이`
+**r62** The fourth block of the credit has a weak lower outline.
+
+- [r62 · line 1 · ⟦특?⟧](../viewer/index.html#seonbong-1932-01-26-3/r62/1) `—홍리성⟦특?⟧신—`
+**r63** Faded type after 화일 and between 다 and 시간식.
+
+- [r63 · line 2 · ⟦군?⟧](../viewer/index.html#seonbong-1932-01-26-3/r63/1) `화일⟦군?⟧, 학생들은 타곡전선`
+- [r63 · line 5 · ⟦순?⟧](../viewer/index.html#seonbong-1932-01-26-3/r63/2) `일다⟦순?⟧시간식, 학생들은 매일`
+**r66** The character immediately before the closing parenthesis is nearly erased.
+
+- [r66 · line 3 · ⟦원?⟧](../viewer/index.html#seonbong-1932-01-26-3/r66/1) `회⟦원?⟧) 와 신일순동무는 학교`
+- [r66 · line 4 · ⟦니?⟧](../viewer/index.html#seonbong-1932-01-26-3/r66/2) `사업에서도 태만하려⟦니?⟧와 여`
+**r67** Black blemish at 신일순, nearly blank quantity after 편 and weak type between 연 and 게.
+
+- [r67 · line 11 · ⟦가?⟧](../viewer/index.html#seonbong-1932-01-26-3/r67/1) `떠한사람인⟦가?⟧? 그는 금물장`
+- [r67 · line 13 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-26-3/r67/2) `편⟦?⟧량⟦죽?⟧, 중국비단열메틀, 초`
+- [r67 · line 13 · ⟦죽?⟧](../viewer/index.html#seonbong-1932-01-26-3/r67/3) `편⟦?⟧량⟦죽?⟧, 중국비단열메틀, 초`
+- [r67 · line 17 · ⟦에?⟧](../viewer/index.html#seonbong-1932-01-26-3/r67/4) `김연⟦에?⟧게대하여는 공청회`
+- [r67 · line 20 · ⟦수?⟧](../viewer/index.html#seonbong-1932-01-26-3/r67/5) `단한 ⟦수?⟧속이있어야될것이다。`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.

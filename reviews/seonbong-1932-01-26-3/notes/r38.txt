@@ -1,0 +1,1 @@
+The centered line is 자동차 with a dash on each side.

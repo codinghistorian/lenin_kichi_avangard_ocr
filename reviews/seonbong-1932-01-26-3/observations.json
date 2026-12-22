@@ -1,0 +1,30 @@
+{
+  "damage": {
+    "r02": "Uneven inking inside the first character in parentheses.",
+    "r05": "The third block is much paler than the other three.",
+    "r07": "Dark nick beside the start of line two and weak ink in the sixth line.",
+    "r09": "The two particles following 교 are partly washed out.",
+    "r12": "Middle digit of the bond amount and the name after 강 are very pale.",
+    "r16": "The quoted name breaks across two lines with weak strokes at both edges.",
+    "r22": "A diagonal crease crosses the percentage and the first numbered entry. Several later amounts lose single digits almost entirely.",
+    "r23": "Patchy light vertical bands interrupt the amounts before 전 and the word before 선금.",
+    "r26": "Only traces remain in the space between 파 and 준.",
+    "r28": "The block just before 으 in line nine is almost blank.",
+    "r29": "A dense round blot covers the block after 문제들. A much lighter break occurs before 크 on line eight.",
+    "r34": "Dark stain overlaps 문화 in the fifth line.",
+    "r35": "A pale horizontal band cuts the lower lines around 대로시아.",
+    "r37": "The first block of the school name is nearly gone at the top, clearer where repeated below.",
+    "r39": "Light patches break the strokes of 학교 and 준비.",
+    "r42": "Only the bottom box is strong after 결 in the second line.",
+    "r44": "The middle of 수공실 is faint and a horizontal light streak crosses 몰아넣고.",
+    "r47": "The last cell following 지금까 is nearly blank beside the rule.",
+    "r50": "A diagonal mark runs through the last character of the final line toward the signature.",
+    "r53": "The character after 너무 has broken lower strokes.",
+    "r56": "Several light patches affect 문화일군 and 지도. Dark ink fills part of 비판.",
+    "r60": "Faint lower strokes in 힘있게 and at the end of 표하지아니는.",
+    "r62": "The fourth block of the credit has a weak lower outline.",
+    "r63": "Faded type after 화일 and between 다 and 시간식.",
+    "r66": "The character immediately before the closing parenthesis is nearly erased.",
+    "r67": "Black blemish at 신일순, nearly blank quantity after 편 and weak type between 연 and 게."
+  }
+}

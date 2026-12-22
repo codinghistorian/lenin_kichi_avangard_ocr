@@ -1,0 +1,1238 @@
+{
+  "counts": {
+    "a": 68,
+    "b": 68,
+    "disputed": 35,
+    "final": 68,
+    "nontext": 0,
+    "paired": 68,
+    "tentative": 50,
+    "text": 68,
+    "unreadable": 2
+  },
+  "date": "1932-01-26",
+  "frame": 1,
+  "git_blob": "e5aa26fa902223f749e96ff4b139fe4754009286",
+  "height": 4681,
+  "id": "seonbong-1932-01-26-3",
+  "image": "reviewed/seonbong-1932-01-26-3.png",
+  "image_sha256": "63e8f7a118d843dded29d658b97ef578a7e813f14a0183f2f26038535a4bf972",
+  "page": 3,
+  "page_note": "",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        271,
+        198,
+        166,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "— 3 —"
+    },
+    {
+      "bbox": [
+        511,
+        192,
+        356,
+        65
+      ],
+      "damage": "Uneven inking inside the first character in parentheses.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦兩?⟧",
+          "offset": 4
+        }
+      ],
+      "text": "13 (⟦兩?⟧六九八號)"
+    },
+    {
+      "bbox": [
+        1655,
+        198,
+        285,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "선 봉"
+    },
+    {
+      "bbox": [
+        2774,
+        190,
+        458,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "一九三二년一월二六일"
+    },
+    {
+      "bbox": [
+        1011,
+        297,
+        305,
+        119
+      ],
+      "damage": "The third block is much paler than the other three.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "재정모집"
+    },
+    {
+      "bbox": [
+        360,
+        422,
+        906,
+        102
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "비기에대답하며부른다"
+    },
+    {
+      "bbox": [
+        174,
+        535,
+        626,
+        496
+      ],
+      "damage": "Dark nick beside the start of line two and weak ink in the sixth line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦엔?⟧",
+          "offset": 126
+        }
+      ],
+      "text": "황학천은 한일동무의부름\n에대답하여 공채230원에치를\n보급시키고 비행긔(고려인로\n동자) 건조금240원, „선봉“\n신문후원금40원, „선봉“ 대금\n반개년치석내는 독자30명을정\n부적으로 모집하여보내면서나\n외일홈과함께쓰이우엇던 고려\n⟦엔?⟧이급당학교 제일회졸업생들\n의대답이있기를기다린다。"
+    },
+    {
+      "bbox": [
+        402,
+        1029,
+        152,
+        46
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "byline",
+      "marks": [],
+      "text": "황학천"
+    },
+    {
+      "bbox": [
+        179,
+        1077,
+        621,
+        396
+      ],
+      "damage": "The two particles following 교 are partly washed out.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦레?⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦에?⟧",
+          "offset": 18
+        },
+        {
+          "mark": "⟦에?⟧",
+          "offset": 35
+        }
+      ],
+      "text": "⟦레?⟧닌구역올니야늡까 로력\n학교⟦에?⟧있는 김진세는 안반학\n교⟦에?⟧있는 원희순동무의 부름\n에대답하여 공채85원에치를사\n면서 깔리닌구역 갈밭목학교\n장 김영주와 소왕령륙성학교\n에있는 김정애, 정옥금동무들\n과 올긴구역 김진수동무들을"
+    },
+    {
+      "bbox": [
+        185,
+        1471,
+        170,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "부른다。"
+    },
+    {
+      "bbox": [
+        377,
+        1471,
+        243,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "byline",
+      "marks": [],
+      "text": "—김진세—"
+    },
+    {
+      "bbox": [
+        181,
+        1523,
+        620,
+        155
+      ],
+      "damage": "Middle digit of the bond amount and the name after 강 are very pale.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦9?⟧",
+          "offset": 16
+        },
+        {
+          "mark": "⟦알?⟧",
+          "offset": 42
+        },
+        {
+          "mark": "⟦렉?⟧",
+          "offset": 46
+        }
+      ],
+      "text": "해삼시로동학원 최정섭은\n공채1⟦9?⟧5원에치를사면서 한까\n이구역집행위원회 강⟦알?⟧⟦렉?⟧세이"
+    },
+    {
+      "bbox": [
+        809,
+        540,
+        619,
+        101
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "동구역오제떼우김니꼴라이,하\n바롭쓰크공산대학 남극성동무"
+    },
+    {
+      "bbox": [
+        810,
+        639,
+        420,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "들을 비기에부른다。"
+    },
+    {
+      "bbox": [
+        1281,
+        639,
+        145,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "byline",
+      "marks": [],
+      "text": "최정섭"
+    },
+    {
+      "bbox": [
+        809,
+        684,
+        620,
+        305
+      ],
+      "damage": "The quoted name breaks across two lines with weak strokes at both edges.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦닢?⟧",
+          "offset": 14
+        }
+      ],
+      "text": "한까이구역 홍루애촌 „깜\n⟦닢?⟧으넥흐트“ 오뜨랴드와 학생\n자치회에서는 공채70원에치를\n사면서 동구역 „한까이별“ 꼼\n무나내 „뿌존스끼“ 오뜨랴드\n들을사회주의적비기에불은다"
+    },
+    {
+      "bbox": [
+        1036,
+        985,
+        147,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "byline",
+      "marks": [],
+      "text": "김동준"
+    },
+    {
+      "bbox": [
+        809,
+        1043,
+        621,
+        354
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "스빠쓰크구역 남볼호리공\n리사에서는 교본금미랍, 물품\n아반쓰, 적립금들을 배정수ㅅ\n자의100%를제때에실행하기위\n하여 북볼호리쏘베트내각공리\n사들을 사회주의적비기에불럿\n는데 배정수ㅅ자는아래와같다"
+    },
+    {
+      "bbox": [
+        811,
+        1395,
+        616,
+        221
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "table",
+      "marks": [],
+      "text": "1. 북볼호리공리사......402원\n2. 크노링크...............120원\n3. 남볼호리...............76원\n4. 남석촌... ...............58원."
+    },
+    {
+      "bbox": [
+        895,
+        1624,
+        449,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "byline",
+      "marks": [],
+      "text": "북볼호리에서 허창권"
+    },
+    {
+      "bbox": [
+        351,
+        1699,
+        901,
+        92
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "headline",
+      "marks": [],
+      "text": "재정모집사업은아직도약하다"
+    },
+    {
+      "bbox": [
+        174,
+        1792,
+        627,
+        1151
+      ],
+      "damage": "A diagonal crease crosses the percentage and the first numbered entry. Several later amounts lose single digits almost entirely.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦%?⟧",
+          "offset": 81
+        },
+        {
+          "mark": "⟦7?⟧",
+          "offset": 136
+        },
+        {
+          "mark": "⟦5?⟧",
+          "offset": 158
+        },
+        {
+          "mark": "⟦3?⟧",
+          "offset": 258
+        },
+        {
+          "mark": "⟦6?⟧",
+          "offset": 283
+        },
+        {
+          "mark": "⟦7?⟧",
+          "offset": 289
+        },
+        {
+          "mark": "⟦4?⟧",
+          "offset": 362
+        }
+      ],
+      "text": "소왕령시구역 육성쏘베트\n내의 재정모집에대한 총액은\n43390원47전인데 31년도12월\n20일까지의 수봉한 총액은\n23484원 27전이니—54,12⟦%?⟧이\n다。이것을 각부분에 난호아\n보면:\n1. 쏘베트부담자결—30—\n31년치263원에서 45원5⟦7?⟧전,\n31—32년도치 2497원 ⟦5?⟧2전에\n서수봉한총액이 1787원54전이\n며 5년계획4년공채권 미봉액\n1389원86전에서 수봉한것이\n201원이며 „5년계획결정적제\n삼년“공채권미봉액 1341원에\n서 1239원⟦3?⟧9전을 수봉하엿으\n며 농촌단일세 229⟦6?⟧원3⟦7?⟧전에\n서 4125원을 수봉하고 국가\n보험금 4292원34전에서 2200\n원47전을 수봉하고 저재대차\n금 2252원23전에서2⟦4?⟧원89전을"
+    },
+    {
+      "bbox": [
+        810,
+        1798,
+        620,
+        1091
+      ],
+      "damage": "Patchy light vertical bands interrupt the amounts before 전 and the word before 선금.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦1?⟧",
+          "offset": 57
+        },
+        {
+          "mark": "⟦7?⟧",
+          "offset": 80
+        },
+        {
+          "mark": "⟦7?⟧",
+          "offset": 87
+        },
+        {
+          "mark": "⟦귀?⟧",
+          "offset": 95
+        },
+        {
+          "mark": "⟦대?⟧",
+          "offset": 99
+        },
+        {
+          "mark": "⟦1?⟧",
+          "offset": 118
+        },
+        {
+          "mark": "⟦4?⟧",
+          "offset": 197
+        },
+        {
+          "mark": "⟦6?⟧",
+          "offset": 222
+        },
+        {
+          "mark": "⟦5?⟧",
+          "offset": 280
+        },
+        {
+          "mark": "⟦0?⟧",
+          "offset": 345
+        }
+      ],
+      "text": "수봉하엿으며\n2. 꼴호즈에서는 비행긔\n건조금 1000원에서 210원,\n국방후원금 200원에서 87원\n2⟦1?⟧전, 뜨락또르선금 9785원에\n서3⟦7?⟧25원⟦7?⟧5전, ⟦귀?⟧⟦대?⟧선금 593원\n에서 205원⟦1?⟧0전을 수봉하엿\n으며\n3 공리사에서는입회금—\n190원에서 52, 교본금—2755\n원에서 413원60전, 상업폰드\n564원에서。 121원⟦4?⟧1전, 식료\n폰드 338원에서 376원⟦6?⟧3전,\n건축폰드689원에서 49원25전\n저금442원에서 330원, 아반\n쓰 427원25전에서 98⟦5?⟧원을수\n봉하엿다 이상모집한 총액은\n62,31%이니 재정모집운동에\n있어 육성에서 실행한것이약\n하다。이제앞으로 1⟦0?⟧0%를다"
+    },
+    {
+      "bbox": [
+        811,
+        2889,
+        351,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "실행하여야된다。"
+    },
+    {
+      "bbox": [
+        1189,
+        2889,
+        241,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "byline",
+      "marks": [],
+      "text": "—전영식—"
+    },
+    {
+      "bbox": [
+        851,
+        2992,
+        469,
+        121
+      ],
+      "damage": "Only traces remain in the space between 파 and 준.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦종?⟧",
+          "offset": 3
+        }
+      ],
+      "text": "춘긔파⟦종?⟧준비"
+    },
+    {
+      "bbox": [
+        311,
+        3116,
+        1025,
+        110
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "headline",
+      "marks": [],
+      "text": "춘긔파종준비에사대란관,"
+    },
+    {
+      "bbox": [
+        177,
+        3230,
+        627,
+        1283
+      ],
+      "damage": "The block just before 으 in line nine is almost blank.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦없?⟧",
+          "offset": 134
+        },
+        {
+          "mark": "⟦놓?⟧",
+          "offset": 298
+        }
+      ],
+      "text": "스빠쓰크구역„광동꼼무나\n„조합은 32년춘긔파종준비에\n있어 심히곤란한문제들이있으\n니: 첫재로 식료문제이니 이\n조합은원래베와콩을 중심작물\n로파종하엿음으로 조이, 피낫\n등의식료품작물을 많이경작하\n지않엇다。그래서 32년도의식\n료가 이제한달먹을것밖에⟦없?⟧으\n니 464명의인구가 8개월동안\n먹을식료를 지금준비하지아니\n면않될것이다。둘재로 토지문\n제이니 금년에파종지면을 더\n확장할터이며 또는채밀,유밀\n등작물을많이파종하여야 식료\n를보장할터이다。때문에 부족\n되는토지가100겍따르가된다。\n조합경작지면—300여따겍르가\n20리되는 벌판에 조각조각으\n로흣터⟦놓?⟧이우고 그중에로써아\n인꼴호즈토지가 석이어있으며"
+    },
+    {
+      "bbox": [
+        810,
+        3230,
+        624,
+        1219
+      ],
+      "damage": "A dense round blot covers the block after 문제들. A much lighter break occurs before 크 on line eight.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 109
+        },
+        {
+          "mark": "⟦없?⟧",
+          "offset": 153
+        },
+        {
+          "mark": "⟦꼴?⟧",
+          "offset": 182
+        },
+        {
+          "mark": "⟦을?⟧",
+          "offset": 251
+        }
+      ],
+      "text": "더욱히 금년에는„광동꼼뮨나“\n조합회원들의채마밭까지 로써\n아인꼴호즈에서 경작하게되엇\n으니 이것이 가장란관의문제\n이다。셋재로 물품공급에대한\n문제이니 31년도에 헌겁은매\n인구에3메뜨리비레로받앗으며\n까다⟦?⟧크 켜리, 이치기10켜리\n밖에는 아모것도타지못하엿다\n로력자들의 의복과신발이⟦없?⟧음\n으로 큰곤란을받고있다。넷재\n로 재정문제이니⟦꼴?⟧호즈의자립\n경제를튼튼히하기위하여 각개\n회원들을부업에동원시키며 조\n합집행부는민활한활동과 연구\n가있어야되겟다。\n이상문제들⟦을?⟧신속히 해결\n하여야 춘긔파종준비에 원만\n한실현이있을것이다。그러므로\n구역꼴호즈동맹과 공급부에서\n는 시급한대책이있기를 요구"
+    },
+    {
+      "bbox": [
+        818,
+        4451,
+        133,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "한다。"
+    },
+    {
+      "bbox": [
+        1040,
+        4451,
+        242,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "byline",
+      "marks": [],
+      "text": "—한국보—"
+    },
+    {
+      "bbox": [
+        2625,
+        288,
+        362,
+        121
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "header",
+      "marks": [],
+      "text": "문화—풍습"
+    },
+    {
+      "bbox": [
+        1558,
+        416,
+        1649,
+        250
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "headline",
+      "marks": [],
+      "text": "문화전선에승리를위하야악경향\n들에게타격을주자"
+    },
+    {
+      "bbox": [
+        1444,
+        674,
+        621,
+        635
+      ],
+      "damage": "Dark stain overlaps 문화 in the fifth line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "각지방으로붙어 들어오는\n통신재료들을 검토하여 보면\n우리의 문화전선에서 대로서\n아 민족주의적, 관료주의적으\n로 레닌의민족문화정책을 약\n화하는자와 그에응화하는 경\n향들이있으며 볼셰비끼적 지\n도에서떠러지어 모든일을자연\n생장성에미는 우경긔변주의자\n들이 아직까지문화전선에 있\n는것을 얼마던지 볼수있는것\n이다。이제 그실례들을들면:"
+    },
+    {
+      "bbox": [
+        1444,
+        1309,
+        624,
+        1216
+      ],
+      "damage": "A pale horizontal band cuts the lower lines around 대로시아.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "1. 하바롭쓰크구역 꼴달\n진쓰크와 신진쓰크 두구역은\n이주민들이 뭉인 새농촌임으\n로 모든건축은 퍽락후되엇다\n이러함에도불구하고 시학무부\n로붙어각학교에 건축비, 수리\n비, 화목비, 소제비, 사무실비\n책자등등을 일년이다지나갓으\n되한푼도내여주지 아니하엿으\n며 학교강실들은 한나도수리\n한것이없음으로 여지없이불결\n한 형편에 있는것이다。 그\n래서 이사실들을 시학무부에\n말하엿다。그는 변강학무부에\n밀리우며 변강학무부는 중앙\n(모쓰크바) 에서돈이오지안엇\n다라고 관료주의적으로 대답\n하고 있는것이다。그러나 로\n시아인학교들에는 물질적후원\n을 잘하 준 사실들이 있는\n것이다。이것이 대로시아민족\n주의며 민족문화정책을 악용\n하는것이 아니고 무엇이냐?"
+    },
+    {
+      "bbox": [
+        1534,
+        2526,
+        240,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "byline",
+      "marks": [],
+      "text": "—일긔자—"
+    },
+    {
+      "bbox": [
+        1445,
+        2581,
+        625,
+        878
+      ],
+      "damage": "The first block of the school name is nearly gone at the top, clearer where repeated below.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦징?⟧",
+          "offset": 16
+        }
+      ],
+      "text": "2. 소왕령구역 얼당투학\n교는⟦징?⟧은지가오람으로 퇴락된\n중협착하다。그럼으로 110명\n의학생을 용랍키어려운 처지\n에있다。그래 꼴호즈사무실\n과 학교사무실을 강당으로리\n용하고있는것이다。 이란관을\n극복하려는 주민들은 열성적\n으로 학교건축비 이천여원을\n거두어놓앗으며 1930년에 변\n강학무부로붙어 얼당투학교건\n축비 49천원을 예산하야 구\n역학무부에위임한일까지 있엇\n다 이러함에도 불구하고 구\n역학무부책임자는 아모 지도\n없이 잠잠하고 있으니 이것\n이 얼마나 한심한일인가?"
+    },
+    {
+      "bbox": [
+        1620,
+        3460,
+        242,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "byline",
+      "marks": [],
+      "text": "—자동차—"
+    },
+    {
+      "bbox": [
+        1446,
+        3516,
+        627,
+        879
+      ],
+      "damage": "Light patches break the strokes of 학교 and 준비.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r39",
+      "kind": "body",
+      "marks": [],
+      "text": "3. 쓰빠스크구역진동, 십\n삼주년, 청년회, 오년제삼년\n꼴호즈들과 광동꼼무나는 시\n내고려꼴호즈 청년학교학생매\n명에게 학비로 10원식을 보\n장하여주기로 계약까지 체결\n하엿으나 지금한푼도 지출하\n지 아엇다。그럼으로 경제문\n제로인하여퇴학하는학생이 십\n여명에 달하는것이며 학교당\n국으로붙어 동긔방학시긔를리\n용하야 학생들로 꼴호즈결산\n을 도아주려고 예정하엿다。\n그러나 이때까지 통계사업에\n대한과정이나 이에보조할만한\n준비를 학생들에게 시기지아\n니한다。"
+    },
+    {
+      "bbox": [
+        1581,
+        4396,
+        378,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "byline",
+      "marks": [],
+      "text": "—학생들로붙어—"
+    },
+    {
+      "bbox": [
+        1538,
+        4450,
+        534,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "body",
+      "marks": [],
+      "text": "4. 소왕령구역 „원동변"
+    },
+    {
+      "bbox": [
+        2075,
+        672,
+        623,
+        656
+      ],
+      "damage": "Only the bottom box is strong after 결 in the second line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r42",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦점?⟧",
+          "offset": 26
+        }
+      ],
+      "text": "강고려인 꼴호즈꼼비나트“ 학\n교는 열니엿으나 결⟦점?⟧들이있\n는것이다。\nㄱ) 학생을 파견하는 꼴\n호즈로붙어 학비50%를 부담\n시킴으로써 학생120명을 받을\n대신에 겨우53을 망라하게되\n엿으며 ㄴ) 강습긔한이 얼마\n인지모른다。혹은 5개월, 6개\n월, 혹은 2년, 3년이라한다。\n그럼으로 당, 공청회, 긔타사\n회단체들조직문제에서까지 지\n장을받고 있는것이다。"
+    },
+    {
+      "bbox": [
+        2255,
+        1329,
+        244,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r43",
+      "kind": "byline",
+      "marks": [],
+      "text": "—박용균—"
+    },
+    {
+      "bbox": [
+        2077,
+        1383,
+        623,
+        1113
+      ],
+      "damage": "The middle of 수공실 is faint and a horizontal light streak crosses 몰아넣고.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r44",
+      "kind": "body",
+      "marks": [],
+      "text": "5. 소왕령구역 륙성꼴호\n즈청년학교는 농학교수가 없\n이공부하엿음으로 본교졸업생\n을 농학교수로 리용하나농학\n긔사적지도가 퍽약한것이다。\n그럼으로 앞에박도하여 오는\n춘긔파종깜빠니야에 좋은역할\n을 주지못할 위험성이보이는\n것이며 학생들이 꼴호즈로붙\n어 식료공급을 받던것이지금\n은 학생들로식료를 자담하게\n함으로 유학생들이 집으로돌\n아간것이 발서 수십명에달하\n는것이다。재료가 전부없음으\n로 공예화는 형식뿐이며말\n뿐이며 수공업도 말로는하나\n마치몃개밖에는 없는것이다。\n그럼중 수공시간이면조직없이\n협착한 수공실에 사오십명식\n몰아넣고 멍청거리다가 마는\n것이다。 그러나 학교당국으\n로붙어 아모대책이나 지도가"
+    },
+    {
+      "bbox": [
+        2080,
+        2495,
+        265,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r45",
+      "kind": "body",
+      "marks": [],
+      "text": "없는것이다。"
+    },
+    {
+      "bbox": [
+        2369,
+        2494,
+        241,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r46",
+      "kind": "byline",
+      "marks": [],
+      "text": "—일긔자—"
+    },
+    {
+      "bbox": [
+        2078,
+        2547,
+        623,
+        743
+      ],
+      "damage": "The last cell following 지금까 is nearly blank beside the rule.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r47",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦지?⟧",
+          "offset": 177
+        }
+      ],
+      "text": "6. 레닌구역적산동 꼴호\n즈청년학교내 유학생들은 긔\n숙사와 식료문제로 많은불평\n을 가지고있는것이다。식료는\n꼴호즈에서 공급하는 채밀을\n자비로 방아에찌여 먹노라고\n학과에 지장을 받는것이다。\n그도 원만치못하야 지금은감\n자를 먹는것이며 긔숙사는수\n리를하지아니한 까닭에 치워\n서 학생들이 잠을자지못하고\n밤을 새이고있으나 지금까⟦지?⟧\n화목이 없는것이다。 이사정\n을 지방쏘베트와 꼴호즈에제\n의하엿으나 아모대책이 없는"
+    },
+    {
+      "bbox": [
+        2080,
+        3289,
+        170,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r48",
+      "kind": "body",
+      "marks": [],
+      "text": "것이다。"
+    },
+    {
+      "bbox": [
+        2319,
+        3288,
+        203,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r49",
+      "kind": "byline",
+      "marks": [],
+      "text": "—무명—"
+    },
+    {
+      "bbox": [
+        2708,
+        667,
+        625,
+        737
+      ],
+      "damage": "A diagonal mark runs through the last character of the final line toward the signature.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r50",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦객?⟧",
+          "offset": 225
+        }
+      ],
+      "text": "7. 우ㅅ수이푼구역 제이\n대전재 꼴호즈청년학교는 118\n명의 학생을 망라하엿던것이\n지금은 학생총수가 50명에불\n과하게 되엇다。이원인은 꼴\n호즈에서 식료를 공급치아니\n하며 쓰멘즈를 제때에지불치\n아니한 원인이라한다。이러함\n에도 불구하고 구역재정부책\n임자는 로시아인 학교에는쓰\n멘즈들을 꼭꼭주엇으며 만일\n재정이 부족되면 돈대신에식\n료로까지 공급한사실이 있엇\n으나 륙성꼴호즈 청년학교에\n대하엿어는 민족주의적으로⟦객?⟧"
+    },
+    {
+      "bbox": [
+        2710,
+        1402,
+        417,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r51",
+      "kind": "body",
+      "marks": [],
+      "text": "관시하고있는것이다"
+    },
+    {
+      "bbox": [
+        3133,
+        1402,
+        199,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r52",
+      "kind": "byline",
+      "marks": [],
+      "text": "—일긔자"
+    },
+    {
+      "bbox": [
+        2711,
+        1451,
+        623,
+        705
+      ],
+      "damage": "The character after 너무 has broken lower strokes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r53",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦해?⟧",
+          "offset": 192
+        }
+      ],
+      "text": "8. 비로비드산쓰크구역문\n화부책임자가 있느냐?없느냐\n있다면 사업에 너무등한한것\n이다。나우몹끼촌 종람소장리\n재명동무가 공산대학으루 공\n부간후 지방야체이까와 쏘베\n트로붙어 새일군을 선정하고\n결정서까지를 구역문화부에루\n보낸후 삼사삭이 지낫으되아\n모소식이 없으며 그의 월급\n삼사삭치를한푼도 보내지아니\n하엿다。이는 나우몹끼종람소\n사업을 구역으로붙어 영영⟦해?⟧\n이저바리고 있엇음을 증명하"
+    },
+    {
+      "bbox": [
+        2711,
+        2154,
+        216,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r54",
+      "kind": "body",
+      "marks": [],
+      "text": "는것이다。"
+    },
+    {
+      "bbox": [
+        2954,
+        2153,
+        197,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r55",
+      "kind": "byline",
+      "marks": [],
+      "text": "—망원경"
+    },
+    {
+      "bbox": [
+        2710,
+        2205,
+        626,
+        1076
+      ],
+      "damage": "Several light patches affect 문화일군 and 지도. Dark ink fills part of 비판.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r56",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦일?⟧",
+          "offset": 90
+        },
+        {
+          "mark": "⟦도?⟧",
+          "offset": 222
+        },
+        {
+          "mark": "⟦없?⟧",
+          "offset": 243
+        }
+      ],
+      "text": "이상모든재료에서 폭로된\n사실들을 본다면 구역문화부\n책임일군부분에는 민족문화정\n책을 악용또는 관료주의적행\n동으로 문화건설에 지장을준\n사실들이 있은것이며 각학교\n문화⟦일?⟧군에는 모든 사업발전\n을 자연생장성에미는 우경긔\n변주의자들이 숨어있음을 얼\n마던지 볼수있는것이다。 이\n러함에도불구하고 지방에있는\n당, 공청회, 직업동맹 쏘베\n트,꼴호즈긔관들은 문화전선\n에서 넓은활동이 없엇으며볼\n셰위끼적 든든한 지⟦도?⟧가 없\n은것이다。이모든 결함들을⟦없?⟧\n이하며 문화건설의 속도를높\n이기위하야 무자비한 사회적\n비판과 새전환이 있어야될것\n이며 일이범죄된 자들에게는\n변강학무부로붙어 사법긔관에\n넘기어 엄중한 처벌이있기를"
+    },
+    {
+      "bbox": [
+        2711,
+        3281,
+        176,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r57",
+      "kind": "body",
+      "marks": [],
+      "text": "바란다。"
+    },
+    {
+      "bbox": [
+        2956,
+        3280,
+        334,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r58",
+      "kind": "byline",
+      "marks": [],
+      "text": "—군중문화부—"
+    },
+    {
+      "bbox": [
+        2146,
+        3357,
+        1090,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r59",
+      "kind": "headline",
+      "marks": [],
+      "text": "누구가잘하고누구가잘곳하엿는가?"
+    },
+    {
+      "bbox": [
+        2078,
+        3440,
+        622,
+        352
+      ],
+      "damage": "Faint lower strokes in 힘있게 and at the end of 표하지아니는.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r60",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦는?⟧",
+          "offset": 98
+        }
+      ],
+      "text": "우ㅅ수이푼구역 홍리성제\n일급학교교원 김봉의, 김홍석\n채청준동무들은 낮이면 학교\n사업에 열성적으로 복무하고\n밤이면타곡에 힘있게참가한다\n이동무들의 공격적솜씨에\n는 감사를 표하지아니⟦는?⟧ 이"
+    },
+    {
+      "bbox": [
+        2080,
+        3792,
+        215,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r61",
+      "kind": "body",
+      "marks": [],
+      "text": "들이없다。"
+    },
+    {
+      "bbox": [
+        2321,
+        3791,
+        338,
+        53
+      ],
+      "damage": "The fourth block of the credit has a weak lower outline.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r62",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦특?⟧",
+          "offset": 4
+        }
+      ],
+      "text": "—홍리성⟦특?⟧신—"
+    },
+    {
+      "bbox": [
+        2080,
+        3845,
+        622,
+        348
+      ],
+      "damage": "Faded type after 화일 and between 다 and 시간식.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r63",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦군?⟧",
+          "offset": 15
+        },
+        {
+          "mark": "⟦순?⟧",
+          "offset": 63
+        }
+      ],
+      "text": "한까이구역 모로솝까촌문\n화일⟦군?⟧, 학생들은 타곡전선\n에10일동안이나 총출전하엿다\n교원, 종람소일군들은 매\n일다⟦순?⟧시간식, 학생들은 매일\n두시간식 타곡에참가하엿는데\n이모양의 공격을 열흘동안이"
+    },
+    {
+      "bbox": [
+        2082,
+        4193,
+        331,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r64",
+      "kind": "body",
+      "marks": [],
+      "text": "나 계속되엿다。"
+    },
+    {
+      "bbox": [
+        2457,
+        4192,
+        246,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r65",
+      "kind": "byline",
+      "marks": [],
+      "text": "—안창덕—"
+    },
+    {
+      "bbox": [
+        2080,
+        4250,
+        626,
+        257
+      ],
+      "damage": "The character immediately before the closing parenthesis is nearly erased.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r66",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦원?⟧",
+          "offset": 29
+        },
+        {
+          "mark": "⟦니?⟧",
+          "offset": 57
+        }
+      ],
+      "text": "우ㅅ수이푼구역 하비송동\n일급학교의교원김연동무(공청\n회⟦원?⟧) 와 신일순동무는 학교\n사업에서도 태만하려⟦니?⟧와 여\n러정치적 깜빠니야에 전부참"
+    },
+    {
+      "bbox": [
+        2710,
+        3440,
+        626,
+        1004
+      ],
+      "damage": "Black blemish at 신일순, nearly blank quantity after 편 and weak type between 연 and 게.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r67",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦가?⟧",
+          "offset": 156
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 187
+        },
+        {
+          "mark": "⟦죽?⟧",
+          "offset": 191
+        },
+        {
+          "mark": "⟦에?⟧",
+          "offset": 250
+        },
+        {
+          "mark": "⟦수?⟧",
+          "offset": 297
+        }
+      ],
+      "text": "가치아니한다。그리하야 촌내\n공청회 야체이까는 김연동무\n의 사업상태만을 비판하엿는\n데 김연동무는 „우리직업회\n는 교원들이 학교사업외에다\n른일을 하는것을 허락하지아\n한다“라고 억지로 변명하엿\n으며 신일순은 김연의《리론》\n을 옹호하야 별별변명을 다\n하엿다。그런데 신일순은 어\n떠한사람인⟦가?⟧? 그는 금물장\n사이다。지난 11월26일에도아\n편⟦?⟧량⟦죽?⟧, 중국비단열메틀, 초\n약20근, 중국푸파이까몃벌,중\n국소개한봉을 게뻬우에제 발\n각된일이있다。\n김연⟦에?⟧게대하여는 공청회\n로붙어 더엄한 중게를줄것이\n며신일순에게는정치적으로 단\n단한 ⟦수?⟧속이있어야될것이다。"
+    },
+    {
+      "bbox": [
+        2940,
+        4444,
+        222,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r68",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—sws"
+    }
+  ],
+  "sha256": "8d454381918ac5479b0e4f313174932842da2fef58fad0480aa1a1a6825d8955",
+  "source": "seonbong/1932.01.26-3.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3600
+}
