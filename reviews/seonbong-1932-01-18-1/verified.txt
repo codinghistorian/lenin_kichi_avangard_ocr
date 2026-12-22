@@ -1,0 +1,8 @@
+sha256 79c73f2826129fcc5d9491324ce470c2594055810727fc34ecd5ae4aa9200312
+I checked the 3545 × 4872 Seonbong scan for 1932-01-18, page 1, first in the contrast overview and then against r01 through r37 in reading order. I compared the two drafts, inspected the disputed lines at enlarged scale and checked matching lines in context with overlapping views of the dense columns. The 37 final files contain 351 printed lines. Each has a corresponding English note.
+
+I inspected the actual uncovered mask at maximum dimension 1800 against the overview. The two tiny lines above the masthead and issue panel, Chinese characters flanking the Cyrillic title, dates, three price rows and both imprint panels are inside their boxes. The top edge is ragged. The dark area on the left crosses into r13 and obscures line beginnings. I found no separate marginal type there, in the right margin or along the lower edge. A short diagonal stroke below r37 is isolated. The lines in the gutters and the diamond flourish below 눈 살 are ornaments or rules.
+
+I checked the joins from (자 to 기들이 across r13 and r14, the continuation below the center rule at r15, 지금까 to 지도 at r20 and r21, the split newspaper title in r27 and r28, 결 to 정하엿다 beside the independent credit in r33, and the parenthesis at the bottom of r35 before r36. The lower headlines and all four byline areas are covered. I found no gap requiring a new box or a change of order.
+
+Difficult type includes the lower bar of 긔, single and double final strokes in 엿 and 있, the isolated ㅅ in r28 and the separated signs at the start of r31. Faint names, clogged small sorts and the losses along the diagonal damage in r13 are marked in the text.

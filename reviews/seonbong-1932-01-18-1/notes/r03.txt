@@ -1,0 +1,1 @@
+Raised closing quote after Д and lowered pair before А between the two Chinese sorts.

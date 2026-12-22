@@ -1,0 +1,784 @@
+{
+  "counts": {
+    "a": 37,
+    "b": 37,
+    "disputed": 25,
+    "final": 37,
+    "nontext": 0,
+    "paired": 37,
+    "spans": 4,
+    "tentative": 44,
+    "text": 37,
+    "unreadable": 2
+  },
+  "date": "1932-01-18",
+  "frame": 1,
+  "git_blob": "879e789bd9968f794ce02fb32469b039f28dfdfb",
+  "height": 4872,
+  "id": "seonbong-1932-01-18-1",
+  "image": "reviewed/seonbong-1932-01-18-1.png",
+  "image_sha256": "746440fd4ad321d9c2dfbcdb3993c619df02d2b51187b838de4adaed56b3732f",
+  "page": 1,
+  "page_note": "Ragged upper edge with a shallow patch above the main headline. Dark rectangular shading extends from the left margin into the first long column.",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        197,
+        248,
+        395,
+        53
+      ],
+      "damage": "Heavy spread in the tiny slogan merges the middle strokes.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계무산자는단결하라"
+    },
+    {
+      "bbox": [
+        1260,
+        259,
+        180,
+        51
+      ],
+      "damage": "Five blurred sorts above the date box have filled interiors and broken lower strokes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r02",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦한?⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 4
+        },
+        {
+          "mark": "⟦자?⟧",
+          "offset": 7
+        },
+        {
+          "mark": "⟦구?⟧",
+          "offset": 11
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 15
+        }
+      ],
+      "text": "⟦한?⟧⟦?⟧⟦자?⟧⟦구?⟧⟦?⟧"
+    },
+    {
+      "bbox": [
+        205,
+        324,
+        765,
+        101
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "先 „АВАНГАРД“ 鋒"
+    },
+    {
+      "bbox": [
+        209,
+        454,
+        732,
+        361
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "선봉"
+    },
+    {
+      "bbox": [
+        1058,
+        349,
+        338,
+        126
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 9(694)\n1932년 1월18일"
+    },
+    {
+      "bbox": [
+        1050,
+        508,
+        310,
+        116
+      ],
+      "damage": "Initial of Января is very pale beside 18.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "18 Января\n1932 г"
+    },
+    {
+      "bbox": [
+        1098,
+        644,
+        240,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "header",
+      "marks": [],
+      "text": "신 문 대 금"
+    },
+    {
+      "bbox": [
+        1036,
+        706,
+        344,
+        114
+      ],
+      "damage": "Price units are clogged, with loss of ink in the first 5.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "table",
+      "marks": [
+        {
+          "mark": "⟦년?⟧",
+          "offset": 2
+        },
+        {
+          "mark": "⟦원?⟧",
+          "offset": 8
+        },
+        {
+          "mark": "⟦륙?⟧",
+          "offset": 13
+        },
+        {
+          "mark": "⟦월?⟧",
+          "offset": 18
+        },
+        {
+          "mark": "⟦원?⟧",
+          "offset": 24
+        }
+      ],
+      "text": "일 ⟦년?⟧ 5⟦원?⟧\n⟦륙?⟧ ⟦월?⟧ 3⟦원?⟧\n한 달 50전"
+    },
+    {
+      "bbox": [
+        206,
+        865,
+        591,
+        153
+      ],
+      "damage": "Patchy light impressions across the party name, with pooled black ink below.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "imprint",
+      "marks": [
+        {
+          "mark": "⟦발?⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦쏘?⟧",
+          "offset": 12
+        },
+        {
+          "mark": "⟦맹?⟧",
+          "offset": 16
+        }
+      ],
+      "text": "⟦발?⟧ 행 기 관\n전⟦쏘?⟧⟦맹?⟧공산당원동변강위원회\n와 직업동맹원동변강쏘베트"
+    },
+    {
+      "bbox": [
+        814,
+        865,
+        613,
+        154
+      ],
+      "damage": "Left edge of the first capital of the second line is nearly gone.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "imprint",
+      "marks": [
+        {
+          "mark": "⟦Д?⟧",
+          "offset": 17
+        }
+      ],
+      "text": "Корейская газета\n⟦Д?⟧АЛЬКРАЙКОМА ВКП(б\nи ДАЛЬКРАЙСОВПРОФА"
+    },
+    {
+      "bbox": [
+        280,
+        1045,
+        1077,
+        196
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "1932년목재준비에대한당의\n결정을힘있게실시하자！"
+    },
+    {
+      "bbox": [
+        188,
+        1247,
+        619,
+        472
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "«1931—32년목재준비의성\n과는 수출, 어업, 석탄, 꼴호\n즈, 쌉호즈와 주택건축의운명\n을 해결하며원동변강에 경리\n적결함으로붙어 나올가능을주\n며 쏘베트동맹의 전반정치전\n선에서 굳은자리를 차지하게\n하는것이다». (변강당간부와\n집행위원회의10월결정)"
+    },
+    {
+      "bbox": [
+        171,
+        1721,
+        634,
+        2823
+      ],
+      "damage": "A broad dark patch with a sharp diagonal pale edge obscures the left starts of lines 12–15. A fine diagonal split runs up across the preceding lines.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦긔한?⟧",
+          "offset": 99
+        },
+        {
+          "mark": "⟦명?⟧",
+          "offset": 151
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 175
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 192
+        },
+        {
+          "mark": "⟦에?⟧",
+          "offset": 195
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 212
+        },
+        {
+          "mark": "⟦끼?⟧",
+          "offset": 215
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 230
+        },
+        {
+          "mark": "⟦과?⟧",
+          "offset": 233
+        },
+        {
+          "mark": "⟦실?⟧",
+          "offset": 261
+        },
+        {
+          "mark": "⟦원?⟧",
+          "offset": 646
+        }
+      ],
+      "text": "이러한중요성으로붙어 출\n발하여 지난해 10월13일에원\n동변강당간부와 집행위원회는\n1931—32년 겨울목재준비에대\n한 볼세비끼적계획을 작정하\n엿으며 그와동시에 이계획을\n실행할수있는⟦긔한?⟧,모든가능을\n일일히 타산하여놓앗다. 그뿐\n아니라 이강령을 실현함에대\n한구체적대책들을 ⟦명?⟧확하게지\n적함과함께 변강내의 모든기\n⟦…⟧,단체들에게 목재채벌과운\n⟦…⟧⟦에?⟧대한 계획실현을 위하여\n⟦…⟧⟦끼?⟧적으로 투쟁하여야될\n⟦…⟧⟦과?⟧를 내여세운것이다.\n그러나 우리는 이계획을\n⟦실?⟧현하는투쟁에서 수치를가지\n엿으니 이는 목재계획을실현\n하는방면에서 우리가가지고있\n는결함들이 말하여준다. 우리\n는 1931년맞으막긔(크왈따르)\n에와서 채벌계획의13%와운반\n계획의 5,5%만을 실현하엿\n으며 로동력모집에서는 계획\n의25%를 실현하엿다변강내의\n목재산업은 80천의사람로력과\n55.400의말로력을 요구하고있\n으나 12월20일에와서 변강목\n재산업은 37천658의 사람로력\n과 11천715의말로력만을 가\n지엿으니 이수자가곳25%의로\n동력만이보장되엿음을 말하여\n주는것이다.\n이수치스러운 현상은 목\n재산업기관들의다수가 자기의\n사업을 새환경에맞후어 새롭\n게 개조하지못하엿던데; 또는\n쏘베트꼴호즈,직업동맹기관들\n의주목이적엇던데와 맞으막으\n로는당.공청회기관들의 지도\n가약하엿던데로붙어 생겨⟦원?⟧것\n이다. 변강당위원회의 정월\n쁠레늄은 이결함의원인들을구\n체적으로 들추어놓앗으며 이\n결함들을 결정적으로 퇴치함\n에대한 전술을 확정하엿다.\n그리고 또 1932년도의 목재\n준비강령을 가장정확하게 작\n성하는동시에 변강내의 모든\n당단체에와 직업동맹, 쏘베트\n꼴호즈,목재산업기관들에게중\n대한책임들을 내여세운것이다\n변강당위원회의 정월쁠레\n늄은 1932년도 목재준비계획\n을—6,8밀리온구보메뜨르 (자"
+    },
+    {
+      "bbox": [
+        809,
+        1247,
+        627,
+        3296
+      ],
+      "damage": "Small vertical pale streak through the first few lines around 뜨르는.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦낞?⟧",
+          "offset": 465
+        },
+        {
+          "mark": "⟦아?⟧",
+          "offset": 471
+        },
+        {
+          "mark": "⟦풍?⟧",
+          "offset": 652
+        },
+        {
+          "mark": "⟦동방?⟧",
+          "offset": 837
+        }
+      ],
+      "text": "기들이소용할것을제하고)로예\n정하엿다 이중에서의 3,6밀리\n온구보메뜨르는 제일긔의계획\n이며 0,5밀리온구보메뜨르는\n제이긔의계획이며 1,1밀리온\n구보메뜨르는 제삼긔의계획이\n며 1,6밀리온구보메뜨르는제\n사긔의 계획으로되는것이다.\n이계획은 목재를위한금년의볼\n세비끼적계획이며 이에대한당\n쁠레늄의결정은 우리의투쟁적\n강령이다. 이볼세비끼적계획\n과 투쟁적강령을 실현하는전\n선의밖에 어느한로력자이나,\n어느한기관,단체들도 서지말\n어야될것이다.\n첫재, 당,직업동맹기관들\n은 정월15일전으로 목재산업\n에로동력을 원만히보장하라고\n한정월쁠레늄의 결정실행을검\n렬하는동시에 만일그결정이불\n원만하게 실행되는경우에는그\n실행을위하야 로동력을 목재\n산업에로 보냄에대한조직적대\n책을 취하는일과함께 녀자로\n력,청년, 아동로력을 목재산\n업에 원만히동원하도록 할것\n이며,\n둘재,원동목재산업기관은\n제일긔의계획을 신속히하급기\n관들에게까지 밀게하는동시에\n그계획도 10일간계획식으로⟦낞?⟧\n으⟦아?⟧ 작성하는일을실시하여야\n될것이며,\n셋재, 각구역기관들은 로\n호와부요농민들에게 목재채벌\n과 운반에대한 든든한계획을\n주는동시에 그의신속한실행을\n위하여 오일일차식검렬하는방\n식을 취할것이며,\n넷재, 변 강직업동맹쏘베\n트와 림업직업회간부는변강당\n간부와집행위원회의 10월13일\n결정에 기초하야 적어도로동\n자의75%를2월1일전에 ⟦풍?⟧격운\n동에 망라하여야되며 그와동\n시에 로동력을 목재산업에고\n착시키며 생산력향상과 진정\n한로력규률을 위한대대한 모\n든필요한대책들을 취하되특히\n각우차스뜨까에서마다 동무적\n재판을 넓이실시하도록지도할\n것이며,\n다슷재, 변강공급부와 꼴\n호즈동맹은 림업로동자들에게\n대한공급을낫게하는 대책을취\n하며 특히변강꼬뻬라찌야동맹\n은 2월1일전에 ⟦동방?⟧로동자들\n을위한150개의식당을 조직할\n것이며,\n여슷재, 목재기관들은 진\n정한경제자립으로 넘어가므로\n써 불생산을퇴치하며 산업의\n내부축적을 향상시키는일을달\n성하여야될것이며,"
+    },
+    {
+      "bbox": [
+        1444,
+        3508,
+        623,
+        1035
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦립형?⟧",
+          "offset": 47
+        },
+        {
+          "mark": "⟦실음?⟧",
+          "offset": 182
+        }
+      ],
+      "text": "닐곱재, 목재산업 기관들\n은로력조직에서 일정한책임자\n와 책임감이있도록개조하며진\n정한 ⟦립형?⟧메뜨르도막제를 실\n시하므로써 태업하는부문을퇴\n치하여야되며 특히운반을 낫\n게하기위하야 뜨락또르로서의\n운반을 세스멘나로, 말파리로\n서의운반을 두스멘나로할것\n이며,\n여듧재,목재준비에서의자\n연발전성.실지사업에서«좌»경\n우경긔변주의,민족주의적⟦실음?⟧\n과 로호적악선동, 해독적경향\n들을 힘있게공격하여야 될것\n이다. 이것이 금년의목재계\n획과 당의결정을 위한볼세비\n끼적투쟁이니 이투쟁에전체사\n회기관,단체들과 로력군중마\n다. 투쟁적으로 나서야될것\n이다."
+    },
+    {
+      "bbox": [
+        1460,
+        258,
+        1875,
+        248
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "여슷밀리온팔백천구보메뜨르의목재\n를위하야볼세위끼적으로투쟁하자"
+    },
+    {
+      "bbox": [
+        1683,
+        507,
+        1425,
+        80
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "세밀리온륙백천구보메뜨르는제일긔의투쟁적강령이다"
+    },
+    {
+      "bbox": [
+        1810,
+        618,
+        1188,
+        106
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "수치스러운부분을속히없이라"
+    },
+    {
+      "bbox": [
+        1445,
+        727,
+        627,
+        2756
+      ],
+      "damage": "Thin dark line across the lower paragraph near 그리고 and weak impressions in the line above.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦비?⟧",
+          "offset": 278
+        },
+        {
+          "mark": "⟦입?⟧",
+          "offset": 739
+        }
+      ],
+      "text": "이와눕까구역 아누친나목\n재산업경리기관은 세개의큰우\n차스뜨까를 차지한기관인것만\n큼 사업범위도넓으며계획도매\n우큰것이다. 1931—32년도겨\n울목재준비계획은180천구보메\n뜨르인데 이계획은니꼴나엡쓰\n크우차스뜨까가 50천구보메뜨\n르 그로제꼽쓰끼우차스뜨까가\n40천구보메뜨르,뽀크롭쓰크우\n차스뜨까가 90천구보메뜨로의\n목재를 준비하므로써 실행하\n게될것이다.\n그러나 책임자들의사업능\n률이 약함과 모든준비가불완\n전한방면으로보아서 계획을파\n탄하고말위험이보인다 이목재\n기관에대하여는 상부기관으로\n붙어의 방조도상당히있으며⟦비?⟧\n와 모든준비를 민첩하게할만\n한가능들이 얼마던지있는것이\n다. 그러나책임당국은 모든사\n업이 자연발전적으로되기만믿\n고앉어있다.\n지금목재소에는 수천개의\n말파리가 요구되는대신에 12\n월말에와서 20개가 겨우모집\n되엿으니 이재료만으로도 목\n재소당국자들의 사업상능률이\n약함과 모든사업을 자연발전\n에 맡기여두고있는사실을 증\n명하기에 매우족하다. 그리고\n두번재로는 구역내의쏘베트,\n꼴호즈기관들이 목재준비사업\n에 날을돌리지않고있음을 말\n할수있다. 사람의로력만은 거\n이준비되엿으나 여기에서도목\n재기관당국이나 구역내의쏘베\n트,꼴호즈기관들의조직적투쟁\n이없슨것이다. 다시말하면 로\n동력이 자연생장으로 어떻게\n모집되엿단말이다.\n그리고 로력조직도 매우\n불합리적으로되고있으며 임금\n계통도새형식으로 되지못한것\n이니 로력을책임감이있도록조\n직할대신에 두루되는대로. 다\n시말하면 계획없이조직하는까\n닭에 로동자마다 오날할일을\n몰으고있는것이다. 그뿐아니\n라⟦입?⟧방메뜰도싹제루 넘어가지\n못한까닭에 태업하는부분도적\n지아니하며 따라임금계통까지\n낡은형식으로 되여가는것이다"
+    },
+    {
+      "bbox": [
+        2087,
+        729,
+        620,
+        1124
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦맞?⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦꽁리사?⟧",
+          "offset": 139
+        },
+        {
+          "mark": "⟦꽁리사?⟧",
+          "offset": 163
+        },
+        {
+          "mark": "⟦딴딱지?⟧",
+          "offset": 187
+        }
+      ],
+      "text": "⟦맞?⟧으막으로는 로동자들에\n게대한 공급문제이니: 이문제\n는어느문제보다도 더날카롭은\n문제로되여있다. 목재소로동\n자들에게 식료공급을특별히하\n라는 변강당간부와집행위원회\n의결정이있음도불구하고 로동\n자들에게 검은서태가루만공급\n하는것이다. 더욱목재소내에\n있는⟦꽁리사?⟧사업에대하야 거저\n지날수없다. 이⟦꽁리사?⟧는 10월\n이후에 11천원어치의 ⟦딴딱지?⟧\n밖게 가져어오지아니엿으며소\n개옷600벌도 개인농민들에게\n산매하면서 목재소에는 넘기\n여주지아니엿다. 그리하야 목\n재소로동자들은 소개의복도닙\n지못하고 떨고있는터이며 임\n금도 제때에내여주지않어서로\n동자들에게 불평이적지않다.\n작년에주어야될임금을 지금까"
+    },
+    {
+      "bbox": [
+        2719,
+        730,
+        622,
+        1017
+      ],
+      "damage": "Heavy inking at the upper right around 원 and a pale final block on line 5.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦렬?⟧",
+          "offset": 64
+        }
+      ],
+      "text": "지도주지아닌수자가 93천원에\n달하니 이것만으로도 로동자\n들에게대한 당국의사업을 가\n히론평할수있다.\n이목재소에있는 이⟦렬?⟧결점\n들이 계획실현을 장애하고있\n다. 목재소당국은 이결점들을\n속히청산하므로써 목재준비에\n서진정한성과를 따내여야될것\n이니 목재소당국, 구역내의쏘\n베트,꼴호즈기관들의 조직적\n활동으로써 부족되는말파리들\n을속히보장하여야될것이며 로\n동자들에게대한공급을 당의결\n정대로 개조하여야할것이며로\n력조직에불합리와 임금계통의\n낡은방식을 속히없이하므로써\n목재계획의 성과있는실현을보\n장하여야될것이다."
+    },
+    {
+      "bbox": [
+        2719,
+        1748,
+        621,
+        109
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦묵?⟧",
+          "offset": 23
+        }
+      ],
+      "text": "공산대학교와„선봉“ 신문\n사의특파원 —윤재⟦묵?⟧—"
+    },
+    {
+      "bbox": [
+        2088,
+        1897,
+        1252,
+        67
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "한쩬트네르의곡물도개인시장으로내보내지말자"
+    },
+    {
+      "bbox": [
+        2088,
+        1982,
+        1242,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "곡물매수긔한은이월일일까지연긔하엿다"
+    },
+    {
+      "bbox": [
+        2088,
+        2067,
+        1247,
+        133
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "headline",
+      "marks": [],
+      "text": "각꼴호즈, 쏩호즈, 개인경리들은이맞으막긔한에\n100%를실행하며또넘치여실행하라！"
+    },
+    {
+      "bbox": [
+        2356,
+        2234,
+        632,
+        84
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "법적대책이요구된다"
+    },
+    {
+      "bbox": [
+        2081,
+        2321,
+        622,
+        1248
+      ],
+      "damage": "Patchy impression across the names in the third line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦훈?⟧",
+          "offset": 33
+        },
+        {
+          "mark": "⟦탁?⟧",
+          "offset": 38
+        },
+        {
+          "mark": "⟦정?⟧",
+          "offset": 49
+        }
+      ],
+      "text": "그로제꼽으구역 동흥평쏘\n베트내„새길“조합집행부(박홍\n엽,박승⟦훈?⟧,⟦탁?⟧문보)의사업의⟦정?⟧\n적방향을잃고 단합경리 를악\n화시키엿다.\n조합집행부에서는 지난가\n을에 각개회원들에게 식료를\n공급할때에 어떤회원의집에여\n유의식료가 있을이라하여 회\n원들의집마다단니면서 수색하\n엿으니 법적으로 조합집행부\n에 수색권이없는것이니 이것\n이모순천만의현상이며 무정부\n적경향이엿다. 뿐만안이라 이\n렇게하는사실의내막을 해부하\n여본다면 떼삯제를 부인하고\n평균분배제에 근거한사실이아\n닐수없다. 회원들사이에 다소\n간충돌이있어 파적으로대립하\n여오는결과에 한방편으로자퇴\n청원하는자들이 적지안엇으나\n집행부에서는 하등의대책이없\n엇으며 곡물매수에 조합수확\n표를속이면서 엄살한일은„선"
+    },
+    {
+      "bbox": [
+        2716,
+        2321,
+        624,
+        634
+      ],
+      "damage": "Line 3 fades across 안일수 and the right end of line 4 is heavily clogged.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦당원?⟧",
+          "offset": 60
+        }
+      ],
+      "text": "봉“688호제일면에 보도되엿음\n으로 중복하지않거니와이것이\n로호적행위가 안일수없다. 조\n합회장박홍엽동무는 후보⟦당원?⟧\n으로서 이와같은행위를감행함\n은 더욱한심한일이다. 집행부\n전체가 곡물매수에 반대성을\n가지고있엇음으로 검정수ㅅ자\n1100쩬트네르에서 겨우21,7%\n를 12월말일까지실행하엿으니\n구역기관으로붙어 엄중한대책\n을쓰지아니면 안될것이다."
+    },
+    {
+      "bbox": [
+        2981,
+        2956,
+        133,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "byline",
+      "marks": [],
+      "text": "눈 살"
+    },
+    {
+      "bbox": [
+        2813,
+        3059,
+        432,
+        81
+      ],
+      "damage": "군 nearly disappears between 은 and 대.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "headline",
+      "marks": [],
+      "text": "붉은군대에선물"
+    },
+    {
+      "bbox": [
+        2716,
+        3142,
+        622,
+        374
+      ],
+      "damage": "The leftmost zero is pale and a vertical blemish crosses the lower lines near 보내고.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦ㅜ?⟧",
+          "offset": 2
+        },
+        {
+          "mark": "⟦꾼?⟧",
+          "offset": 7
+        },
+        {
+          "mark": "⟦대?⟧",
+          "offset": 15
+        },
+        {
+          "mark": "⟦딸린?⟧",
+          "offset": 24
+        }
+      ],
+      "text": "우ㅅ⟦ㅜ?⟧이⟦꾼?⟧구역 홍⟦대?⟧성촌\n„쓰⟦딸린?⟧„ 조합에서는000군대\n와 밀접한련락을갓기위하여닙\n쌀10푸드,귀밀30푸드를선물로\n보내고 32년도에는 벼한겍따\n르,채마한겍따르, 감자한겍따\n르의수확을선물로보내기로 결"
+    },
+    {
+      "bbox": [
+        2716,
+        3516,
+        224,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "정하엿다."
+    },
+    {
+      "bbox": [
+        3090,
+        3516,
+        250,
+        58
+      ],
+      "damage": "The penultimate sort is faint under a gray patch.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦게?⟧",
+          "offset": 3
+        }
+      ],
+      "text": "강세르⟦게?⟧이"
+    },
+    {
+      "bbox": [
+        2330,
+        3640,
+        768,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "headline",
+      "marks": [],
+      "text": "곡물매수전선에서도망군"
+    },
+    {
+      "bbox": [
+        2081,
+        3718,
+        620,
+        831
+      ],
+      "damage": "Gray stain across the stop and following space on line 4, with a short dark streak under 민 on line 5.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "하바롭쓰크 시내.달쎌마쓰.\n공장에서로동하는 김성준동무\n는 (후보당원) 꾸르 —다르\n진—세예브게니예프까. 이주\n민„꼴호즈회원으로서 그꼴오\n쏘회장문맹퇴치 야체이까의지\n도자의책임과 조합생산쎅또르\n이며 더욱히 곡물매수전임위\n원이엿다김동무는 이다같은중\n대한책임을맡은자로서 금년수\n확분배에자기에제배당된 식료\n가적게된 까닭에 (리유없이로\n력하지 않은날이많앗음으로)"
+    },
+    {
+      "bbox": [
+        2713,
+        3718,
+        623,
+        767
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦몰?⟧",
+          "offset": 64
+        }
+      ],
+      "text": "공연한불평을품고 꼴호즈에자\n퇴청원을제출하더니 집행부의\n승인도없이맡은책임과모든 문\n부를 누의집구석에 내어버리\n고 로문⟦몰?⟧으는 쏘베트회장을\n속이여 빈농민증서를내여가지\n고도망하여 그공장에로간것이\n다 그뿐만아니라 자기의식료\n는부족하다하면서 감자가루를\n개인시장에 밀매한일이있엇고\n곡물매수의결산도없이 도망하\n엿으니 법적으로용서할수없는\n것이다소속단체로붙어 엄중한\n대책이 있어야된다"
+    },
+    {
+      "bbox": [
+        3093,
+        4487,
+        152,
+        63
+      ],
+      "damage": "The first two name blocks run together in heavy ink.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦죠?⟧",
+          "offset": 1
+        }
+      ],
+      "text": "림⟦죠?⟧동"
+    }
+  ],
+  "sha256": "95a3c31108584abbc91f904f22aa85ea9eea7a8f19220c3d5dcea33887bc5b43",
+  "source": "seonbong/1932.01.18-1.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3545
+}

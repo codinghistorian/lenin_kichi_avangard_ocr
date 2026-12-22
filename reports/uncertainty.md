@@ -971,6 +971,95 @@ A notch at the top edge and small edge fractures at the right lie outside the ty
 
 - [r61 · line 1 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-16-4/r61/1) `제4(⟦6?⟧89)호즉정월8일호사설`
 
+## Seonbong · 1932-01-18 · file page 1
+
+Ragged upper edge with a shallow patch above the main headline. Dark rectangular shading extends from the left margin into the first long column.
+
+**r01** Heavy spread in the tiny slogan merges the middle strokes.
+
+**r02** Five blurred sorts above the date box have filled interiors and broken lower strokes.
+
+- [r02 · line 1 · ⟦한?⟧](../viewer/index.html#seonbong-1932-01-18-1/r02/1) `⟦한?⟧⟦?⟧⟦자?⟧⟦구?⟧⟦?⟧`
+- [r02 · line 1 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-18-1/r02/2) `⟦한?⟧⟦?⟧⟦자?⟧⟦구?⟧⟦?⟧`
+- [r02 · line 1 · ⟦자?⟧](../viewer/index.html#seonbong-1932-01-18-1/r02/3) `⟦한?⟧⟦?⟧⟦자?⟧⟦구?⟧⟦?⟧`
+- [r02 · line 1 · ⟦구?⟧](../viewer/index.html#seonbong-1932-01-18-1/r02/4) `⟦한?⟧⟦?⟧⟦자?⟧⟦구?⟧⟦?⟧`
+- [r02 · line 1 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-18-1/r02/5) `⟦한?⟧⟦?⟧⟦자?⟧⟦구?⟧⟦?⟧`
+**r06** Initial of Января is very pale beside 18.
+
+**r08** Price units are clogged, with loss of ink in the first 5.
+
+- [r08 · line 1 · ⟦년?⟧](../viewer/index.html#seonbong-1932-01-18-1/r08/1) `일 ⟦년?⟧ 5⟦원?⟧`
+- [r08 · line 1 · ⟦원?⟧](../viewer/index.html#seonbong-1932-01-18-1/r08/2) `일 ⟦년?⟧ 5⟦원?⟧`
+- [r08 · line 2 · ⟦륙?⟧](../viewer/index.html#seonbong-1932-01-18-1/r08/3) `⟦륙?⟧ ⟦월?⟧ 3⟦원?⟧`
+- [r08 · line 2 · ⟦월?⟧](../viewer/index.html#seonbong-1932-01-18-1/r08/4) `⟦륙?⟧ ⟦월?⟧ 3⟦원?⟧`
+- [r08 · line 2 · ⟦원?⟧](../viewer/index.html#seonbong-1932-01-18-1/r08/5) `⟦륙?⟧ ⟦월?⟧ 3⟦원?⟧`
+**r09** Patchy light impressions across the party name, with pooled black ink below.
+
+- [r09 · line 1 · ⟦발?⟧](../viewer/index.html#seonbong-1932-01-18-1/r09/1) `⟦발?⟧ 행 기 관`
+- [r09 · line 2 · ⟦쏘?⟧](../viewer/index.html#seonbong-1932-01-18-1/r09/2) `전⟦쏘?⟧⟦맹?⟧공산당원동변강위원회`
+- [r09 · line 2 · ⟦맹?⟧](../viewer/index.html#seonbong-1932-01-18-1/r09/3) `전⟦쏘?⟧⟦맹?⟧공산당원동변강위원회`
+**r10** Left edge of the first capital of the second line is nearly gone.
+
+- [r10 · line 2 · ⟦Д?⟧](../viewer/index.html#seonbong-1932-01-18-1/r10/1) `⟦Д?⟧АЛЬКРАЙКОМА ВКП(б`
+**r13** A broad dark patch with a sharp diagonal pale edge obscures the left starts of lines 12–15. A fine diagonal split runs up across the preceding lines.
+
+- [r13 · line 7 · ⟦긔한?⟧](../viewer/index.html#seonbong-1932-01-18-1/r13/1) `실행할수있는⟦긔한?⟧,모든가능을`
+- [r13 · line 10 · ⟦명?⟧](../viewer/index.html#seonbong-1932-01-18-1/r13/2) `한구체적대책들을 ⟦명?⟧확하게지`
+- [r13 · line 12 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-18-1/r13/3) `⟦…⟧,단체들에게 목재채벌과운`
+- [r13 · line 13 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-18-1/r13/4) `⟦…⟧⟦에?⟧대한 계획실현을 위하여`
+- [r13 · line 13 · ⟦에?⟧](../viewer/index.html#seonbong-1932-01-18-1/r13/5) `⟦…⟧⟦에?⟧대한 계획실현을 위하여`
+- [r13 · line 14 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-18-1/r13/6) `⟦…⟧⟦끼?⟧적으로 투쟁하여야될`
+- [r13 · line 14 · ⟦끼?⟧](../viewer/index.html#seonbong-1932-01-18-1/r13/7) `⟦…⟧⟦끼?⟧적으로 투쟁하여야될`
+- [r13 · line 15 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-18-1/r13/8) `⟦…⟧⟦과?⟧를 내여세운것이다.`
+- [r13 · line 15 · ⟦과?⟧](../viewer/index.html#seonbong-1932-01-18-1/r13/9) `⟦…⟧⟦과?⟧를 내여세운것이다.`
+- [r13 · line 17 · ⟦실?⟧](../viewer/index.html#seonbong-1932-01-18-1/r13/10) `⟦실?⟧현하는투쟁에서 수치를가지`
+- [r13 · line 41 · ⟦원?⟧](../viewer/index.html#seonbong-1932-01-18-1/r13/11) `가약하엿던데로붙어 생겨⟦원?⟧것`
+**r14** Small vertical pale streak through the first few lines around 뜨르는.
+
+- [r14 · line 32 · ⟦낞?⟧](../viewer/index.html#seonbong-1932-01-18-1/r14/1) `그계획도 10일간계획식으로⟦낞?⟧`
+- [r14 · line 33 · ⟦아?⟧](../viewer/index.html#seonbong-1932-01-18-1/r14/2) `으⟦아?⟧ 작성하는일을실시하여야`
+- [r14 · line 45 · ⟦풍?⟧](../viewer/index.html#seonbong-1932-01-18-1/r14/3) `자의75%를2월1일전에 ⟦풍?⟧격운`
+- [r14 · line 58 · ⟦동방?⟧](../viewer/index.html#seonbong-1932-01-18-1/r14/4) `은 2월1일전에 ⟦동방?⟧로동자들`
+- [r15 · line 4 · ⟦립형?⟧](../viewer/index.html#seonbong-1932-01-18-1/r15/1) `정한 ⟦립형?⟧메뜨르도막제를 실`
+- [r15 · line 13 · ⟦실음?⟧](../viewer/index.html#seonbong-1932-01-18-1/r15/2) `우경긔변주의,민족주의적⟦실음?⟧`
+**r19** Thin dark line across the lower paragraph near 그리고 and weak impressions in the line above.
+
+- [r19 · line 19 · ⟦비?⟧](../viewer/index.html#seonbong-1932-01-18-1/r19/1) `붙어의 방조도상당히있으며⟦비?⟧`
+- [r19 · line 51 · ⟦입?⟧](../viewer/index.html#seonbong-1932-01-18-1/r19/2) `라⟦입?⟧방메뜰도싹제루 넘어가지`
+- [r20 · line 1 · ⟦맞?⟧](../viewer/index.html#seonbong-1932-01-18-1/r20/1) `⟦맞?⟧으막으로는 로동자들에`
+- [r20 · line 10 · ⟦꽁리사?⟧](../viewer/index.html#seonbong-1932-01-18-1/r20/2) `있는⟦꽁리사?⟧사업에대하야 거저`
+- [r20 · line 11 · ⟦꽁리사?⟧](../viewer/index.html#seonbong-1932-01-18-1/r20/3) `지날수없다. 이⟦꽁리사?⟧는 10월`
+- [r20 · line 12 · ⟦딴딱지?⟧](../viewer/index.html#seonbong-1932-01-18-1/r20/4) `이후에 11천원어치의 ⟦딴딱지?⟧`
+**r21** Heavy inking at the upper right around 원 and a pale final block on line 5.
+
+- [r21 · line 5 · ⟦렬?⟧](../viewer/index.html#seonbong-1932-01-18-1/r21/1) `이목재소에있는 이⟦렬?⟧결점`
+- [r22 · line 2 · ⟦묵?⟧](../viewer/index.html#seonbong-1932-01-18-1/r22/1) `사의특파원 —윤재⟦묵?⟧—`
+**r27** Patchy impression across the names in the third line.
+
+- [r27 · line 3 · ⟦훈?⟧](../viewer/index.html#seonbong-1932-01-18-1/r27/1) `엽,박승⟦훈?⟧,⟦탁?⟧문보)의사업의⟦정?⟧`
+- [r27 · line 3 · ⟦탁?⟧](../viewer/index.html#seonbong-1932-01-18-1/r27/2) `엽,박승⟦훈?⟧,⟦탁?⟧문보)의사업의⟦정?⟧`
+- [r27 · line 3 · ⟦정?⟧](../viewer/index.html#seonbong-1932-01-18-1/r27/3) `엽,박승⟦훈?⟧,⟦탁?⟧문보)의사업의⟦정?⟧`
+**r28** Line 3 fades across 안일수 and the right end of line 4 is heavily clogged.
+
+- [r28 · line 4 · ⟦당원?⟧](../viewer/index.html#seonbong-1932-01-18-1/r28/1) `합회장박홍엽동무는 후보⟦당원?⟧`
+**r30** 군 nearly disappears between 은 and 대.
+
+**r31** The leftmost zero is pale and a vertical blemish crosses the lower lines near 보내고.
+
+- [r31 · line 1 · ⟦ㅜ?⟧](../viewer/index.html#seonbong-1932-01-18-1/r31/1) `우ㅅ⟦ㅜ?⟧이⟦꾼?⟧구역 홍⟦대?⟧성촌`
+- [r31 · line 1 · ⟦꾼?⟧](../viewer/index.html#seonbong-1932-01-18-1/r31/2) `우ㅅ⟦ㅜ?⟧이⟦꾼?⟧구역 홍⟦대?⟧성촌`
+- [r31 · line 1 · ⟦대?⟧](../viewer/index.html#seonbong-1932-01-18-1/r31/3) `우ㅅ⟦ㅜ?⟧이⟦꾼?⟧구역 홍⟦대?⟧성촌`
+- [r31 · line 2 · ⟦딸린?⟧](../viewer/index.html#seonbong-1932-01-18-1/r31/4) `„쓰⟦딸린?⟧„ 조합에서는000군대`
+**r33** The penultimate sort is faint under a gray patch.
+
+- [r33 · line 1 · ⟦게?⟧](../viewer/index.html#seonbong-1932-01-18-1/r33/1) `강세르⟦게?⟧이`
+**r35** Gray stain across the stop and following space on line 4, with a short dark streak under 민 on line 5.
+
+- [r36 · line 5 · ⟦몰?⟧](../viewer/index.html#seonbong-1932-01-18-1/r36/1) `고 로문⟦몰?⟧으는 쏘베트회장을`
+**r37** The first two name blocks run together in heavy ink.
+
+- [r37 · line 1 · ⟦죠?⟧](../viewer/index.html#seonbong-1932-01-18-1/r37/1) `림⟦죠?⟧동`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
