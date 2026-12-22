@@ -1,0 +1,8 @@
+sha256 8b944d161f34ba8fc2f7c9fbbc3f8d4f8fc06e389bee118751fe2b65d4c2e5dd
+I checked the whole 3583 by 4804 scan and the 1800-pixel uncovered rendering, then checked the text and joins in detailed crops. All 45 layout regions have transcriptions and notes. I found no detached type requiring another region or a change of bounds.
+
+The top edge has a notch above the columns. At left the damaged paper enters the editorial, obscuring parts of r10 lines 20–29. The right edge has small breaks and the lower margin has dark mottling below the last credits. I found no marginal folio, stamp, additional caption or imprint. The exposed marks between blocks are frame lines, the vertical column rules, diamond-ended separators and the broad divider above the timber section.
+
+I checked the small lines above the masthead, the flanking Chinese characters, Cyrillic quotation and issue dates, the price leaders and the Korean and Russian publisher panels. The annual price is lost. I followed 하 into 급출판물 across the editorial columns, the short grain endings and adjacent credits, and the split 목재소당 / 국자들은 in the lower pair. The thick leader at r32 ends at a separately boxed 목재준비. Both 허계준 credits and the bottom 장명길 line are included.
+
+I compared single and doubled final strokes, the separate ㅅ in 수ㅅ자, narrow corner quotation marks around collective names, and small numerals including the faint 4 at the right of r44. Uncertain readings and physical losses are marked in the text. Coverage concerns visible print and does not imply recovery of missing paper.

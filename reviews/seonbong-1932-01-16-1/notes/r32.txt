@@ -1,0 +1,1 @@
+Even display spacing from 목 through 령 with no larger break after 재. Thick leader starts immediately after 령.

@@ -785,6 +785,60 @@ The introduction mentions 19 districts. Only 18 data rows are visible below the 
 
 - [r57 · line 1 · ⟦진?⟧](../viewer/index.html#seonbong-1932-01-14-4/r57/1) `임 시 책 임 주 필 김 ⟦진?⟧`
 
+## Seonbong · 1932-01-16 · file page 1
+
+A notch at the top edge and small edge fractures at the right lie outside the type. The large left-side loss extends inside the editorial.
+
+**r02** Heavy ink merges the small central type above the date frame.
+
+- [r02 · line 1 · ⟦제?⟧](../viewer/index.html#seonbong-1932-01-16-1/r02/1) `발행⟦제?⟧구년`
+**r06** The annual price to the right of the first dotted leader is nearly erased. A thin vertical trace remains.
+
+- [r06 · line 2 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-1/r06/1) `일 년 . . . . . ⟦…⟧`
+**r10** Irregular loss from the left edge cuts into lines 20–29, reaching past x300 near the top. The edge retreats across the indented 이 and the date below. A hairline also crosses the opening quotation.
+
+- [r10 · line 5 · ⟦렇?⟧](../viewer/index.html#seonbong-1932-01-16-1/r10/1) `우리가 이것을하던지 그⟦렇?⟧지`
+- [r10 · line 20 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-1/r10/2) `⟦…⟧을 작성할현계단에처`
+- [r10 · line 21 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-1/r10/3) `⟦…⟧딸린동무가 내여세운`
+- [r10 · line 22 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-1/r10/4) `⟦…⟧: 더욱중요한투쟁적표`
+- [r10 · line 23 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-1/r10/5) `⟦…⟧첫5년계획실행의성과`
+- [r10 · line 24 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-1/r10/6) `⟦…⟧ 필연적으로 실현될`
+- [r10 · line 25 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-1/r10/7) `⟦…⟧⟦표?⟧어인것이다。`
+- [r10 · line 25 · ⟦표?⟧](../viewer/index.html#seonbong-1932-01-16-1/r10/8) `⟦…⟧⟦표?⟧어인것이다。`
+- [r10 · line 27 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-1/r10/9) `⟦…⟧17차 꼰페렌치야는 정월`
+- [r10 · line 28 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-1/r10/10) `⟦…⟧⟦일?⟧에 아래와같은문제를가지`
+- [r10 · line 28 · ⟦일?⟧](../viewer/index.html#seonbong-1932-01-16-1/r10/11) `⟦…⟧⟦일?⟧에 아래와같은문제를가지`
+- [r10 · line 29 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-1/r10/12) `⟦…⟧⟦열?⟧닌다。`
+- [r10 · line 29 · ⟦열?⟧](../viewer/index.html#seonbong-1932-01-16-1/r10/13) `⟦…⟧⟦열?⟧닌다。`
+**r11** A dark fleck and pale patch obscure the block before 력 in line 32.
+
+- [r11 · line 32 · ⟦로?⟧](../viewer/index.html#seonbong-1932-01-16-1/r11/1) `써 무장하는동시에 그에 ⟦로?⟧력`
+**r17** Thin ink in the third line around the withdrawal wording and a blot over 같 below.
+
+**r29** Top left of 경 has almost disappeared in the title.
+
+**r30** Uneven inking near the lower fold weakens the character after 30년도에 and parts of the next three lines.
+
+- [r30 · line 1 · ⟦눕?⟧](../viewer/index.html#seonbong-1932-01-16-1/r30/1) `한까이구역 밀구⟦눕?⟧까 뻬`
+- [r30 · line 15 · ⟦석?⟧](../viewer/index.html#seonbong-1932-01-16-1/r30/2) `피⟦석?⟧인벼 10무지를실지않고바`
+- [r30 · line 31 · ⟦집?⟧](../viewer/index.html#seonbong-1932-01-16-1/r30/3) `30년도에 ⟦집?⟧은중령에두고 혼`
+**r33** The boxed 준 is washed out between darker sorts.
+
+**r36** Left edge of line 13 has only the lower loop of the first number. A diagonal surface mark crosses lines 23–24.
+
+- [r36 · line 3 · ⟦적?⟧](../viewer/index.html#seonbong-1932-01-16-1/r36/1) `꼴호즈 ﹂⟦적?⟧동﹁, ﹂십월﹁,`
+- [r36 · line 13 · ⟦8?⟧](../viewer/index.html#seonbong-1932-01-16-1/r36/2) `⟦8?⟧0여명의 공격대원들로 조직`
+**r40** Smudging and weak type through the concluding appeal above the credit.
+
+- [r40 · line 1 · ⟦텀?⟧](../viewer/index.html#seonbong-1932-01-16-1/r40/1) `춥어서 일⟦텀?⟧으루 나오지못하`
+**r43** Pale print in the place name on line 1 and end of line 7.
+
+- [r43 · line 1 · ⟦번긴?⟧](../viewer/index.html#seonbong-1932-01-16-1/r43/1) `레닌구역 ⟦번긴?⟧바리소크목`
+**r44** Very faint isolated numeral at the right end of the opening line and mottling across the next two lines.
+
+- [r44 · line 1 · ⟦4?⟧](../viewer/index.html#seonbong-1932-01-16-1/r44/1) `국자들은 그들을 리유없이 ⟦4?⟧`
+- [r44 · line 3 · ⟦놓을?⟧](../viewer/index.html#seonbong-1932-01-16-1/r44/2) `다가 ⟦놓을?⟧후에야서 비소로들`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
