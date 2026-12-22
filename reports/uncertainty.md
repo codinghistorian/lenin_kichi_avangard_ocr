@@ -2733,6 +2733,48 @@ Irregular black voids along both margins and a broad uneven shadow on the upper 
 **r30** Dark mottling partly fills the central characters of the credit.
 
 
+## Seonbong · 1932-04-08 · file page 2
+
+**r09** Thin broken bars in the penultimate block of the lower line.
+
+- [r09 · line 2 · ⟦불?⟧](../viewer/index.html#seonbong-1932-04-08-2/r09/1) `로동자및사무원일동으로⟦불?⟧어`
+**r10** Uneven inking at the left of the pledge, particularly the first digit before 일간.
+
+- [r10 · line 9 · ⟦하?⟧](../viewer/index.html#seonbong-1932-04-08-2/r10/1) `끼적축⟦하?⟧를 들이면서 둘재오`
+**r14** The fourth year digit before the dash has almost disappeared.
+
+- [r14 · line 3 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-08-2/r14/1) `채벌에대한 193⟦0?⟧—32년계획으`
+- [r14 · line 6 · ⟦쉼?⟧](../viewer/index.html#seonbong-1932-04-08-2/r14/2) `계획을 파탄하기⟦쉼?⟧은 위험에`
+**r17** A dark diagonal band and washed out type near the right end of the storage lines.
+
+- [r17 · line 9 · ⟦를?⟧](../viewer/index.html#seonbong-1932-04-08-2/r17/1) `의병』 꼴호즈가 잡는고기⟦를?⟧간`
+**r20** Pale broken first digit before 3천팔백 and faint type after 군중.
+
+- [r20 · line 11 · ⟦적?⟧](../viewer/index.html#seonbong-1932-04-08-2/r20/1) `으로는군중⟦적?⟧해석사업을 넓이`
+- [r20 · line 14 · ⟦2?⟧](../viewer/index.html#seonbong-1932-04-08-2/r20/2) `그리하야 ⟦2?⟧3천팔백원을제`
+- [r20 · line 16 · ⟦석?⟧](../viewer/index.html#seonbong-1932-04-08-2/r20/3) `아니라, 부분⟦석?⟧으로는 넘치어`
+- [r21 · line 5 · ⟦붙?⟧](../viewer/index.html#seonbong-1932-04-08-2/r21/1) `들은 구역으로⟦붙?⟧어 상을받엇`
+- [r24 · line 8 · ⟦맘?⟧](../viewer/index.html#seonbong-1932-04-08-2/r24/1) `쏘꼴롭으를 따리고 ⟦맘?⟧도친일`
+**r30** Dark stain across the right half from the construction line down. A branching crack crosses the accounting and appointment lines.
+
+- [r30 · line 6 · ⟦하?⟧](../viewer/index.html#seonbong-1932-04-08-2/r30/1) `겸회계원으로일한다⟦하?⟧니 ⟦참실?⟧`
+- [r30 · line 6 · ⟦참실?⟧](../viewer/index.html#seonbong-1932-04-08-2/r30/2) `겸회계원으로일한다⟦하?⟧니 ⟦참실?⟧`
+- [r30 · line 8 · ⟦에등용?⟧](../viewer/index.html#seonbong-1932-04-08-2/r30/3) `의리력을 속이고그책임⟦에등용?⟧`
+**r31** Mottling behind the last two blocks of the sentence.
+
+**r32** Diagonal scratch through the name between the rules.
+
+- [r32 · line 1 · ⟦피?⟧](../viewer/index.html#seonbong-1932-04-08-2/r32/1) `긔자—⟦피?⟧동—`
+- [r34 · line 4 · ⟦물?⟧](../viewer/index.html#seonbong-1932-04-08-2/r34/1) `업자—7—8호가기여들어 금⟦물?⟧`
+- [r34 · line 7 · ⟦골?⟧](../viewer/index.html#seonbong-1932-04-08-2/r34/2) `박재섭, 박⟦골?⟧야, 김세호, 투`
+- [r34 · line 10 · ⟦겁?⟧](../viewer/index.html#seonbong-1932-04-08-2/r34/3) `붙어헌⟦겁?⟧을사다가 한메뜨르에`
+**r35** Outer ends of the upper lines are darkened and a horizontal crack meets 다 on line 13.
+
+**r40** The digit immediately before 전 on line 4 is missing its upper strokes.
+
+- [r40 · line 1 · ⟦묵?⟧](../viewer/index.html#seonbong-1932-04-08-2/r40/1) `깔리닌구역 깔반⟦묵?⟧모쁘르`
+- [r40 · line 4 · ⟦5?⟧](../viewer/index.html#seonbong-1932-04-08-2/r40/2) `방에대한후원금 85원0⟦5?⟧전을모`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
