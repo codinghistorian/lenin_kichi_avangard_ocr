@@ -2907,6 +2907,29 @@ Speckles and a dark angular mark below the left end of the header rule are clear
 
 - [r27 · line 12 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-13-3/r27/1) `그 요구를⟦?⟧반대한것이엇다.`
 
+## Lenin Kichi · 1952-01-13 · file page 4
+
+**r07** Uneven ink breaks the angled initials on line 2 and merges the upper strokes of the last syllable on line 28.
+
+- [r07 · line 2 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-13-4/r07/1) `혁“을 준비할적마다 ⟦따?⟧로⟦따?⟧`
+- [r07 · line 2 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-13-4/r07/2) `혁“을 준비할적마다 ⟦따?⟧로⟦따?⟧`
+- [r07 · line 6 · ⟦진?⟧](../viewer/index.html#lenin_kichi-1952-01-13-4/r07/3) `레웬은 자기의 사랑하는 „⟦진?⟧`
+- [r07 · line 28 · ⟦종?⟧](../viewer/index.html#lenin_kichi-1952-01-13-4/r07/4) `하겟다고 하엿다. 결국엔, ⟦종?⟧`
+**r08** Most of the first digit before 41표 on line 8 is white, leaving only a few disconnected black fragments.
+
+- [r08 · line 8 · ⟦3?⟧](../viewer/index.html#lenin_kichi-1952-01-13-4/r08/1) `수는 ⟦3?⟧41표이다.`
+**r24** The lower part of the closing parenthesis after 쓰통신 is faint and broken.
+
+**r25** The outer verticals of 치, 계 and 키 on the right edge are speckled and partly missing.
+
+**r28** A dark streak from the right margin crosses the last syllable of 륙주년을 on line 13. Several line endings have thinned ink.
+
+**r31** The middle syllable of the third district name on line 3 has joined strokes obscuring the initial.
+
+- [r31 · line 3 · ⟦셔?⟧](../viewer/index.html#lenin_kichi-1952-01-13-4/r31/1) `뚜브, 윌라, 쓰⟦셔?⟧륵등 로동자`
+**r34** A hooked dark edge mark extends into the white area beside the short last line, clear of 이다.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

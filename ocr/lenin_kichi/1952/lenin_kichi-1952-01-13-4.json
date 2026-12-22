@@ -1,0 +1,652 @@
+{
+  "counts": {
+    "a": 42,
+    "b": 42,
+    "disputed": 20,
+    "final": 42,
+    "nontext": 0,
+    "paired": 42,
+    "tentative": 6,
+    "text": 42
+  },
+  "date": "1952-01-13",
+  "frame": 1,
+  "git_blob": "b1fa373df2bc959ecc2681c6b7afc8df7e417ce0",
+  "height": 4506,
+  "id": "lenin_kichi-1952-01-13-4",
+  "image": "reviewed/lenin_kichi-1952-01-13-4.png",
+  "image_sha256": "e83d4ab82a2905d7c946df16802258754f6701e9e6947aeba27efc9d0c4ba178",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        126,
+        38,
+        169,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1214,
+        40,
+        235,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        1987,
+        42,
+        260,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 10(1962)"
+    },
+    {
+      "bbox": [
+        2726,
+        32,
+        386,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 13일"
+    },
+    {
+      "bbox": [
+        277,
+        151,
+        789,
+        102
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "불란서의 정부 위기"
+    },
+    {
+      "bbox": [
+        183,
+        268,
+        373,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "subheading",
+      "marks": [],
+      "text": "( 제삼면의 계속 )"
+    },
+    {
+      "bbox": [
+        38,
+        329,
+        623,
+        2473
+      ],
+      "damage": "Uneven ink breaks the angled initials on line 2 and merges the upper strokes of the last syllable on line 28.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦따?⟧",
+          "offset": 28
+        },
+        {
+          "mark": "⟦따?⟧",
+          "offset": 33
+        },
+        {
+          "mark": "⟦진?⟧",
+          "offset": 98
+        },
+        {
+          "mark": "⟦종?⟧",
+          "offset": 423
+        }
+      ],
+      "text": "어 여듧번을, 즉 매번의 „개\n혁“을 준비할적마다 ⟦따?⟧로⟦따?⟧\n로 국회에서 신임안을 투표\n가결하라고 요구하엿다. 그\n예산은 단순한것이엿다 : 쁠\n레웬은 자기의 사랑하는 „⟦진?⟧\n자 정책“을 쓰면서 각이한\n조목에 따라 각이한 다수를\n얻으려고 예산한것이니 : 즉\n한조목을 투표가결할때에,\n이를테면 우익 사회당원들\n의 지지를 받고 다른 조목\n에서는 데 골리파들의 지지를\n받으려니한것이엿다.\n그러하나 쁠레웬의 반\n불란서적 정책을 반대한\n전 인민적 항의는 어찌나\n힘이 강하엿던지 그 계도는\n성공되지 못하엿다. 공산주의\n자 백명이 쁠레웬 신임안을\n반대하여 투표할것이 이미\n알려진것만큼 사회당원들이\n나 혹은 데골리파들이 그를\n구원할수 있는것이엿다. 그\n러나 지금에 와서는 데골리\n파나 우익 사회당원들이 다\n성명하기를, 반대편으로 투표\n하겟다고 하엿다. 결국엔, ⟦종?⟧\n래로 쁠레웬을 지지하던 까\n쏠리크당 ( МРП ) 도 이번에\n는 일치 동작이 없엇다. 즉\n까쏠리크 직업동맹과 관련있\n는 일부 대의원들은, 전체 근\n로자들의 일치한 반항을 당\n하는 쁠레웬의 „개혁들“을 지\n지할 용기를 내지못하엿다.\n사회당 지도위원회가 국\n회내 자기 대의원 그루빠와\n함께 진행한 협의회에서\n쁠레웬에게 대한 신임안을\n반대하기로 결정한것이 정월\n7일낮에 다 알려지엿다. 저\n녁에 진행된 투표는 예대한\n바와 같은 결과를 주엇으니\n즉 여듧가지 신임안중 첫재\n것인 철도 „개혁“에 대한"
+    },
+    {
+      "bbox": [
+        678,
+        266,
+        619,
+        2310
+      ],
+      "damage": "Most of the first digit before 41표 on line 8 is white, leaving only a few disconnected black fragments.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦3?⟧",
+          "offset": 114
+        }
+      ],
+      "text": "문제를 투표가결할때에 쁠레\n웬 정부는 그만 실망하엿\n다 : 신임안을 찬성하여 급진\n파, 소위 „무소속파“, 까쏠리\n크등—그것도 전부가 아닌—\n도합 243명의 대의원이 투\n표하엿다. 그를 반대한 투표\n수는 ⟦3?⟧41표이다.\n불란서의 현하 정부위기\n는 이전에 있은것들과 같\n이, 인민의 의지에 반하여\n국가의 운명을 결정하려고\n애쓰는 정부 지휘층의 진지\n를 결코 견고케하지 못한다.\n„쎄 쑤아르“지가 지적함과\n같이 „정부는 인민의 항의운\n동으로 인하여 전복되엿다“.\n지금, 이 글을 쓰고있는\n이때에 공화국 대통령 오리\n올리는 엘리쎄이 궁전내에\n서, 새 내각 형성의 전망을\n해명시킬 목적하에서 예선적\n협상을 진행한다. 상론하기\n위하여, 국회 의장 에리오와\n공화국 의회 의장 몬네르윌\n리, 이전 수상들인 께이와\n비도, 재정상 레네 메이에\n르, 대신 소세프 라니엘리,\n국회내 소위 „온화파“ 대표\n등이 대통령에게루 불려갓\n다. 정월 8일 아츰에 대통\n령은 국회내 모든 정파대표\n들, 그중에는 국회내 공산당\n프락치야 대표까지 다 접견\n하게 될것이다.\n국회실내에서 정부위기\n에 관한 „박식가들“은, 비록\n불란서에 대한 미국 „후견자\n들“이 쁠레웬의 후계자를 속\n히 얻엇으면 함에도 불구하고\n협상이 오래, 또는 매우 어\n렵게 끄을어갈것이라는것을\n예언하고 있다."
+    },
+    {
+      "bbox": [
+        855,
+        2577,
+        435,
+        114
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "byline",
+      "marks": [],
+      "text": "„쁘라우다“지 기자\n유. 수꼬브"
+    },
+    {
+      "bbox": [
+        822,
+        2692,
+        460,
+        108
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "credit",
+      "marks": [],
+      "text": "빠리스, 정월 7일.\n( 중앙신문에서 역재 )"
+    },
+    {
+      "bbox": [
+        1344,
+        150,
+        551,
+        133
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "불란서의 정부 위기에\n관하여"
+    },
+    {
+      "bbox": [
+        1313,
+        288,
+        618,
+        1330
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "(파리, 정월 9일발 따쓰\n통신). 파리 라지오의 통신에\n의하면 대통령 웬싼 오리올\n리는 새 정부를 형성할것을\n정객 4명에게 차례로 제의\n하엿다. 사회주의자 크리쓰찌\n안 삐노, РПФ ( 데골리당—\n소위 „프란치야 인민련합“—\n편즙부의 주해 ) 당원 쑤쓰쩰\n리 및 자유당파 쁠리레이노\n는 이 제의를 거절하엿다.\n저녁편에 엘리쎄이 궁실\n루 초대받은 МРП ( 까쏠리크\n당—소위 „인민—공화운동“—\n편즙부의 주해 ) 의장 소르스\n비도는 곳 전하기를 그에게\n위임한 정부형성에 대한 사\n명을 실행하려고 힘써 보겟\n다고 하엿다.\n(파리, 정월 11일발 따쓰\n통신). 프란쓰 쁘레쓰 통신\n사의 보도에 의하면 프란치\n야 공화국 대통령 웬싼 오\n리올리는 에드가르포르에게\n( 급진당원 ) 새 정부형성을\n위임하엿다"
+    },
+    {
+      "bbox": [
+        1420,
+        1655,
+        401,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "예기뻬트 형편"
+    },
+    {
+      "bbox": [
+        1313,
+        1730,
+        618,
+        519
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "( 빠리스, 정월 8일발 따\n쓰통신 ) 브라자윌리야 라지오\n가 전하는바에 의하면 까이\n르 신문 „알리—아흐람“지\n는, 예기뻬트 빨찌산들이 영\n국 비행사 18명을 죽이엿다\n는 보도를 어제 게재하엿다.\n„알리—미쓰리“지는 죽은\n자들중에는 영국 항공대 부원\n수가 있는것을 확인하엿다."
+    },
+    {
+      "bbox": [
+        1459,
+        2250,
+        455,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "credit",
+      "marks": [],
+      "text": "( 중앙신문에서 역재 )"
+    },
+    {
+      "bbox": [
+        1448,
+        2344,
+        359,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "꾸바에서 파업"
+    },
+    {
+      "bbox": [
+        1313,
+        2420,
+        618,
+        380
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "가와나 라지오는 전하기\n를 꾸바 사탕공업 로동자 직\n업동맹은 국내 전체 사탕공\n장들에서 파업을 시작하기로\n결정하엿다고 하엿다. 로동자\n들은 임금 인상과 로동조건\n개선을 요구한다. ( 따쓰 )"
+    },
+    {
+      "bbox": [
+        262,
+        2843,
+        1371,
+        102
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "모범적으로 사업하는 붉은 유르따"
+    },
+    {
+      "bbox": [
+        39,
+        2955,
+        626,
+        1403
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "붉은 유르따는 방목지대\n축산업자들의 정치—군중 및\n문화—계몽사업의 중심처로\n되는것이다.\n치알리 제1호 붉은 유르\n따 ( 주임 므르사흐메또브 동\n무 ) 는 주내 우수한 붉은 유\n르따들중에 하나이다. 이 붉\n은 유르따는 당—공청동맹\n열성자들과 농촌 인쩰리겐찌\n야들을 인입시키어 정치—문\n화사업을 진행한다.\n붉은 유르따 쏘베트는\n그의 주임 및 4명의 위원\n( 그중에는 2명의 페르마 주\n임, 2명의 축산기수 ) 으로서\n편성되엿다. 그는 붉은 유르\n따가 옴겨다닐 계획과 보고,\n담화, 강연, 신문랑독 수행에\n관한 선동 꼴렉찌브의 매월\n사업설계안을 승인한다. 그\n리고 페르마와 페르마, 브리\n가다와 브리가다 사이에 사\n회주의 경쟁을 조직하며 축\n산업자들의 자담한 맹약 실\n행여하를 상시적으로 검열하"
+    },
+    {
+      "bbox": [
+        682,
+        2955,
+        618,
+        1398
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "며 그 결과를 매월에 한번\n식 총화한다.\n선동단은 18명의 선동원\n으로 형성되엿는바 그들 다\n수는 공산당원들과 공청동맹\n원들이다. 그들은 축산업자\n들과 더브러 그루빠적 혹은\n개인적 담화, 신문랑독을 정\n기적으로 수행한다. 보고와\n강연은 매월에 두번식 진행\n한다. 선동원들과의 교도회\n와 호상경험 교환회의를 매\n월에 일차식 진행한다.\n붉은 유르따에서는 라지\n오 수화기가 고정적으로 일\n하는바 축산업자들은 저녁이\n면 몽여와서 국내소식 및 국\n외소식을 듯는다. 그리고 여\n기에는 여러가지 유희기구\n가 구비하다.\n붉은 유르따 도서관에\n는 1300부 이상의 각종 서류\n—농학상 서적, 정치 및 문\n예서적, 기타 과학상 서적이\n있다. 고정적 독자수효는 85\n명에 이른다. 이 유르따가"
+    },
+    {
+      "bbox": [
+        1318,
+        2954,
+        617,
+        1338
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "수응하는 구역내 축산업자들\n은 개인적으로 신문 330도,\n잡지 66부를 구람한다.\n붉은 유르따는 축산업자\n들을 위하여 축산술 크루소\n크를 조직, 진행하는바 축산\n기수 수쑤뽀브, 께ㄴ시바예\n브, 쎄릭바예브등 동무들과\n수의 쎄이또브와 차 동무들\n이 그에서 교수한다.\n붉은 유르따는 5—7일에\n한번식 한페르마에서 다른\n페르마루 옴겨다니면서 사업\n한다.\n현하 붉은 유르따의 사\n업은 방목장 가축과동의 성\n과적 진행에 정향되엿다. 방\n목지대 축산업자들은 카사흐\n쓰딴 볼쉐위크 공산당 제5차\n대회의 재료를 연구하는바,\n축산업자들은 가축과동을 성\n과있게 진행하여 공유축산\n업의 금후발전을 조장할 고\n상한 새 의무들을 자담한다."
+    },
+    {
+      "bbox": [
+        1607,
+        4293,
+        239,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "byline",
+      "marks": [],
+      "text": "예. 하이단"
+    },
+    {
+      "bbox": [
+        2008,
+        148,
+        1120,
+        108
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군 총사령부 보도"
+    },
+    {
+      "bbox": [
+        1948,
+        267,
+        620,
+        726
+      ],
+      "damage": "The lower part of the closing parenthesis after 쓰통신 is faint and broken.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "( 평양, 정월 11일발 따\n쓰통신 ). 조선 민주주의 인\n민공화국 인민군 총사령부는\n오늘 보도하기를 인민군 련\n합부대들은 중국 인민지원병\n부대들과의 긴밀한 협동작전\n하에서 미영 무력간섭자들과\n리승만 군대와 더브러 이전\n경계에서 방어전을 계속하엿\n다고 하엿다.\n어제 동부전선 일부 우\n차쓰크들에서 지방적 의의를\n가진 전투가 계속되엿다. 인\n민군 부대들은 적군의 수"
+    },
+    {
+      "bbox": [
+        2584,
+        261,
+        623,
+        732
+      ],
+      "damage": "The outer verticals of 치, 계 and 키 on the right edge are speckled and partly missing.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "차 공격을 성과있게 물리치\n엿다.\n중부 및 서부전선 일부\n우차쓰크들에서는 전투가 계\n속되엿다.\n정월 10일에 인민군 고\n사포 부대들과 적의 비행기\n산영꾼 편조들은 남포, 안주\n및 원산구역에 래습하여 야\n만적 폭격과 기관총 사격을\n행함에 참가한 적의 비행\n기들중에서 4대를 추락시키\n엿다."
+    },
+    {
+      "bbox": [
+        2182,
+        1090,
+        834,
+        214
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "알바니야 인민공화국\n창립 륙주년"
+    },
+    {
+      "bbox": [
+        1948,
+        1314,
+        620,
+        1647
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "( 찌라나, 정월 11일발\n따쓰통신 ). 정월 11일에 알\n바니야 인민은 인민공화국\n창립 륙주년을 기념한다.\n„세리 및 뽀뿔리트“지는\n쓰기를, 알바니야 인민의 이\n력사적 전취는, 쏘베트 군대\n가 기틀레르 독일을 타승하\n고 또 영예로운 알바니야 로\n동당의 령솔하에 있는 알바\n니야 인민의 민족—해방운동\n이 승리하엿기 때문이라고\n하엿다.\n그의 민주주의 인민국가\n는 쁘롤레따리아트 독재의\n직능을 수행하면서 계획적\n경제발전, 인민 문화발전, 근\n로대중의 복리증장을 보장하\n엿다. 공화국은 그 존재의\n년도들간에 영예로운 승리의\n길을 지나왓다. 공업과 농업\n생산의 전쟁전 수준을 현저\n히 초과하엿다. 직조 및 사탕\n꼼비나트들, 레닌 일홈가진\n수력발전소 및 기타 여러가\n지 중요한 공업기업소들이\n건축되엿다. 근로자들의 물질\n및 문화상 수준이 년년히 높\n아간다.\n공화국의 창립과 알바니"
+    },
+    {
+      "bbox": [
+        2584,
+        1314,
+        625,
+        1647
+      ],
+      "damage": "A dark streak from the right margin crosses the last syllable of 륙주년을 on line 13. Several line endings have thinned ink.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "야 인민의 승리는 위대한\n쏘련과 더브러 밀접히 련쇄\n되엿다. 알바니야 인민은 전\n체 민주주의 인민들과 같이\n쏘련의 경험에 기초하여 새\n생활의 창설을 배혼다. 쏘련\n의 정신상 및 물질상 방조\n와 그의 사회주의적 건설의\n경험은 알바니야 인민의 금\n후 제반 성과의 담보로된다.\n알바니야 인민은 국가\n제일차 오년계획 채결의 전\n야에 공화국 창립 륙주년을\n기념한다. 그는 마떼강상에\n수력발전소 건축공사를 시작\n함으로써 이날을 기념한다.\n알바니야 인민은 자기의\n영예로운 로동당과 그의 수\n령 엔웨르 호드사의 주위에\n더 든든히 결속되므로써 미\n영 제국주의자들과 그들의\n주구들인 유고쓸라위야, 그\n레치야 및 이딸리야 파시쓰\n트들의 음모에 대답한다. 알\n바니야 인민은 확신성있게\n미래를 내다본다. 웨그러냐\n하면, 이것은 그가 쏘련과\n위대한 쓰딸린이 령도하는\n평화, 민주주의 및 사회주의\n진영에 든든히 서있기 때문\n이다."
+    },
+    {
+      "bbox": [
+        2059,
+        3031,
+        1024,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "headline",
+      "marks": [],
+      "text": "평화를 위한 뽈사 공화국 인민들의 투쟁"
+    },
+    {
+      "bbox": [
+        1952,
+        3143,
+        618,
+        600
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "(와르사와, 정월 11일발\n따쓰통신). 국내에서는 세계\n평화리사회 제이차 쎄씨야\n결정에 관한 평화옹호자들의\n회의가 진행된다. 로력자들은\n쎄씨야의 결정을 일치하게\n시인하며 오대강국간 평화조\n약체결, 조선에서의 전쟁중\n지, 서부독일의 비군국주의\n화, 민주주의적 통일적 독일\n형성, 원자무기 금지등을 요"
+    },
+    {
+      "bbox": [
+        2586,
+        3143,
+        623,
+        600
+      ],
+      "damage": "The middle syllable of the third district name on line 3 has joined strokes obscuring the initial.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦셔?⟧",
+          "offset": 25
+        }
+      ],
+      "text": "구한다.\n와르사와에서는 모꼬\n뚜브, 윌라, 쓰⟦셔?⟧륵등 로동자\n구역에서 이런 회의들이 진\n행되엿다. 와르사와 및 류블\n리 공장에서 회의가 대 성\n황리에서 진행되엿다.\n평화옹호자 회의에는 각\n층, 각계 주민들—로동자와\n농민, 인쩰리겐찌야 대표. 승\n려들이 참가하엿다."
+    },
+    {
+      "bbox": [
+        2110,
+        3805,
+        956,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "headline",
+      "marks": [],
+      "text": "씨리야 주권당국의 반민주주의적 시책"
+    },
+    {
+      "bbox": [
+        1952,
+        3888,
+        618,
+        375
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "( 베이루트, 정월 11일발\n따쓰통신 ). 출판물의 보도에\n의하면 씨리야 주권당국은\n국가기관 사무원들이 어떠한\n정치적 사업을 수행하거나\n또는 어떠한 정당에 소속되\n는것을 금지하엿다. 국가기"
+    },
+    {
+      "bbox": [
+        2586,
+        3888,
+        623,
+        375
+      ],
+      "damage": "A hooked dark edge mark extends into the white area beside the short last line, clear of 이다.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "관 사무원들에게, 그들이 두\n주일 기간내로 정당에서 탈\n퇴하라는 지령을 나리엿다.\n그렇게 하지않는 경우에는\n그들이 직무에서 해고될것\n이다."
+    },
+    {
+      "bbox": [
+        2115,
+        4293,
+        348,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "imprint",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        2716,
+        4292,
+        429,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        391,
+        4372,
+        1279,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства: г. Кзыл-Орда, ул. Дзержинского, 8."
+    },
+    {
+      "bbox": [
+        1691,
+        4372,
+        957,
+        47
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Телефоны: ответредактор—0-84; издательства—0-89."
+    },
+    {
+      "bbox": [
+        134,
+        4420,
+        199,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01410"
+    },
+    {
+      "bbox": [
+        509,
+        4418,
+        1347,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10. Казполиграфиздата при Совета Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        2014,
+        4416,
+        301,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 111"
+    },
+    {
+      "bbox": [
+        2581,
+        4418,
+        284,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r42",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 4650"
+    }
+  ],
+  "sha256": "e72c77354acf5f7d8444892c9c50f52d0e7b7c88d388297f09dc0707204a5c33",
+  "source": "lenin_kichi/1952/1952-01-13-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3216
+}

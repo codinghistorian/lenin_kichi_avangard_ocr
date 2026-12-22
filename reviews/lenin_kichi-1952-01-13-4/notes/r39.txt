@@ -1,0 +1,1 @@
+At lower left УП is followed by five digits beginning and ending in zero.

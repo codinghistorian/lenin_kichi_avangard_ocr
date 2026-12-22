@@ -1,0 +1,1 @@
+Long rules precede the numbers, with shorter hyphens inside 0-84 and 0-89. A semicolon separates the entries.
