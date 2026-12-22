@@ -3780,6 +3780,44 @@ Scattered pinpoints and small breaks in column rules. The lower imprint rises sl
 **r18** Faint broken ink patches extend across the blank space after 힌다 on line 15.
 
 
+## Lenin Kichi · 1952-01-18 · file page 4
+
+**r07** Broken strokes after 호응 on line 4. The third figure following 동안에 on line 44 is reduced to an upper vertical fragment and flecks.
+
+- [r07 · line 4 · ⟦헐?⟧](../viewer/index.html#lenin_kichi-1952-01-18-4/r07/1) `호응⟦헐?⟧기된 로동자들은 생산`
+- [r07 · line 44 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-18-4/r07/2) `동안에 21⟦?⟧밀리아르드원을 경`
+**r12** On line 14 the block between 꼬 and 라 is almost entirely white with a small central remnant.
+
+- [r12 · line 14 · ⟦뻬?⟧](../viewer/index.html#lenin_kichi-1952-01-18-4/r12/1) `개의 꼬⟦뻬?⟧라찌야들이 있는`
+**r14** The foot of the block before 들은 on line 6 is patchy.
+
+- [r14 · line 6 · ⟦번?⟧](../viewer/index.html#lenin_kichi-1952-01-18-4/r14/1) `„시끄러움 ⟦번?⟧들은 정부기관`
+**r17** The bottom of the middle block in the last word of line 24 is partly merged with its right upright.
+
+- [r17 · line 24 · ⟦엽?⟧](../viewer/index.html#lenin_kichi-1952-01-18-4/r17/1) `대들과 적의 비행기 산⟦엽?⟧꾼`
+**r19** The closing parenthesis after 통신 is faint and broken.
+
+**r21** Distorted first syllable of the wire credit and an incomplete loop at the right end of line 7.
+
+- [r21 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-18-4/r21/1) `(평양, 정월 15일발 ⟦따?⟧쓰`
+- [r21 · line 7 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-01-18-4/r21/2) `인들이 거주하며 또 거기⟦에?⟧`
+**r24** The wire credit at the column break has an irregular initial and only fragments of both parentheses remain.
+
+- [r24 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-18-4/r24/1) `(떼게란, 정월 15일발 ⟦따?⟧`
+**r25** Right ends of lines are mottled, notably 의 in 이란의 and 없 near the bottom. A thin edge mark runs toward the end of line 17.
+
+**r27** The initial before the column break in the wire credit has a slant merging into the squared strokes.
+
+- [r27 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-18-4/r27/1) `(까이르, 정월 15일발 ⟦따?⟧`
+**r28** Rightmost type is thin at 포착되여 and 어제. An oblique mark extends into the margin below 나.
+
+**r31** The second numeral in the count before 명 on line 6 lacks its lower curve.
+
+- [r31 · line 6 · ⟦0?⟧](../viewer/index.html#lenin_kichi-1952-01-18-4/r31/1) `리싸고 락하산수 8⟦0?⟧명을 무`
+**r35** Thin strokes drop out in the printing-office line, especially at the end of Гостипография and around №.
+
+- [r35 · line 2 · ⟦-?⟧](../viewer/index.html#lenin_kichi-1952-01-18-4/r35/1) `Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР. Заказ № 150 Тираж ⟦-?⟧4650`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

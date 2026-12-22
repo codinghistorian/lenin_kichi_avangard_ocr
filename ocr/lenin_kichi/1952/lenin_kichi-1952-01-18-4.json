@@ -1,0 +1,586 @@
+{
+  "counts": {
+    "a": 35,
+    "b": 35,
+    "disputed": 17,
+    "final": 35,
+    "nontext": 0,
+    "paired": 35,
+    "tentative": 10,
+    "text": 35,
+    "unreadable": 1
+  },
+  "date": "1952-01-18",
+  "frame": 1,
+  "git_blob": "2824c8116ed15bb32dda55dbcd3b2d427ed6773c",
+  "height": 4626,
+  "id": "lenin_kichi-1952-01-18-4",
+  "image": "reviewed/lenin_kichi-1952-01-18-4.png",
+  "image_sha256": "679cb508a48be5d5981025ab186d661fbed10e855ea34f089f8da566d3617e4c",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        110,
+        126,
+        161,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1198,
+        105,
+        228,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        1971,
+        90,
+        255,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 13(1965)"
+    },
+    {
+      "bbox": [
+        2701,
+        71,
+        385,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 18일"
+    },
+    {
+      "bbox": [
+        231,
+        230,
+        833,
+        105
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "중화 인민공화국에서"
+    },
+    {
+      "bbox": [
+        129,
+        347,
+        399,
+        78
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "증 산 운 동"
+    },
+    {
+      "bbox": [
+        23,
+        435,
+        645,
+        2931
+      ],
+      "damage": "Broken strokes after 호응 on line 4. The third figure following 동안에 on line 44 is reduced to an upper vertical fragment and flecks.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦헐?⟧",
+          "offset": 45
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 662
+        }
+      ],
+      "text": "인민주권은 중국 로력자\n들의 창조적 넓은길을 타\n개하엿다. 인민정부의 호소에\n호응⟦헐?⟧기된 로동자들은 생산\n능률제고, 생산계획의 기한전\n실행, 산품의 원까인하를 위\n한 증산운동을 전개하엿다.\n1951년도에 수다한 기업\n소들은 예정 기한내에 자기\n의 년간생산계획을 완수하엿\n다. 경공업성 직속 7개소\n의 큰 제지공장들은 년간계\n획을 예정 기한보다 35개일전\n에 완수하엿고 1950년도에\n비하여 산품 31%까지 더\n증가하엿다. 경고업성 직속\n제지공장 로동자들은, 1952년\n도에 지난해보다 산품 24%를\n더 생산하며 생산능률 15%\n를 제고하며 산품원까 9%\n를 인하할 의무를 자담하\n엿다.\n동북부 중국 국영공업 기\n업소들은 거대한 성과를 달성\n하엿다.기본산품 38종에 관한\n년간계획을 초과실행하엿다.\n즉 계획적 생산과제 실행에\n있어 발동기—181,9%,전기\n줄—141,9%,전등—132,2%,\n벤신—127,4%, 주철—126%,\n쩨멘트—123,2%, 면직사—\n122,4%를 실행하엿다.\n쯔이난 철도 관리국은\n1951년도 11개월간에 년간\n반출계획의 609.300똔을 더\n실행하엿으며 석탄 18.400똔\n을 절약하엿다.\n작년도에 생산능률을 높\n이엇고 또는 로력자들의 새\n합리화적 제의로 말미아마\n거대한 자료를 절약하엿다.\n다만 북경내 20개소의 큰\n기업소들에서만하여도 한해\n동안에 21⟦?⟧밀리아르드원을 경\n제하엿으며 천진내 32개소\n의 기업소들에서는 414밀리\n아르드원을 경제하엿다. 동\n부중국 국영기업소들은 1952\n년도에 3.500밀리아르드원을\n경제할 의무를 자담하엿다.\n농업에서도 거대한 성과\n를 달성하엿다. 순조롭지못한\n기후상 조건을 불구하고 좋\n은 수확을 받앗다. 파종지면\n은 1950년도에 비하여 6%나\n더 확대되엿다."
+    },
+    {
+      "bbox": [
+        120,
+        3380,
+        550,
+        67
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "headline",
+      "marks": [],
+      "text": "인민경제의 인재준비"
+    },
+    {
+      "bbox": [
+        64,
+        3450,
+        612,
+        266
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "중국 인민 민주정부는 인\n민경제의 전문가들의 준비를\n위한 고급 및 중급 생산적 학\n교망을 설립함에 대한 결정\n을 채택하엿다. 국내에는 의"
+    },
+    {
+      "bbox": [
+        668,
+        337,
+        614,
+        1240
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "학, 상업, 은행일군양성 전\n문학교, 꼬뻬레찌야 기업소\n일군양성학교 및 기술향상\n단기강습소들이 설립되엿다.\n전문가들의 속성양성과 그의\n개선을 위한 새 교육방법을\n강구하엿다.\n공화국내에는 로동자들과\n농민들을 고급학교에 입학 시\n키기 위하여 준비지기는 40\n개소의 삼년제 및 사년제 학\n교들이 설립되엿다. 현재 그\n에서는 공장, 제조소의 우수\n한 사람들과 농업의 선진자\n10.744명이 공부하고 있다.\n1952년도에 고급학교망\n이 현저히 확장된다. 정부에\n서는 갓갑은 5년간에 고등\n지식을 받을 200천명의 전문\n가들을 준비시킬 계획을 채\n택하엿다. 1952년도에 고급기\n술학교에서는, 작년도에 공\n부한 대학생 수효보다 5배이\n상 더 공부하게 될것이다."
+    },
+    {
+      "bbox": [
+        750,
+        1580,
+        460,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "꼬뻬라찌야 운동"
+    },
+    {
+      "bbox": [
+        674,
+        1663,
+        638,
+        2054
+      ],
+      "damage": "On line 14 the block between 꼬 and 라 is almost entirely white with a small central remnant.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦뻬?⟧",
+          "offset": 207
+        }
+      ],
+      "text": "국내에서, 인민정치협상\n회에서 채택한 전반적 강\n령을 생활에 실시한 결과\n에 꼬뻬라찌야 운동이 급격\n한 속도로 전개된다. 다만\n1949년도 초로부터 1951년 륙\n월까지에만 꼬뻬라찌야의 수\n효가 50%이상 더 증가되엿고\n이 기간에 꼬뻬라찌야 회원\n수효는 5밀리온 명으로부터\n40밀리온명에까지 장성되엿\n다. 현재 국내에는, 50밀리\n온명 이상이 련합된 42000여\n개의 꼬⟦뻬?⟧라찌야들이 있는\n데, 그중에는 : 221천명을 가\n진 967개소의 생산적 꼬뻬라\n찌야, 토지를 공작하는 200개\n소의 농업꼬뻬라찌야, 국내\n29개 도시들의 회원 6.302\n천명이 련합된 4.435개소의\n소비 꼬뻬라찌야, 회원 44밀\n리온명을 포괄한 36.390개소\n의 풍습상 공급 꼬뻬라찌야들\n이 있다.\n허다한 개혁, 제일착으로\n토지개혁이 실시된 결과에\n꼬뻬라찌야 운동이 급격히\n장성되게되엿다. 국내에서의\n광범한 꼬뻬라찌야 운동은,\n도시와 농촌 로력자들을 물\n질,복리상 현저한 향상에 이\n르게하엿다. 1951년도에 꼬\n뻬라찌야 회원들은 1950년도\n보다 상품 몇 배를 더 받앗\n다. 소비꼬뻬라찌야들은 가\n루, 쌀, 사탕, 의복, 석유,\n석탄, 기타 상품들을 시장보\n다 평균 7—12%나 더 눅은\n값으로 판매한다."
+    },
+    {
+      "bbox": [
+        342,
+        3775,
+        706,
+        81
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국 은행들에서 공금 횡령"
+    },
+    {
+      "bbox": [
+        71,
+        3860,
+        622,
+        612
+      ],
+      "damage": "The foot of the block before 들은 on line 6 is patchy.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦번?⟧",
+          "offset": 85
+        }
+      ],
+      "text": "(뉴욕, 정월 14일발 따쓰\n통신). „유나이떼드 쓰떼이쯔\n엔드 우오를드 리뽀르트“잡지\n는 미국 은행들에서 공금횡\n령 사건수효가 장성되며 또\n„시끄러움 ⟦번?⟧들은 정부기관\n들에만 있는것이 아니라“ 국\n내 다수 은행들에도 있다는\n것을 지적하엿다.\n잡지의 론술에 의하면\n횡령사건이 자라나는것은 일"
+    },
+    {
+      "bbox": [
+        708,
+        3852,
+        617,
+        601
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "반적 정신상태 와해의 결과\n여다. 잡지는 제이차 세계대\n전 이후로 미국에서 횡령사\n건이 자라남에 대한 수자를\n입증하엿다. 례하면 1946년에\n은행들에서 횡령사건 270번이\n있엇고 1951년도에는 638번이\n있엇다.\n잡지는 지적하는바 „어떤\n경우에서는 수백천 혹은 수\n밀리온을 횡령하엿다“."
+    },
+    {
+      "bbox": [
+        1350,
+        207,
+        500,
+        216
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 민주주의\n인민공화국 인민군\n총사령부의 보도"
+    },
+    {
+      "bbox": [
+        1298,
+        445,
+        627,
+        1673
+      ],
+      "damage": "The bottom of the middle block in the last word of line 24 is partly merged with its right upright.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦엽?⟧",
+          "offset": 323
+        }
+      ],
+      "text": "(평양, 정월 15일발 따쓰\n통신). 오늘 전한 조선 민주\n주의 인민공화국 인민군 총\n사령부의 보도에는 언급되기\n를 조선 인민군 련합부대들\n은 중국 인민지원병 부대들\n과의 긴밀한 협동작전하에\n서 각전선에서 방어전을 행하\n면서 미영 무력간섭자들과 리\n승만 군대에 심중한 손실을\n끼치엿다.\n어제 서부 및 중부전선\n련천 및 금화구역에서 적군\n은 수다한 딴크의 응원하에\n서 인민군이 차지하고있는\n주요고지들을 향하여 수차\n공격하엿다. 그러나 인민군\n부대들은 적군의 공격을 다\n물리치엿다.\n동부전선 일부 우차쓰\n크들에서는 호상사격이 있\n엇다.\n어제 인민군 고사포 부\n대들과 적의 비행기 산⟦엽?⟧꾼\n편조들은 원산, 남포, 순천\n구역에 래습하여 그 구역 평\n민들을 야수적으로 폭격하고\n사격함에 참가한 적의 비행\n기들중 3대를 추락시키엿다."
+    },
+    {
+      "bbox": [
+        1313,
+        2208,
+        615,
+        148
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선인민은 브. 이. 레닌\n서거 28주년을 기념"
+    },
+    {
+      "bbox": [
+        1316,
+        2382,
+        643,
+        2056
+      ],
+      "damage": "The closing parenthesis after 통신 is faint and broken.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 정월 15일발 따\n쓰통신). 지난해에 미국 무\n력간섭자들이 전부 파괴하고\n불태워버린 평안북도 중심지\n신의주시에서는 지금 생활이\n복구된다. 김일성 광장에는\n푸른 나무가지 화환으로 장\n식한 브. 이. 레닌의 대초상\n이 서고 있다. 녀자, 로동자,\n조선 인민군 및 중국 인민\n지원군 전사들은 위대한 레\n닌에게 대한 인민의 애호심\n과 존경심의 표정으로 레닌\n의 초상이 있는데루 매일\n화환을 가지고 간다.\n신의주에서도 조선 민주\n주의 인민공화국 다른 도시\n들에서와 같이 조—쏘 문화\n협회 지부들이 브. 이. 레닌\n에게 대한 강연, 브. 이. 레\n닌과 이. 위. 쓰딸린의 위대\n한 우정에 대하여 강연과\n담화를 수행한다. 정월 15일\n에 평양에서와 전체 군 및\n도 중심지들에서 브. 이. 레\n닌의 생애와 혁명사업에 관\n련된 전람회를 열엇다.\n오늘 북조선 전체 구역\n들에서 브.이. 레닌에게 대한\n영화가 상영된다. 정월 20일\n부터 22일까지 평양 기타\n도시들, 공화국내 농촌과 기\n업소들에서는 브. 이. 레닌의\n서거 28주년에 제한 회의가\n진행될것이다."
+    },
+    {
+      "bbox": [
+        2144,
+        185,
+        782,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국 공중강도들은 평양을 폭격"
+    },
+    {
+      "bbox": [
+        1931,
+        286,
+        621,
+        675
+      ],
+      "damage": "Distorted first syllable of the wire credit and an incomplete loop at the right end of line 7.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦따?⟧",
+          "offset": 13
+        },
+        {
+          "mark": "⟦에?⟧",
+          "offset": 105
+        }
+      ],
+      "text": "(평양, 정월 15일발 ⟦따?⟧쓰\n통신). 오늘 밤에 미국 폭\n격기들은 인구가 조밀한 평\n양시 서부구역을 야수적으\n로 폭격하고 사격하엿다.\n이 구역에 로동자 및 상\n인들이 거주하며 또 거기⟦에?⟧\n시장이 있다. 공중강도들은\n대소 지뢰탄을 수다히 나려\n던지엿는바 주택 40좌가 파\n괴되엿으며 문허지는 집에 평\n민들이 파묻기엿다. 사망자들\n중에는 아동 28명이 있다."
+    },
+    {
+      "bbox": [
+        2567,
+        274,
+        619,
+        675
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "미국 비행기들은 강동군\n에 있는 미국인 포로병 수\n용소를 역시 폭격하엿다. 폭\n탄은 가옥 2좌를 파괴하엿\n으며 포로병중에는 희생자들\n이 있다. 미국인 포로병들은\n미군 사령부의 동작에 대하\n여 분개심을 표시한다.\n오늘 낮에 미국 비행기\n들은 또 다시 평양시와 그\n의 부근부락들을 폭격, 사격\n하엿다."
+    },
+    {
+      "bbox": [
+        2180,
+        1043,
+        754,
+        83
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "이란—영국간 관계에 제하여"
+    },
+    {
+      "bbox": [
+        1939,
+        1138,
+        623,
+        1012
+      ],
+      "damage": "The wire credit at the column break has an irregular initial and only fragments of both parentheses remain.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦따?⟧",
+          "offset": 14
+        }
+      ],
+      "text": "(떼게란, 정월 15일발 ⟦따?⟧\n쓰통신). 이란정부의 공식적\n대표자는 성명하기를 어제 이\n란 내각수상 모싸디크와 이\n란주재 영국대사 세뻬르드와\n의 회견이 있엇다고 하엿다.\n신문들은 지적하는바 긴\n장적 환경에서 진행된 이 회\n견시에 세뻬르드는 이란주재\n영국 령사관들을 닫음에 관\n한 각서를 이란정부가 취소\n하라고 요구하엿다. 모싸디크\n는 성명하기를 이 각서는 내\n각의 결정에 의하여 발송된것\n임으로 세뻬르드의 지원은 오\n직, 국회가 모싸디크 정부를\n신임하지않는 그런 경우에서\n라야만 다른 새 정부가 만족"
+    },
+    {
+      "bbox": [
+        2573,
+        1122,
+        632,
+        1011
+      ],
+      "damage": "Right ends of lines are mottled, notably 의 in 이란의 and 없 near the bottom. A thin edge mark runs toward the end of line 17.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "시킬수 있다고 성명하엿다.\n이란 내각수상은, 이란의\n리해를 대치함에 정향된 위\n조적 재료를 보도한 죄로 정\n월 12일에 검거당한 레이떼\n르 통신사의 직원 이란 입\n적자 므크르트찬 (이란에서\n축방된 레이떼르 통신사 고정\n적 기자 게르만을 최근에 와\n서 체대한자 )에게 관한 세\n뻬르드의 항의도 역시 기각\n하엿다.\n모싸디크는, 므크르트찬\n을 석방하라는 영국 대사의\n요구에 성명하기를 므크르트\n찬을 석방함에 대한것은 재\n판주권의 해결에 달린것임으\n로 그는 아모렇게도 할수없\n다고 하엿다."
+    },
+    {
+      "bbox": [
+        2166,
+        2241,
+        848,
+        151
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "예기뻬트에서 영국 떼로르로 인한\n희생자 장례식"
+    },
+    {
+      "bbox": [
+        1959,
+        2405,
+        621,
+        901
+      ],
+      "damage": "The initial before the column break in the wire credit has a slant merging into the squared strokes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦따?⟧",
+          "offset": 14
+        }
+      ],
+      "text": "(까이르, 정월 15일발 ⟦따?⟧\n쓰통신). „알리 미쓰리“ 와\n„알리 아흐람“지는 쑤에쯔 운\n하 지대에서 영국 제국주의\n자들의 손에서 희생된자들을\n어제 까이르와 사가시그에서\n장례하엿음에 대하여 제일면\n에 쓰엇다. 신문들은 쓰기를\n이때까지 인민은 영국 침략\n자들의 행위에 대하여 지금\n처럼 그렇게 증오심과 분개\n심을 표현하지 않엇으며 또\n자기의 투쟁을 계속하려는 결\n심을 이렇게까지 표시하지\n않엇다고 하엿다.\n„알리 미쓰리“지는 지적"
+    },
+    {
+      "bbox": [
+        2589,
+        2396,
+        638,
+        898
+      ],
+      "damage": "Rightmost type is thin at 포착되여 and 어제. An oblique mark extends into the margin below 나.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "하기를 영국인들게 포착되여\n수용소에서 배신적 피살을\n당한 예기뻬트인들을 사가시\n그에서 장례함에 로인, 녀\n자, 로동자, 대학생, 아동들\n까지도 참가하엿다고 하엿다.\n이 신문의 보도에 의하\n면 까이르 종합대학 학생을\n장례하는 어제 장례식에 로\n동자와 대학생 약 100천명이\n참가하엿다. 장례행렬 선두에\n는 몇명의 대신이 서서 나\n아갓다.\n이 상측을 당하여 어제\n저녁에 전체 상점, 영화극장\n및 기타 공중집회실들을 닫\n엇다."
+    },
+    {
+      "bbox": [
+        2180,
+        3410,
+        805,
+        149
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "headline",
+      "marks": [],
+      "text": "예기뻬트에서 영제국주의자들의\n침 략 적 동 작"
+    },
+    {
+      "bbox": [
+        1972,
+        3571,
+        625,
+        767
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "(까이르, 정월 16일발 따\n쓰통신). „알리 아흐람“지와\n„알리 미쓰리“지의 보도에 의\n하면 정월 15일에 영국군대\n부대들은 쩰리 엘리—께비를\n점령하려는 세번재 시도를 행\n하면서 도시를 포격하여 집\n여러채를 파괴하엿다. 시민들\n과 빨찌산 및 경찰대는 강\n경히 대항하여 그들로 하여\n금 퇴각하게 하엿다.\n„알리 아흐람“지 기자는\n사가시그에서 보도하는바 아\n부—함마디 및 쩰리 엘리—"
+    },
+    {
+      "bbox": [
+        2607,
+        3562,
+        631,
+        764
+      ],
+      "damage": "The second numeral in the count before 명 on line 6 lacks its lower curve.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦0?⟧",
+          "offset": 85
+        }
+      ],
+      "text": "께비르구역에 영국 락하산수\n들이 나렷다. 기자는 계속\n하여 전하기를 시민, 빨찌\n산 및 경찰대는 락하산수들\n을 나려던진 그 구역을 둘\n리싸고 락하산수 8⟦0?⟧명을 무\n장한채로 포로하엿다.\n„알리 아흐람“지는 보도\n하기를 정월 15일에 영국군\n대는 이쓰마일리야를 포위하\n고 그를 예기뻬트 기타 구\n역으로부터 고립시키엿고 까\n이르와 쑤에쯔간 도로를 끊\n어놓앗다고 하엿다."
+    },
+    {
+      "bbox": [
+        2125,
+        4364,
+        341,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "byline",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        2748,
+        4356,
+        422,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "byline",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        170,
+        4531,
+        194,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01413"
+    },
+    {
+      "bbox": [
+        500,
+        4439,
+        2400,
+        135
+      ],
+      "damage": "Thin strokes drop out in the printing-office line, especially at the end of Гостипография and around №.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "imprint",
+      "marks": [
+        {
+          "mark": "⟦-?⟧",
+          "offset": 202
+        }
+      ],
+      "text": "АДРЕС редакции и издательства: г. -Кзыл-Орда, ул. Дзержинского, 8. Телефоны: ответредактор—0-84; издательства—0-89.\nГостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР. Заказ № 150 Тираж ⟦-?⟧4650"
+    }
+  ],
+  "sha256": "7ac2cc0f59ce5dfd11eed0494a6f3db3e5b317f7a5929ebcb939e7e7d1f3e3ae",
+  "source": "lenin_kichi/1952/1952-01-18-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3246
+}

@@ -1,0 +1,1 @@
+Bold heading has a gap between 의 and 인.
