@@ -1,0 +1,6 @@
+sha256 efaf15a2a5e0dc42982f81ef472b4968de0255939ca758c98305a6ff482761aa
+I inspected the 3228 by 4542 scan at page scale, both heading strips, overlapping full-resolution sections of all five columns and detail crops of disputed type. The 15 regions cover the four running heads, framed 당 생 활, its title and two columns, the two-line credit, the underlined award heading and large name, three columns and the parenthesized continuation at lower right. I checked the joins from 동무도 to 그에게, 깨달 to 엇다 and 투쟁하 to 는, and the separation of the credit from the second column.
+
+I viewed .work/masked.png at the requested 1800 maximum. The margins and gutters show column dividers, streaks, frame ends and faint offset impressions around the headings. The isolated fleck below the bottom left rule has no discernible letter shape. No additional marginal type or uncovered text required a box change or remap.
+
+I compared the raised strokes of 소 across headline and body, the single lower fork of 엿 with the double in 있, and the low opening and high closing quotation marks. Bands obscure parts of the opening weekday, trade name and late lines of the right-hand article. Tentative readings remain marked in the final files. All 373 printed lines have corresponding draft line positions.

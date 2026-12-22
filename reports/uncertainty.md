@@ -1202,6 +1202,31 @@ Faint discontinuous marks above the masthead rule on both sides of the slogan an
 - [r25 · line 8 · ⟦의?⟧](../viewer/index.html#lenin_kichi-1952-01-06-1/r25/1) `블리치의 계획이상⟦의?⟧ ⟦?⟧산품을`
 - [r25 · line 8 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-06-1/r25/2) `블리치의 계획이상⟦의?⟧ ⟦?⟧산품을`
 
+## Lenin Kichi · 1952-01-06 · file page 2
+
+**r04** Dense ink nearly fills the loop of 9 in the year.
+
+**r06** Two fine horizontal streaks run through the lower portion of the title.
+
+**r07** Broad grainy bands cross the opening weekday and the name in quotation marks on line 49.
+
+- [r07 · line 1 · ⟦월?⟧](../viewer/index.html#lenin_kichi-1952-01-06-2/r07/1) `⟦월?⟧요일 저녁 일곱시엿`
+- [r07 · line 49 · ⟦콜?⟧](../viewer/index.html#lenin_kichi-1952-01-06-2/r07/2) `„아르⟦콜?⟧쓰“ (영국과의 무역에`
+**r08** Horizontal lines cross the roll keeper’s name on line 46 and the names below the meeting report.
+
+**r10** Scattered dark ghost impressions overlap 린 and 평화상.
+
+**r12** A dark stripe grazes the bottoms of the blocks between 봉건들게 and 자기 near the foot.
+
+- [r12 · line 50 · ⟦—?⟧](../viewer/index.html#lenin_kichi-1952-01-06-2/r12/1) `는 로씨야 문학⟦—?⟧똘쓰또이,`
+- [r12 · line 71 · ⟦꼬즈?⟧](../viewer/index.html#lenin_kichi-1952-01-06-2/r12/2) `방 봉건들게 ⟦꼬즈?⟧기우는 자`
+**r13** Several streaks cross the first two lines and the final three lines, including the top of 흥.
+
+- [r13 · line 69 · ⟦채?⟧](../viewer/index.html#lenin_kichi-1952-01-06-2/r13/1) `관의 손⟦채?⟧ 중상을 당하엿섯`
+**r14** Parallel lines run through the second block after the line ending 평화의 and across the punctuation after 쓰엇다.
+
+- [r14 · line 30 · ⟦새?⟧](../viewer/index.html#lenin_kichi-1952-01-06-2/r14/1) `성⟦새?⟧으로 변환시키겟다“.`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
