@@ -36,3 +36,13 @@ The pilot has been approved for the full run. The local tools require Python 3, 
 7. Commit the completed review directories, affected OCR exports, viewer/data.js and updated reports for this batch. Check the staged files before committing. Push to the existing main branch and verify that the push succeeded before the next batch. A large HTTP push on this Mac succeeded with `git -c http.version=HTTP/1.1 -c http.postBuffer=209715200 -c http.followRedirects=false push origin HEAD:refs/heads/main`. Avoid force pushes.
 
 Use `python3 -IB tools/batch.py --complete` for the final audit. It exits unsuccessfully if a source lacks a reviewed facsimile or a released page lacks a current coverage check. After the last build and tests, verify the pushed commit. Filename gaps stay documented separately.
+
+## Continuous local review on this Mac
+
+The local worker needs the installed, signed-in Codex CLI, both test runtimes and this checkout on main with access to the existing GitHub remote. Its vision sessions consume Codex usage. It runs until the full audit succeeds or an issue needs attention. It only processes the supplied, reviewed images. Keep the Mac awake and the user signed in.
+
+- Run `python3 -IB tools/run_ocr.py --push` to resume. Add `--limit 1` for one new page. The worker locks its job directory and checks for unrelated changes.
+- A layout session assigns regions. Two new sessions independently read the same scan in separate working directories. Only the reconciliation session receives both readings. It checks discrepant text, the scan and the uncovered margins. The worker checks the returned files, draft identities and coverage evidence before publishing. A successful program check cannot establish the accuracy of an individual glyph.
+- A single commit includes one verified scan and its exports, reports and index. The worker runs Python and Node checks before committing. The next publication waits until the preceding push is confirmed. A local record tracks an interrupted commit or push.
+- Check [progress](reports/progress.md), [uncertainties](reports/uncertainty.md) and the latest Git commit. The background run logs to `.work/continuous/run.log`. Active page files and stage logs live under `.work/continuous/pages/`. Private working copies are removed after a confirmed push. Retries preserve their earlier drafts outside Git.
+- To request a stop after the current page, create `.work/continuous/stop`. Remove that file before resuming. A logged-out session, exhausted usage, network failure or conflicting changes can delay progress. Check the log before restarting. Keep the review files and `.work/continuous/current.json` in place if publication was interrupted.
