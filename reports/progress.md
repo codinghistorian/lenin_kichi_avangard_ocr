@@ -2,13 +2,13 @@
 
 329 tracked scans across 103 issue dates. 6 scans are in the pilot.
 
-329 source files have released images. 87 of 329 released frames have a current coverage check.
+329 source files have released images. 88 of 329 released frames have a current coverage check.
 
 ## Source coverage
 
 | Newspaper | Year | Files | OCR reviewed | Dates | Dates with page gaps |
 |---|---|---:|---:|---:|---:|
-| Seonbong | 1932 | 68 | 43 | 17 | 0 |
+| Seonbong | 1932 | 68 | 44 | 17 | 0 |
 | Lenin Kichi | 1952 | 235 | 43 | 71 | 30 |
 | Lenin Kichi | 1953 | 26 | 1 | 15 | 13 |
 
@@ -60,7 +60,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | seonbong-1932-02-08-4 | reviewed | 28 | 28 | 28 | 28 | 15 / 28 | 20 | 1 | 2 |
 | seonbong-1932-02-10-1 | reviewed | 60 | 60 | 60 | 60 | 36 / 60 | 21 | 0 | 0 |
 | seonbong-1932-02-10-2 | reviewed | 27 | 27 | 27 | 27 | 18 / 27 | 17 | 0 | 0 |
-| seonbong-1932-02-10-3 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
+| seonbong-1932-02-10-3 | reviewed | 43 | 43 | 43 | 43 | 26 / 43 | 19 | 0 | 0 |
 | seonbong-1932-02-10-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | seonbong-1932-02-12-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | seonbong-1932-02-12-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
@@ -347,7 +347,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1953-07-19-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-09-23-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-11-07-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
-| Total | — | 2732 | 2732 | 2732 | 2732 | 1551 / 2732 | 1393 | 79 | 117 |
+| Total | — | 2775 | 2775 | 2775 | 2775 | 1577 / 2775 | 1412 | 79 | 117 |
 
 Readings differ on 56.8% of paired regions. This measures disagreement, not transcription accuracy.
 

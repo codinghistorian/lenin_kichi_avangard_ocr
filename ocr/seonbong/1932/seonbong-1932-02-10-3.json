@@ -1,0 +1,733 @@
+{
+  "counts": {
+    "a": 43,
+    "b": 43,
+    "disputed": 26,
+    "final": 43,
+    "nontext": 0,
+    "paired": 43,
+    "tentative": 19,
+    "text": 43
+  },
+  "date": "1932-02-10",
+  "frame": 1,
+  "git_blob": "42e016d71f211aff136a960b56b88d20e3da5bc6",
+  "height": 4766,
+  "id": "seonbong-1932-02-10-3",
+  "image": "reviewed/seonbong-1932-02-10-3.png",
+  "image_sha256": "6f4f6b867f03095ebf41a43255e452b11763fa5bf38e895658e8866157c061b4",
+  "page": 3,
+  "page_note": "",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        240,
+        191,
+        182,
+        44
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "— 3 —"
+    },
+    {
+      "bbox": [
+        765,
+        188,
+        333,
+        52
+      ],
+      "damage": "The block just inside the left parenthesis is almost solid black.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r02",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦제?⟧",
+          "offset": 3
+        }
+      ],
+      "text": "20(⟦제?⟧七〇五호)"
+    },
+    {
+      "bbox": [
+        1617,
+        187,
+        285,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "선 봉"
+    },
+    {
+      "bbox": [
+        2743,
+        176,
+        463,
+        56
+      ],
+      "damage": "Ink fills the small spaces in all three date units.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "一九三二년二월一〇일"
+    },
+    {
+      "bbox": [
+        990,
+        281,
+        251,
+        116
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "당생활"
+    },
+    {
+      "bbox": [
+        148,
+        410,
+        1251,
+        156
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "볼세위끼당의총선을위하여투쟁하면서\n쓰딸린동무의여슷가지훈시를꼭실행하라"
+    },
+    {
+      "bbox": [
+        143,
+        595,
+        1257,
+        108
+      ],
+      "damage": "A dark triangular mark touches the left of 쓰.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "headline",
+      "marks": [],
+      "text": "쓰딸린훈시를누가실행하엿는가"
+    },
+    {
+      "bbox": [
+        142,
+        709,
+        632,
+        1120
+      ],
+      "damage": "Left edge of the line above 향상 is pale and a dark hooked mark crosses 향 below it.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦빠?⟧",
+          "offset": 29
+        },
+        {
+          "mark": "⟦픽?⟧",
+          "offset": 60
+        },
+        {
+          "mark": "⟦전?⟧",
+          "offset": 66
+        },
+        {
+          "mark": "⟦례긔?⟧",
+          "offset": 236
+        }
+      ],
+      "text": "아꼽렐까구역 국영목재생\n산 제일우차쓰크—21호고려인\n⟦빠?⟧락크에는 동방로동자32인이\n있는데 정치문화사업이 ⟦픽?⟧발\n⟦전?⟧되엿다。 동시에 로동력보\n충, 로력조직, 임금문제에 대\n하여는 쓰딸린동무의훈시를완\n전히실행한다。지금로동자들은\n류동없이그수효가장성되며 로\n동자들을 각부분에배속시키어\n고정적의의를 표현하엿으며또\n는임금은수량제로실현하고 그\n들에게 공급문제도옳게실행된\n다。 그러므로 일반로동자들\n이 공격대운동과 사회주의적\n⟦례긔?⟧를 조직하여 생산능률을\n향상시키엿다。 재정모집깜빠\n니야에있어 산업공채535원에\n치를 삿으니그들의 자각적인\n것은 실로우리의건설에 모범\n대가될만하다。"
+    },
+    {
+      "bbox": [
+        380,
+        1829,
+        288,
+        55
+      ],
+      "damage": "The final syllable of the name fades at the right.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—한송재"
+    },
+    {
+      "bbox": [
+        173,
+        1890,
+        605,
+        104
+      ],
+      "damage": "The middle of the last three blocks before the dash is smeared.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦좌?⟧",
+          "offset": 9
+        }
+      ],
+      "text": "우스수이푼구역 당⟦좌?⟧령—\n„삼일“ 조합에서는 쓰딸린동"
+    },
+    {
+      "bbox": [
+        782,
+        707,
+        625,
+        1225
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "무의훈시를 실현하지아니하는\n리유는 무슨까닭이냐？보라！\n회원들에게 떼싹제로수확을분\n배하지못하고 로력조직에있어\n는 회원의류동을퇴치못하엿다\n새환경—새사업에서의 이\n와같은 실책이 „삼일“ 조합에\n있으니 군중적비판을 높이며\n당적지도가 힘있게전진되여야\n한다。 지방당, 공청회단체들\n은 쓰딸린동무의훈시가 우리\n건설에중요한강령이됨을 모르\n는 까닭이라고 말하기는 참으\n로 붓꾸럼은일이다。 그러면\n그근본적의의가 어듸있을가？\n이는 반듯이 우경적실습에서\n현실되엿다는의미를 말하는것\n이다。 구역당, 공청회간부에\n서는 엄중한대책을쓰며 구역\n꼴호즈동맹에서는 „삼일“ 조\n합에주목을 더하여검열을엄밀\n히하여야되겟다。"
+    },
+    {
+      "bbox": [
+        1056,
+        1936,
+        246,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "byline",
+      "marks": [],
+      "text": "—일긔자—"
+    },
+    {
+      "bbox": [
+        383,
+        2015,
+        808,
+        81
+      ],
+      "damage": "A diagonal hairline passes beside 원 toward 의.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "당 원 의 자 격 이 없 다"
+    },
+    {
+      "bbox": [
+        142,
+        2103,
+        646,
+        1339
+      ],
+      "damage": "Diagonal crease through the opening place name and first several lines. A white break with a black spot cuts the beginning of the penultimate line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦눕?⟧",
+          "offset": 7
+        },
+        {
+          "mark": "⟦브?⟧",
+          "offset": 349
+        }
+      ],
+      "text": "레닌구역울리야⟦눕?⟧까 당야\n체이까에소속된 김홍빈동무는\n당대렬에있을 자격이없다。 그\n는1924년도까지 예수교회에신\n임자로서 소위 「집사, 령수」\n의책임을가지고 쏘베트주권을\n반대하여 로력군중을악선동하\n던자인데 자긔의리력을속이고\n후보당에들어온것이다。\n김동무가 지금은당지에서\n교원노릇하는바 아직도종교적\n관념을늣지않고 항상그색채를\n표현하는일이 많다。 뿐만아니\n라당안에 구룹빠를 조직하고\n자긔가 지휘자가되여 당의유\n일을파스려교하며 또는당책임\n서긔의지도를받지않고 혹은동\n무적권고가 있을지라도 「헐은\n수작을말라！」라고 악담만하\n고있다。 딸아서당원사이에 실\n수하는일이많기때문에 동무적\n관계가 친밀하지못한것이다。\n(이사실은 소구역당간부검열\n⟦브?⟧리가다들도폭로시킨것이다)\n그리고 김동무는 당지학"
+    },
+    {
+      "bbox": [
+        791,
+        2103,
+        626,
+        1287
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "교의교장으로써 어떤녀자와연\n애하노라고 매일상학시간에지\n참한다。(오전12—1,2시에야)\n학교관리, 긔타사업에 넘우등\n한하다：학교쏘베트,촌쏘베트\n일군들만믿고 학교강당창문들\n도 잘바르지않어서 어린학생\n들이 온겨울을떨고있게하엿다\n김동무는 학교—학과생산, 긔\n타사업도 열성적으로 하지안\n엇을뿐더러 더욱히 당내에구\n룹빠를조직하는일은 한시도용\n서할수없는일이다。 그러나 지\n방야체이까와 소구역당간부에\n서는 알고도 아직까지 엄중한\n대책이없으니 이것은 당의총\n방향을위한투쟁이 약한까닭이\n다。 이자의지난리력과 지금당\n의유일을부인하는경향을 본다\n면 꼭소불수아적 리상이골속\n에맷힌것이니 구역당검사부에\n서는 엄밀한심사가 있은후에\n김홍빈동무를 당대렬에서축출\n하여야되겟다"
+    },
+    {
+      "bbox": [
+        1157,
+        3390,
+        152,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "byline",
+      "marks": [],
+      "text": "혁명군"
+    },
+    {
+      "bbox": [
+        330,
+        3464,
+        914,
+        86
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "엄 밀 한 주 목 이 있 으 라"
+    },
+    {
+      "bbox": [
+        140,
+        3556,
+        656,
+        946
+      ],
+      "damage": "First block on line 2 is heavily inked. A thin diagonal crosses the gap after the closing quote. A black spot abuts 그는.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦멜?⟧",
+          "offset": 14
+        },
+        {
+          "mark": "⟦딴?⟧",
+          "offset": 72
+        }
+      ],
+      "text": "비로비드샨쓰크 구역 „깔\n⟦멜?⟧크네트“ 꼴호즈내 공청회원\n최빠베트(일명은최해산) 동무\n는 꼴호즈로력을회피하여 집\n행부의허가없이 ⟦딴?⟧은골에가서\n10일동안 놀다가와서 회원들\n의집마다 들아단니면서 의식\n약한로력자들에게 악선전하엿\n다： 「조합은미구에 해산되리\n라, 조합살림에있다가는 굶어\n죽으리라, 또는의몸사람들은5\n일동안만 일하면 식료를조합\n에서 능히타먹을수있다」 이사\n실이지방벽신문에 게재되니까\n그는도망하여가는길에 비라모\n쁘르에서 구역모쁘르간부로보\n내는돈30원까지 훔치여가지고"
+    },
+    {
+      "bbox": [
+        799,
+        3556,
+        629,
+        884
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦풍?⟧",
+          "offset": 66
+        }
+      ],
+      "text": "수청등지루 가버리엿다。\n이자는 원래일본탐정노릇\n하는 자긔의종형 (성명은미상\n함)을딸아 하리빈에가서 투\n긔업에종사하다가 ⟦풍?⟧령요하현\n을거치여서 1929년도에 국경\n을넘어왓는데 그후에도국경을\n넘나들엇다。 이자가 공청회원\n이되며 꼴호즈회원이된사실은\n넘우도 억울한일이다。 공청회\n로붙어 출회시키고 또는행정\n적으로 엄밀한주목이있어야되\n겟다。 이자는 지금공청회원증\n을그냥가지고갓으니 소속한구\n역공청회간부에서는 그회원증\n을압수하여야될것이다。"
+    },
+    {
+      "bbox": [
+        1051,
+        4440,
+        219,
+        58
+      ],
+      "damage": "Ink fills much of the small character between dashes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦8?⟧",
+          "offset": 3
+        }
+      ],
+      "text": "긔자—⟦8?⟧—"
+    },
+    {
+      "bbox": [
+        2822,
+        272,
+        364,
+        120
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "header",
+      "marks": [],
+      "text": "목 재 준 비"
+    },
+    {
+      "bbox": [
+        1485,
+        397,
+        1725,
+        252
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "목재준비에해독주는분자,로동에\n태업하는자들과끝까지투쟁하자！"
+    },
+    {
+      "bbox": [
+        1640,
+        674,
+        796,
+        108
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "흑막을들추어보자！"
+    },
+    {
+      "bbox": [
+        1414,
+        787,
+        633,
+        981
+      ],
+      "damage": "Right end of the line containing 80전 is faint beside the divider.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦세?⟧",
+          "offset": 167
+        }
+      ],
+      "text": "이와놉까구역 아누친나목\n재소책임자들은 로동자들의식\n사, 말사양료에대하야 아모주\n의도없는것이다。 식사의 질은\n점점낮어지나 그값은높아지는\n것이니： 검은떡에 차물만먹어\n도한달식비가50여원에달한다。\n그뿐만아니라, 혹간 로동자들\n에게 고기를공급하는때가있는\n바 고기값은배가더하니 한낄\n로에80전식주고사서 그자리⟦세?⟧\n서인차—1원60전식으로 분배\n하여주는사실이잘말한다 그리\n고새는한뿌드에2원식주고사서\n10원식으로 목재운반자들에게\n내여주는바 이것들로인하야목\n재로동자들다수가 목재산업으\n로붙어 물러가는현상이있으며"
+    },
+    {
+      "bbox": [
+        2048,
+        787,
+        630,
+        762
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "혹물러가지않는 로동자일지라\n도 채벌, 운반에서 상당한에\n네르기를 내지아닌다。\n이런조건들은 어떤흑막으\n로붙어 생기임이확실하니 구\n역로농검사부와 국가검사부는\n이목재소사업에대하야 시급히\n검열하여볼필요가 있는것이며\n림업직업회는 로동자들사이에\n서군중적선전—조직사업을 힘\n있게함과함께 목재사업의불건\n전한부분을 건전한자리에루을\n리어앉이기위하야 조직적활동\n을전개하여야될것이다。"
+    },
+    {
+      "bbox": [
+        2186,
+        1549,
+        336,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—최영수—"
+    },
+    {
+      "bbox": [
+        2051,
+        1602,
+        627,
+        166
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "notice",
+      "marks": [],
+      "text": "한긔사에쓰이운다른 조건\n들은 임이실린재료이므로 생\n략합니다。 „선봉“편즙부에서"
+    },
+    {
+      "bbox": [
+        1594,
+        1788,
+        911,
+        83
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "headline",
+      "marks": [],
+      "text": "이것은꼴호즈책임자들의잘못"
+    },
+    {
+      "bbox": [
+        1423,
+        1879,
+        633,
+        1124
+      ],
+      "damage": "A horizontal streak runs through the second place name after 20.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦모롭?⟧",
+          "offset": 106
+        },
+        {
+          "mark": "⟦모롭?⟧",
+          "offset": 154
+        }
+      ],
+      "text": "이와놉까구역 빠울롭쓰크\n촌꼴호즈 „선봉“ 은 목재소루\n채벌로력자10인과 운반로력자\n10인(말, 파리까지)을 보내므\n로써4000구보메뜨르의 목재를\n채벌하며 2500구보메뜨르의목\n재를운반하기로 ⟦모롭?⟧쓰크우차\n스드까와정식계약을 체결하고\n그에의하야지난해12월초에 그\n인원수 20을⟦모롭?⟧쓰크우차스드\n까루보내엿다。\n그런데 꼴호즈는전부나어\n린공청회원들과늙은이,또는병\n있는꼴호즈니크들만을 가리여\n보내엿으므로목재채벌, 운반\n에서그들은 자긔의 노르마를\n전부실행치못한다。 그보다도\n더하야공청회원부리가다는 날\n마다 책임자들과싸홈질, 또는\n집으루가느라고 말파리를끄을\n고덤비여내는것이며 그중후보"
+    },
+    {
+      "bbox": [
+        2059,
+        1879,
+        629,
+        1071
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "당원한동무는 목재소의의복,\n신발들을타가지고 목재소로붙\n어도망하여버리엿고 늙은이,\n병있는이들은 날마다병이오,\n맥이없소라는등 대답으로써로\n력을회피하고있다。\n이는꼴호즈당국자들이 목\n재산업을 과소평가한데로붙어\n발생되는사실이니 지방당야체\n이까와쏘베트긔관은 이꼴호즈\n당국자들에게 상당한대책을취\n함과함께 열성있는꼴호즈니크\n들을다시파견하므로써 목재소\n와체결한계약을 꼴호즈가책임\n적으로 꼭실행하게하며동시에\n목재소로붙어 도망하여온후보\n당원과 또는목재소책임자들과\n싸홈하는일을 업으로삼고있는\n공청회원들에게 엄중한해결을\n징어야되리라고제의한다。"
+    },
+    {
+      "bbox": [
+        2199,
+        2950,
+        335,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "byline",
+      "marks": [],
+      "text": "—긔자최영수—"
+    },
+    {
+      "bbox": [
+        1531,
+        3023,
+        1052,
+        89
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "headline",
+      "marks": [],
+      "text": "목재운반에대한준비사업이없엇다"
+    },
+    {
+      "bbox": [
+        1431,
+        3115,
+        634,
+        1388
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "레닌구역 비낀목재산업소\n내 바리소크우차쓰드까의책임\n자들은 목재운반에대한준비사\n업을전부하지안엇다 말파리를\n아주원만치못하게 준비하엿으\n며 바들의전부는 낡은것이다\n이것들도 목재운반에서의장애\n조건이려니와 그보다도더한일\n은말사양료—귀밀,새들을 준\n비하지아니한일이다。 말들을\n거이나 굶이여서 부리게되므\n로 말힘을다리용하지못할뿐외\n라,구역내 「다수파」 꼴호즈가\n보낸말넉필(한필에700원가량)\n은 벌서목재를끄으지못하게되\n엿다。 이에대한책임은 다른데\n있지않고 책임자들이준비사업\n을 자연생장에 맡기여두엇던\n데있는것이니 구역긔관들로붙\n어 이우차스드까책임자들에게\n상당한법적대책을 취하여야될\n것이며 한방면으로는파리, 바"
+    },
+    {
+      "bbox": [
+        2066,
+        3117,
+        623,
+        284
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "들과 말사양료를 속히준비하\n므로써 목재운반계획을 실행\n하며 또는넘치여실행하도록조\n직있는투쟁을 전개하여야될것\n이다。"
+    },
+    {
+      "bbox": [
+        2243,
+        3401,
+        334,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "byline",
+      "marks": [],
+      "text": "—긔자장명길—"
+    },
+    {
+      "bbox": [
+        2714,
+        685,
+        560,
+        213
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "headline",
+      "marks": [],
+      "text": "상당한심사가요구\n되는레르몬돕까목\n재긔관"
+    },
+    {
+      "bbox": [
+        2689,
+        900,
+        629,
+        2503
+      ],
+      "damage": "Ink spreads into the last block of the line ending in 군중적해설. A fine diagonal passes through 유 in item 1.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦렁?⟧",
+          "offset": 68
+        },
+        {
+          "mark": "⟦해설?⟧",
+          "offset": 509
+        }
+      ],
+      "text": "레닌구역 레르몬돕까목재\n산업긔관은 목재준비에대한변\n강당간부와 변강집행위원회의\n결정을 실행하지아니하고 우\n경긔변주의자들의 구⟦렁?⟧아래에\n서방향없이 답보만하고있다。\n책임자들은 목재계획실행에대\n한아모준비도없이 그를자연발\n전에맡기고있으니그실례들은：\n1. 로동자들이유할 빠락\n크들을 미루준비하지않어엇던\n까닭에 지금좁고, 불결한 빠\n라크에 30여명의로동자들을류\n하게함으로서 그들의 건강을\n장애하고있으며；\n2. 로동자들사이에서의문\n화사업에대하여도 생각도하지\n않이는것이며；\n3. 로동임금을 제때에주\n지않을뿐만않이라 식료조차제\n때에주지않어서 30여명의로동\n자들이 16필의말과함께 하로\n동안이나 일하지못한일이있음\n도 불구하고 식료보장에대한\n대책이없음으로 로동력류동이\n생기는것이며；\n4. 로동부공급에등한시하\n여로동자들에게 신발과수갑등\n을 주지않이하엿다(있는것을)\n그리하여 로동자들이 발과손\n을얼구어 병원으로3—4명이나\n단니게됨도불구하고 하등의대\n책이없이 로동자다수를 동요\n케하며；\n5. 쓰딸린노촌 쏘베트와\n당야체이까의넓은 군중적⟦해설?⟧\n사업으로써 꼴호즈니크및개인\n빈농, 중농군중을 레르몬돕까\n목재소루동원시키면서피복,식\n료등을 미루준비해야할것을제\n의하엿으나 당국은 그의견을\n거절하엿다。\n변강림업국과 국가검사부\n로붙어는 이우차스드까의책임\n자들에게 상당한심사가있은후\n이상에지적한 결함들을 제때\n에근절하므로써 목재계획을제\n시기에 넘처실행하도록하여야"
+    },
+    {
+      "bbox": [
+        2704,
+        3403,
+        219,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "body",
+      "marks": [],
+      "text": "할것이다。"
+    },
+    {
+      "bbox": [
+        2968,
+        3404,
+        330,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—ㄱ.ㅇ.ㄱ."
+    },
+    {
+      "bbox": [
+        2376,
+        3478,
+        642,
+        89
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "headline",
+      "marks": [],
+      "text": "태업하는「부리가다」"
+    },
+    {
+      "bbox": [
+        2067,
+        3569,
+        631,
+        938
+      ],
+      "damage": "Bottom line has merged strokes just before 루 and immediately after the parenthesis.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r41",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦올?⟧",
+          "offset": 2
+        },
+        {
+          "mark": "⟦무?⟧",
+          "offset": 254
+        }
+      ],
+      "text": "야꼽⟦올?⟧렙까구역 추진롭까\n꼴호즈는 목재긔관과의계약에\n의하야 채벌, 운반부리가다를\n추진롭까목재소루 보내엿는데\n그부리가다들은 목재채벌과운\n반에서 가장태업적부리가다로\n되여있다。 공청회원들로써 조\n직된채벌부리가다는 아츰에늦\n게나아가며 저녁에 일즉들어\n오는등으로써 자긔의노르마를\n채여 실행하지못하는것이며；\n산다름 부리가다는 (부리가지\n르는 공청회원김학철) 20일동\n안에겨우—450싼지메뜨르의목\n재만을 운반하엿고； 버덕에서\n의운반을담당한 말파리열개는\n20일동안에⟦무?⟧루한개도(계획은"
+    },
+    {
+      "bbox": [
+        2702,
+        3569,
+        624,
+        878
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r42",
+      "kind": "body",
+      "marks": [],
+      "text": "4500куб.м )싣지아니엿다。 더\n욱히 공청회원들로써조직된채\n벌부리가다는 목재소의림시란\n관과힘있게투쟁할대신 도로해\n당국자들을 줄욕하는등행사로\n써토호들의악선동을 돕아주고\n있다。\n이들을보낸꼴호즈는 태업\n자들을 도로불러가고 그대리\n로 열성있는공격대원들을 보\n내므로써 임이계약한계획을책\n임적으로 실행하여야되며 꼴\n호즈와목재소 공청회야체이까\n는 채벌, 산다름부리가다에있\n는 공청회원들에게조직적책벌\n을 상당히지우어야될것이다。"
+    },
+    {
+      "bbox": [
+        2930,
+        4449,
+        336,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r43",
+      "kind": "byline",
+      "marks": [],
+      "text": "—긔자ㅂ ㅂ ㄱ—"
+    }
+  ],
+  "sha256": "1dee9b312cb342d6dfeaf9b391f5cfdf23c3881bc655b5f36008de5539a4eafa",
+  "source": "seonbong/1932.02.10-3.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3534
+}

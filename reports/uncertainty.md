@@ -2369,6 +2369,56 @@ The black upper left corner, several small right-edge holes and lower margin spe
 - [r25 · line 4 · ⟦링?⟧](../viewer/index.html#seonbong-1932-02-10-2/r25/1) `면서 공금342원을⟦링?⟧령하엿으`
 - [r25 · line 9 · ⟦할?⟧](../viewer/index.html#seonbong-1932-02-10-2/r25/2) `이와같은사실들은 ⟦할?⟧호일`
 
+## Seonbong · 1932-02-10 · file page 3
+
+**r02** The block just inside the left parenthesis is almost solid black.
+
+- [r02 · line 1 · ⟦제?⟧](../viewer/index.html#seonbong-1932-02-10-3/r02/1) `20(⟦제?⟧七〇五호)`
+**r04** Ink fills the small spaces in all three date units.
+
+**r07** A dark triangular mark touches the left of 쓰.
+
+**r08** Left edge of the line above 향상 is pale and a dark hooked mark crosses 향 below it.
+
+- [r08 · line 3 · ⟦빠?⟧](../viewer/index.html#seonbong-1932-02-10-3/r08/1) `⟦빠?⟧락크에는 동방로동자32인이`
+- [r08 · line 4 · ⟦픽?⟧](../viewer/index.html#seonbong-1932-02-10-3/r08/2) `있는데 정치문화사업이 ⟦픽?⟧발`
+- [r08 · line 5 · ⟦전?⟧](../viewer/index.html#seonbong-1932-02-10-3/r08/3) `⟦전?⟧되엿다。 동시에 로동력보`
+- [r08 · line 16 · ⟦례긔?⟧](../viewer/index.html#seonbong-1932-02-10-3/r08/4) `⟦례긔?⟧를 조직하여 생산능률을`
+**r09** The final syllable of the name fades at the right.
+
+**r10** The middle of the last three blocks before the dash is smeared.
+
+- [r10 · line 1 · ⟦좌?⟧](../viewer/index.html#seonbong-1932-02-10-3/r10/1) `우스수이푼구역 당⟦좌?⟧령—`
+**r13** A diagonal hairline passes beside 원 toward 의.
+
+**r14** Diagonal crease through the opening place name and first several lines. A white break with a black spot cuts the beginning of the penultimate line.
+
+- [r14 · line 1 · ⟦눕?⟧](../viewer/index.html#seonbong-1932-02-10-3/r14/1) `레닌구역울리야⟦눕?⟧까 당야`
+- [r14 · line 24 · ⟦브?⟧](../viewer/index.html#seonbong-1932-02-10-3/r14/2) `⟦브?⟧리가다들도폭로시킨것이다)`
+**r18** First block on line 2 is heavily inked. A thin diagonal crosses the gap after the closing quote. A black spot abuts 그는.
+
+- [r18 · line 2 · ⟦멜?⟧](../viewer/index.html#seonbong-1932-02-10-3/r18/1) `⟦멜?⟧크네트“ 꼴호즈내 공청회원`
+- [r18 · line 5 · ⟦딴?⟧](../viewer/index.html#seonbong-1932-02-10-3/r18/2) `행부의허가없이 ⟦딴?⟧은골에가서`
+- [r19 · line 5 · ⟦풍?⟧](../viewer/index.html#seonbong-1932-02-10-3/r19/1) `긔업에종사하다가 ⟦풍?⟧령요하현`
+**r20** Ink fills much of the small character between dashes.
+
+- [r20 · line 1 · ⟦8?⟧](../viewer/index.html#seonbong-1932-02-10-3/r20/1) `긔자—⟦8?⟧—`
+**r24** Right end of the line containing 80전 is faint beside the divider.
+
+- [r24 · line 11 · ⟦세?⟧](../viewer/index.html#seonbong-1932-02-10-3/r24/1) `로에80전식주고사서 그자리⟦세?⟧`
+**r29** A horizontal streak runs through the second place name after 20.
+
+- [r29 · line 7 · ⟦모롭?⟧](../viewer/index.html#seonbong-1932-02-10-3/r29/1) `재를운반하기로 ⟦모롭?⟧쓰크우차`
+- [r29 · line 10 · ⟦모롭?⟧](../viewer/index.html#seonbong-1932-02-10-3/r29/2) `인원수 20을⟦모롭?⟧쓰크우차스드`
+**r37** Ink spreads into the last block of the line ending in 군중적해설. A fine diagonal passes through 유 in item 1.
+
+- [r37 · line 5 · ⟦렁?⟧](../viewer/index.html#seonbong-1932-02-10-3/r37/1) `경긔변주의자들의 구⟦렁?⟧아래에`
+- [r37 · line 36 · ⟦해설?⟧](../viewer/index.html#seonbong-1932-02-10-3/r37/2) `당야체이까의넓은 군중적⟦해설?⟧`
+**r41** Bottom line has merged strokes just before 루 and immediately after the parenthesis.
+
+- [r41 · line 1 · ⟦올?⟧](../viewer/index.html#seonbong-1932-02-10-3/r41/1) `야꼽⟦올?⟧렙까구역 추진롭까`
+- [r41 · line 17 · ⟦무?⟧](../viewer/index.html#seonbong-1932-02-10-3/r41/2) `20일동안에⟦무?⟧루한개도(계획은`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`

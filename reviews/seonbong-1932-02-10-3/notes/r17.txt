@@ -1,0 +1,1 @@
+Uniform extra space separates the nine large blocks across both columns.
