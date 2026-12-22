@@ -1068,6 +1068,38 @@ The rules rise toward the right. Speckling is strongest along the left edge and 
 **r24** The bottom line merges with the horizontal stroke of 수.
 
 
+## Lenin Kichi · 1952-01-05 · file page 3
+
+**r06** Speckling at the outer left turns into a dense vertical black band over the first blocks of lines 15–17 and 27–33. Two line starts beside 이브라이 and 상 are nearly solid black. A diagonal mark crosses the lower paragraph near the quoted farm name.
+
+- [r06 · line 2 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/1) `이 ⟦?⟧⟦추?⟧된 농학을 파악하며`
+- [r06 · line 2 · ⟦추?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/2) `이 ⟦?⟧⟦추?⟧된 농학을 파악하며`
+- [r06 · line 15 · ⟦꼴?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/3) `⟦꼴?⟧호스는 3개년 영농—축산`
+- [r06 · line 16 · ⟦술?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/4) `⟦술?⟧ 강습을 모범적으로 진`
+- [r06 · line 17 · ⟦행?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/5) `⟦행?⟧하는바, 그에는 85명의`
+- [r06 · line 18 · ⟦수?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/6) `⟦수?⟧장, 쁠루가도르, 브리가지`
+- [r06 · line 20 · ⟦제?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/7) `원⟦제?⟧들이 포괄되엿다. 금년도`
+- [r06 · line 27 · ⟦확?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/8) `⟦확?⟧고를 보여주는 표본, 륜`
+- [r06 · line 28 · ⟦작?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/9) `⟦작?⟧제에 대한 도안등이 있`
+- [r06 · line 29 · ⟦다?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/10) `⟦다?⟧. 학과강령외에 강습생들은`
+- [r06 · line 30 · ⟦벼?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/11) `⟦벼?⟧농사의 명수 쓰딸린상 계관`
+- [r06 · line 31 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/12) `⟦?⟧ 이브라이 사하예브와 김`
+- [r06 · line 32 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/13) `⟦?⟧상 동무들의 경험을 연구`
+- [r06 · line 33 · ⟦한?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/14) `⟦한?⟧다. 꼴호스원들의 앞에서`
+- [r06 · line 49 · ⟦란?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/15) `⟦란?⟧ 칭호를 받을 희망이`
+- [r06 · line 50 · ⟦있?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/16) `⟦있?⟧다.`
+- [r06 · line 51 · ⟦슬?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/17) `„크⟦슬?⟧뚜“, „선봉“등 꼴호`
+- [r06 · line 52 · ⟦들?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r06/18) `스⟦들?⟧에서도 영농술 학업이`
+**r10** A mottled strip crosses the first two to three blocks at left, especially the name ending 꼬브 on line 15. A solid patch obscures the vowel between 않 and 다 on line 17.
+
+- [r10 · line 15 · ⟦린?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r10/1) `데⟦린?⟧⟦니?⟧꼬브) 매수소들은 지금`
+- [r10 · line 15 · ⟦니?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r10/2) `데⟦린?⟧⟦니?⟧꼬브) 매수소들은 지금`
+- [r10 · line 17 · ⟦엇?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r10/3) `않⟦엇?⟧다.`
+- [r14 · line 5 · ⟦레?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r14/1) `꼴호스 회장 한 ⟦레?⟧온찌`
+- [r21 · line 49 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r21/1) `제일차 세계대전 이후⟦에?⟧`
+- [r22 · line 13 · ⟦팍?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r22/1) `진보적 신문지상등에서, ⟦팍?⟧`
+- [r22 · line 31 · ⟦돌?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r22/2) `주의“와 ⟦돌?⟧라르의 „민주주`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
