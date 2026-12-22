@@ -2,14 +2,14 @@
 
 329 tracked scans across 103 issue dates. 6 scans are in the pilot.
 
-329 source files have released images. 96 of 329 released frames have a current coverage check.
+329 source files have released images. 97 of 329 released frames have a current coverage check.
 
 ## Source coverage
 
 | Newspaper | Year | Files | OCR reviewed | Dates | Dates with page gaps |
 |---|---|---:|---:|---:|---:|
 | Seonbong | 1932 | 68 | 48 | 17 | 0 |
-| Lenin Kichi | 1952 | 235 | 47 | 71 | 30 |
+| Lenin Kichi | 1952 | 235 | 48 | 71 | 30 |
 | Lenin Kichi | 1953 | 26 | 1 | 15 | 13 |
 
 Gaps describe numbers absent from filenames between page 1 and the greater of 4 or the highest supplied page. Actual issue lengths are unverified.
@@ -132,7 +132,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1952-01-16-4 | reviewed | 35 | 35 | 35 | 35 | 16 / 35 | 3 | 0 | 0 |
 | lenin_kichi-1952-01-18-1 | reviewed | 35 | 35 | 35 | 35 | 15 / 35 | 1 | 1 | 0 |
 | lenin_kichi-1952-01-18-2 | reviewed | 18 | 18 | 18 | 18 | 10 / 18 | 4 | 0 | 0 |
-| lenin_kichi-1952-01-18-3 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
+| lenin_kichi-1952-01-18-3 | reviewed | 19 | 19 | 19 | 19 | 10 / 19 | 3 | 0 | 0 |
 | lenin_kichi-1952-01-18-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-01-19-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-01-19-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
@@ -347,7 +347,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1953-07-19-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-09-23-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-11-07-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
-| Total | — | 3012 | 3012 | 3012 | 3012 | 1698 / 3012 | 1508 | 82 | 117 |
+| Total | — | 3031 | 3031 | 3031 | 3031 | 1708 / 3031 | 1511 | 82 | 117 |
 
 Readings differ on 56.4% of paired regions. This measures disagreement, not transcription accuracy.
 

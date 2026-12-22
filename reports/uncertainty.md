@@ -3702,6 +3702,28 @@ Scattered pinpoints and small breaks in column rules. The lower imprint rises sl
 **r17** Dark edge patch near 방목장에서 and a double line across the base of 풍습상 조건 개선에 전혀 현.
 
 
+## Lenin Kichi · 1952-01-18 · file page 3
+
+**r07** Scattered ink and broken flecks around the line starts at 쓰, 아 and 총.
+
+**r10** Dark smear at the left of 미국 on line 15. Extra horizontal ink crosses the lower part of the block following 이름 on line 20.
+
+- [r10 · line 20 · ⟦칭?⟧](../viewer/index.html#lenin_kichi-1952-01-18-3/r10/1) `라고 이름⟦칭?⟧어야 더 상당할`
+**r11** Diagonal black streak runs from the edge into 목 on line 6. Another broken streak passes 자고 toward 보건대 on lines 29 and 30.
+
+- [r11 · line 9 · ⟦인?⟧](../viewer/index.html#lenin_kichi-1952-01-18-3/r11/1) `들에게 있어 법측⟦인?⟧것이다.`
+**r12** Thin broken impression in 침략 near the right rule on line 28.
+
+**r14** Patchy impression of 참 near the top of the column and again on line 19.
+
+**r16** Upper left and left side of the first O in the second POSTPONE are missing.
+
+- [r16 · line 30 · ⟦O?⟧](../viewer/index.html#lenin_kichi-1952-01-18-3/r16/1) `찐말을 더 보태여 „P⟦O?⟧STPONE`
+**r17** Small ring of stray ink between 의 and 할 near the left rule on line 34.
+
+**r18** Faint broken ink patches extend across the blank space after 힌다 on line 15.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

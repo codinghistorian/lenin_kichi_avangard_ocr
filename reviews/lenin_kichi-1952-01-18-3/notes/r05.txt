@@ -1,0 +1,1 @@
+The gap from 합 to 기 is about 42 pixels, close to 기 to 구. The larger group breaks after 구 and 차 are about 70 pixels. Kept 국제련합기구 together.
