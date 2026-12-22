@@ -3644,6 +3644,27 @@ Scattered pinpoints and small breaks in column rules. The lower imprint rises sl
 
 - [r34 · line 1 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-18-1/r34/1) `모쓰크와. 지하철도의 큰⟦?⟧고리 大環).`
 
+## Lenin Kichi · 1952-01-18 · file page 2
+
+**r07** Broken vertical fleck before 쓰 on line 12. Dense ink in the last syllable of 쓰똘르뻰. A double band cuts through 로동계급 on line 48.
+
+- [r07 · line 12 · ⟦뻰?⟧](../viewer/index.html#lenin_kichi-1952-01-18-2/r07/1) `야는 로씨야에서의 쓰똘르⟦뻰?⟧`
+- [r07 · line 47 · ⟦뻰?⟧](../viewer/index.html#lenin_kichi-1952-01-18-2/r07/2) `쓰똘르⟦뻰?⟧ 반동기에 볼세`
+**r08** Horizontal band across the tops of 선거깜빠니야 and a thin line through 역시 자세히 해석하엿다.
+
+**r09** A band crosses 롤레따리아트 독재 전취를. Ink is weak in 궐 on line 62.
+
+**r12** A band crosses the 87머리 line and a horizontal stroke obscures the top of the first letter two lines lower.
+
+- [r12 · line 48 · ⟦자?⟧](../viewer/index.html#lenin_kichi-1952-01-18-2/r12/1) `⟦자?⟧흐쓰딴 20주년“, „상아딸`
+**r13** Jagged ink intrusions at the right ends of lines 13, 28 and 47 touch 꼴, 한 and 전.
+
+- [r14 · line 1 · ⟦릐?⟧](../viewer/index.html#lenin_kichi-1952-01-18-2/r14/1) `주농무국장 ⟦릐?⟧쓰베꼬브`
+**r16** Double horizontal line crosses the feet of the characters ending 겨우 4개.
+
+**r17** Dark edge patch near 방목장에서 and a double line across the base of 풍습상 조건 개선에 전혀 현.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
