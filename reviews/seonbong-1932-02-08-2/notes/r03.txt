@@ -1,0 +1,1 @@
+A vertical remnant is visible before 야 at the beginning of line 3. Marked the incomplete character instead of supplying the expected syllable.

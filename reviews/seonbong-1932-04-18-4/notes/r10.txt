@@ -1,0 +1,1 @@
+Enlargement shows 긔타, 풀이, 크루소크 and 따리군. The patch at the beginning of line 7 partly obscures two types before 명을.

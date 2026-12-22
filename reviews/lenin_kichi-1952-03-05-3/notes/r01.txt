@@ -1,0 +1,1 @@
+The four masthead fields are separated by visible wide gaps, shown with two spaces.

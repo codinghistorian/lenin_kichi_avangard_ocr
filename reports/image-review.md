@@ -1,0 +1,13 @@
+# Pilot image review
+
+On December 22, 2026, six existing files identified by the owner as South Korean public archive scans were reviewed locally. No new archive downloads, packages or external OCR services were used. The exact archive collection URL, publisher signatures and independent checksums were unavailable. The review covers these local copies. It cannot establish the conditions of their original acquisition or prove absence of malware.
+
+The [six individual records](releases/) preserve the source paths, Git identities, input SHA-256, dimensions, image metadata profile, rule hashes, raw pixel SHA-256 and final PNG SHA-256. All passed. No other original image was decoded for the pilot.
+
+## Checks and limitations
+
+- Each review ran in a fresh offline process with a clean environment, bounded input and raster sizes, CPU and wall-time limits and an unnamed output file. macOS Seatbelt denied filesystem and network access before reading the input descriptor. A file-read probe and a socket probe confirmed denial.
+- The local Apple YARA engine passed positive and negative controls. Both XProtect.yara and XPScripts.yr from installed XProtect 5380, installed December 18 UTC, scanned each input without a match. These signatures provide limited coverage. The generic codesign check rejected the legacy resource envelope. The rules were checked separately against the two SHA-256 entries in the sealed catalog after verifying its code directory and detached CMS signature with the Apple CA certificates in the system root store.
+- The review matched files to Git blobs, checked actual type, dimensions, frame count, profile and structure, and screened for unexpected or active payloads. The three JPEGs carry Adobe application metadata. All metadata, including previews, was discarded. The three bilevel Group 4 TIFFs each contain a single page. An initial JPEG inspection stopped because that Pillow decoder omits the frame-count property. After handling single-image JPEGs and retaining strict segment checks, the complete review ran again before release.
+- Only bounded raw pixel planes of the intended size were accepted. Each was hashed again, encoded as a fresh PNG, decoded and checked for matching pixels and lack of extra metadata. Its file hash was rechecked at handoff. Archive text was treated solely as transcription material.
+- The review tool admits the observed profiles only. It stops for unexpected tags, application segments, orientation, multiple frames or stale local definitions. The 14-day installation-age check is a local conservative default. The process did not contact a remote update service. A reported gap requires review before release.

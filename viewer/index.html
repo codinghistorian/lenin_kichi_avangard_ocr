@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <title>Seonbong &amp; Lenin Kichi · Newspaper archive</title>
+  <link rel="icon" type="image/svg+xml" href="book.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="search.js" defer></script>
+  <script src="reader.js" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="book" viewBox="0 0 24 24">
+      <path d="M6 19h13a2 2 0 0 0 2-2V4H6v13a2 2 0 0 1-4 0V8h4M4 19h2M9 8h9M9 11h4v5H9zM16 11h2M16 14h2"/>
+    </symbol>
+    <symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="forward" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="fit" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4M9 8h6v8H9z"/></symbol>
+    <symbol id="width" viewBox="0 0 24 24"><path d="M3 4v16M21 4v16M6 12h12m-3-3 3 3-3 3m-6 0-3-3 3-3"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  </svg>
+  <header class="masthead">
+    <div class="brand">
+      <svg aria-hidden="true"><use href="#book"/></svg>
+      <div><p class="label">Newspaper archive</p><h1>Seonbong &amp; Lenin Kichi</h1></div>
+    </div>
+    <p id="coverage"></p>
+    <button id="help" aria-label="Reading guide" title="Reading guide">?</button>
+  </header>
+  <div class="layout">
+    <aside id="catalog" aria-label="Search and browse">
+      <div class="filters">
+        <div class="row">
+          <label for="query" class="subheading">Search archive</label>
+          <button id="reset" class="link">Reset</button>
+        </div>
+        <div class="search-field">
+          <svg aria-hidden="true"><use href="#find"/></svg>
+          <input type="search" id="query" placeholder="Find text in passages" autocomplete="off" spellcheck="false">
+        </div>
+        <fieldset class="modes">
+          <legend class="sr">How to match printed whitespace</legend>
+          <label><input type="radio" name="match" value="loose" checked><span>Ignore spacing</span></label>
+          <label><input type="radio" name="match" value="exact"><span>Exact</span></label>
+        </fieldset>
+        <div class="limits">
+          <label>Newspaper<select id="paper"></select></label>
+          <label>Year<select id="year"></select></label>
+          <label>Issue date<select id="date"></select></label>
+          <label>Page<select id="page"></select></label>
+        </div>
+      </div>
+      <div class="row count"><span id="matches" role="status"></span><span id="matchPages"></span></div>
+      <nav id="results" aria-label="Pages and matching passages"></nav>
+    </aside>
+
+    <main id="reader">
+      <button id="browse"><svg aria-hidden="true"><use href="#find"/></svg>Search &amp; browse</button>
+      <section id="empty" hidden>
+        <svg aria-hidden="true"><use href="#book"/></svg>
+        <h2 id="emptyTitle"></h2>
+        <p id="emptyText"></p>
+        <button class="action" id="clear">Clear filters</button>
+      </section>
+      <section id="issue" aria-label="Selected page" hidden>
+        <div class="issue-heading">
+          <div class="identity">
+            <h2 id="title"></h2>
+            <p id="filename"></p>
+          </div>
+          <span id="status"></span>
+          <div class="arrows">
+            <button id="previous" class="icon" title="Previous page" aria-label="Previous page"><svg aria-hidden="true"><use href="#back"/></svg></button>
+            <button id="next" class="icon" title="Next page" aria-label="Next page"><svg aria-hidden="true"><use href="#forward"/></svg></button>
+          </div>
+        </div>
+        <p id="pageNote" hidden></p>
+        <div class="panes">
+          <section class="pane facsimile" aria-labelledby="scanLabel">
+            <div class="toolbar">
+              <h3 id="scanLabel">Scan</h3>
+              <button id="focusPassage" class="link" title="Zoom to selected passage" disabled>Fit passage</button>
+              <button id="out" class="icon" aria-label="Zoom out" title="Zoom out"><svg aria-hidden="true"><use href="#minus"/></svg></button>
+              <span id="scale"></span>
+              <button id="in" class="icon" aria-label="Zoom in" title="Zoom in"><svg aria-hidden="true"><use href="#plus"/></svg></button>
+              <span class="divider"></span>
+              <button id="fitPage" class="icon" aria-label="Fit page" title="Fit page"><svg aria-hidden="true"><use href="#fit"/></svg></button>
+              <button id="fitWidth" class="icon" aria-label="Fit width" title="Fit width"><svg aria-hidden="true"><use href="#width"/></svg></button>
+            </div>
+            <div id="viewport" tabindex="0" aria-label="Scanned page with selectable passages">
+              <div id="sheet">
+                <img id="image" alt="" draggable="false">
+                <div id="boxes"></div>
+              </div>
+              <p id="imageError" role="alert" hidden>Scan unavailable. Check the reviewed image file for this page.</p>
+            </div>
+          </section>
+          <section class="pane transcription" aria-labelledby="textLabel">
+            <div class="toolbar">
+              <h3 id="textLabel">Transcription</h3>
+              <button class="link" id="marks" title="Find the next uncertain or illegible span on this page" hidden></button>
+              <button id="smaller" class="font" title="Smaller text" aria-label="Smaller text">A−</button>
+              <button id="larger" class="font" title="Larger text" aria-label="Larger text">A+</button>
+            </div>
+            <div id="transcript" tabindex="0" aria-label="Transcribed text in reading order"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+  <dialog id="guide" aria-labelledby="guideTitle">
+    <div class="row">
+      <h2 id="guideTitle">Reading guide</h2><button class="link" id="close">Close</button>
+    </div>
+    <p>Select a passage on the scan or in the transcript to locate it in both panes. Use <strong>Fit passage</strong> to enlarge the selected column. Drag the scan to pan. The other fit controls return to the whole page or fill its width.</p>
+    <p><strong>Ignore spacing</strong> matches across spaces and line breaks within a passage. <strong>Exact</strong> keeps printed spacing. Both are case sensitive. The transcription always retains printed line breaks.</p>
+    <p><span class="uncertain">⟦글?⟧</span> marks a tentative reading, <span class="uncertain">⟦?⟧</span> one unreadable character and <span class="uncertain">⟦…⟧</span> an unreadable passage. Select the uncertainty count above the text to visit each marked reading.</p>
+    <p>Page filters use source filenames. “Reviewed” means two independent visual readings were compared against the scan. Historical spelling is retained. A reading can still contain errors.</p>
+    <p><kbd>/</kbd> Search &nbsp; <kbd>←</kbd> <kbd>→</kbd> Change page &nbsp; <kbd>Esc</kbd> Close</p>
+  </dialog>
+</body>
+</html>

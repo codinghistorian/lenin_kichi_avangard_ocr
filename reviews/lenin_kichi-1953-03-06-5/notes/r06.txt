@@ -1,0 +1,1 @@
+Preserved the large gaps around the date, weekday and price on the Russian imprint line.

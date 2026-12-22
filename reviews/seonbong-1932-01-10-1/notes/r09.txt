@@ -1,0 +1,1 @@
+The smaller two-line instruction ends in a plain exclamation mark.

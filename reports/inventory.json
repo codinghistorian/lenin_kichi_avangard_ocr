@@ -1,0 +1,4285 @@
+{
+  "files": [
+    {
+      "date": "1952-01-01",
+      "git_blob": "53e08f7a1691790018b823f9e50bea58a46bf090",
+      "id": "lenin_kichi-1952-01-01-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-01-01.tif"
+    },
+    {
+      "date": "1952-01-01",
+      "git_blob": "c80101808e4617520731663ab5c6a18b195c16b1",
+      "id": "lenin_kichi-1952-01-01-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-01-03.tif"
+    },
+    {
+      "date": "1952-01-01",
+      "git_blob": "1f7f6ecbd16098b186ec272f8ecfbe7c9d0b61c7",
+      "id": "lenin_kichi-1952-01-01-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-01-04.tif"
+    },
+    {
+      "date": "1952-01-03",
+      "git_blob": "fac79abef9b0387115e79d34ab9754e04784585f",
+      "id": "lenin_kichi-1952-01-03-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": true,
+      "source": "lenin_kichi/1952/1952-01-03-01.tif"
+    },
+    {
+      "date": "1952-01-03",
+      "git_blob": "c32800052a11886fabafe0b06473b3809e7ac85d",
+      "id": "lenin_kichi-1952-01-03-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-03-02.tif"
+    },
+    {
+      "date": "1952-01-03",
+      "git_blob": "7794b66c67d844b95272c3f0c961a81109cee68e",
+      "id": "lenin_kichi-1952-01-03-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-03-03.tif"
+    },
+    {
+      "date": "1952-01-03",
+      "git_blob": "112a272fcf8118d97e33b998fdf7a11a6ec9f9ef",
+      "id": "lenin_kichi-1952-01-03-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-03-04.tif"
+    },
+    {
+      "date": "1952-01-04",
+      "git_blob": "8a64c24a508db23101f195d9d9734d37e5964ab8",
+      "id": "lenin_kichi-1952-01-04-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-04-01.tif"
+    },
+    {
+      "date": "1952-01-04",
+      "git_blob": "4761711455dce90013061654f08595524754c819",
+      "id": "lenin_kichi-1952-01-04-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-04-02.tif"
+    },
+    {
+      "date": "1952-01-04",
+      "git_blob": "9e38b8a6235c88d55f8e8722f6467bb47b690524",
+      "id": "lenin_kichi-1952-01-04-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-04-03.tif"
+    },
+    {
+      "date": "1952-01-04",
+      "git_blob": "5fd3c9a18a3856491d1d0a8ad8905604ad1ed491",
+      "id": "lenin_kichi-1952-01-04-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-04-04.tif"
+    },
+    {
+      "date": "1952-01-05",
+      "git_blob": "8d1f9845aeef37820de4b7462feaf51b28333a59",
+      "id": "lenin_kichi-1952-01-05-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-05-02.tif"
+    },
+    {
+      "date": "1952-01-05",
+      "git_blob": "a758e04426b8dedc2c90a1adf7c4daaa176f9557",
+      "id": "lenin_kichi-1952-01-05-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-05-03.tif"
+    },
+    {
+      "date": "1952-01-06",
+      "git_blob": "2a1fd1510b385ed0b56cb2eeb265c672538471a7",
+      "id": "lenin_kichi-1952-01-06-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-06-01.tif"
+    },
+    {
+      "date": "1952-01-06",
+      "git_blob": "eb6a1faf4899821a5d16c393d9d50d83a096c96b",
+      "id": "lenin_kichi-1952-01-06-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-06-02.tif"
+    },
+    {
+      "date": "1952-01-06",
+      "git_blob": "d44e7eadd5647cbdd98e87d53ba5274f9154671b",
+      "id": "lenin_kichi-1952-01-06-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-06-03.tif"
+    },
+    {
+      "date": "1952-01-06",
+      "git_blob": "9cf67aa174e000a819c484369c2ab29e9737fd50",
+      "id": "lenin_kichi-1952-01-06-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-06-04.tif"
+    },
+    {
+      "date": "1952-01-08",
+      "git_blob": "09dd35bc126d003c0a9e5dfc25a7ea99c2219800",
+      "id": "lenin_kichi-1952-01-08-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-08-01.tif"
+    },
+    {
+      "date": "1952-01-08",
+      "git_blob": "10a24213048c20c6415343e7e7e1860117bc6506",
+      "id": "lenin_kichi-1952-01-08-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-08-02.tif"
+    },
+    {
+      "date": "1952-01-08",
+      "git_blob": "eca41490b644a7bc3594a6d4cb9a3e88c0b566c7",
+      "id": "lenin_kichi-1952-01-08-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-08-03.tif"
+    },
+    {
+      "date": "1952-01-08",
+      "git_blob": "95d5a83a7891a6d604b7d9a3323838aae9e86235",
+      "id": "lenin_kichi-1952-01-08-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-08-04.tif"
+    },
+    {
+      "date": "1952-01-09",
+      "git_blob": "9c4f0c3cb1a5494be89e66c24f5244d0fb4b7fc6",
+      "id": "lenin_kichi-1952-01-09-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-09-01.tif"
+    },
+    {
+      "date": "1952-01-09",
+      "git_blob": "0ff83c72d5523ea6c05b9bdeec6b7b9321f0f3e7",
+      "id": "lenin_kichi-1952-01-09-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-09-02.tif"
+    },
+    {
+      "date": "1952-01-09",
+      "git_blob": "c29d84b16ce30e3515f239c5d1ae1537ac81ec15",
+      "id": "lenin_kichi-1952-01-09-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-09-03.tif"
+    },
+    {
+      "date": "1952-01-09",
+      "git_blob": "cb82722c0312e3bd328e93b2ead1bd7e28041530",
+      "id": "lenin_kichi-1952-01-09-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-09-04.tif"
+    },
+    {
+      "date": "1952-01-11",
+      "git_blob": "d17f336bb084663a9db8c44e8681ee0e9190337f",
+      "id": "lenin_kichi-1952-01-11-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-11-01.tif"
+    },
+    {
+      "date": "1952-01-11",
+      "git_blob": "b1e5cd4801baf287dcb3399ce19357441dfecc2f",
+      "id": "lenin_kichi-1952-01-11-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-11-02.tif"
+    },
+    {
+      "date": "1952-01-11",
+      "git_blob": "63d9c77a53160c29bb45a969806bda8bbd46aa25",
+      "id": "lenin_kichi-1952-01-11-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-11-03.tif"
+    },
+    {
+      "date": "1952-01-11",
+      "git_blob": "a63d0c44256a0d581bef6daf0c189e4e70c9bf21",
+      "id": "lenin_kichi-1952-01-11-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-11-04.tif"
+    },
+    {
+      "date": "1952-01-12",
+      "git_blob": "5c8941d8f525af3229829904fdb1c38ccfd75741",
+      "id": "lenin_kichi-1952-01-12-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-12-01.tif"
+    },
+    {
+      "date": "1952-01-12",
+      "git_blob": "a73ca9b4f9a5bbdbd242ffe3013cb1bc4d77400f",
+      "id": "lenin_kichi-1952-01-12-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-12-02.tif"
+    },
+    {
+      "date": "1952-01-12",
+      "git_blob": "3e66a8d476dccbff34d5a39efc0f1a875f60e727",
+      "id": "lenin_kichi-1952-01-12-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-12-03.tif"
+    },
+    {
+      "date": "1952-01-12",
+      "git_blob": "d558a67f32b3c1208306625e973dbcd6c6d9dfc8",
+      "id": "lenin_kichi-1952-01-12-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-12-04.tif"
+    },
+    {
+      "date": "1952-01-13",
+      "git_blob": "e5d1d142fa9558b3d191268dc5dce5d7de021666",
+      "id": "lenin_kichi-1952-01-13-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-13-01.tif"
+    },
+    {
+      "date": "1952-01-13",
+      "git_blob": "fd6e2218fc4d58e12a4fd82c57e1272865a43305",
+      "id": "lenin_kichi-1952-01-13-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-13-03.tif"
+    },
+    {
+      "date": "1952-01-13",
+      "git_blob": "b1fa373df2bc959ecc2681c6b7afc8df7e417ce0",
+      "id": "lenin_kichi-1952-01-13-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-13-04.tif"
+    },
+    {
+      "date": "1952-01-15",
+      "git_blob": "a8ddad79a1b5313a64d47159bba2b7f085e4cfef",
+      "id": "lenin_kichi-1952-01-15-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-15-01.tif"
+    },
+    {
+      "date": "1952-01-15",
+      "git_blob": "7dacf18998a5cda3cd9db908032d361ecf39e858",
+      "id": "lenin_kichi-1952-01-15-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-15-02.tif"
+    },
+    {
+      "date": "1952-01-15",
+      "git_blob": "b72373dfe8bfd61f59475f6834386314e29e4f61",
+      "id": "lenin_kichi-1952-01-15-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-15-03.tif"
+    },
+    {
+      "date": "1952-01-15",
+      "git_blob": "b82627a04c64556cd36681a0fa863e1cf7072371",
+      "id": "lenin_kichi-1952-01-15-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-15-04.tif"
+    },
+    {
+      "date": "1952-01-16",
+      "git_blob": "be40699296422005da8ec2adb6cb771aae7198e4",
+      "id": "lenin_kichi-1952-01-16-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-16-01.tif"
+    },
+    {
+      "date": "1952-01-16",
+      "git_blob": "944004bc05335ef9ca9f3f3468eb728f5a111ca4",
+      "id": "lenin_kichi-1952-01-16-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-16-02.tif"
+    },
+    {
+      "date": "1952-01-16",
+      "git_blob": "89a0b6abb596b5ca5b752101266905e038cdd6e6",
+      "id": "lenin_kichi-1952-01-16-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-16-03.tif"
+    },
+    {
+      "date": "1952-01-16",
+      "git_blob": "089546f152b191f46ef2838a9612a27ed0c7023d",
+      "id": "lenin_kichi-1952-01-16-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-16-04.tif"
+    },
+    {
+      "date": "1952-01-18",
+      "git_blob": "84e92029b83f163558d61ad66a56313913f78f26",
+      "id": "lenin_kichi-1952-01-18-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-18-01.tif"
+    },
+    {
+      "date": "1952-01-18",
+      "git_blob": "d6041152a8d5d7afe941d937b44efba2f44f004a",
+      "id": "lenin_kichi-1952-01-18-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-18-02.tif"
+    },
+    {
+      "date": "1952-01-18",
+      "git_blob": "49fc566d1e3ef125f9498586496dd8fd5120112d",
+      "id": "lenin_kichi-1952-01-18-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-18-03.tif"
+    },
+    {
+      "date": "1952-01-18",
+      "git_blob": "2824c8116ed15bb32dda55dbcd3b2d427ed6773c",
+      "id": "lenin_kichi-1952-01-18-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-18-04.tif"
+    },
+    {
+      "date": "1952-01-19",
+      "git_blob": "ca819e08bc74fbf26a7d40d77b1afc41be094c9a",
+      "id": "lenin_kichi-1952-01-19-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-19-01.tif"
+    },
+    {
+      "date": "1952-01-19",
+      "git_blob": "474ec6695e79c40299ea65e2d62c170812698913",
+      "id": "lenin_kichi-1952-01-19-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-19-02.tif"
+    },
+    {
+      "date": "1952-01-19",
+      "git_blob": "2bc9675df63dcadd181d70d44a3411e25d107d07",
+      "id": "lenin_kichi-1952-01-19-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-19-03.tif"
+    },
+    {
+      "date": "1952-01-20",
+      "git_blob": "1c934aadd7fbd1864d030f429eae0d451e0260b1",
+      "id": "lenin_kichi-1952-01-20-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-20-01.tif"
+    },
+    {
+      "date": "1952-01-20",
+      "git_blob": "3fbbd6906a504faf9d99a681b90584f4a8dc80b0",
+      "id": "lenin_kichi-1952-01-20-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-20-02.tif"
+    },
+    {
+      "date": "1952-01-20",
+      "git_blob": "30e05a221ca716feb8d6356d2a0c5948e59d03ba",
+      "id": "lenin_kichi-1952-01-20-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-20-03.tif"
+    },
+    {
+      "date": "1952-01-20",
+      "git_blob": "9ced0f8a5be51a9c03fdebbf8be4355d8af351f3",
+      "id": "lenin_kichi-1952-01-20-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-20-04.tif"
+    },
+    {
+      "date": "1952-01-21",
+      "git_blob": "2f8a20d3e4791b8b54372287c3faa24195caaab1",
+      "id": "lenin_kichi-1952-01-21-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-21-01.tif"
+    },
+    {
+      "date": "1952-01-21",
+      "git_blob": "2dd4e9c2b3a1cd657cf11ef97afdb6cc0561103b",
+      "id": "lenin_kichi-1952-01-21-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-21-02.tif"
+    },
+    {
+      "date": "1952-01-21",
+      "git_blob": "aa3d54911ab9a6a5129fabe74d8a7fe58bf72579",
+      "id": "lenin_kichi-1952-01-21-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-21-03.tif"
+    },
+    {
+      "date": "1952-01-21",
+      "git_blob": "9ccc8c771023ea4e827a570bdc7b6eb60c9b365e",
+      "id": "lenin_kichi-1952-01-21-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-21-04.tif"
+    },
+    {
+      "date": "1952-01-22",
+      "git_blob": "ab4bd90c946eb6a1b77d8920457d2dda5e3de4dd",
+      "id": "lenin_kichi-1952-01-22-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-22-01.tif"
+    },
+    {
+      "date": "1952-01-22",
+      "git_blob": "37bd2921481eb50de0cebb349a8252b40323ec3b",
+      "id": "lenin_kichi-1952-01-22-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-22-02.tif"
+    },
+    {
+      "date": "1952-01-22",
+      "git_blob": "258219d842d0f56488212b50e57538a31aa9c791",
+      "id": "lenin_kichi-1952-01-22-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-22-03.tif"
+    },
+    {
+      "date": "1952-01-22",
+      "git_blob": "0747616838fe76fe5a8f4f00f6ed5f3945635de3",
+      "id": "lenin_kichi-1952-01-22-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-22-04.tif"
+    },
+    {
+      "date": "1952-01-24",
+      "git_blob": "8edf5e357c05bd547e79d6f53bbde53e752e8986",
+      "id": "lenin_kichi-1952-01-24-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-24-01.tif"
+    },
+    {
+      "date": "1952-01-24",
+      "git_blob": "56353c3d0e5694c5cbf92b3f971bff852a862b13",
+      "id": "lenin_kichi-1952-01-24-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-24-02.tif"
+    },
+    {
+      "date": "1952-01-24",
+      "git_blob": "44ce0cef2a0763d31adc7445d97da5303849a53a",
+      "id": "lenin_kichi-1952-01-24-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-24-03.tif"
+    },
+    {
+      "date": "1952-01-24",
+      "git_blob": "d0220d8f7271e504981ffd27e29dd5f18eb3b11b",
+      "id": "lenin_kichi-1952-01-24-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-24-04.tif"
+    },
+    {
+      "date": "1952-01-25",
+      "git_blob": "e2862f66744ef79cbaaa228ebae86db95bf808e6",
+      "id": "lenin_kichi-1952-01-25-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-25-01.tif"
+    },
+    {
+      "date": "1952-01-25",
+      "git_blob": "a3bd0e62308824f4eae4b9dd9f2ceb5258e4b1f6",
+      "id": "lenin_kichi-1952-01-25-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-25-02.tif"
+    },
+    {
+      "date": "1952-01-25",
+      "git_blob": "35cd6f5a7c73a875b3ed88124d2770b91bf657c5",
+      "id": "lenin_kichi-1952-01-25-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-25-03.tif"
+    },
+    {
+      "date": "1952-01-25",
+      "git_blob": "beb73d78c72f8f8fbf5879cd47414e861560ca8d",
+      "id": "lenin_kichi-1952-01-25-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-25-04.tif"
+    },
+    {
+      "date": "1952-01-26",
+      "git_blob": "2cc83620ae594703b0f415d7798d9b246446f0aa",
+      "id": "lenin_kichi-1952-01-26-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-26-01.tif"
+    },
+    {
+      "date": "1952-01-26",
+      "git_blob": "f4d3901674365930723bdb2bb3032717d2a61001",
+      "id": "lenin_kichi-1952-01-26-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-26-02.tif"
+    },
+    {
+      "date": "1952-01-26",
+      "git_blob": "0bf8924495110f1e34e5b885682f166eadbb3583",
+      "id": "lenin_kichi-1952-01-26-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-26-03.tif"
+    },
+    {
+      "date": "1952-01-27",
+      "git_blob": "237afc1b63f4a2f88bd8fad2edbaafd18ee11802",
+      "id": "lenin_kichi-1952-01-27-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-27-01.tif"
+    },
+    {
+      "date": "1952-01-27",
+      "git_blob": "a7355e2c742805719af735f17ed93ae9a5732b9c",
+      "id": "lenin_kichi-1952-01-27-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-27-03.tif"
+    },
+    {
+      "date": "1952-01-27",
+      "git_blob": "ae9d5470077f798367d19fe618da7b498e4ceaab",
+      "id": "lenin_kichi-1952-01-27-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-27-04.tif"
+    },
+    {
+      "date": "1952-01-29",
+      "git_blob": "384adfebaaca255b0ceaaa5ec912222b47b6a09e",
+      "id": "lenin_kichi-1952-01-29-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-29-01.tif"
+    },
+    {
+      "date": "1952-01-29",
+      "git_blob": "0ee7a01b8ad0aceb9460eddc27f033072dcee5bc",
+      "id": "lenin_kichi-1952-01-29-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-29-02.tif"
+    },
+    {
+      "date": "1952-01-29",
+      "git_blob": "be63af020bd26e1c1c0e22f0641e2e27ecf391b3",
+      "id": "lenin_kichi-1952-01-29-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-29-03.tif"
+    },
+    {
+      "date": "1952-01-29",
+      "git_blob": "549120409656393d85b8f4d738f7e78482c945e7",
+      "id": "lenin_kichi-1952-01-29-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-29-04.tif"
+    },
+    {
+      "date": "1952-01-30",
+      "git_blob": "37c1ec11e260a3d03e8299ef7e2cb293ec64a554",
+      "id": "lenin_kichi-1952-01-30-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-30-01.tif"
+    },
+    {
+      "date": "1952-01-30",
+      "git_blob": "65b3411ca8587bbf2c3a0a1d570d5e6325abbd36",
+      "id": "lenin_kichi-1952-01-30-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-30-02.tif"
+    },
+    {
+      "date": "1952-01-30",
+      "git_blob": "e4dc719d199eeef335d4429f3e0dfa49965623e9",
+      "id": "lenin_kichi-1952-01-30-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-30-03.tif"
+    },
+    {
+      "date": "1952-01-30",
+      "git_blob": "813da061a54bf5ba2c50de731bd23d9058dd97e6",
+      "id": "lenin_kichi-1952-01-30-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-01-30-04.tif"
+    },
+    {
+      "date": "1952-02-01",
+      "git_blob": "4a8c61f8ff5271b55539ad8a999dd10d7fb9a915",
+      "id": "lenin_kichi-1952-02-01-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-01-03.tif"
+    },
+    {
+      "date": "1952-02-01",
+      "git_blob": "279923fe779d2fd581a04c4fa02a5bfa25491204",
+      "id": "lenin_kichi-1952-02-01-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-01-04.tif"
+    },
+    {
+      "date": "1952-02-03",
+      "git_blob": "3a8e96ab17037ac4c758d45bdd0b3d9caba4db9f",
+      "id": "lenin_kichi-1952-02-03-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-03-01.tif"
+    },
+    {
+      "date": "1952-02-03",
+      "git_blob": "5d95e06cee3f26219f5cb2317456f46cd00e06cf",
+      "id": "lenin_kichi-1952-02-03-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-03-02.tif"
+    },
+    {
+      "date": "1952-02-03",
+      "git_blob": "7c5143e02d8038d8659bda04a80db83d0c4e08dd",
+      "id": "lenin_kichi-1952-02-03-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-03-03.tif"
+    },
+    {
+      "date": "1952-02-03",
+      "git_blob": "01bf94cccce7c6c0cb80ee5ba9544c2fa82bfd1e",
+      "id": "lenin_kichi-1952-02-03-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-03-04.tif"
+    },
+    {
+      "date": "1952-02-05",
+      "git_blob": "2bd9ab62b429bea379d3b608e786d644baf3d205",
+      "id": "lenin_kichi-1952-02-05-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-05-01.tif"
+    },
+    {
+      "date": "1952-02-05",
+      "git_blob": "41ba80e4ffa4af8166caf1412d1d3dfc4d726b3a",
+      "id": "lenin_kichi-1952-02-05-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-05-02.tif"
+    },
+    {
+      "date": "1952-02-05",
+      "git_blob": "b0186d583bdae0c6beb22825f49a51705d389cef",
+      "id": "lenin_kichi-1952-02-05-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-05-03.tif"
+    },
+    {
+      "date": "1952-02-05",
+      "git_blob": "0aa7b532ba520bacbe373a258242be7d5f503ebb",
+      "id": "lenin_kichi-1952-02-05-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-05-04.tif"
+    },
+    {
+      "date": "1952-02-06",
+      "git_blob": "ba8431375db1e2ae77e84dc016e94ff8b4a9b2ff",
+      "id": "lenin_kichi-1952-02-06-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-06-01.tif"
+    },
+    {
+      "date": "1952-02-06",
+      "git_blob": "8409d37f2c86ae7921cd03330f3be38ef0995111",
+      "id": "lenin_kichi-1952-02-06-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-06-03.tif"
+    },
+    {
+      "date": "1952-02-06",
+      "git_blob": "99de4da96af0eeacea7f18ab00073e0447a7b16b",
+      "id": "lenin_kichi-1952-02-06-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-06-04.tif"
+    },
+    {
+      "date": "1952-02-08",
+      "git_blob": "87701ad49fe3574ceac2ba97bb3db6b6725c74b7",
+      "id": "lenin_kichi-1952-02-08-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-08-01.tif"
+    },
+    {
+      "date": "1952-02-08",
+      "git_blob": "4d915d6e83a6752705509a89b10b0b5fb84ef0e7",
+      "id": "lenin_kichi-1952-02-08-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-08-02.tif"
+    },
+    {
+      "date": "1952-02-08",
+      "git_blob": "3d27ce24e029761e3c10763993d03a79fdf51f93",
+      "id": "lenin_kichi-1952-02-08-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-08-03.tif"
+    },
+    {
+      "date": "1952-02-08",
+      "git_blob": "763a3e184ab24c80e5d2edeaec98288106a1b3b3",
+      "id": "lenin_kichi-1952-02-08-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-08-04.tif"
+    },
+    {
+      "date": "1952-02-09",
+      "git_blob": "559fadf0e3e92cf0b0ee737b3c29d9385f3a0269",
+      "id": "lenin_kichi-1952-02-09-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-09-01.tif"
+    },
+    {
+      "date": "1952-02-09",
+      "git_blob": "6c7c79f76db546f4d471a308eb660d5de4f1fe00",
+      "id": "lenin_kichi-1952-02-09-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-09-02.tif"
+    },
+    {
+      "date": "1952-02-09",
+      "git_blob": "7b523e64208edd90f66c8e15dd5ecbb1e600bcbd",
+      "id": "lenin_kichi-1952-02-09-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-09-03.tif"
+    },
+    {
+      "date": "1952-02-10",
+      "git_blob": "2ef0051d4531300f607b101fb6a72cb8e3a0d7e9",
+      "id": "lenin_kichi-1952-02-10-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-10-01.tif"
+    },
+    {
+      "date": "1952-02-10",
+      "git_blob": "7049f03a303b6fb661e17a69c5b074a23bf6ba32",
+      "id": "lenin_kichi-1952-02-10-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-10-02.tif"
+    },
+    {
+      "date": "1952-02-10",
+      "git_blob": "88e39428aa068cdf5fc9b97217e0a11847d9a85e",
+      "id": "lenin_kichi-1952-02-10-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-10-03.tif"
+    },
+    {
+      "date": "1952-02-10",
+      "git_blob": "51dbfb3d146709f8b59ee38f3e1c666042d3d9b4",
+      "id": "lenin_kichi-1952-02-10-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-10-04.tif"
+    },
+    {
+      "date": "1952-02-12",
+      "git_blob": "95bdba4525db4f9d6dafbe5fd0607c6c97a30ce8",
+      "id": "lenin_kichi-1952-02-12-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-12-01.tif"
+    },
+    {
+      "date": "1952-02-12",
+      "git_blob": "4ce24da65cd154205aaf499e12a1da36d08c3717",
+      "id": "lenin_kichi-1952-02-12-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-12-03.tif"
+    },
+    {
+      "date": "1952-02-12",
+      "git_blob": "1dc5d83693684a25beb02662d524307d07fb7fb8",
+      "id": "lenin_kichi-1952-02-12-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-12-04.tif"
+    },
+    {
+      "date": "1952-02-13",
+      "git_blob": "3c70d97a15596ab7b6845fba1e85cfba5f7076fc",
+      "id": "lenin_kichi-1952-02-13-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-13-01.tif"
+    },
+    {
+      "date": "1952-02-13",
+      "git_blob": "3c28304d0f18a54bde66f6a7ce450ba706a6ccc5",
+      "id": "lenin_kichi-1952-02-13-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-13-02.tif"
+    },
+    {
+      "date": "1952-02-13",
+      "git_blob": "dc9d3bc75f18b644c6b9e51a12f3001d00840f68",
+      "id": "lenin_kichi-1952-02-13-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-13-03.tif"
+    },
+    {
+      "date": "1952-02-13",
+      "git_blob": "135d42d73c41ba9419fbfbd79a9350388a2ea7ea",
+      "id": "lenin_kichi-1952-02-13-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-13-04.tif"
+    },
+    {
+      "date": "1952-02-15",
+      "git_blob": "a396f13fc02158d56da9f23a8f1332c507723af8",
+      "id": "lenin_kichi-1952-02-15-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-15-01.tif"
+    },
+    {
+      "date": "1952-02-15",
+      "git_blob": "e84a5e38c611ec974511372fdb499d7c6066f414",
+      "id": "lenin_kichi-1952-02-15-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-15-04.tif"
+    },
+    {
+      "date": "1952-02-16",
+      "git_blob": "6d49894ea24c47fea012e9f2c4ee39bdeda7ee41",
+      "id": "lenin_kichi-1952-02-16-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-16-01.tif"
+    },
+    {
+      "date": "1952-02-16",
+      "git_blob": "b0fdbd450fc06a059ef06ebe75950f13f769b144",
+      "id": "lenin_kichi-1952-02-16-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-16-02.tif"
+    },
+    {
+      "date": "1952-02-16",
+      "git_blob": "dfa548d581caf44260b287efffc5683d9c3ed304",
+      "id": "lenin_kichi-1952-02-16-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-16-03.tif"
+    },
+    {
+      "date": "1952-02-16",
+      "git_blob": "2a7b9d3523d0845ea9a23bba2b256bf409489a50",
+      "id": "lenin_kichi-1952-02-16-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-16-04.tif"
+    },
+    {
+      "date": "1952-02-17",
+      "git_blob": "f071a7f17ff29a72bf68824d14408aa61ef384fb",
+      "id": "lenin_kichi-1952-02-17-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-17-02.tif"
+    },
+    {
+      "date": "1952-02-17",
+      "git_blob": "964bda72e569c4d12bf3fad876bf4a91fd2dd813",
+      "id": "lenin_kichi-1952-02-17-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-17-03.tif"
+    },
+    {
+      "date": "1952-02-17",
+      "git_blob": "27bd557ed77548083a79ad4e5625bd79369a1a4e",
+      "id": "lenin_kichi-1952-02-17-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-17-04.tif"
+    },
+    {
+      "date": "1952-02-19",
+      "git_blob": "c6a54864c78f95215f0d9dabbf45aadad16bb7d1",
+      "id": "lenin_kichi-1952-02-19-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-19-01.tif"
+    },
+    {
+      "date": "1952-02-19",
+      "git_blob": "3322460f871ea2d05d78586bfd9d4b97fa626355",
+      "id": "lenin_kichi-1952-02-19-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-19-02.tif"
+    },
+    {
+      "date": "1952-02-19",
+      "git_blob": "ecf70be109d9b2742957b4c985bdd04fce000289",
+      "id": "lenin_kichi-1952-02-19-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-19-03.tif"
+    },
+    {
+      "date": "1952-02-19",
+      "git_blob": "49cd0580a17feb246311bff7ea3104c48effa21e",
+      "id": "lenin_kichi-1952-02-19-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-19-04.tif"
+    },
+    {
+      "date": "1952-02-20",
+      "git_blob": "f56d36499b32f63a3a9bbc487449c137b7b65786",
+      "id": "lenin_kichi-1952-02-20-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-20-01.tif"
+    },
+    {
+      "date": "1952-02-20",
+      "git_blob": "1f8327c3324406e5e623599f302b6fd7bd2d6689",
+      "id": "lenin_kichi-1952-02-20-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-20-02.tif"
+    },
+    {
+      "date": "1952-02-20",
+      "git_blob": "70306e0d65a8d531f81be8ee04c13300ebef5d20",
+      "id": "lenin_kichi-1952-02-20-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-20-03.tif"
+    },
+    {
+      "date": "1952-02-22",
+      "git_blob": "9cc7efa37fa104b51e4e39f2d034a8f0d5dd42b5",
+      "id": "lenin_kichi-1952-02-22-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-22-01.tif"
+    },
+    {
+      "date": "1952-02-22",
+      "git_blob": "43086475777e5587ac30d08d81ae91348ecc7342",
+      "id": "lenin_kichi-1952-02-22-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-22-02.tif"
+    },
+    {
+      "date": "1952-02-22",
+      "git_blob": "118be50b2f77bafb1f74e5fd4690b907f65493bc",
+      "id": "lenin_kichi-1952-02-22-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-22-03.tif"
+    },
+    {
+      "date": "1952-02-22",
+      "git_blob": "b7b61ff5034fc8decc00f6a387a2e828f1743f43",
+      "id": "lenin_kichi-1952-02-22-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-22-04.tif"
+    },
+    {
+      "date": "1952-02-23",
+      "git_blob": "a85d525b67dd8062e79671451759822359cbd31e",
+      "id": "lenin_kichi-1952-02-23-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-23-01.tif"
+    },
+    {
+      "date": "1952-02-23",
+      "git_blob": "cb8ee480754a2cd47160938518aa16b392c43dbd",
+      "id": "lenin_kichi-1952-02-23-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-23-02.tif"
+    },
+    {
+      "date": "1952-02-23",
+      "git_blob": "0bcf14a76da1c61c49074a1d6229fb76b9249933",
+      "id": "lenin_kichi-1952-02-23-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-23-03.tif"
+    },
+    {
+      "date": "1952-02-23",
+      "git_blob": "18cf526482d438ce72343bf0be5ccf32ab216745",
+      "id": "lenin_kichi-1952-02-23-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-23-04.tif"
+    },
+    {
+      "date": "1952-02-24",
+      "git_blob": "fcf0ccb4da401018e44cc37d956328789e3d1b00",
+      "id": "lenin_kichi-1952-02-24-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-24-02.tif"
+    },
+    {
+      "date": "1952-02-24",
+      "git_blob": "1edaddfe6a22bf087669166e238dc293739fbc68",
+      "id": "lenin_kichi-1952-02-24-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-24-03.tif"
+    },
+    {
+      "date": "1952-02-26",
+      "git_blob": "12113f21523a361bc6ba4ffbd0e46b9273fe8eba",
+      "id": "lenin_kichi-1952-02-26-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-26-01.tif"
+    },
+    {
+      "date": "1952-02-26",
+      "git_blob": "1ec4d5c32f97c2063ee096f935da6956c24787b8",
+      "id": "lenin_kichi-1952-02-26-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-26-02.tif"
+    },
+    {
+      "date": "1952-02-26",
+      "git_blob": "ec8b6b8ac221348c51b7282243a52532ed2ce1f6",
+      "id": "lenin_kichi-1952-02-26-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-26-03.tif"
+    },
+    {
+      "date": "1952-02-27",
+      "git_blob": "08df9a55272e9990a7e440442092bb0d96c9435b",
+      "id": "lenin_kichi-1952-02-27-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-27-01.tif"
+    },
+    {
+      "date": "1952-02-27",
+      "git_blob": "f8d9b5ce82cd19727fe07eb7cfc2d6907f3d3582",
+      "id": "lenin_kichi-1952-02-27-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-27-02.tif"
+    },
+    {
+      "date": "1952-02-27",
+      "git_blob": "3775ba338a29c514b9b78fe368d727c9313b63b4",
+      "id": "lenin_kichi-1952-02-27-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-27-03.tif"
+    },
+    {
+      "date": "1952-02-27",
+      "git_blob": "bf9da5854a5a6b441d6b7c458cb20c9611ae19fa",
+      "id": "lenin_kichi-1952-02-27-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-27-04.tif"
+    },
+    {
+      "date": "1952-02-29",
+      "git_blob": "e3ca7413728897f7338dec06a0e2291c20a72b9f",
+      "id": "lenin_kichi-1952-02-29-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-29-01.tif"
+    },
+    {
+      "date": "1952-02-29",
+      "git_blob": "570099500e407bf9306b838d2c5182e7f9af1d21",
+      "id": "lenin_kichi-1952-02-29-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-29-02.tif"
+    },
+    {
+      "date": "1952-02-29",
+      "git_blob": "922cb50c3f0b6f671296b25c96a41fe9c4fb5970",
+      "id": "lenin_kichi-1952-02-29-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-02-29-04.tif"
+    },
+    {
+      "date": "1952-03-01",
+      "git_blob": "1f478bb56c0839667ace3ee5f5aa9ab52da99b5c",
+      "id": "lenin_kichi-1952-03-01-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-01-01.tif"
+    },
+    {
+      "date": "1952-03-01",
+      "git_blob": "7ffdd1cc90ff64a4de6dccb1f426b0c2f5252707",
+      "id": "lenin_kichi-1952-03-01-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-01-02.tif"
+    },
+    {
+      "date": "1952-03-01",
+      "git_blob": "ffe1da7f2cbee6c891d9886f18336a7575136352",
+      "id": "lenin_kichi-1952-03-01-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-01-03.tif"
+    },
+    {
+      "date": "1952-03-01",
+      "git_blob": "d36deb8ad96954a3b38398f12a1a80269796a0de",
+      "id": "lenin_kichi-1952-03-01-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-01-04.tif"
+    },
+    {
+      "date": "1952-03-02",
+      "git_blob": "2e9b7270025c819ebc09fbb329af48392140bb29",
+      "id": "lenin_kichi-1952-03-02-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-02-01.tif"
+    },
+    {
+      "date": "1952-03-02",
+      "git_blob": "82d51d965c01a87d071239440201c05a8043f0b6",
+      "id": "lenin_kichi-1952-03-02-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-02-02.tif"
+    },
+    {
+      "date": "1952-03-02",
+      "git_blob": "916765e22e3ba557af06d8bebed4d074ebe5f255",
+      "id": "lenin_kichi-1952-03-02-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-02-03.tif"
+    },
+    {
+      "date": "1952-03-02",
+      "git_blob": "3f9264ffc4aa3a32772852275bff67e77938830c",
+      "id": "lenin_kichi-1952-03-02-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-02-04.tif"
+    },
+    {
+      "date": "1952-03-04",
+      "git_blob": "98955db3cf36539c289e2b48ed2f5c5ba638145d",
+      "id": "lenin_kichi-1952-03-04-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-04-02.tif"
+    },
+    {
+      "date": "1952-03-04",
+      "git_blob": "02cc59d05d8ded189f77133621e9f1eed672f42b",
+      "id": "lenin_kichi-1952-03-04-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-04-03.tif"
+    },
+    {
+      "date": "1952-03-04",
+      "git_blob": "ff3423d09de03c00df98c283cc6111b4a8cac8be",
+      "id": "lenin_kichi-1952-03-04-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-04-04.tif"
+    },
+    {
+      "date": "1952-03-05",
+      "git_blob": "cf85a7dda78c5eae5e1c7acd7c06929cb8cf7198",
+      "id": "lenin_kichi-1952-03-05-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-05-01.tif"
+    },
+    {
+      "date": "1952-03-05",
+      "git_blob": "f9c8d4c18aeb1a1bcee2c81b5263f6f7b9cf82f9",
+      "id": "lenin_kichi-1952-03-05-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-05-02.tif"
+    },
+    {
+      "date": "1952-03-05",
+      "git_blob": "fa9d50df8fb125403e01aced783296949e807a8c",
+      "id": "lenin_kichi-1952-03-05-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": true,
+      "source": "lenin_kichi/1952/1952-03-05-03.tif"
+    },
+    {
+      "date": "1952-03-05",
+      "git_blob": "44ac86fcf5866819e39f3d4546e5e742f1641c57",
+      "id": "lenin_kichi-1952-03-05-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-05-04.tif"
+    },
+    {
+      "date": "1952-03-07",
+      "git_blob": "a48694c1c643d6a7a9116302a88c280ac1c0250e",
+      "id": "lenin_kichi-1952-03-07-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-07-01.tif"
+    },
+    {
+      "date": "1952-03-07",
+      "git_blob": "0ab29f5a811b26ad725df61fddfb56c17fb8a4c4",
+      "id": "lenin_kichi-1952-03-07-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-07-02.tif"
+    },
+    {
+      "date": "1952-03-07",
+      "git_blob": "d76f5e602b97152244fafbbcafb885d9cda124eb",
+      "id": "lenin_kichi-1952-03-07-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-07-03.tif"
+    },
+    {
+      "date": "1952-03-07",
+      "git_blob": "92b486a31a1a8fa4fbeac14aef96533f16790a87",
+      "id": "lenin_kichi-1952-03-07-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-07-04.tif"
+    },
+    {
+      "date": "1952-03-08",
+      "git_blob": "1d240740165e5fd5aae840238e099ab6c5cd057e",
+      "id": "lenin_kichi-1952-03-08-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-08-01.tif"
+    },
+    {
+      "date": "1952-03-08",
+      "git_blob": "736deacd0e85812d762ad35af0e77617ee9f5b32",
+      "id": "lenin_kichi-1952-03-08-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-08-02.tif"
+    },
+    {
+      "date": "1952-03-08",
+      "git_blob": "b99d4d14f455c6d0ac51e2005057335725524b6b",
+      "id": "lenin_kichi-1952-03-08-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-08-03.tif"
+    },
+    {
+      "date": "1952-03-08",
+      "git_blob": "89f768d7f521deecdefab1f13df2d9799ff17907",
+      "id": "lenin_kichi-1952-03-08-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-08-04.tif"
+    },
+    {
+      "date": "1952-03-09",
+      "git_blob": "75caa7c4a302c209f7ffe6b38337a580437bac96",
+      "id": "lenin_kichi-1952-03-09-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-09-01.tif"
+    },
+    {
+      "date": "1952-03-09",
+      "git_blob": "2807aa67b4c8aa825f5e54cb4add9b96535a4dbe",
+      "id": "lenin_kichi-1952-03-09-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-09-02.tif"
+    },
+    {
+      "date": "1952-03-09",
+      "git_blob": "39f909d5e013c0cdb98fb08315aa0e34674503af",
+      "id": "lenin_kichi-1952-03-09-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-09-03.tif"
+    },
+    {
+      "date": "1952-03-09",
+      "git_blob": "5ff711c3cea09e62ea4571b11f46a32380914592",
+      "id": "lenin_kichi-1952-03-09-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-09-04.tif"
+    },
+    {
+      "date": "1952-03-11",
+      "git_blob": "2f49b17a9baf96636a2a220282c0e9a5dc39f29c",
+      "id": "lenin_kichi-1952-03-11-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-11-01.tif"
+    },
+    {
+      "date": "1952-03-11",
+      "git_blob": "267052cf13fa402e3951e7cd42c8aa81eb64c82e",
+      "id": "lenin_kichi-1952-03-11-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-11-02.tif"
+    },
+    {
+      "date": "1952-03-11",
+      "git_blob": "1371d1ad10a53d8f64b04ac1480c9bcd7aaa8986",
+      "id": "lenin_kichi-1952-03-11-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-11-03.tif"
+    },
+    {
+      "date": "1952-03-11",
+      "git_blob": "e832797380475aecabd61567fd2b541da4aad5b7",
+      "id": "lenin_kichi-1952-03-11-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-11-04.tif"
+    },
+    {
+      "date": "1952-03-12",
+      "git_blob": "dd978737cdd1209e58cc4841768b2f58dfbe0c02",
+      "id": "lenin_kichi-1952-03-12-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-12-01.tif"
+    },
+    {
+      "date": "1952-03-12",
+      "git_blob": "8cf413486709c6fedc4f70ec1afc843754f29739",
+      "id": "lenin_kichi-1952-03-12-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-12-02.tif"
+    },
+    {
+      "date": "1952-03-12",
+      "git_blob": "a2925f079c0cc44e86327425b8ef684cb818edc1",
+      "id": "lenin_kichi-1952-03-12-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-12-03.tif"
+    },
+    {
+      "date": "1952-03-12",
+      "git_blob": "766b265d99fc8506191219dfd983860e45837e68",
+      "id": "lenin_kichi-1952-03-12-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-12-04.tif"
+    },
+    {
+      "date": "1952-03-14",
+      "git_blob": "a95ce86ddcbb159e868aa9b1e0af135d1dc6c94b",
+      "id": "lenin_kichi-1952-03-14-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-14-02.tif"
+    },
+    {
+      "date": "1952-03-14",
+      "git_blob": "ae77ecadab4040e6d26e7e63da385b4b301069ec",
+      "id": "lenin_kichi-1952-03-14-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-14-03.tif"
+    },
+    {
+      "date": "1952-03-14",
+      "git_blob": "df5bbee6408a56d7721700c82283f8e15699c31f",
+      "id": "lenin_kichi-1952-03-14-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-14-04.tif"
+    },
+    {
+      "date": "1952-03-15",
+      "git_blob": "813df1449d9fbd8a195a4afd2940c5e8d91e080c",
+      "id": "lenin_kichi-1952-03-15-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-15-04.tif"
+    },
+    {
+      "date": "1952-03-16",
+      "git_blob": "dc70c88095a41830becea66766bd64a307035b0b",
+      "id": "lenin_kichi-1952-03-16-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-16-01.tif"
+    },
+    {
+      "date": "1952-03-16",
+      "git_blob": "87178d1f82b579ebddd2a18d5366fb1b618f20f4",
+      "id": "lenin_kichi-1952-03-16-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-16-02.tif"
+    },
+    {
+      "date": "1952-03-16",
+      "git_blob": "8342c3444c9ef9505371a39eb4c865eaf7db3aa1",
+      "id": "lenin_kichi-1952-03-16-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-16-03.tif"
+    },
+    {
+      "date": "1952-03-16",
+      "git_blob": "7be1c0324f4607bd4104a6d887e59082d4847668",
+      "id": "lenin_kichi-1952-03-16-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-16-04.tif"
+    },
+    {
+      "date": "1952-03-18",
+      "git_blob": "1822116761eb3c61387b6355ec4061273fe3058c",
+      "id": "lenin_kichi-1952-03-18-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-18-01.tif"
+    },
+    {
+      "date": "1952-03-18",
+      "git_blob": "66458de81583eb7c71f88bfd7b1be2651c5ef0d1",
+      "id": "lenin_kichi-1952-03-18-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-18-02.tif"
+    },
+    {
+      "date": "1952-03-18",
+      "git_blob": "42d769642899a2847faeaf8ea707f3f189eebe2f",
+      "id": "lenin_kichi-1952-03-18-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-18-03.tif"
+    },
+    {
+      "date": "1952-03-18",
+      "git_blob": "588b645a5d50bf5dcadef54e84ebe8f9428a27f9",
+      "id": "lenin_kichi-1952-03-18-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-18-04.tif"
+    },
+    {
+      "date": "1952-03-19",
+      "git_blob": "b8627a1f178d9be5976d4642dffe1ca845d96540",
+      "id": "lenin_kichi-1952-03-19-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-19-01.tif"
+    },
+    {
+      "date": "1952-03-19",
+      "git_blob": "e7c5075095a1012367664fc0bf8bed026c7e1eaf",
+      "id": "lenin_kichi-1952-03-19-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-19-03.tif"
+    },
+    {
+      "date": "1952-03-19",
+      "git_blob": "dde7a084d8bf4822dbb61b597d75c0a3d7030a36",
+      "id": "lenin_kichi-1952-03-19-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-19-04.tif"
+    },
+    {
+      "date": "1952-03-21",
+      "git_blob": "61ec69a7da1f6caeb808b70f46225e2ab32114ad",
+      "id": "lenin_kichi-1952-03-21-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-21-01.tif"
+    },
+    {
+      "date": "1952-03-21",
+      "git_blob": "35643939eeb1265123b203645ae2b801e98e3606",
+      "id": "lenin_kichi-1952-03-21-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-21-02.tif"
+    },
+    {
+      "date": "1952-03-21",
+      "git_blob": "e2203f021ea457409d17949902dd85b932cd296b",
+      "id": "lenin_kichi-1952-03-21-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-21-03.tif"
+    },
+    {
+      "date": "1952-03-21",
+      "git_blob": "2fd579d87caaed91e634a6e2a9b77fbec482e5c5",
+      "id": "lenin_kichi-1952-03-21-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-21-04.tif"
+    },
+    {
+      "date": "1952-03-22",
+      "git_blob": "53da2429f9149090a0292232da48e0a5c6f7ada6",
+      "id": "lenin_kichi-1952-03-22-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-22-02.tif"
+    },
+    {
+      "date": "1952-03-22",
+      "git_blob": "19fe9b96713d0736ae84190b7d910313ab8b6346",
+      "id": "lenin_kichi-1952-03-22-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-22-03.tif"
+    },
+    {
+      "date": "1952-03-22",
+      "git_blob": "a148a986e7225368ab6747c0bdc65cc7039c0ff4",
+      "id": "lenin_kichi-1952-03-22-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-22-04.tif"
+    },
+    {
+      "date": "1952-03-23",
+      "git_blob": "6f787d96e8248eb8588abf03026373ce44f2a39c",
+      "id": "lenin_kichi-1952-03-23-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-23-01.tif"
+    },
+    {
+      "date": "1952-03-23",
+      "git_blob": "aa7927e53d5a15a2a508065064b39f3e7a147ba2",
+      "id": "lenin_kichi-1952-03-23-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-23-02.tif"
+    },
+    {
+      "date": "1952-03-23",
+      "git_blob": "d022cfdb112ddd18eb14e106a48806169c8c0839",
+      "id": "lenin_kichi-1952-03-23-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-23-03.tif"
+    },
+    {
+      "date": "1952-03-23",
+      "git_blob": "27255387be6aeb52d814d335fdce5c4d12f9ff3b",
+      "id": "lenin_kichi-1952-03-23-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-23-04.tif"
+    },
+    {
+      "date": "1952-03-25",
+      "git_blob": "9c4461d5286782e1ac8cf9c60f3713d5fa3990c2",
+      "id": "lenin_kichi-1952-03-25-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-25-01.tif"
+    },
+    {
+      "date": "1952-03-25",
+      "git_blob": "66b85b8c569118dedf47345cfc8205f95d7ea6f3",
+      "id": "lenin_kichi-1952-03-25-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-25-02.tif"
+    },
+    {
+      "date": "1952-03-25",
+      "git_blob": "c65164b5782a5d90a19a14cd26e25c50380918d3",
+      "id": "lenin_kichi-1952-03-25-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-25-03.tif"
+    },
+    {
+      "date": "1952-03-25",
+      "git_blob": "3b869d5ec1211f2e9f8b0012c5a98b0e36d0bcb2",
+      "id": "lenin_kichi-1952-03-25-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-25-04.tif"
+    },
+    {
+      "date": "1952-03-26",
+      "git_blob": "30fa6bf9282040f0451cab118160745ec1f839b5",
+      "id": "lenin_kichi-1952-03-26-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-26-02.tif"
+    },
+    {
+      "date": "1952-03-26",
+      "git_blob": "64946446f464f4efbaae594e34c48c4ad12766b1",
+      "id": "lenin_kichi-1952-03-26-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-26-04.tif"
+    },
+    {
+      "date": "1952-03-28",
+      "git_blob": "798404c62500e1caff73d353fdf70bb03e56fcf4",
+      "id": "lenin_kichi-1952-03-28-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-28-01.tif"
+    },
+    {
+      "date": "1952-03-28",
+      "git_blob": "ff76cd15ce8bcf5d4d090f3491ea9caf06a7f0c6",
+      "id": "lenin_kichi-1952-03-28-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-28-02.tif"
+    },
+    {
+      "date": "1952-03-28",
+      "git_blob": "d785ad14695ed7452974075c9b22f8b886c6194e",
+      "id": "lenin_kichi-1952-03-28-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-28-03.tif"
+    },
+    {
+      "date": "1952-03-28",
+      "git_blob": "0ca4142fce7c45706a216f6582fe9e7b9e99a53e",
+      "id": "lenin_kichi-1952-03-28-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-28-04.tif"
+    },
+    {
+      "date": "1952-03-29",
+      "git_blob": "3c9bd5d729751b79e197d69a2a433e2a79e034a3",
+      "id": "lenin_kichi-1952-03-29-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-29-01.tif"
+    },
+    {
+      "date": "1952-03-29",
+      "git_blob": "294d6aab1ac7e6e2b4f9699348697b5279dd2f48",
+      "id": "lenin_kichi-1952-03-29-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-29-02.tif"
+    },
+    {
+      "date": "1952-03-29",
+      "git_blob": "dbad472e67418665bb30f86f97feaeaa4c2e4f38",
+      "id": "lenin_kichi-1952-03-29-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-29-03.tif"
+    },
+    {
+      "date": "1952-03-30",
+      "git_blob": "e85830d5d68c7864ca178bbd5f3285e20cd6ff64",
+      "id": "lenin_kichi-1952-03-30-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-30-01.tif"
+    },
+    {
+      "date": "1952-03-30",
+      "git_blob": "5d23d9dfccd838452bddd0aab6b9993b1f5ed04c",
+      "id": "lenin_kichi-1952-03-30-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-03-30-02.tif"
+    },
+    {
+      "date": "1952-04-01",
+      "git_blob": "fc5e7bce54c09db13de9c3c7978a5f11fed2e6f2",
+      "id": "lenin_kichi-1952-04-01-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-04-01-03.tif"
+    },
+    {
+      "date": "1952-04-01",
+      "git_blob": "5d5fafea7abd6f630cb14bc92be0d3950bfc6d3f",
+      "id": "lenin_kichi-1952-04-01-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-04-01-04.tif"
+    },
+    {
+      "date": "1952-04-02",
+      "git_blob": "b4252d4473dbb970694a8555c759aedfbd4d1b64",
+      "id": "lenin_kichi-1952-04-02-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-04-02-02.tif"
+    },
+    {
+      "date": "1952-08-01",
+      "git_blob": "0e2f0a8add14ebe2caef6b29462c8cc3bc82dc35",
+      "id": "lenin_kichi-1952-08-01-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-08-01-02.tif"
+    },
+    {
+      "date": "1952-08-05",
+      "git_blob": "49ae6ea1901ea319ca561e41955c28fdc3e2d4b4",
+      "id": "lenin_kichi-1952-08-05-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-08-05-02.tif"
+    },
+    {
+      "date": "1952-11-07",
+      "git_blob": "1197f7690ba069cd0c4d7f47465feadb43da8601",
+      "id": "lenin_kichi-1952-11-07-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-11-07-01.tif"
+    },
+    {
+      "date": "1952-12-05",
+      "git_blob": "13e139750bec57e86a4488bab1f2c739956ae6aa",
+      "id": "lenin_kichi-1952-12-05-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1952/1952-12-05-01.tif"
+    },
+    {
+      "date": "1953-01-01",
+      "git_blob": "ce71a61cb8a18aa439d1fae0f717842c2172d043",
+      "id": "lenin_kichi-1953-01-01-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-01-01.tif"
+    },
+    {
+      "date": "1953-01-01",
+      "git_blob": "d19cccd7bf0201f759f71a697e8911ad50069f79",
+      "id": "lenin_kichi-1953-01-01-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-01-02.tif"
+    },
+    {
+      "date": "1953-01-01",
+      "git_blob": "daccbe46657da757afeaa293dfe17bc52e2ad6f3",
+      "id": "lenin_kichi-1953-01-01-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-01-03.tif"
+    },
+    {
+      "date": "1953-01-01",
+      "git_blob": "0cd861c27219c08fa89f29c8154dd28def5efdd2",
+      "id": "lenin_kichi-1953-01-01-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-01-04.tif"
+    },
+    {
+      "date": "1953-01-03",
+      "git_blob": "23e6fe42996470d04e54d06a343ce28e22cdc553",
+      "id": "lenin_kichi-1953-01-03-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-03-01.tif"
+    },
+    {
+      "date": "1953-01-03",
+      "git_blob": "e3cc8b80b573556e8efb906ed708ac076b5be266",
+      "id": "lenin_kichi-1953-01-03-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-03-02.tif"
+    },
+    {
+      "date": "1953-01-03",
+      "git_blob": "bf9a37754e22604a4ef563e39a73adb78a38063a",
+      "id": "lenin_kichi-1953-01-03-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-03-03.tif"
+    },
+    {
+      "date": "1953-01-03",
+      "git_blob": "495aa60b4f994ea9678fc48d6c13ff8daafa9efa",
+      "id": "lenin_kichi-1953-01-03-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-03-04.tif"
+    },
+    {
+      "date": "1953-01-04",
+      "git_blob": "ee5eb05743fc7afe2ab6ce5cde0c9aafd6fb7c99",
+      "id": "lenin_kichi-1953-01-04-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-04-01.tif"
+    },
+    {
+      "date": "1953-01-04",
+      "git_blob": "501fb76e18b90e41a85865fb66ffcc1c4d0e61b1",
+      "id": "lenin_kichi-1953-01-04-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-04-03.tif"
+    },
+    {
+      "date": "1953-01-06",
+      "git_blob": "cc23fb36a21394079aa0d8e13f6ab5633de8ae58",
+      "id": "lenin_kichi-1953-01-06-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-06-02.tif"
+    },
+    {
+      "date": "1953-01-06",
+      "git_blob": "50f780321d9c2c6ed8d4d1907dd54feb3b35055e",
+      "id": "lenin_kichi-1953-01-06-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-06-03.tif"
+    },
+    {
+      "date": "1953-01-07",
+      "git_blob": "de106d452e2be69fc51d70f1e889e0bf56048cf2",
+      "id": "lenin_kichi-1953-01-07-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-07-01.tif"
+    },
+    {
+      "date": "1953-01-07",
+      "git_blob": "fc17c9f94ebf7b5cfb73d27a05b612096596a00c",
+      "id": "lenin_kichi-1953-01-07-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-07-02.tif"
+    },
+    {
+      "date": "1953-01-20",
+      "git_blob": "87988f9d7d7b7204af22ac9b65539aeb57cb29fd",
+      "id": "lenin_kichi-1953-01-20-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-01-20-02.tif"
+    },
+    {
+      "date": "1953-03-06",
+      "git_blob": "1fb56d07730b6b8d273d3915d37f29c9c9a851ce",
+      "id": "lenin_kichi-1953-03-06-5",
+      "page": 5,
+      "paper": "lenin_kichi",
+      "pilot": true,
+      "source": "lenin_kichi/1953/1953-03-06-05.tif"
+    },
+    {
+      "date": "1953-03-25",
+      "git_blob": "af3a6d6e75a3ca36c81dead99799a9934e8876f8",
+      "id": "lenin_kichi-1953-03-25-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-03-25-01.tif"
+    },
+    {
+      "date": "1953-04-14",
+      "git_blob": "4251dd63d030af5340b0605268cfef4c221f48f4",
+      "id": "lenin_kichi-1953-04-14-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-04-14-03.tif"
+    },
+    {
+      "date": "1953-05-08",
+      "git_blob": "4f79c023afcad4ede0257c9881b9f4ea36cbc7ac",
+      "id": "lenin_kichi-1953-05-08-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-05-08-02.tif"
+    },
+    {
+      "date": "1953-05-09",
+      "git_blob": "1d413993f82697bc1ec5f1b2ac869196dbffd1a3",
+      "id": "lenin_kichi-1953-05-09-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-05-09-02.tif"
+    },
+    {
+      "date": "1953-05-13",
+      "git_blob": "5b7cbd7e102b8aaaada0519835d5367d3d68fb1d",
+      "id": "lenin_kichi-1953-05-13-2",
+      "page": 2,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-05-13-02.tif"
+    },
+    {
+      "date": "1953-05-13",
+      "git_blob": "e470ec2c1ad7561ae9be7abd317d5a52ed114ed2",
+      "id": "lenin_kichi-1953-05-13-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-05-13-04.tif"
+    },
+    {
+      "date": "1953-07-19",
+      "git_blob": "82a4be643c9499dcd758da920b21032c68bdb989",
+      "id": "lenin_kichi-1953-07-19-3",
+      "page": 3,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-07-19-03.tif"
+    },
+    {
+      "date": "1953-07-19",
+      "git_blob": "642b8e28f1d7400d3b08c30ef742d2c4bc63cfc9",
+      "id": "lenin_kichi-1953-07-19-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-07-19-04.tif"
+    },
+    {
+      "date": "1953-09-23",
+      "git_blob": "4c63ae0a47ec45b44e913b7e6a8aaa0749ad6291",
+      "id": "lenin_kichi-1953-09-23-4",
+      "page": 4,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-09-23-04.tif"
+    },
+    {
+      "date": "1953-11-07",
+      "git_blob": "38e1f4144a783a8f48c8de0f480cc813a9c195f0",
+      "id": "lenin_kichi-1953-11-07-1",
+      "page": 1,
+      "paper": "lenin_kichi",
+      "pilot": false,
+      "source": "lenin_kichi/1953/1953-11-07-01.tif"
+    },
+    {
+      "date": "1932-01-10",
+      "git_blob": "39b2af309171a54bc541b200077bea6f9d8b79ca",
+      "id": "seonbong-1932-01-10-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": true,
+      "source": "seonbong/1932.01.10-1.jpg"
+    },
+    {
+      "date": "1932-01-10",
+      "git_blob": "186cc201ffe62be9c870e8ded2e61b4640c68deb",
+      "id": "seonbong-1932-01-10-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.10-2.jpg"
+    },
+    {
+      "date": "1932-01-10",
+      "git_blob": "509ddd011246f7aa6b8ba3f52348a33d4a42149a",
+      "id": "seonbong-1932-01-10-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.10-3.jpg"
+    },
+    {
+      "date": "1932-01-10",
+      "git_blob": "76fef6644f750c9b4da5f2371b54271b55de0e7f",
+      "id": "seonbong-1932-01-10-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.10-4.jpg"
+    },
+    {
+      "date": "1932-01-12",
+      "git_blob": "bd1e43ce77763e9441ca06e24438c53ab8118a45",
+      "id": "seonbong-1932-01-12-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.12-1.jpg"
+    },
+    {
+      "date": "1932-01-12",
+      "git_blob": "d5de9b2fa56bbba0af3436d0f51f7b3bb4886c51",
+      "id": "seonbong-1932-01-12-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.12-2.jpg"
+    },
+    {
+      "date": "1932-01-12",
+      "git_blob": "8b7000050afbaa422171e570885ee791eaa2a76b",
+      "id": "seonbong-1932-01-12-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.12-3.jpg"
+    },
+    {
+      "date": "1932-01-12",
+      "git_blob": "ba3148cd3a28010d6eed45edfa77f862a142d9c0",
+      "id": "seonbong-1932-01-12-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.12-4.jpg"
+    },
+    {
+      "date": "1932-01-14",
+      "git_blob": "26567a16b5e9581b8427826fcd92f95d16c46f26",
+      "id": "seonbong-1932-01-14-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.14-1.jpg"
+    },
+    {
+      "date": "1932-01-14",
+      "git_blob": "1eb598eec8ade2b4f31540fa3da8542f2001a2a2",
+      "id": "seonbong-1932-01-14-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.14-2.jpg"
+    },
+    {
+      "date": "1932-01-14",
+      "git_blob": "f685beb3e757b1e973f118f048a5d7c8fe9a0aae",
+      "id": "seonbong-1932-01-14-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.14-3.jpg"
+    },
+    {
+      "date": "1932-01-14",
+      "git_blob": "6363c8b2d2822035ee03f6e349041561c93b3ee3",
+      "id": "seonbong-1932-01-14-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.14-4.jpg"
+    },
+    {
+      "date": "1932-01-16",
+      "git_blob": "ed4b1fab346a00fe000cb9c11999344cf65b3c46",
+      "id": "seonbong-1932-01-16-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.16-1.jpg"
+    },
+    {
+      "date": "1932-01-16",
+      "git_blob": "2c08e4c08635cf7f1b46391f138eec982fe1cf5a",
+      "id": "seonbong-1932-01-16-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.16-2.jpg"
+    },
+    {
+      "date": "1932-01-16",
+      "git_blob": "1dc0305570deeed27b117165b784e941fb775dc4",
+      "id": "seonbong-1932-01-16-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.16-3.jpg"
+    },
+    {
+      "date": "1932-01-16",
+      "git_blob": "9ef0fb2dbfaf4f2c9c5ca2548673f8c794bea397",
+      "id": "seonbong-1932-01-16-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.16-4.jpg"
+    },
+    {
+      "date": "1932-01-18",
+      "git_blob": "879e789bd9968f794ce02fb32469b039f28dfdfb",
+      "id": "seonbong-1932-01-18-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.18-1.jpg"
+    },
+    {
+      "date": "1932-01-18",
+      "git_blob": "5dc16fb307023562afcc11537a32c438e4a80ac2",
+      "id": "seonbong-1932-01-18-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.18-2.jpg"
+    },
+    {
+      "date": "1932-01-18",
+      "git_blob": "6f93d1fd4f30afb64ad27b4e2c7c2ccc1419d882",
+      "id": "seonbong-1932-01-18-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.18-3.jpg"
+    },
+    {
+      "date": "1932-01-18",
+      "git_blob": "4032ef65dae1d8640bfeeec93e75aded052ed13e",
+      "id": "seonbong-1932-01-18-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.18-4.jpg"
+    },
+    {
+      "date": "1932-01-20",
+      "git_blob": "8fbcb8240bdb2898f2588a004004e25b541cc164",
+      "id": "seonbong-1932-01-20-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.20-1.jpg"
+    },
+    {
+      "date": "1932-01-20",
+      "git_blob": "eb48088180bccbd0f2a82326bed1f5b4a1074514",
+      "id": "seonbong-1932-01-20-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.20-2.jpg"
+    },
+    {
+      "date": "1932-01-20",
+      "git_blob": "895c4ff9714c0b1625a82ab028b48858591ea860",
+      "id": "seonbong-1932-01-20-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.20-3.jpg"
+    },
+    {
+      "date": "1932-01-20",
+      "git_blob": "092debeab696475827b4674b4f59854c0388f81b",
+      "id": "seonbong-1932-01-20-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.20-4.jpg"
+    },
+    {
+      "date": "1932-01-22",
+      "git_blob": "fd7bff8ebf22885e4374c3fa238e1962362bdff1",
+      "id": "seonbong-1932-01-22-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.22-1.jpg"
+    },
+    {
+      "date": "1932-01-22",
+      "git_blob": "f0b996c62170c36253dd4032156c84f54f1b3d18",
+      "id": "seonbong-1932-01-22-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.22-2.jpg"
+    },
+    {
+      "date": "1932-01-22",
+      "git_blob": "5f88184f8a91503e83932f9fd2a5f4a1393314d8",
+      "id": "seonbong-1932-01-22-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.22-3.jpg"
+    },
+    {
+      "date": "1932-01-22",
+      "git_blob": "eb34bfc31881cc4f395ebdd7f08a22cf6e8fd041",
+      "id": "seonbong-1932-01-22-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.22-4.jpg"
+    },
+    {
+      "date": "1932-01-24",
+      "git_blob": "9f996c603fef3bf8d67349fc2f2ce095c363d095",
+      "id": "seonbong-1932-01-24-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.24-1.jpg"
+    },
+    {
+      "date": "1932-01-24",
+      "git_blob": "38fb0e1e563282e613aa9c8ea062e742f808431e",
+      "id": "seonbong-1932-01-24-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.24-2.jpg"
+    },
+    {
+      "date": "1932-01-24",
+      "git_blob": "90c26f0c60a5bce63a1d214bcd30aaa0a41f7acd",
+      "id": "seonbong-1932-01-24-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.24-3.jpg"
+    },
+    {
+      "date": "1932-01-24",
+      "git_blob": "ecd1aa8efb370bc187ceb7312cb39134d24ec9b8",
+      "id": "seonbong-1932-01-24-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.24-4.jpg"
+    },
+    {
+      "date": "1932-01-26",
+      "git_blob": "29db24d240b463fa1eeed4da5a472d2ec3a863be",
+      "id": "seonbong-1932-01-26-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.26-1.jpg"
+    },
+    {
+      "date": "1932-01-26",
+      "git_blob": "508ea88a82b05bd79d6cc2d24e5b32d94381bccc",
+      "id": "seonbong-1932-01-26-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.26-2.jpg"
+    },
+    {
+      "date": "1932-01-26",
+      "git_blob": "e5aa26fa902223f749e96ff4b139fe4754009286",
+      "id": "seonbong-1932-01-26-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.26-3.jpg"
+    },
+    {
+      "date": "1932-01-26",
+      "git_blob": "02363d0f48da1e27bc35d476f4863a444b6187e8",
+      "id": "seonbong-1932-01-26-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.01.26-4.jpg"
+    },
+    {
+      "date": "1932-02-08",
+      "git_blob": "bb2f4c07ec0e0ec0e8e51ceac5e920bbe1507f37",
+      "id": "seonbong-1932-02-08-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.02.08-1.jpg"
+    },
+    {
+      "date": "1932-02-08",
+      "git_blob": "204ed22929230f3b8c89a523f321184a4274468a",
+      "id": "seonbong-1932-02-08-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": true,
+      "source": "seonbong/1932.02.08-2.jpg"
+    },
+    {
+      "date": "1932-02-08",
+      "git_blob": "7f2feaaecabc6f2bb6871a068ee419b76ed79827",
+      "id": "seonbong-1932-02-08-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.02.08-3.jpg"
+    },
+    {
+      "date": "1932-02-08",
+      "git_blob": "c72435fc77e73a456d92eecc383f00a5dae7909e",
+      "id": "seonbong-1932-02-08-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.02.08-4.jpg"
+    },
+    {
+      "date": "1932-02-10",
+      "git_blob": "8ccfaa9df5599f5e96470434b979216633a9965b",
+      "id": "seonbong-1932-02-10-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.02.10-1.jpg"
+    },
+    {
+      "date": "1932-02-10",
+      "git_blob": "2633040c12fb44f3b82ba9de85e5d5f46c831438",
+      "id": "seonbong-1932-02-10-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.02.10-2.jpg"
+    },
+    {
+      "date": "1932-02-10",
+      "git_blob": "42e016d71f211aff136a960b56b88d20e3da5bc6",
+      "id": "seonbong-1932-02-10-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.02.10-3.jpg"
+    },
+    {
+      "date": "1932-02-10",
+      "git_blob": "ee406df28d0924a851dd73609fb04917a815357b",
+      "id": "seonbong-1932-02-10-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.02.10-4.jpg"
+    },
+    {
+      "date": "1932-02-12",
+      "git_blob": "eacb2cbbe28a0822478033a927313e0965e23060",
+      "id": "seonbong-1932-02-12-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.02.12-1.jpg"
+    },
+    {
+      "date": "1932-02-12",
+      "git_blob": "454a675d3e8bf47131cf244b78d75d041d0c32ad",
+      "id": "seonbong-1932-02-12-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.02.12-2.jpg"
+    },
+    {
+      "date": "1932-02-12",
+      "git_blob": "5caa8090af96818069230de1db3f66237dee971c",
+      "id": "seonbong-1932-02-12-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.02.12-3.jpg"
+    },
+    {
+      "date": "1932-02-12",
+      "git_blob": "47c3e85f6dc27890689f050977c72200125f22dd",
+      "id": "seonbong-1932-02-12-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.02.12-4.jpg"
+    },
+    {
+      "date": "1932-04-08",
+      "git_blob": "d938e6efa3ef1cfd8352762187336243b55fb7fc",
+      "id": "seonbong-1932-04-08-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.08-1.jpg"
+    },
+    {
+      "date": "1932-04-08",
+      "git_blob": "fa57dc68ad41850014857d0eca20d8e496802c14",
+      "id": "seonbong-1932-04-08-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.08-2.jpg"
+    },
+    {
+      "date": "1932-04-08",
+      "git_blob": "dc6c64b3477cb2c8660de10dd71aed21a224ef42",
+      "id": "seonbong-1932-04-08-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.08-3.jpg"
+    },
+    {
+      "date": "1932-04-08",
+      "git_blob": "1ba64ab243777e0b54f26cccbbeccabcb9244ab0",
+      "id": "seonbong-1932-04-08-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.08-4.jpg"
+    },
+    {
+      "date": "1932-04-10",
+      "git_blob": "b78443166da70dd70462002fa56291cbfd8dd9e8",
+      "id": "seonbong-1932-04-10-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.10-1.jpg"
+    },
+    {
+      "date": "1932-04-10",
+      "git_blob": "9aeb757bd2cbca1f72daff3a623d7da101c879b9",
+      "id": "seonbong-1932-04-10-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.10-2.jpg"
+    },
+    {
+      "date": "1932-04-10",
+      "git_blob": "7a765de2391ee3b753a5c6d75c6c38481ea14774",
+      "id": "seonbong-1932-04-10-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.10-3.jpg"
+    },
+    {
+      "date": "1932-04-10",
+      "git_blob": "ef75fb3aee1c8887c835fd2282a8bcf60e2353fc",
+      "id": "seonbong-1932-04-10-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.10-4.jpg"
+    },
+    {
+      "date": "1932-04-12",
+      "git_blob": "69b20b069da49739a2594ea8239b8e59b8bf9a3b",
+      "id": "seonbong-1932-04-12-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.12-1.jpg"
+    },
+    {
+      "date": "1932-04-12",
+      "git_blob": "9e4d90c1216b22c60d3b8183f5717ac9debe4d4c",
+      "id": "seonbong-1932-04-12-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.12-2.jpg"
+    },
+    {
+      "date": "1932-04-12",
+      "git_blob": "cc196f13036451cdfd0d8e8c727b6743a9b47695",
+      "id": "seonbong-1932-04-12-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.12-3.jpg"
+    },
+    {
+      "date": "1932-04-12",
+      "git_blob": "c6f800674bf9cf25f001e056a3a310b09fc94af0",
+      "id": "seonbong-1932-04-12-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.12-4.jpg"
+    },
+    {
+      "date": "1932-04-16",
+      "git_blob": "db88f1de77f3b1066c31573ac9ce0f2c538e0329",
+      "id": "seonbong-1932-04-16-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.16-1.jpg"
+    },
+    {
+      "date": "1932-04-16",
+      "git_blob": "23dc2ad1a52e78630cf1d9383444ce3a66e4f96a",
+      "id": "seonbong-1932-04-16-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.16-2.jpg"
+    },
+    {
+      "date": "1932-04-16",
+      "git_blob": "cb18e73a4ea76396d087a4fdd06c8e4a90f12ac4",
+      "id": "seonbong-1932-04-16-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.16-3.jpg"
+    },
+    {
+      "date": "1932-04-16",
+      "git_blob": "d17e336014cc58dac8a2d790903d60be5be52b80",
+      "id": "seonbong-1932-04-16-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.16-4.jpg"
+    },
+    {
+      "date": "1932-04-18",
+      "git_blob": "6ebedef4be351e0cee7b6fbf1622e066025d8308",
+      "id": "seonbong-1932-04-18-1",
+      "page": 1,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.18-1.jpg"
+    },
+    {
+      "date": "1932-04-18",
+      "git_blob": "63d30227fd782093b986ae19749464f3350df6ae",
+      "id": "seonbong-1932-04-18-2",
+      "page": 2,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.18-2.jpg"
+    },
+    {
+      "date": "1932-04-18",
+      "git_blob": "19ac8ccf0a277719b11baf7b7b3b4eb58a5a302f",
+      "id": "seonbong-1932-04-18-3",
+      "page": 3,
+      "paper": "seonbong",
+      "pilot": false,
+      "source": "seonbong/1932.04.18-3.jpg"
+    },
+    {
+      "date": "1932-04-18",
+      "git_blob": "1f85fb11ff6f4031261d74b6e7e4ffb4afa5275a",
+      "id": "seonbong-1932-04-18-4",
+      "page": 4,
+      "paper": "seonbong",
+      "pilot": true,
+      "source": "seonbong/1932.04.18-4.jpg"
+    }
+  ],
+  "frames": [
+    {
+      "counts": {
+        "a": 25,
+        "b": 25,
+        "disputed": 22,
+        "final": 25,
+        "nontext": 0,
+        "paired": 25,
+        "spans": 5,
+        "tentative": 32,
+        "text": 25
+      },
+      "frame": 1,
+      "id": "seonbong-1932-01-10-1",
+      "image_sha256": "412a0dfffd3a43200f5b9f9729bc6455a347d52a2135521f201da155bd1f1107",
+      "sha256": "a2197088e05e365100b54b2a9a9715083c353af75170069cddee6dd1cdbcd5ec",
+      "source": "seonbong/1932.01.10-1.jpg",
+      "stale": false,
+      "status": "reviewed"
+    },
+    {
+      "counts": {
+        "a": 18,
+        "b": 18,
+        "disputed": 16,
+        "final": 18,
+        "nontext": 0,
+        "paired": 18,
+        "tentative": 25,
+        "text": 18
+      },
+      "frame": 1,
+      "id": "seonbong-1932-02-08-2",
+      "image_sha256": "1472ee6dba976a35a204789e8303c159baa312dd758e59ee9012fb95a448ad83",
+      "sha256": "fed339d231a4932dcc433a7f092b473c6866bfd9df46ffc9b0a043303f294160",
+      "source": "seonbong/1932.02.08-2.jpg",
+      "stale": false,
+      "status": "reviewed"
+    },
+    {
+      "counts": {
+        "a": 44,
+        "b": 44,
+        "disputed": 36,
+        "final": 44,
+        "nontext": 0,
+        "paired": 44,
+        "spans": 2,
+        "tentative": 7,
+        "text": 44,
+        "unreadable": 4
+      },
+      "frame": 1,
+      "id": "seonbong-1932-04-18-4",
+      "image_sha256": "f04eedd3af9ece57d00902a85b3464f6543449c69990e6a6f2e2732dd94764bc",
+      "sha256": "8be1b91c837f920dc0e7395b0539368968eb6752f87fb6dfff8e2d574fdbe77e",
+      "source": "seonbong/1932.04.18-4.jpg",
+      "stale": false,
+      "status": "reviewed"
+    },
+    {
+      "counts": {
+        "a": 18,
+        "b": 18,
+        "disputed": 14,
+        "final": 18,
+        "nontext": 1,
+        "paired": 18,
+        "tentative": 4,
+        "text": 18
+      },
+      "frame": 1,
+      "id": "lenin_kichi-1952-01-03-1",
+      "image_sha256": "f9834e49ae27c0e25a2aaad30495785f2e71efd122303c56de6b71f23d05eb5d",
+      "sha256": "1b72ac2676d69b509e04d4ca77a4d1b76ed59d554421ded74117577c54169883",
+      "source": "lenin_kichi/1952/1952-01-03-01.tif",
+      "stale": false,
+      "status": "reviewed"
+    },
+    {
+      "counts": {
+        "a": 16,
+        "b": 16,
+        "disputed": 13,
+        "final": 16,
+        "nontext": 0,
+        "paired": 16,
+        "tentative": 4,
+        "text": 16
+      },
+      "frame": 1,
+      "id": "lenin_kichi-1952-03-05-3",
+      "image_sha256": "65c422fb8f91e08efc379b5ff8647bb726e667e5613e1ea755f298618b4c59a0",
+      "sha256": "d83a4a465b7c9a31913d401cfd2f92321c0d6084088ab8df3afc3fed08a32fd2",
+      "source": "lenin_kichi/1952/1952-03-05-03.tif",
+      "stale": false,
+      "status": "reviewed"
+    },
+    {
+      "counts": {
+        "a": 22,
+        "b": 22,
+        "disputed": 13,
+        "final": 22,
+        "nontext": 1,
+        "paired": 22,
+        "tentative": 5,
+        "text": 22
+      },
+      "frame": 1,
+      "id": "lenin_kichi-1953-03-06-5",
+      "image_sha256": "65f70dee7edd2553d5da58fd569edb7089b7ef164fc5788181337497e0222987",
+      "sha256": "d72a684fec87ef1ceb72a53555ffb633f757c0056ab8273a2705e2a5e397521c",
+      "source": "lenin_kichi/1953/1953-03-06-05.tif",
+      "stale": false,
+      "status": "reviewed"
+    }
+  ],
+  "generated": {
+    "ocr/lenin_kichi/1952/1952-01-03.txt": "db599fcf59965082ee4465b9765010e197c6d12b8ed0fd2a39e448dae28287cd",
+    "ocr/lenin_kichi/1952/1952-03-05.txt": "3c04aa7e76be5b30344928e86c9006c409a4c0d21d1bd2f99605bfe8739583d2",
+    "ocr/lenin_kichi/1952/lenin_kichi-1952-01-03-1.json": "74b8ba327f85d3b3d8cbe406ab1d1cdf0ad15c9955d3dd52dcc0d8a5c8d38f99",
+    "ocr/lenin_kichi/1952/lenin_kichi-1952-01-03-1.txt": "db599fcf59965082ee4465b9765010e197c6d12b8ed0fd2a39e448dae28287cd",
+    "ocr/lenin_kichi/1952/lenin_kichi-1952-03-05-3.json": "8643334b9ed18610c3e8f218488b01400c70360343b1a6a4b1b3bd7c667c8c1f",
+    "ocr/lenin_kichi/1952/lenin_kichi-1952-03-05-3.txt": "3c04aa7e76be5b30344928e86c9006c409a4c0d21d1bd2f99605bfe8739583d2",
+    "ocr/lenin_kichi/1953/1953-03-06.txt": "7ba28b38322ab0cc0ae309ae73c29c65e3d5fde1191346bc78878ed9e50584d5",
+    "ocr/lenin_kichi/1953/lenin_kichi-1953-03-06-5.json": "f74abcd6ee9b7a68425e76682c86594f43b1ec07449b836c61496008de7bfa56",
+    "ocr/lenin_kichi/1953/lenin_kichi-1953-03-06-5.txt": "7ba28b38322ab0cc0ae309ae73c29c65e3d5fde1191346bc78878ed9e50584d5",
+    "ocr/lenin_kichi/lenin_kichi.txt": "e09222c1b8489eaad28a0e3a4d440e2543c34cbfac2833a3562b3ec1537fd236",
+    "ocr/seonbong/1932/1932-01-10.txt": "f03074af719b7346a8c445f35c1cd8f38597bf7d1a1191389ed485a59f7539e5",
+    "ocr/seonbong/1932/1932-02-08.txt": "189da2f448779c022bfb351abc27915175d98d9b592fcb43373ab461fb18e891",
+    "ocr/seonbong/1932/1932-04-18.txt": "1e92d3f6c76b9c0a83d3f2b19ad644b83797156583cca50e20798b66bea6fea2",
+    "ocr/seonbong/1932/seonbong-1932-01-10-1.json": "0ddbebcb59751b287554ebd460986a60554540cdc73d7fccfcad0058f7d2fc5c",
+    "ocr/seonbong/1932/seonbong-1932-01-10-1.txt": "f03074af719b7346a8c445f35c1cd8f38597bf7d1a1191389ed485a59f7539e5",
+    "ocr/seonbong/1932/seonbong-1932-02-08-2.json": "d34e936f2623580e7cc40decf28f619b09ea2ec44dcf0729e7abc97776ba3d41",
+    "ocr/seonbong/1932/seonbong-1932-02-08-2.txt": "189da2f448779c022bfb351abc27915175d98d9b592fcb43373ab461fb18e891",
+    "ocr/seonbong/1932/seonbong-1932-04-18-4.json": "8013c25a56ad1fc163a68acd12bca908d51269eac622ebc250668c89aba0d668",
+    "ocr/seonbong/1932/seonbong-1932-04-18-4.txt": "1e92d3f6c76b9c0a83d3f2b19ad644b83797156583cca50e20798b66bea6fea2",
+    "ocr/seonbong/seonbong.txt": "c2b62d0d32e96f10b9712c3bc09160f5f1114db150c842d6804352661d970fd2"
+  },
+  "issues": [
+    {
+      "date": "1932-01-10",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-01-12",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-01-14",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-01-16",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-01-18",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-01-20",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-01-22",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-01-24",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-01-26",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-02-08",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-02-10",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-02-12",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-04-08",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-04-10",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-04-12",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-04-16",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1932-04-18",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "seonbong",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-01",
+      "pages": [
+        1,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        2
+      ]
+    },
+    {
+      "date": "1952-01-03",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-04",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-05",
+      "pages": [
+        2,
+        3
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "1952-01-06",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-08",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-09",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-11",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-12",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-13",
+      "pages": [
+        1,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        2
+      ]
+    },
+    {
+      "date": "1952-01-15",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-16",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-18",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-19",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        4
+      ]
+    },
+    {
+      "date": "1952-01-20",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-21",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-22",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-24",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-25",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-26",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        4
+      ]
+    },
+    {
+      "date": "1952-01-27",
+      "pages": [
+        1,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        2
+      ]
+    },
+    {
+      "date": "1952-01-29",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-01-30",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-02-01",
+      "pages": [
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1952-02-03",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-02-05",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-02-06",
+      "pages": [
+        1,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        2
+      ]
+    },
+    {
+      "date": "1952-02-08",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-02-09",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        4
+      ]
+    },
+    {
+      "date": "1952-02-10",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-02-12",
+      "pages": [
+        1,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        2
+      ]
+    },
+    {
+      "date": "1952-02-13",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-02-15",
+      "pages": [
+        1,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1952-02-16",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-02-17",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1
+      ]
+    },
+    {
+      "date": "1952-02-19",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-02-20",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        4
+      ]
+    },
+    {
+      "date": "1952-02-22",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-02-23",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-02-24",
+      "pages": [
+        2,
+        3
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "1952-02-26",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        4
+      ]
+    },
+    {
+      "date": "1952-02-27",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-02-29",
+      "pages": [
+        1,
+        2,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        3
+      ]
+    },
+    {
+      "date": "1952-03-01",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-03-02",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-03-04",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1
+      ]
+    },
+    {
+      "date": "1952-03-05",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-03-07",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-03-08",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-03-09",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-03-11",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-03-12",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-03-14",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1
+      ]
+    },
+    {
+      "date": "1952-03-15",
+      "pages": [
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1952-03-16",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-03-18",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-03-19",
+      "pages": [
+        1,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        2
+      ]
+    },
+    {
+      "date": "1952-03-21",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-03-22",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1
+      ]
+    },
+    {
+      "date": "1952-03-23",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-03-25",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-03-26",
+      "pages": [
+        2,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1952-03-28",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1952-03-29",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        4
+      ]
+    },
+    {
+      "date": "1952-03-30",
+      "pages": [
+        1,
+        2
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1952-04-01",
+      "pages": [
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1952-04-02",
+      "pages": [
+        2
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1952-08-01",
+      "pages": [
+        2
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1952-08-05",
+      "pages": [
+        2
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1952-11-07",
+      "pages": [
+        1
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1952-12-05",
+      "pages": [
+        1
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1953-01-01",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1953-01-03",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": []
+    },
+    {
+      "date": "1953-01-04",
+      "pages": [
+        1,
+        3
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "1953-01-06",
+      "pages": [
+        2,
+        3
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "1953-01-07",
+      "pages": [
+        1,
+        2
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1953-01-20",
+      "pages": [
+        2
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1953-03-06",
+      "pages": [
+        5
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1953-03-25",
+      "pages": [
+        1
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1953-04-14",
+      "pages": [
+        3
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "date": "1953-05-08",
+      "pages": [
+        2
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1953-05-09",
+      "pages": [
+        2
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1953-05-13",
+      "pages": [
+        2,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1953-07-19",
+      "pages": [
+        3,
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1953-09-23",
+      "pages": [
+        4
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1953-11-07",
+      "pages": [
+        1
+      ],
+      "paper": "lenin_kichi",
+      "unrepresented": [
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}
