@@ -3088,6 +3088,44 @@ Speckles and a dark angular mark below the left end of the header rule are clear
 **r29** The vertical in the first syllable is interrupted near its middle.
 
 
+## Lenin Kichi · 1952-01-15 · file page 2
+
+Several horizontal defects continue across gutters and through the upper right halftone. Irregular black marks enter from the right edge.
+
+**r04** The upper scan edge clips the tops of strokes across the date.
+
+**r06** Parallel lines cross 금 구역내 and the rest of line 12. Ink fills parts of the initials on line 28.
+
+**r07** Horizontal lines run through the feet of 석회 80똔을 and 운반.
+
+**r10** A thin horizontal passes through the place name and committee name. The first syllable of the last line is heavily inked.
+
+**r11** The thin line across the adjoining column continues through 축산업자들은.
+
+**r13** A double line grazes the top of 방비료 수집. A fine line passes under 검열하며.
+
+**r16** Two black lines cross the first caption line, through the tops of the city name.
+
+**r19** The initial doubled consonant is thin and irregular on the left.
+
+- [r19 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-15-2/r19/1) `⟦따?⟧쓰 쁘레쓰클리세.`
+**r22** A fine line crosses 심엇댓다.
+
+**r24** Horizontal streaks cut through 선택한 께나프 종자를 종일, with heavy ink at 한.
+
+**r25** The type after МК is broken at the top. Horizontal streaks cut through line 50 and a dark edge mark comes close to 우리 below it. The block after 투쟁 has merged strokes.
+
+- [r25 · line 38 · ⟦찌?⟧](../viewer/index.html#lenin_kichi-1952-01-15-2/r25/1) `는데, 처음에는 „⟦찌?⟧또와“타곡`
+- [r25 · line 39 · ⟦1?⟧](../viewer/index.html#lenin_kichi-1952-01-15-2/r25/2) `기로 타작하고 다음에는 „МК⟦1?⟧`
+- [r25 · line 55 · ⟦세?⟧](../viewer/index.html#lenin_kichi-1952-01-15-2/r25/3) `고수확을 위한 투쟁⟦세?⟧서 과`
+**r27** Ink spread obscures the interior of the place name on line 10. Horizontal streaks cross 명이 있다 and the rest of line 24.
+
+- [r27 · line 10 · ⟦위?⟧](../viewer/index.html#lenin_kichi-1952-01-15-2/r27/1) `마아따시 까가노⟦위?⟧츠구역 사`
+**r28** Streaks cross 조국전 불구자 112명 near the column foot.
+
+**r29** Horizontal streaks touch the bottom of the line ending 기관 및 just above 직업동맹단체들은.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

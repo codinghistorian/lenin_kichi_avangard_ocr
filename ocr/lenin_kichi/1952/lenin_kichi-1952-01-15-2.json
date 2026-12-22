@@ -1,0 +1,473 @@
+{
+  "counts": {
+    "a": 29,
+    "b": 29,
+    "disputed": 15,
+    "final": 29,
+    "nontext": 1,
+    "paired": 29,
+    "tentative": 5,
+    "text": 29
+  },
+  "date": "1952-01-15",
+  "frame": 1,
+  "git_blob": "7dacf18998a5cda3cd9db908032d361ecf39e858",
+  "height": 4524,
+  "id": "lenin_kichi-1952-01-15-2",
+  "image": "reviewed/lenin_kichi-1952-01-15-2.png",
+  "image_sha256": "f3ed5b8ada9aad08b9e4c9791d5bd03a9fde398a787abe2beefb3114d79fcbad",
+  "page": 2,
+  "page_note": "Several horizontal defects continue across gutters and through the upper right halftone. Irregular black marks enter from the right edge.",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        104,
+        3,
+        173,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 2 면"
+    },
+    {
+      "bbox": [
+        1121,
+        3,
+        230,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        1999,
+        0,
+        256,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 11(1963)"
+    },
+    {
+      "bbox": [
+        2699,
+        0,
+        384,
+        41
+      ],
+      "damage": "The upper scan edge clips the tops of strokes across the date.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 15일"
+    },
+    {
+      "bbox": [
+        243,
+        115,
+        850,
+        201
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "급속전환이 요구되는\n파 종 준 비"
+    },
+    {
+      "bbox": [
+        19,
+        330,
+        623,
+        2049
+      ],
+      "damage": "Parallel lines cross 금 구역내 and the rest of line 12. Ink fills parts of the initials on line 28.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "body",
+      "marks": [],
+      "text": "잘라가스구역 꼴호스들에\n서는 파종준비에 등한하기때\n문에 년년히 파종을 지연시\n기며 또한 이로 말미아마\n수확고가 대단 낮은것이다.\n이것은 위선 구역농업부 지\n도자들이 꼴호스들에서의 파\n종준비사업 여하를 일상적으\n로 검열하지않는 결과이다.\n꼴호스들은 종곡을 계획\n대로 준비하지 못하엿다. 지\n금 구역내 꼴호스들에는 각\n종 종곡 5700여쩬뜨네르가 부\n족된다. 그런데 꼴호스 및\n구역 지도자들은 종곡을 보\n충할데 대하여 전혀 관심하\n지않으며 이미 저장한 종곡\n도 제때에 세정하지않는다.\n실례를 들면 쓰딸린,몰로또\n브, „딴“ 꼴호스들에서는,보\n리, 귀밀, 기장이와 기타 종\n자세정에〕착수하지도않엇으며\n깔 맑쓰 꼴호스에서는 저장한\n채밀종곡 70여쩬뜨네르를 지\n금까지 세정하지않엇다.\n농기수선도 또한 이러한\n상태에 있다. 까라께뜨께ㄴ\n엠떼쓰는 지난 사분기에 뜨\n락또르 27대를 수선할대신에\n겨우 14대를 수선하엿으며\n가닥이, 파종기 및 꿀찌와또\n르 수선이 대단 지연된다.\n꼴호스들에서도 농기수선\n에 전혀 주목하지않는다. 지\n금까지 말가닥이 51채, 걸기\n187개, 수레 39채 및 기타 농\n구들을 수선하지않엇다.\n금년도에 구역내 꼴호스"
+    },
+    {
+      "bbox": [
+        658,
+        330,
+        619,
+        1985
+      ],
+      "damage": "Horizontal lines run through the feet of 석회 80똔을 and 운반.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "들에서는 지방비료 17천똔을\n준비하여 운반하여야할것이\n다. 그런데 이때까지 전혀\n지방비료 70똔을 준비하엿\n다. 꼴호스들에서는 지난가을\n에 받은 광물비료 근 2천여똔\n을 실어가지않고 철로근방에\n3—4개월간 그냥 적치하여\n두고 있으며 또한 다량의 비\n료가 손실되엿다. 깔리닌 꼴\n호스는 질소비료와 과린산\n석회 80똔을 지금까지 운반\n하지않엇다.\n구역내 꼴호스들은 해마\n다 관개수 부족으로 인하여\n큰 란관을 격는다. 그러나 관\n개망 시설에 대하여서는 지\n금까지 누구던지 근심조차하\n지않는다. 구역내 기본 대돌\n인 쓰딸린, „크슬—사르마“,\n„마다니야트“ 및 몰로또브 대\n돌중에서 쓰딸린 및 „마다니\n야트“ 대돌들은 조금도 수선\n되지못하엿다. 요즘에 쓰딸린\n대돌로 물이 흐른다. 그것\n은 대돌수문이 파손된 까닭\n이다. 그런데 대돌은 어떻게\n수선할셈인가?\n구역내에서 두해채 거듭\n낮은 수확을 받은 원인이 곳\n관개수가 보장되지못한데 있\n다. 그러나 구역지도자들\n은 이것을 경윤으로 삼지않\n는다.\n구역 당 및 쏘베트 기\n관, 농업부와 엠떼쓰 지도자\n들은 파종준비에서 새 전환\n을 이르키어야 할것이다."
+    },
+    {
+      "bbox": [
+        926,
+        2316,
+        290,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "byline",
+      "marks": [],
+      "text": "—본사기자—"
+    },
+    {
+      "bbox": [
+        299,
+        2421,
+        687,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "headline",
+      "marks": [],
+      "text": "선전 순회 브리가다"
+    },
+    {
+      "bbox": [
+        26,
+        2498,
+        622,
+        259
+      ],
+      "damage": "A thin horizontal passes through the place name and committee name. The first syllable of the last line is heavily inked.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "치알리 구역당위원회와\n구역집행위원회는 레닌 사망\n기념일에 제한 선전순회 브리\n가다를 구역내 꼴호스 축산\n페르마들에 보내엿다."
+    },
+    {
+      "bbox": [
+        665,
+        2491,
+        617,
+        258
+      ],
+      "damage": "The thin line across the adjoining column continues through 축산업자들은.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "축산업자들은 „레닌은\n1918년도에“란 영화를 구경\n할것이며 레닌의 생애와 활동\n에 대한 담화를 들을것이다."
+    },
+    {
+      "bbox": [
+        1338,
+        115,
+        561,
+        195
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "headline",
+      "marks": [],
+      "text": "비료를 계획대\n로 준비하라"
+    },
+    {
+      "bbox": [
+        1297,
+        324,
+        615,
+        2313
+      ],
+      "damage": "A double line grazes the top of 방비료 수집. A fine line passes under 검열하며.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "각종 비료, 그중에서 특\n히 지방비료는 농작물의 수\n확고 향상에 있어 아조 큰\n의의를 가지엿다. 선진 꼴호\n스들은 지방비료를 원만히\n리용함으로써 농작물의 수확\n고를 현저히 향상시긴다.\n그렇지만 일부 구역농업\n부 및 꼴호스 지도자들이\n아직까지 지방비료 수집 및\n운반에 심중한 주목을 돌리\n지않는 사실이 적지않다. 지\n방비료 수집 및 그의 운반\n계획을 전주를 통하여 아직\n어방없이 실행한것을 이것\n으로밖에는 더 설명할수 없\n는것이다.\n잘라가스, 까르막치, 카\n살리 및 아랄구역 꼴호스들\n은 실제에 있어서 지방비료\n를 전원에 운반하는 일에\n착수하지않엇다.\n카사흐 공화국 대신의회\n와 카사흐쓰딴 볼쉐위크 공산\n당 중앙위원회는 꼴호스 전원\n에 지방비료와 광물비료를\n내는데 중요한 의의를 부여\n하면서 각개 꼴호스로 하여\n금 동기간에 지방비료 수집\n및 운반계획을 절대 실행하\n도록 보장할 책임을 쏘베트\n및 농업기관들에 부담시기\n엿다.\n지방비료와 광물비료를\n더욱 효과있게 리용하기 위\n하여 꼴호스들에서는 립상\n유기—광물비료와 혼성비료를\n준비하여야 할것이다.\n농업부 전문가들은 각개\n꼴호스에서의 지방비료 운반\n계획 실행여부를 일상적으로\n검열하며 지방비료를 옳게\n보관하는데 특별한 주목을 돌\n리어야 할것이다."
+    },
+    {
+      "bbox": [
+        1393,
+        2637,
+        432,
+        106
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "byline",
+      "marks": [],
+      "text": "주농업국 농업기사장\n마하노보"
+    },
+    {
+      "bbox": [
+        1976,
+        934,
+        1181,
+        174
+      ],
+      "damage": "Two black lines cross the first caption line, through the tops of the city name.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "caption",
+      "marks": [],
+      "text": "벨로루씨야 공화국. 보브루이쓰크시에는 농촌\n건축 십장을 양성하는 일년제 학교가 설립되엿다.\n량년간에 학교는 십장—건축가 근 200명을 양성하엿다."
+    },
+    {
+      "bbox": [
+        1976,
+        1113,
+        1156,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "caption",
+      "marks": [],
+      "text": "사진에는: 학교강실. 청강생들이 꼴호스 축사들의"
+    },
+    {
+      "bbox": [
+        1976,
+        1164,
+        530,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "caption",
+      "marks": [],
+      "text": "모형을 연구하는 광경."
+    },
+    {
+      "bbox": [
+        2689,
+        1160,
+        422,
+        57
+      ],
+      "damage": "The initial doubled consonant is thin and irregular on the left.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦따?⟧",
+          "offset": 0
+        }
+      ],
+      "text": "⟦따?⟧쓰 쁘레쓰클리세."
+    },
+    {
+      "bbox": [
+        2066,
+        1253,
+        1021,
+        108
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "께나프 종자의 높은 수확"
+    },
+    {
+      "bbox": [
+        2196,
+        1368,
+        710,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "byline",
+      "marks": [],
+      "text": "분조장 최 이완 동무의 담"
+    },
+    {
+      "bbox": [
+        1937,
+        1451,
+        618,
+        1475
+      ],
+      "damage": "A fine line crosses 심엇댓다.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "따스께ㄴ트주 하칠칙구역\n쓰딸린 꼴호스는 1948년도에\n일갈이 무성하던,이전 진털밭\n자리에 조직되엿다.\n나는 그해말에 이 꼴호\n스에 들엇는데, 1949년도에\n꼴호스 집행부는 나를 분\n조장으로 임명하엿다. 지금\n나의 분조에서는 박 엘레나,\n최 크쎄냐, 박일선 동무들이\n일하고 있다.\n1951년도에 우리 분조는\n께나프 10,5가를 파종하엿는\n데 위선 분조는 께나프 종\n자의 고수확을 위한 투쟁에\n전체 힘을 다하엿섯다. 우리\n분조는 류쩨르나를 심엇던\n밭을 끝칼을 단 뜨락또르 가\n닥이로 깊이 30싼찌메뜨르가\n되게 추경한 밭에 께나프를\n심엇댓다.\n그런데 우리 분조가 지단\n을 특허 깊게 추경한 리유는\n첫재로,우리가 맡은 지단은\n지하수가 깊게 섯고; 둘재\n로, 류쩨르나 긁이기때문에\n토양이 매우 비옥하엿던것\n이다."
+    },
+    {
+      "bbox": [
+        2060,
+        2932,
+        362,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "춘기 전원작업"
+    },
+    {
+      "bbox": [
+        1939,
+        3014,
+        621,
+        1472
+      ],
+      "damage": "Horizontal streaks cut through 선택한 께나프 종자를 종일, with heavy ink at 한.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "우리 분조대원들은 1951\n년 삼월 8일에 춘기전원작업\n에 총동원되엿다. 위선 우리\n는 수판을 고누는 일에 많은\n힘을 드리엿다. 이 작업에\n150여 로력일을 소비하엿다.\n우리는 삼월 25일에 걸기놓\n는 일에 착수하여 삼일간에\n이 작업을 필하엿다. СХТЗ\n뜨락또르에 걸기 8개를 달고\n그뒤는 슬레어프 3개와 나무\n군자를 달아 끄을게하엿다.\n걸기놓는 일을 끝맛훈후 인차\n파종에 착수하여 삼월 30일\n에 와서 파종을 완수하엿다.\n우리 분조는 께나프 종자\n의 선택에 최대 주목을 돌리\n엿다. 우리는 파종전에 께나\n프 종자를 조선 키로 다듬어\n문저와 잡종을 배제하엿다.\n선택한 께나프 종자를 종일\n토록 해빛에 쪼이어 파종하\n엿다.\n께나프를 보통 립곡작물\n파종기로 파종하엿다. 그를\n70싼찌메뜨르의 이렁사이에\n외줄로 심엇는데 매가에 제"
+    },
+    {
+      "bbox": [
+        2571,
+        1451,
+        630,
+        3038
+      ],
+      "damage": "The type after МК is broken at the top. Horizontal streaks cut through line 50 and a dark edge mark comes close to 우리 below it. The block after 투쟁 has merged strokes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦찌?⟧",
+          "offset": 579
+        },
+        {
+          "mark": "⟦1?⟧",
+          "offset": 605
+        },
+        {
+          "mark": "⟦세?⟧",
+          "offset": 851
+        }
+      ],
+      "text": "3876호 께나프 종자 28낄로그\n람식 파종하엿다. 파종후 7일\n만에 첫물을 대엿다. 첫물을\n대인후 3일만에 께나프가 발\n아되기 시작하엿는데 입종이\n훌륭하게 되엿다. 입종을 시\n긴후 정확히 계산하여본 결\n과에 매 메뜨르의 간격에 평\n균 께나프 39대식 서게되엿\n다. 우리의 분조는 께나프 종\n자의 품종개량에 많은 힘을\n드리엿다. 그리하여 제초를\n세번 진행하엿다.\n첫번 꿀찌와찌야는 사\n월 18일에 행하엿다. 께나\n프의 전 성숙기간을 통하여\n뜨락또르 꿀찌야찌야 4번,\n마력 꿀찌와찌야 2번을 놓앗\n다. 그리고 께트멘으로 세벌\n기음을 매엿으며 매가에 평\n균 질소비료 36낄로그람과 린\n산비료 36낄로그람식 주엇다.\n께나프의 전 성숙기간을\n통하여 세번 물을 대엿는데\n마즈막 물은 팔월 20일에 와\n서 대엿다. 이와같이 께나프\n간호에 주력하엿던바 께나프\n매 대세 60 - 150송이가 달리\n엇으며 청초의 키는 3,5메뜨\n르로부터 4메뜨르에까지 되\n엿다.\n우리는 구월 21일에 께나\n프 추수에 착수하여 9일동안\n에 유실없이 추수를 필하엿\n다. 추수를 필한후 인차 께나\n프를 타곡장에 실어다 가리어\n놓고 연니어 타작을 시작하엿\n는데, 처음에는 „⟦찌?⟧또와“타곡\n기로 타작하고 다음에는 „МК⟦1?⟧\n—100“ 타곡기로 타작하엿다\n타작한 께나프 종자를 종곡\n선택기로 알뜰하게 세정한후\n그 중량을 떠보앗다. 결과가\n아주 훌륭하엿다. 께나프 매\n가에서 평균 께나프종자 3쩬\n뜨네르식 수확할대신에 14,89\n쩬뜨네르식 수확하여 세계적\n레꼬르드 수확을 달성하엿다.\n우리 분조가 여실한 표\n시점을 달성하게된것은 우연\n한일이 아니다. 이것은 우리\n의 분조가 선진 쏘베트 영\n농술을 께나프재배에 옳게\n적용하엿고 께나프 종자의\n고수확을 위한 투쟁⟦세?⟧서 과\n감하게 로력한 결과이다."
+    },
+    {
+      "bbox": [
+        286,
+        2791,
+        1364,
+        105
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "사회보장 기관 사업개선을 위하여"
+    },
+    {
+      "bbox": [
+        31,
+        2909,
+        620,
+        1570
+      ],
+      "damage": "Ink spread obscures the interior of the place name on line 10. Horizontal streaks cross 명이 있다 and the rest of line 24.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦위?⟧",
+          "offset": 124
+        }
+      ],
+      "text": "당과 정부는 불구자들과\n전사한자들 가족수응에 대한\n책임적 과업을 사회보장 기관\n일군들에게 부담시기엿다.\n이 책임적 과업실행에\n있어 구역 사회보장부내 감\n독원과 부기원들의 역할이\n크다.\n주내 사회보장부들은 알\n마아따시 까가노⟦위?⟧츠구역 사\n회보장기관 꼴렉찌브의 경고\n문을 대찬동하여 사회주의\n경쟁에 일심가입하엿다.\n주내 일부 사회보장부들\n은 사회주의 경쟁을 넓이\n전개한 결과에 자기의 사업\n을 현저히 개선하엿다.\n잘라가스구역 사회보장부\n내 상급감독원 예까우바예브\n동무는 구역내 은급과 보조\n금받는자 97%를 일자리에 주\n선하엿다. 이들중에는 불구자\n117명과 전사한자의 가족 113\n명이 있다. 주내 꼴호스들에\n는 11개소의 상조회와 후견\n쏘베트들이 조직되엿는바,이\n단체들은 불구자들과 전사한\n자 가족들을 방조하기 위하\n여 열성적으로 활동한다.\n잘라가스구역내 꼴호스들"
+    },
+    {
+      "bbox": [
+        669,
+        2905,
+        618,
+        1562
+      ],
+      "damage": "Streaks cross 조국전 불구자 112명 near the column foot.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "에 조직된 후견 쏘베트들은\n세프기관과 상조회를 경유하\n여 의복과 신발이 없어서\n학교루 다니지못하는 고아 10\n명에게 사회적 방조를 주엇\n다. 결과에 이 아동들은 지\n금 공부를 계속한다.\n이 구역에서는 은급과\n보조금을 실수없이 제때에\n내여주며 고소와 청원서들을\n제때에 심의한다.\n은급과 보조금 받는자들\n을 더낫게 수응하기 위한 사회\n주의 경쟁에서 선전자들인 쩨\n렌우샤크구역 사회보장부 감\n독원 아야가노브,아랄구역 사\n회보장부 부기원 메데트바예\n브 및 기타 동무들은 불구자들\n과 전사한자 가족들에게 대\n한 사회적 방조를 위한 사\n회주의 경쟁에서 자담한 의\n무를 실행하엿다.\n1951년도에 전주를 통하\n여 조국전 불구자 112명,\n전사한자 가족 120명에게 일\n자리를 얻어주엇으며 조국\n전 불구자 78명과 전사한자\n가족 157명은 여러가지 생\n산기관들에서 견습생으로 일\n한다."
+    },
+    {
+      "bbox": [
+        1304,
+        2900,
+        622,
+        1450
+      ],
+      "damage": "Horizontal streaks touch the bottom of the line ending 기관 및 just above 직업동맹단체들은.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "주내에는 조국전 불구자\n들과 전사한자 가족들을 방\n조하기 위한 세프맡은 기관과\n꼴호스들이 205여개소에 달\n한다. 이 세프기관들은 1951\n년도간에 조국전 불구자들\n과 전사한자 가족들에게 거\n대한 물질적 방조를 주엇\n다. 주내에는 67개소의 후\n견 쏘베트가 조직되엿는바\n그에서 293명의 열성자들이\n활동하고 있다.\n그러나 주내 일부 구역사\n회보장부들은 조국전 불구자\n들과 전사한자 가족수응을 개\n선하기 위한 사회주의 경쟁\n을 상당히 전개하지않는다.\n례하면 카살리, 까르막\n치 및 야늬꾸르간구역 사회\n보장부 일군들은 사회주의\n경쟁 의무를 실행하지못하\n엿다.\n주내 당, 쏘베트 기관 및\n직업동맹단체들은 사회보장\n기관들의 사업을 결정적으로\n개선시기기위하여 상당한 대\n책을 취하여야 할것이다."
+    },
+    {
+      "bbox": [
+        1463,
+        4352,
+        412,
+        120
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "byline",
+      "marks": [],
+      "text": "주사회보장부 부장\n쎄베뽀와"
+    }
+  ],
+  "sha256": "b3edd6214fe0129285103290ea7e38e1a2d8971ee8f0670c8dde21916a0f971b",
+  "source": "lenin_kichi/1952/1952-01-15-02.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3210
+}
