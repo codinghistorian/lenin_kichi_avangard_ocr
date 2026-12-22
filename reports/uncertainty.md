@@ -1496,6 +1496,45 @@ Irregular upper edge with tears above the running head. Dark outer right edge, w
 - [r18 · line 19 · ⟦적?⟧](../viewer/index.html#seonbong-1932-01-22-2/r18/1) `사회주의⟦적?⟧ 목축업의상품`
 - [r18 · line 21 · ⟦5?⟧](../viewer/index.html#seonbong-1932-01-22-2/r18/2) `⟦5?⟧02밀리온똔의총하물유동`
 
+## Seonbong · 1932-01-22 · file page 3
+
+The black upper-right corner falls outside the running head. Dark edge wear is strongest on the left near the smaller article.
+
+**r06** Dark diagonal line through the left end of 주엇다 and the opening of line 24. Lower strokes are broken.
+
+- [r06 · line 24 · ⟦인?⟧](../viewer/index.html#seonbong-1932-01-22-3/r06/1) `자⟦인?⟧줄로 깨달는동시에 점점`
+**r09** Branching dark lines cross 이 and the left edge of 구 in the headline.
+
+**r10** Two dark branches continue through 당교양 and the names on line 4. The left ends of lines 7 and 9 are mottled.
+
+- [r10 · line 3 · ⟦닥?⟧](../viewer/index.html#seonbong-1932-01-22-3/r10/1) `어더욱질늪바⟦닥?⟧거름으로 나아`
+- [r10 · line 4 · ⟦두?⟧](../viewer/index.html#seonbong-1932-01-22-3/r10/2) `간다 „씬⟦두?⟧⟦친?⟧까“ 와 뒤하⟦리?⟧방`
+- [r10 · line 4 · ⟦친?⟧](../viewer/index.html#seonbong-1932-01-22-3/r10/3) `간다 „씬⟦두?⟧⟦친?⟧까“ 와 뒤하⟦리?⟧방`
+- [r10 · line 4 · ⟦리?⟧](../viewer/index.html#seonbong-1932-01-22-3/r10/4) `간다 „씬⟦두?⟧⟦친?⟧까“ 와 뒤하⟦리?⟧방`
+**r11** Light impression at the start of the first line and across the first blocks of lines 5 and 6.
+
+- [r11 · line 14 · ⟦문?⟧](../viewer/index.html#seonbong-1932-01-22-3/r11/1) `또는변강당간부내 ⟦문?⟧화선`
+**r14** Patchy ink on the first part of the syllable before 려 in line 44.
+
+- [r14 · line 33 · ⟦용?⟧](../viewer/index.html#seonbong-1932-01-22-3/r14/1) `침략가들의⟦용?⟧견인 제이국`
+- [r14 · line 44 · ⟦치?⟧](../viewer/index.html#seonbong-1932-01-22-3/r14/2) `전쟁으로써 공황을허⟦치?⟧려한다`
+**r16** The last two blocks of line 12 are pale and partly broken. A dark streak joins 출 and 의 on line 18.
+
+- [r17 · line 1 · ⟦률?⟧](../viewer/index.html#seonbong-1932-01-22-3/r17/1) `리승⟦률?⟧`
+**r20** Thin dark mark across the left of lines 20 and 21 with partial loss of the initial 가.
+
+**r24** Slanted black streak immediately after 사람을 on line 2 and weak ink at 얼 on line 9.
+
+**r26** Several final decimal digits fade immediately to the left of the thick column dividers. Particularly little remains after 12 and 19 in the 1914 colonial population column.
+
+- [r26 · line 4 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-22-3/r26/1) `안글리야 22,5 251,9 33,5 393,5 0,3 4⟦6?⟧,5 33,8 440,0`
+- [r26 · line 7 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-22-3/r26/2) `게르마니야 — — 2,9 12,⟦?⟧ 0,5 64,⟦8?⟧ 3,4 77,2`
+- [r26 · line 7 · ⟦8?⟧](../viewer/index.html#seonbong-1932-01-22-3/r26/3) `게르마니야 — — 2,9 12,⟦?⟧ 0,5 64,⟦8?⟧ 3,4 77,2`
+- [r26 · line 8 · ⟦0?⟧](../viewer/index.html#seonbong-1932-01-22-3/r26/4) `북미합중국 — — 0,3 9,7 9,4 97,⟦0?⟧ 9,⟦7?⟧ 106,7`
+- [r26 · line 8 · ⟦7?⟧](../viewer/index.html#seonbong-1932-01-22-3/r26/5) `북미합중국 — — 0,3 9,7 9,4 97,⟦0?⟧ 9,⟦7?⟧ 106,7`
+- [r26 · line 9 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-22-3/r26/6) `야뽀니야 — — 0,3 19,⟦?⟧ 0,4 53,0 0,7 ⟦7?⟧2,7`
+- [r26 · line 9 · ⟦7?⟧](../viewer/index.html#seonbong-1932-01-22-3/r26/7) `야뽀니야 — — 0,3 19,⟦?⟧ 0,4 53,0 0,7 ⟦7?⟧2,7`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
