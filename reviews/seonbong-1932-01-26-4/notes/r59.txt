@@ -1,0 +1,1 @@
+Triangle before 부모, 7 at right and 19 on next line.

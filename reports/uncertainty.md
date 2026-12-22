@@ -1997,6 +1997,87 @@ Dark irregular marks along the outer right edge and a cracked patch in the left 
 - [r67 · line 17 · ⟦에?⟧](../viewer/index.html#seonbong-1932-01-26-3/r67/4) `김연⟦에?⟧게대하여는 공청회`
 - [r67 · line 20 · ⟦수?⟧](../viewer/index.html#seonbong-1932-01-26-3/r67/5) `단한 ⟦수?⟧속이있어야될것이다。`
 
+## Seonbong · 1932-01-26 · file page 4
+
+Irregular dark notch in the top margin. The right edge has small tears and a larger split just above the foreign news heading.
+
+**r08** Type thins sharply before 내 on line 10. Several strokes run together in the block following 금번에.
+
+- [r08 · line 10 · ⟦장?⟧](../viewer/index.html#seonbong-1932-01-26-4/r08/1) `열총화하엿다。 이는⟦장?⟧내 사업`
+- [r08 · line 13 · ⟦몽?⟧](../viewer/index.html#seonbong-1932-01-26-4/r08/2) `금번에⟦몽?⟧인신문들중에 모`
+- [r09 · line 9 · ⟦몽?⟧](../viewer/index.html#seonbong-1932-01-26-4/r09/1) `대회에⟦몽?⟧인 로농통신긔자`
+**r11** The first syllable of 원동 and the middle of 뜨락또르 are pale.
+
+- [r11 · line 1 · ⟦뽈?⟧](../viewer/index.html#seonbong-1932-01-26-4/r11/1) `크라쓰노예⟦뽈?⟧레, 원동특립`
+- [r12 · line 3 · ⟦몽?⟧](../viewer/index.html#seonbong-1932-01-26-4/r12/1) `—30원—을 탓으며 금번에⟦몽?⟧`
+**r19** Only flecks of the digit after 1— survive.
+
+- [r19 · line 3 · ⟦2?⟧](../viewer/index.html#seonbong-1932-01-26-4/r19/1) `곳이나 1—⟦2?⟧개인에게만있는것`
+**r20** The zero after 7 and parts of the month count after 매명 are washed out.
+
+**r24** Left dash is reduced to a short grey trace.
+
+**r25** Ink loss through the last few blocks of the bottom line, particularly after 독.
+
+- [r25 · line 5 · ⟦서?⟧](../viewer/index.html#seonbong-1932-01-26-4/r25/1) `일에 신문한도를 독⟦서?⟧의일홈`
+- [r28 · line 4 · ⟦꼽?⟧](../viewer/index.html#seonbong-1932-01-26-4/r28/1) `다。 실례를⟦꼽?⟧면:`
+**r29** Faint initial on the second line after 거우, with rough dark type at the right edge.
+
+- [r29 · line 1 · ⟦짠?⟧](../viewer/index.html#seonbong-1932-01-26-4/r29/1) `△야꼽을렙쓰크구역 ⟦짠?⟧두`
+**r32** A diagonal crease passes from the left portion of the column toward the bottom right, interrupting the type in the last lines.
+
+- [r32 · line 2 · ⟦번?⟧](../viewer/index.html#seonbong-1932-01-26-4/r32/1) `이⟦번?⟧ 재료외에도 이런일이얼마`
+**r34** The crease splits the block following 에 and runs down to the rule.
+
+- [r34 · line 1 · ⟦서?⟧](../viewer/index.html#seonbong-1932-01-26-4/r34/1) `—군중부에⟦서?⟧—`
+- [r36 · line 1 · ⟦라?⟧](../viewer/index.html#seonbong-1932-01-26-4/r36/1) `로동통신긔자들아! 지난결점들을⟦라?⟧산하며,`
+- [r36 · line 2 · ⟦뮤?⟧](../viewer/index.html#seonbong-1932-01-26-4/r36/2) `벽신문주위에 든든히⟦뮤?⟧어서라!`
+**r37** Black spot directly below 자 near the right end of line 6.
+
+**r39** Patchy ink on the last two lines, especially after 내.
+
+- [r39 · line 4 · ⟦일?⟧](../viewer/index.html#seonbong-1932-01-26-4/r39/1) `역⟦일?⟧을 갓이지못하엿다。 그는`
+- [r39 · line 13 · ⟦인?⟧](../viewer/index.html#seonbong-1932-01-26-4/r39/2) `못⟦인?⟧판찰을 익이지못하엿다。`
+- [r39 · line 17 · ⟦즉?⟧](../viewer/index.html#seonbong-1932-01-26-4/r39/3) `들을 ⟦즉?⟧바루 해결함에⟦서?⟧긔의`
+- [r39 · line 17 · ⟦서?⟧](../viewer/index.html#seonbong-1932-01-26-4/r39/4) `들을 ⟦즉?⟧바루 해결함에⟦서?⟧긔의`
+- [r39 · line 18 · ⟦며?⟧](../viewer/index.html#seonbong-1932-01-26-4/r39/5) `창발적힘을 내⟦며?⟧고권고한다。`
+**r42** A long vertical ink streak descends below the first character of the final line.
+
+- [r42 · line 7 · ⟦세?⟧](../viewer/index.html#seonbong-1932-01-26-4/r42/1) `⟦세?⟧비끼의솜씨를아느냐? 엇재`
+**r47** Fine diagonal marks and weak type in the closing parenthesis passage and before 동무들의.
+
+- [r47 · line 20 · ⟦놓?⟧](../viewer/index.html#seonbong-1932-01-26-4/r47/1) `⟦놓?⟧는 경향까지있엇다실례로:`
+- [r47 · line 23 · ⟦도?⟧](../viewer/index.html#seonbong-1932-01-26-4/r47/2) `정(긔사가사실임⟦도?⟧불구하고)`
+- [r47 · line 31 · ⟦니?⟧](../viewer/index.html#seonbong-1932-01-26-4/r47/3) `사실은⟦니?⟧폭로되엿슴)그리고이`
+- [r47 · line 33 · ⟦는?⟧](../viewer/index.html#seonbong-1932-01-26-4/r47/4) `들이나,달은⟦는?⟧동무들의말에의`
+**r48** Dark blot across 특 on line 12, with faded strokes in the following line.
+
+- [r48 · line 12 · ⟦꿀?⟧](../viewer/index.html#seonbong-1932-01-26-4/r48/1) `할을다하며,특히꼰⟦꿀?⟧소에대하`
+- [r48 · line 13 · ⟦답?⟧](../viewer/index.html#seonbong-1932-01-26-4/r48/2) `야 ⟦답?⟧반과체결⟦한?⟧ 사회주의비`
+- [r48 · line 13 · ⟦한?⟧](../viewer/index.html#seonbong-1932-01-26-4/r48/3) `야 ⟦답?⟧반과체결⟦한?⟧ 사회주의비`
+**r53** Light broken strokes in the names on lines 2 and 3.
+
+- [r53 · line 3 · ⟦흠?⟧](../viewer/index.html#seonbong-1932-01-26-4/r53/1) `오니라산,나⟦흠?⟧친단진격을시작`
+- [r53 · line 4 · ⟦급?⟧](../viewer/index.html#seonbong-1932-01-26-4/r53/2) `하엿다。 ⟦급?⟧은일본 비행대들`
+**r56** Weak ink in the opening quote passage and at the end of line 8.
+
+- [r56 · line 3 · ⟦성?⟧](../viewer/index.html#seonbong-1932-01-26-4/r56/1) `지적하기를: 『⟦성?⟧⟦교?⟧마를 ⟦싸?⟧원`
+- [r56 · line 3 · ⟦교?⟧](../viewer/index.html#seonbong-1932-01-26-4/r56/2) `지적하기를: 『⟦성?⟧⟦교?⟧마를 ⟦싸?⟧원`
+- [r56 · line 3 · ⟦싸?⟧](../viewer/index.html#seonbong-1932-01-26-4/r56/3) `지적하기를: 『⟦성?⟧⟦교?⟧마를 ⟦싸?⟧원`
+- [r56 · line 8 · ⟦끊?⟧](../viewer/index.html#seonbong-1932-01-26-4/r56/4) `⟦끊?⟧지지아니하엿⟦다?⟧』。`
+- [r56 · line 8 · ⟦다?⟧](../viewer/index.html#seonbong-1932-01-26-4/r56/5) `⟦끊?⟧지지아니하엿⟦다?⟧』。`
+- [r57 · line 2 · ⟦자?⟧](../viewer/index.html#seonbong-1932-01-26-4/r57/1) `이다라고 긔⟦자?⟧는말하엿다。 일`
+- [r57 · line 3 · ⟦입?⟧](../viewer/index.html#seonbong-1932-01-26-4/r57/2) `본침⟦입?⟧의 시긔에대하여만문제`
+**r61** Several letters immediately before Дин are clogged together.
+
+- [r61 · line 1 · ⟦Ким?⟧](../viewer/index.html#seonbong-1932-01-26-4/r61/1) `Врид.Отв.редактора ⟦Ким?⟧.Дин`
+**r62** The two name blocks are printed low and the final block has pooled ink.
+
+- [r62 · line 1 · ⟦진?⟧](../viewer/index.html#seonbong-1932-01-26-4/r62/1) `임 시 책 임 주 필 김 ⟦진?⟧`
+**r63** The third character has a filled upper component.
+
+- [r63 · line 1 · ⟦번?⟧](../viewer/index.html#seonbong-1932-01-26-4/r63/1) `본 사 ⟦번?⟧ 지`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
