@@ -1,0 +1,50 @@
+{
+  "width": 3551,
+  "height": 4886,
+  "mode": "RGB",
+  "frame": 1,
+  "sha256": "4f7e7ed8ce77b91754e6952d6e996c1013305ca14958e82ce5917629ccc45b72",
+  "git_blob": "8fbcb8240bdb2898f2588a004004e25b541cc164",
+  "xprotect": "5380",
+  "rules": {
+    "XProtect.yara": "493b5641c05f6c854652e5c8360e0a730b8f3a107ba461dd06cdd4798f75cfe0",
+    "XPScripts.yr": "509a5949adca2c2073b8f0f16ca690c6c8d64ffc9ed8f1173b2d5825fd9458b5"
+  },
+  "markers": [
+    [
+      "APP0",
+      14
+    ],
+    [
+      "APP1",
+      11485
+    ],
+    [
+      "APP13",
+      12670
+    ],
+    [
+      "APP1",
+      4678
+    ],
+    [
+      "APP14",
+      12
+    ]
+  ],
+  "pixel_sha256": "43b9b6f01932a35f7b8da1a725952167e9dd6694af98c5fb3c87581f79193e5d",
+  "source": "seonbong/1932.01.20-1.jpg",
+  "image": "reviewed/seonbong-1932-01-20-1.png",
+  "image_sha256": "f31c7a2494eede23e9a55c2f65d3775e597a0644d9269e6f061212fddcc12009",
+  "reviewed_at": "2026-12-22T03:24:41.111702+00:00",
+  "provenance": "South Korean public archive (owner supplied)",
+  "checks": [
+    "Seatbelt deny-default with probes",
+    "Git blob identity",
+    "local XProtect YARA and XPScripts with self-test",
+    "size, frame and format checks",
+    "metadata screening and discard",
+    "pixel-only PNG round trip and SHA-256"
+  ],
+  "limitations": "No independent archive digest or publisher signature supplied. No claim of complete malware detection."
+}
