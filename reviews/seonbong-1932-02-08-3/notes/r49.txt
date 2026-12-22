@@ -1,0 +1,1 @@
+The exclamation has a separate round dot and full character spacing.

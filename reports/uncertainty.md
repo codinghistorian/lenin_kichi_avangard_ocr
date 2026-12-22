@@ -2179,6 +2179,64 @@ The printed page number appears to be 3. The source filename ends in -2, which i
 - [r17 · line 28 · ⟦연입?⟧](../viewer/index.html#seonbong-1932-02-08-2/r17/1) `력군중을 당대렬에 막⟦연입?⟧시`
 - [r17 · line 37 · ⟦달이여?⟧](../viewer/index.html#seonbong-1932-02-08-2/r17/2) `들을당선(줄) 에⟦달이여?⟧세우지`
 
+## Seonbong · 1932-02-08 · file page 3
+
+**r02** The second digit touches the opening curve. Strokes of both outer characters inside the parentheses break up.
+
+- [r02 · line 1 · ⟦9?⟧](../viewer/index.html#seonbong-1932-02-08-3/r02/1) `1⟦9?⟧(⟦第?⟧七〇四⟦號?⟧)`
+- [r02 · line 1 · ⟦第?⟧](../viewer/index.html#seonbong-1932-02-08-3/r02/2) `1⟦9?⟧(⟦第?⟧七〇四⟦號?⟧)`
+- [r02 · line 1 · ⟦號?⟧](../viewer/index.html#seonbong-1932-02-08-3/r02/3) `1⟦9?⟧(⟦第?⟧七〇四⟦號?⟧)`
+**r04** The year unit is filled with dark ink.
+
+- [r04 · line 1 · ⟦년?⟧](../viewer/index.html#seonbong-1932-02-08-3/r04/1) `一九三二⟦년?⟧二월八일`
+**r07** Abrasion affects the second line and first cattle count. A diagonal crease crosses the feed passage and a pale patch erases the start of line 36.
+
+- [r07 · line 2 · ⟦늡?⟧](../viewer/index.html#seonbong-1932-02-08-3/r07/1) `⟦늡?⟧까 „선봉“ 조합은 28년도에`
+- [r07 · line 10 · ⟦옳?⟧](../viewer/index.html#seonbong-1932-02-08-3/r07/2) `⟦옳?⟧게운전할만한 든든한일군과`
+- [r07 · line 25 · ⟦1?⟧](../viewer/index.html#seonbong-1932-02-08-3/r07/3) `⟦1?⟧0여수의소,100여수의도야지,`
+- [r07 · line 33 · ⟦여위어?⟧](../viewer/index.html#seonbong-1932-02-08-3/r07/4) `로력마소가 ⟦여위어?⟧죽게되니⟦찹?⟧`
+- [r07 · line 33 · ⟦찹?⟧](../viewer/index.html#seonbong-1932-02-08-3/r07/5) `로력마소가 ⟦여위어?⟧죽게되니⟦찹?⟧`
+- [r07 · line 34 · ⟦쌀?⟧](../viewer/index.html#seonbong-1932-02-08-3/r07/6) `⟦쌀?⟧몇킬로식먹⟦이?⟧여가지고 그날`
+- [r07 · line 34 · ⟦이?⟧](../viewer/index.html#seonbong-1932-02-08-3/r07/7) `⟦쌀?⟧몇킬로식먹⟦이?⟧여가지고 그날`
+- [r07 · line 36 · ⟦…⟧](../viewer/index.html#seonbong-1932-02-08-3/r07/8) `⟦…⟧알종자마를 되는대로부역`
+- [r07 · line 37 · ⟦식히?⟧](../viewer/index.html#seonbong-1932-02-08-3/r07/9) `⟦식히?⟧여서 10여수의종자마가지`
+- [r07 · line 40 · ⟦급?⟧](../viewer/index.html#seonbong-1932-02-08-3/r07/10) `지백여수를 상⟦급?⟧30수나수용할`
+**r08** The block after 식료가 has merged strokes at the base.
+
+- [r08 · line 10 · ⟦밥?⟧](../viewer/index.html#seonbong-1932-02-08-3/r08/1) `은회원들은식료가⟦밥?⟧아서 개인`
+**r12** Two vertical impressions survive with very little ink in the lower one.
+
+- [r12 · line 1 · ⟦?⟧](../viewer/index.html#seonbong-1932-02-08-3/r12/1) `⟦?⟧`
+- [r12 · line 2 · ⟦?⟧](../viewer/index.html#seonbong-1932-02-08-3/r12/2) `⟦?⟧`
+- [r16 · line 1 · ⟦듄?⟧](../viewer/index.html#seonbong-1932-02-08-3/r16/1) `(기자—리봉⟦듄?⟧)`
+**r18** A black blot bridges lines 5 and 6 and masks the upper left of the second block on line 6.
+
+- [r18 · line 6 · ⟦적?⟧](../viewer/index.html#seonbong-1932-02-08-3/r18/1) `지⟦적?⟧하면서 그재료를 구역기`
+**r22** The strokes of 력 are much lighter than those in 군.
+
+**r24** The final under the doubled initial in line 14 merges with a short vertical stroke.
+
+- [r24 · line 14 · ⟦떵?⟧](../viewer/index.html#seonbong-1932-02-08-3/r24/1) `의의는 이⟦떵?⟧게중요합니다。 그`
+**r25** A pale band crosses the split header. Only a small curve remains at the last decimal place in the right column.
+
+- [r25 · line 6 · ⟦?⟧](../viewer/index.html#seonbong-1932-02-08-3/r25/1) `우두거우 78,2% 15,⟦?⟧%`
+**r26** A horizontal band crosses the line with 목재준비계획.
+
+**r34** Uneven ink obscures the right ends of lines 1 and 4.
+
+- [r34 · line 1 · ⟦쏘크?⟧](../viewer/index.html#seonbong-1932-02-08-3/r34/1) `스마꼽까구역 저신⟦쏘크?⟧목`
+- [r34 · line 10 · ⟦게?⟧](../viewer/index.html#seonbong-1932-02-08-3/r34/2) `로는,말모리군들에⟦게?⟧ 털의복,`
+**r42** The last block on the line containing 15 has a merged dark center and a small opening below.
+
+- [r42 · line 5 · ⟦장?⟧](../viewer/index.html#seonbong-1932-02-08-3/r42/1) `을위하야 소개바지15개를 ⟦장?⟧`
+**r47** A diagonal ink streak below 검열 touches the next line.
+
+**r54** The third block inside the frame is very pale.
+
+**r56** Thin ink across 13.898 and 46,4 and blurred strokes after 오 on line 15.
+
+- [r56 · line 15 · ⟦라?⟧](../viewer/index.html#seonbong-1932-02-08-3/r56/1) `을 굳건히조직하므로써 오⟦라?⟧`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
