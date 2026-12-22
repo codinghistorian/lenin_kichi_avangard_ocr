@@ -2,13 +2,13 @@
 
 329 tracked scans across 103 issue dates. 6 scans are in the pilot.
 
-329 source files have released images. 22 of 329 released frames have a current coverage check.
+329 source files have released images. 23 of 329 released frames have a current coverage check.
 
 ## Source coverage
 
 | Newspaper | Year | Files | OCR reviewed | Dates | Dates with page gaps |
 |---|---|---:|---:|---:|---:|
-| Seonbong | 1932 | 68 | 10 | 17 | 0 |
+| Seonbong | 1932 | 68 | 11 | 17 | 0 |
 | Lenin Kichi | 1952 | 235 | 11 | 71 | 30 |
 | Lenin Kichi | 1953 | 26 | 1 | 15 | 13 |
 
@@ -26,7 +26,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | seonbong-1932-01-12-2 | reviewed | 20 | 20 | 20 | 20 | 16 / 20 | 26 | 1 | 1 |
 | seonbong-1932-01-12-3 | reviewed | 22 | 22 | 22 | 22 | 17 / 22 | 22 | 0 | 5 |
 | seonbong-1932-01-12-4 | reviewed | 46 | 46 | 46 | 46 | 31 / 46 | 30 | 3 | 4 |
-| seonbong-1932-01-14-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
+| seonbong-1932-01-14-1 | reviewed | 23 | 23 | 23 | 23 | 15 / 23 | 69 | 0 | 5 |
 | seonbong-1932-01-14-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | seonbong-1932-01-14-3 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | seonbong-1932-01-14-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
@@ -347,8 +347,8 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1953-07-19-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-09-23-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-11-07-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
-| Total | — | 461 | 461 | 461 | 461 | 345 / 461 | 351 | 20 | 38 |
+| Total | — | 484 | 484 | 484 | 484 | 360 / 484 | 420 | 20 | 43 |
 
-Readings differ on 74.8% of paired regions. This measures disagreement, not transcription accuracy.
+Readings differ on 74.4% of paired regions. This measures disagreement, not transcription accuracy.
 
 Page files include only reconciled passages. Issue and newspaper text includes only pages with a current coverage check. A changed check requires a new visual review.

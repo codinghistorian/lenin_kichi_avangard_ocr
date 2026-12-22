@@ -422,6 +422,93 @@ The introduction mentions 19 districts. Only 18 data rows are visible below the 
 - [r46 · line 1 · ⟦г.?⟧](../viewer/index.html#seonbong-1932-01-12-4/r46/1) `⟦г.?⟧ Хабаровск, Дальполиграфтрест, т.-лит. № 2, ул. Льва Толстого`
 - [r46 · line 2 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-12-4/r46/2) `№ 4⟦6?⟧ Заказ № 4006. Дальлит № 1. Тираж 11.000`
 
+## Seonbong · 1932-01-14 · file page 1
+
+**r01** The small slogan is heavily inked and several strokes run together.
+
+- [r01 · line 1 · ⟦전?⟧](../viewer/index.html#seonbong-1932-01-14-1/r01/1) `⟦전?⟧세계⟦무산자는?⟧단결하라`
+- [r01 · line 1 · ⟦무산자는?⟧](../viewer/index.html#seonbong-1932-01-14-1/r01/2) `⟦전?⟧세계⟦무산자는?⟧단결하라`
+- [r02 · line 1 · ⟦구?⟧](../viewer/index.html#seonbong-1932-01-14-1/r02/1) `발행제⟦구?⟧년`
+- [r03 · line 2 · ⟦동?⟧](../viewer/index.html#seonbong-1932-01-14-1/r03/1) `전⟦동?⟧맹공산당원동변강위원회`
+**r06** A torn area along the left edge removes parts of lines 16–24, especially the starts of lines 17–19. Some of the remaining characters are faint at the crease.
+
+- [r06 · line 5 · ⟦맛추?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/1) `시와 변강당간부의결정에⟦맛추?⟧`
+- [r06 · line 16 · ⟦에?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/2) `구⟦에?⟧대한 일정한책임제와책임`
+- [r06 · line 17 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/3) `⟦…⟧는일이⟦잇엇?⟧으며 심지어어`
+- [r06 · line 17 · ⟦잇엇?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/4) `⟦…⟧는일이⟦잇엇?⟧으며 심지어어`
+- [r06 · line 18 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/5) `⟦…⟧문에서는 몰경제와범죄적`
+- [r06 · line 19 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/6) `⟦…⟧지⟦잇?⟧엇다。`
+- [r06 · line 19 · ⟦잇?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/7) `⟦…⟧지⟦잇?⟧엇다。`
+- [r06 · line 20 · ⟦그리고?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/8) `⟦그리고?⟧ 우리의다수어업긔`
+- [r06 · line 21 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/9) `⟦…⟧들은 로동력을 조직적으로`
+- [r06 · line 22 · ⟦모?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/10) `⟦모?⟧집해야될새환경을 알지못하`
+- [r06 · line 23 · ⟦엿?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/11) `⟦엿?⟧으며 임금의옳지못된조직제`
+- [r06 · line 24 · ⟦도?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/12) `⟦도?⟧를 잡고잇은등실책으로붙어`
+- [r06 · line 25 · ⟦산?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/13) `로동력의부족과 류동의란⟦산?⟧을`
+- [r06 · line 26 · ⟦맛?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/14) `⟦맛?⟧낫엇으며 어떤책임자들부문`
+- [r06 · line 35 · ⟦경향?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/15) `게맨든⟦경향?⟧들도⟦잇?⟧엇다。`
+- [r06 · line 35 · ⟦잇?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/16) `게맨든⟦경향?⟧들도⟦잇?⟧엇다。`
+- [r06 · line 40 · ⟦낫낸?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/17) `조⟦낫낸?⟧데도잇엇으며; 지도자,`
+- [r06 · line 43 · ⟦잇?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/18) `도⟦잇?⟧엇으며; 모든사회긔관,단`
+- [r06 · line 44 · ⟦진정?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/19) `체들이 어업생산에 낯을 ⟦진정?⟧`
+- [r06 · line 50 · ⟦꼴?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/20) `20일까지에 ⟦꼴?⟧호즈체계가 일`
+- [r06 · line 52 · ⟦5?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/21) `트레쓰트가41,⟦5?⟧%만을 실행하`
+- [r06 · line 54 · ⟦늬?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/22) `게된것이다。 그리고 어⟦늬?⟧경우`
+- [r06 · line 56 · ⟦밋허밧?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/23) `트레쓰트들이 ⟦밋허밧?⟧지못하여`
+- [r06 · line 63 · ⟦런?⟧](../viewer/index.html#seonbong-1932-01-14-1/r06/24) `리가이⟦런?⟧란관과장애물들을 다`
+**r07** Uneven inking obscures parts of the equipment list and the wording of items 7–9.
+
+- [r07 · line 33 · ⟦획?⟧](../viewer/index.html#seonbong-1932-01-14-1/r07/1) `야되는동시에 그계⟦획?⟧을믿지아`
+- [r07 · line 42 · ⟦까?⟧](../viewer/index.html#seonbong-1932-01-14-1/r07/2) `의가능으로붙어 군까스, ⟦까?⟧와`
+- [r07 · line 43 · ⟦니?⟧](../viewer/index.html#seonbong-1932-01-14-1/r07/3) `싸끼, 그물,가마⟦니?⟧, 승사, 그`
+- [r07 · line 48 · ⟦녀?⟧](../viewer/index.html#seonbong-1932-01-14-1/r07/4) `리를퇴치하며 ⟦녀?⟧성들을 합리적`
+- [r07 · line 49 · ⟦위하여는규률?⟧](../viewer/index.html#seonbong-1932-01-14-1/r07/5) `으로 리용하기⟦위하여는규률?⟧을`
+- [r07 · line 54 · ⟦채산?⟧](../viewer/index.html#seonbong-1932-01-14-1/r07/6) `한경제⟦채산?⟧으루 넘어감과함께`
+- [r07 · line 55 · ⟦훔축?⟧](../viewer/index.html#seonbong-1932-01-14-1/r07/7) `비법적지출, ⟦훔축?⟧등과 힘잇게`
+- [r07 · line 57 · ⟦끼?⟧](../viewer/index.html#seonbong-1932-01-14-1/r07/8) `9. 지도방식을 볼세비⟦끼?⟧`
+- [r07 · line 60 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-1/r07/9) `요한감사를 ⟦…⟧시이며 실적을`
+- [r07 · line 61 · ⟦네?⟧](../viewer/index.html#seonbong-1932-01-14-1/r07/10) `세⟦네?⟧에 ⟦굳히게하?⟧는긔초로개조`
+- [r07 · line 61 · ⟦굳히게하?⟧](../viewer/index.html#seonbong-1932-01-14-1/r07/11) `세⟦네?⟧에 ⟦굳히게하?⟧는긔초로개조`
+- [r07 · line 63 · ⟦박구?⟧](../viewer/index.html#seonbong-1932-01-14-1/r07/12) `는일과 일군을자조⟦박구?⟧는일을`
+- [r07 · line 64 · ⟦어?⟧](../viewer/index.html#seonbong-1932-01-14-1/r07/13) `없이⟦어?⟧야되며,`
+- [r08 · line 17 · ⟦불?⟧](../viewer/index.html#seonbong-1932-01-14-1/r08/1) `족주의에 날낸⟦불?⟧을 걸어야되`
+- [r09 · line 1 · ⟦한?⟧](../viewer/index.html#seonbong-1932-01-14-1/r09/1) `⟦한?⟧쩬트네르의곡물도개인시장으로 내보내지말자!`
+- [r12 · line 8 · ⟦억압?⟧](../viewer/index.html#seonbong-1932-01-14-1/r12/1) `중을⟦억압?⟧하엿다。`
+- [r12 · line 15 · ⟦부?⟧](../viewer/index.html#seonbong-1932-01-14-1/r12/2) `는것이며 특히토호,⟦부?⟧농경리`
+- [r12 · line 22 · ⟦엿?⟧](../viewer/index.html#seonbong-1932-01-14-1/r12/3) `화시키⟦엿?⟧으며 더욱이«좌경»적`
+- [r12 · line 23 · ⟦험?⟧](../viewer/index.html#seonbong-1932-01-14-1/r12/4) `실습을시⟦험?⟧하엿다。`
+- [r12 · line 36 · ⟦않?⟧](../viewer/index.html#seonbong-1932-01-14-1/r12/5) `사상이 없지⟦않?⟧다고말한다。 구`
+- [r12 · line 39 · ⟦즉히?⟧](../viewer/index.html#seonbong-1932-01-14-1/r12/6) `견한 박동무를 ⟦즉히?⟧소환하고`
+- [r12 · line 45 · ⟦종?⟧](../viewer/index.html#seonbong-1932-01-14-1/r12/7) `⟦종?⟧수리`
+- [r14 · line 5 · ⟦5?⟧](../viewer/index.html#seonbong-1932-01-14-1/r14/1) `서는181쩬트네르⟦5?⟧7낄로그람을`
+- [r14 · line 12 · ⟦할호?⟧](../viewer/index.html#seonbong-1932-01-14-1/r14/2) `보이 목재소빈파리들이 ⟦할호?⟧`
+- [r14 · line 13 · ⟦두?⟧](../viewer/index.html#seonbong-1932-01-14-1/r14/3) `에수십채식 철도역에⟦두?⟧짐실나`
+- [r14 · line 15 · ⟦긔?⟧](../viewer/index.html#seonbong-1932-01-14-1/r14/4) `여러번 목재⟦긔?⟧관당국과의 협`
+- [r14 · line 26 · ⟦문?⟧](../viewer/index.html#seonbong-1932-01-14-1/r14/5) `방조되엿겟느냐? 이⟦문?⟧제를곡`
+- [r14 · line 29 · ⟦혁?⟧](../viewer/index.html#seonbong-1932-01-14-1/r14/6) `긔자—유중⟦혁?⟧`
+- [r16 · line 10 · ⟦대?⟧](../viewer/index.html#seonbong-1932-01-14-1/r16/1) `수의계획파탄도 중⟦대?⟧한문제려`
+- [r18 · line 2 · ⟦씬?⟧](../viewer/index.html#seonbong-1932-01-14-1/r18/1) `„아츰놀“ 은지고„ ⟦씬?⟧두힌예츠“ 는 승리하엿다`
+**r19** Thin type in the middle of the column affects digits and a mark before the December date.
+
+- [r19 · line 4 · ⟦기?⟧](../viewer/index.html#seonbong-1932-01-14-1/r19/1) `주의비⟦기?⟧에서 „씬두힌예츠“는`
+- [r19 · line 15 · ⟦(?⟧](../viewer/index.html#seonbong-1932-01-14-1/r19/2) `예츠»는 ⟦(?⟧12월15일에 계획의`
+- [r19 · line 16 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-14-1/r19/3) `83,⟦1?⟧%를실행하엿으며 예매계`
+- [r19 · line 20 · ⟦줄에?⟧](../viewer/index.html#seonbong-1932-01-14-1/r19/4) `붉은곡식 ⟦줄에?⟧까지 조직하엿`
+- [r19 · line 22 · ⟦7?⟧](../viewer/index.html#seonbong-1932-01-14-1/r19/5) `일까지 계획의⟦7?⟧5,5%를겨우실`
+- [r19 · line 26 · ⟦9?⟧](../viewer/index.html#seonbong-1932-01-14-1/r19/6) `획에서 ⟦9?⟧4%를 실행하엿는데`
+**r20** A dark blemish crosses the first three lines, including the figure after the dash.
+
+- [r20 · line 1 · ⟦업?⟧](../viewer/index.html#seonbong-1932-01-14-1/r20/1) `엿고,산⟦업?⟧공채는 꼴호즈니크`
+- [r20 · line 2 · ⟦·?⟧](../viewer/index.html#seonbong-1932-01-14-1/r20/2) `들이—15⟦·?⟧0로력일의수입에 해`
+- [r20 · line 4 · ⟦이?⟧](../viewer/index.html#seonbong-1932-01-14-1/r20/3) `⟦이?⟧날까지 완전한수자도정하`
+- [r20 · line 7 · ⟦똑?⟧](../viewer/index.html#seonbong-1932-01-14-1/r20/4) `현은 두꼴호즈가 ⟦똑?⟧같이계약`
+- [r20 · line 17 · ⟦나?⟧](../viewer/index.html#seonbong-1932-01-14-1/r20/5) `다고하⟦나?⟧ 이것은실제활동이없`
+- [r22 · line 1 · ⟦홍?⟧](../viewer/index.html#seonbong-1932-01-14-1/r22/1) `우스수이푼구역⟦홍?⟧리성 쓰`
+- [r22 · line 7 · ⟦랜?⟧](../viewer/index.html#seonbong-1932-01-14-1/r22/2) `지오⟦랜?⟧데 그의 검렬은전부없는`
+- [r23 · line 5 · ⟦조?⟧](../viewer/index.html#seonbong-1932-01-14-1/r23/1) `기를검렬하여 우승한⟦조?⟧에게상`
+- [r23 · line 7 · ⟦라?⟧](../viewer/index.html#seonbong-1932-01-14-1/r23/2) `체결함으로써 노⟦라?⟧리군들을퇴`
+- [r23 · line 8 · ⟦홍?⟧](../viewer/index.html#seonbong-1932-01-14-1/r23/3) `치하여야된다。 ⟦홍?⟧리성에서`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.

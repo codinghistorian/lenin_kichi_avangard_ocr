@@ -1,0 +1,1 @@
+The small 곡물매수 over 에서 is inset between the two large phrases. The line break preserves the inset and there is no extra word gap at either side.
