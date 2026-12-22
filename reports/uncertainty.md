@@ -1154,6 +1154,22 @@ The rules rise toward the right. Speckling is strongest along the left edge and 
 - [r22 · line 13 · ⟦팍?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r22/1) `진보적 신문지상등에서, ⟦팍?⟧`
 - [r22 · line 31 · ⟦돌?⟧](../viewer/index.html#lenin_kichi-1952-01-05-3/r22/2) `주의“와 ⟦돌?⟧라르의 „민주주`
 
+## Lenin Kichi · 1952-01-06 · file page 1
+
+Faint discontinuous marks above the masthead rule on both sides of the slogan and at the far right do not resolve into readable type.
+
+**r01** Ink breaks around the left side of 세 and over the last syllable near the exclamation mark.
+
+**r15** Heavy ink fills parts of the left side of the column around 준비하엿다 and the fodder quantities. A short diagonal mark intrudes from the left margin.
+
+**r19** The middle bar in the penultimate syllable of the name ending line 11 is irregular and partly merged with the upper strokes.
+
+- [r19 · line 11 · ⟦쁠?⟧](../viewer/index.html#lenin_kichi-1952-01-06-1/r19/1) `빠라그와이—16.000, 뻬루—5.578, ⟦쁠?⟧샤—`
+**r25** On line 8 after 계획이상 a pale fragmented impression is followed by a dark patterned rectangle before 산품을. The initial block of the next line is also heavily inked.
+
+- [r25 · line 8 · ⟦의?⟧](../viewer/index.html#lenin_kichi-1952-01-06-1/r25/1) `블리치의 계획이상⟦의?⟧ ⟦?⟧산품을`
+- [r25 · line 8 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-06-1/r25/2) `블리치의 계획이상⟦의?⟧ ⟦?⟧산품을`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

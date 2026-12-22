@@ -32,9 +32,10 @@ Counts cover pages with a current coverage check. Differences show how often the
 | lenin_kichi-1952-01-04-4 | 43 | 22 | 347 | 2 | 59 / 3945 | 1.50% |
 | lenin_kichi-1952-01-05-2 | 25 | 11 | 329 | 3 | 36 / 3596 | 1.00% |
 | lenin_kichi-1952-01-05-3 | 22 | 8 | 386 | 25 | 67 / 4131 | 1.62% |
+| lenin_kichi-1952-01-06-1 | 31 | 15 | 287 | 3 | 43 / 3799 | 1.13% |
 | lenin_kichi-1952-03-05-3 | 16 | 13 | 391 | 4 | 77 / 4466 | 1.72% |
 | lenin_kichi-1953-03-06-5 | 22 | 13 | 250 | 5 | 78 / 4187 | 1.86% |
-| **Total** | 716 | 488 | 10260 | 729 | 4005 / 121782 | 3.29% |
+| **Total** | 747 | 503 | 10547 | 732 | 4048 / 125581 | 3.22% |
 
 **Different** counts any change within a region, including spacing, line divisions and punctuation. **Printed lines** counts lines of transcribed text within regions, including separate masthead blocks. **Marks** counts tentative and unreadable readings in the reconciled text.
 
