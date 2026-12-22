@@ -1553,6 +1553,47 @@ Faint reversed type and rules show through in the upper band, especially around 
 
 - [r27 · line 2 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-08-1/r27/1) `속 5개의 쏩호스⟦?⟧뜨레쓰트—`
 
+## Lenin Kichi · 1952-01-08 · file page 2
+
+Long horizontal streaks continue across gutters at several heights. Short irregular marks extend inward from the right edge.
+
+**r05** Smudged ink below 호 and 년 above the underline.
+
+**r07** Irregular angular ink between 에 and 준 on line 15 and a streak under the line end. Bands cross the lines beginning 할 임무가 and 퇴치할. Ink fills the block after 4 on line 45.
+
+- [r07 · line 45 · ⟦번?⟧](../viewer/index.html#lenin_kichi-1952-01-08-2/r07/1) `4⟦번?⟧ 검열하엿던바 양호한 결`
+**r08** Several horizontal bands cross the passage from 어떻게 실행 to 물을 제때에, particularly the block after 기 on line 32.
+
+- [r08 · line 13 · ⟦하?⟧](../viewer/index.html#lenin_kichi-1952-01-08-2/r08/1) `⟦하?⟧—딸랍“, 몰로또브, „카사`
+- [r08 · line 32 · ⟦한?⟧](../viewer/index.html#lenin_kichi-1952-01-08-2/r08/2) `을 검열하며 기⟦한?⟧하는일, 로`
+**r09** Bands cut through the inventory paragraph and almost the whole height of the middle strokes in 공동경리 거의. Two irregular ink fragments occupy the gap after 는 before 절취 on line 34.
+
+**r12** Upper strokes of the first vertical character run together.
+
+- [r12 · line 1 · ⟦뚤?⟧](../viewer/index.html#lenin_kichi-1952-01-08-2/r12/1) `⟦뚤?⟧라시에는 새 영화극장이 설립되`
+**r20** A thin line crosses the dispatch credit and another cuts through the line containing 쏘베트.
+
+- [r20 · line 11 · ⟦쨔?⟧](../viewer/index.html#lenin_kichi-1952-01-08-2/r20/1) `할것이다. 마⟦쨔?⟧아쓰 라꼬시`
+**r21** A small fleck follows 매일 on line 4. A black wedge touches the top right of 과 in 초과 near the outer edge.
+
+- [r21 · line 9 · ⟦말?⟧](../viewer/index.html#lenin_kichi-1952-01-08-2/r21/1) `드 야금꼼비나트 ⟦말?⟧쎈로 제`
+**r23** A streak crosses 건축물로 and a broad band passes through the closing line at 학교.
+
+**r24** A dark diagonal edge mark joins the last strokes of 트. The last line is striped through its middle.
+
+**r26** Parallel dark lines cut through the chairman’s name. The lower arc of the third figure in 160562 is broken.
+
+- [r26 · line 2 · ⟦안?⟧](../viewer/index.html#lenin_kichi-1952-01-08-2/r26/1) `산업아르쩰리 (회장 신수⟦안?⟧`
+**r27** Multiple stripes cross the names on line 2. A thinner line cuts the lower part of 경 on line 3.
+
+- [r27 · line 2 · ⟦렴?⟧](../viewer/index.html#lenin_kichi-1952-01-08-2/r27/1) `유가이 알렉싼드르, ⟦렴?⟧송 및`
+**r30** Dark bands cross the opening line and run through 상영할데 대한.
+
+**r31** Bands pass through the opening line and the bottom of the line with 고수확.
+
+**r35** The second zero of 1500 is thin and broken on the left.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

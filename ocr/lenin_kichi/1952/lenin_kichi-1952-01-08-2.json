@@ -1,0 +1,573 @@
+{
+  "counts": {
+    "a": 35,
+    "b": 35,
+    "disputed": 13,
+    "final": 35,
+    "nontext": 1,
+    "paired": 35,
+    "tentative": 8,
+    "text": 35
+  },
+  "date": "1952-01-08",
+  "frame": 1,
+  "git_blob": "10a24213048c20c6415343e7e7e1860117bc6506",
+  "height": 4566,
+  "id": "lenin_kichi-1952-01-08-2",
+  "image": "reviewed/lenin_kichi-1952-01-08-2.png",
+  "image_sha256": "c3762451eec75bdb1e7017b3eb8e5648943e57768869a0bfac9bf31d8e38129c",
+  "page": 2,
+  "page_note": "Long horizontal streaks continue across gutters at several heights. Short irregular marks extend inward from the right edge.",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        134,
+        24,
+        159,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 2 면"
+    },
+    {
+      "bbox": [
+        1140,
+        25,
+        229,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2021,
+        16,
+        232,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 6(1958)"
+    },
+    {
+      "bbox": [
+        2731,
+        10,
+        378,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 8일"
+    },
+    {
+      "bbox": [
+        629,
+        136,
+        703,
+        68
+      ],
+      "damage": "Smudged ink below 호 and 년 above the underline.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "꼴호스 년종결산을 직면하여"
+    },
+    {
+      "bbox": [
+        168,
+        261,
+        1617,
+        99
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "꼴호스들에서 검사부의 역할을 높이라"
+    },
+    {
+      "bbox": [
+        30,
+        403,
+        620,
+        3090
+      ],
+      "damage": "Irregular angular ink between 에 and 준 on line 15 and a streak under the line end. Bands cross the lines beginning 할 임무가 and 퇴치할. Ink fills the block after 4 on line 45.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦번?⟧",
+          "offset": 631
+        }
+      ],
+      "text": "농업 아르쩰리의 쓰딸린적\n규약은, 아르쩰리의 지도자들\n과 전체 꼴호스원들에게서\n공동재산 절약을 위하여 투쟁\n하며 공동경리의 수입을 경\n호, 증가시킬것을 강요한다.\n일부 꼴호스원들이 농\n구, 가축 및 기타 재산에 비\n경리적 관계를 취하는 사실\n이 간혹 있나니, 이것은 꼴호\n스 공동경리에 손해를 끼치\n는것이다.\n그런데 이와같은 일을 용\n납치말기 위하여서는, 농업아\n르쩰리의 규약에 준하여 꼴\n호스의 공유재산을 경호하\n며 공금 횡령과 물산절취와\n더브러 무자비하게 투쟁하며\n동시에 범과자들을 엄중히\n처벌하여야 할것이다.\n이 방면에 있어 꼴호스\n검사부의 역할이 아주 크어\n야할것이다.\n검사부는 농업아르쩰리\n규약에 의하여 꼴호스 집행부\n의 재정—경리사업을 정기적\n으로 검열하여 그 결과를 꼴\n호스 총회의에서 보고할 책\n임을 가지엿으며 또한 자기\n의 사업을 총회의에서 보고\n할 임무가 있다.\n검사부가 자기의 사업을\n정당히 조직, 진행한다면 꼴\n호스 집행부사업에서 결함\n을 제때에 발로하고 그를\n퇴치할수있다. 즉 검사부의\n정당한 사업은 꼴호스원들의\n열성과 재정에 관한 책임자\n들의 책임감을 제고시킨다.\n1951년도에 치일리구역\n„기간트“ 꼴호스 검사부 (검\n사부 회장 최동무)는 농업\n아르쩰리 규약을 엄수하면서\n꼴호스의 재정—경리 사업을\n4⟦번?⟧ 검열하엿던바 양호한 결\n과를 나타내엿다.\n까르막치구역 몰로또브\n꼴호스의 검사부도 자기의\n사업을 현저히 개선하엿다.\n작년도에 꼴호스 경리의 각부\n문사업을 제때에 검열하엿다.\n특히 축산업 발전에 주의를\n돌리면서 사료준비에서 결\n점들을 발로하고 상당한 개\n선책을 취하엿던결과에 꼴"
+    },
+    {
+      "bbox": [
+        668,
+        403,
+        617,
+        3101
+      ],
+      "damage": "Several horizontal bands cross the passage from 어떻게 실행 to 물을 제때에, particularly the block after 기 on line 32.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦하?⟧",
+          "offset": 160
+        },
+        {
+          "mark": "⟦한?⟧",
+          "offset": 449
+        }
+      ],
+      "text": "호스의 통계사업이 정돈되\n엿던것이다.\n그러나 이 반면에 본주\n내 다수 꼴호스들에서는 검사\n부가 불만족하게 사업한다.\n특히 잘라가스 및 씨르다리\n야구역 꼴호스들의 검사부가\n자기의 임무를 감당치 못\n한다.\n씨르—다리야구역 아바\n이, „오월 1일“, „꼼쏘몰“ 꼴\n호스들과 잘라가스구역 „상\n⟦하?⟧—딸랍“, 몰로또브, „카사\n호쓰딴“ 꼴호스들의 검사부\n들은 재정통계가 어떤 상태\n에 처하여있으며 꼴호스\n의 공유물산을 어떻게 보호\n하며 농산품과 축산품 및\n재정을 어떻게 소비하는가를\n알지못하고 있엇다. 이것은\n좋은 결과를 주지못하엿다.\n꼴호스 검사부는, 재정\n및 현물수입을 장정대로 제\n때에 재정문서에 기입하며\n재정지출 규정을 준수하며\n꼴호스의 물산을 잘 보호\n하며 꼴호스의 물산과 재정\n을 횡령절취하는가를 또는\n꼴호스가 국가 임무를 어\n떻게 실행하는가를 검열하여\n야한다. 꼴호스원들과의 결산\n을 검열하며 기⟦한?⟧하는일, 로\n력일자를 옳지못하게 치부하\n는일, 로력일자에 배당된 곡\n물을 제때에 내여주지않는일\n등을 폭로할 책임이 있다.\n검사부는 꼴호스 집행부\n와 더브러 달마다 가축두수\n에 대한 부기부의 문부정돈\n을 검열하여야한다.\n검사부는 꼴호스의 규\n약에 의하여 꼴호스 집행\n부의 지시를 받지않고 독립\n적으로 사업한다. 검사부는\n구역쏘베트 집행위원회의 승\n인을 받으며 자기 꼴호스\n총회의의 처리하에서 활동하\n여야한다.\n그러나 수다한 꼴호스들\n에서는 회장과 부기원들이 자\n기에게 갓가운 사람들이나 혹\n은 친척들, 무식한 사람들을\n검사부 위원으로 설정한다.\n이것은 그자들의 비법적 행"
+    },
+    {
+      "bbox": [
+        1305,
+        398,
+        616,
+        2965
+      ],
+      "damage": "Bands cut through the inventory paragraph and almost the whole height of the middle strokes in 공동경리 거의. Two irregular ink fragments occupy the gap after 는 before 절취 on line 34.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "사를 엄페케한다.\n카살리구역 레닌 꼴호스\n검사부 회장 알리예브는\n무식하기 때문에 작년 반\n년동안에 한번도 검열하지\n않엇다. 막씸 고리끼 꼴호스\n검사부 회장도 전 무식자\n이다. 7개월 동안에 한번\n도 검열하지 않엇다. 그런데\n이 꼴호스에서 농업아르쩰리\n규약 위반 사실이 있는것이\n우연한 일이 아니다. 이러한\n사실이 있음에도 불구하고 일\n부 구역농업부 인쓰뜨룩또르\n들은 꼴호스 검사부 사업을\n감시하지 않으며 상당한 방\n조를 주지않는다.\n본주 꼴호스들의 앞에는\n1951년도의 재정—경리사업\n결산준비가 나섯다. 수입\n을 꼴호스원들에게 제때세\n분배하여 주어야할것이다. 이\n사업을 정당히 조직진행하기\n위하여 꼴호스의 검사부는\n자기의 역할을 더욱더 높이\n어야 할것이다.\n검사부는 꼴호스의 현\n존한 물산: 기계, 기구, 가\n축, 재정, 식료 및 기타 재\n산들을 주심히 검열하며 꼴\n호스의 물산등록 사업에 열\n성적으로 참가하여야 할것이\n다. 공동물산을 유실하거나 또\n는 절취한자들에게 엄중한 책\n벌을 주도록 하여야할것이다.\n검사부는 결산준비행정\n에 있어 꼴호스 집행부로\n하여금 꼴호스원들이 번 로\n력일에 따라 수입을 옳게\n분배하도록하며 공유폰드로\n곡물과 재정을 옳게 내여놓\n도록하여야 할것이다.\n검사부는 결산총회의에\n서 일년동안 꼴호스 집행\n부의 재정—경리사업을 세\n밀히 해부하여 보고하되, 집\n행부가 용납한 오류와 결점\n들을 명백히 지적하고 꼴호\n스의 공동경리 거의 향상을\n위한 실제적 방책들을 제기\n하여야 할것이다."
+    },
+    {
+      "bbox": [
+        1441,
+        3384,
+        475,
+        129
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "byline",
+      "marks": [],
+      "text": "주농무국장\n이. 뢰쓰백꼬브"
+    },
+    {
+      "bbox": [
+        1697,
+        3727,
+        55,
+        786
+      ],
+      "damage": "Upper strokes of the first vertical character run together.",
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r12",
+      "kind": "caption",
+      "marks": [
+        {
+          "mark": "⟦뚤?⟧",
+          "offset": 0
+        }
+      ],
+      "text": "⟦뚤?⟧라시에는 새 영화극장이 설립되"
+    },
+    {
+      "bbox": [
+        1643,
+        3636,
+        53,
+        874
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r13",
+      "kind": "caption",
+      "marks": [],
+      "text": "엿다. 그에는 각각 四〇〇명식 수용하"
+    },
+    {
+      "bbox": [
+        1590,
+        3636,
+        52,
+        541
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r14",
+      "kind": "caption",
+      "marks": [],
+      "text": "는 관람실 두개가 있다."
+    },
+    {
+      "bbox": [
+        1537,
+        3721,
+        52,
+        431
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r15",
+      "kind": "caption",
+      "marks": [],
+      "text": "사진에는—영화극장."
+    },
+    {
+      "bbox": [
+        1483,
+        3764,
+        53,
+        388
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r16",
+      "kind": "byline",
+      "marks": [],
+      "text": "사진수 마쓸로브."
+    },
+    {
+      "bbox": [
+        1424,
+        3983,
+        58,
+        410
+      ],
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r17",
+      "kind": "byline",
+      "marks": [],
+      "text": "따쓰 쁘레쓰클리세."
+    },
+    {
+      "bbox": [
+        2211,
+        148,
+        714,
+        94
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "인민민주국들에서"
+    },
+    {
+      "bbox": [
+        2241,
+        274,
+        664,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "headline",
+      "marks": [],
+      "text": "웬그리야의 로력전선에서"
+    },
+    {
+      "bbox": [
+        1942,
+        365,
+        622,
+        867
+      ],
+      "damage": "A thin line crosses the dispatch credit and another cuts through the line containing 쏘베트.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦쨔?⟧",
+          "offset": 157
+        }
+      ],
+      "text": "(부다뻬쓰트, 정월 6일발\n따쓰통신). 웬그리야 인민공\n화국 선진 꼴렉찌브와 쓰따\n하놉츠들은 제이차 오개년\n계획을 성과있게 완수하기\n위한 사회주의 경쟁에서 달\n성한 속도를 계속 촉진한\n다. 웬그리야 채탄공업은\n1952년도에 지난해보다 석탄\n20% 이상을 더 채굴하여야\n할것이다. 마⟦쨔?⟧아쓰 라꼬시\n일홈가진 따따반 탄광 꼴렉\n찌브의 창의에 의하여 탄부\n들 사이에서는 쏘베트 군대\n가 웬그리야를 해방시킨 기\n념일 사월 4일의 명의로 석"
+    },
+    {
+      "bbox": [
+        2581,
+        363,
+        616,
+        869
+      ],
+      "damage": "A small fleck follows 매일 on line 4. A black wedge touches the top right of 과 in 초과 near the outer edge.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦말?⟧",
+          "offset": 119
+        }
+      ],
+      "text": "탄채굴을 증산하기 위한 사\n회주의 경쟁이 전개된다. 선\n진 탄부들은 새해 첫날부터\n매일 과제를 현저히 초과실\n행한다.\n사월 4일경축 사회주의\n경쟁은 국내 기타 기업소들\n에서도 역시 전개된다. 오스\n드 야금꼼비나트 ⟦말?⟧쎈로 제\n호 꼴렉찌브는 정월 1일과\n2일에 계획 102%를 실행하\n엿으며 정월 3일에는 103,6%\n를 실행하엿다. 므. 미꼬웨기\n가 지도하는 제강 브리가다\n는 매일 과제 한배반식 초과\n실행한다."
+    },
+    {
+      "bbox": [
+        2232,
+        1295,
+        677,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "와르사와시의 복구"
+    },
+    {
+      "bbox": [
+        1942,
+        1379,
+        622,
+        738
+      ],
+      "damage": "A streak crosses 건축물로 and a broad band passes through the closing line at 학교.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "(와르사와, 정월 6일발\n따쓰통신). 1951년도에 와르\n사와시내 수천명 로력자들\n은 새로 건축한 주택을 받\n엇다. 뽈사 수도의 중앙거리\n들—마르살거리, 로동자구역\n무라노브, 오호따, 그로후\n브 및 기타들은 한개의 큰\n건축물로 되여있다.\n무라노브 구역내서는 폐\n허되엿던 곳에 근년에 80좌의\n광대한 주택들을 건축하엿\n다. 이곳에는 학교, 아동공"
+    },
+    {
+      "bbox": [
+        2582,
+        1378,
+        616,
+        739
+      ],
+      "damage": "A dark diagonal edge mark joins the last strokes of 트. The last line is striped through its middle.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "원, 탁아소 및 공동건물들을\n시설하엿다. 금년도에 이 구\n역 로력자들은 근 3500개의\n방을 받을것이다. 마르살 거\n리에서 로력자들은 새 가옥\n에서 근 3000개의 방을 받\n을것이며 로동자 구역들에서\n는 1000개의 방을 받을것\n이다.\n금년내로 약 500좌의 새\n주택을 건축하며 제1호 쁘\n라가 구역과 마리옌스따트\n구역건축을 준공할 계획을\n예정하엿다."
+    },
+    {
+      "bbox": [
+        2289,
+        2211,
+        555,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "headline",
+      "marks": [],
+      "text": "년간계획을 초과실행"
+    },
+    {
+      "bbox": [
+        1941,
+        2288,
+        624,
+        693
+      ],
+      "damage": "Parallel dark lines cut through the chairman’s name. The lower arc of the third figure in 160562 is broken.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦안?⟧",
+          "offset": 27
+        }
+      ],
+      "text": "잘라가스구역 „새 생활“\n산업아르쩰리 (회장 신수⟦안?⟧\n동무)는 1951년도 계획에 의\n하면 437천 루블리의 공업품\n을 생산할것인데 실제에 있어\n487967루블리치의 산품을 생\n산하엿다.\n아르쩰리내에서 재봉 및\n식료품제조 쩨흐들이 특수한\n성적을 달성하엿다. 재봉쩨\n흐는 계획 120천 루블리 대\n신에 160562루블리치의 물품"
+    },
+    {
+      "bbox": [
+        2582,
+        2294,
+        611,
+        581
+      ],
+      "damage": "Multiple stripes cross the names on line 2. A thinner line cuts the lower part of 경 on line 3.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦렴?⟧",
+          "offset": 26
+        }
+      ],
+      "text": "을 생산하엿는바 쓰따하놉츠\n유가이 알렉싼드르, ⟦렴?⟧송 및\n재봉사 최경숙 동무들은 매\n일 작업정량 150 - 200%식 실\n행하엿다.\n식료품 제조쩨흐는 년간\n계획 110%를 실행하엿다.\n이와같은 성과는 아르쩰\n리 꼴렉찌브가 사회주의 경\n쟁을 넓이 전개한 기초우에\n서 도득한것이다."
+    },
+    {
+      "bbox": [
+        2765,
+        2876,
+        321,
+        110
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "byline",
+      "marks": [],
+      "text": "벡호사예브 크.\n무까세브 쓰."
+    },
+    {
+      "bbox": [
+        2131,
+        3071,
+        869,
+        80
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "headline",
+      "marks": [],
+      "text": "영농—축산술 강습생들을 위하여"
+    },
+    {
+      "bbox": [
+        1938,
+        3162,
+        622,
+        586
+      ],
+      "damage": "Dark bands cross the opening line and run through 상영할데 대한.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "주영화관리국은 주농업관\n리국과 더브러 꼴호스들에서\n농업에 관한 영화들을 보다\n더 성과있게 상영할데 대한\n방책들을 강구하엿다.\n영농—축산술 강습생들을\n위하여 과학상 단편 영화들\n을 구역들에 보내엿다.\n강습생들과 꼴호스원들은\n„옳은 윤작제를 위하여“, „사\n초경제 농작업의 기초“, „식"
+    },
+    {
+      "bbox": [
+        2578,
+        3169,
+        613,
+        527
+      ],
+      "damage": "Bands pass through the opening line and the bottom of the line with 고수확.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [],
+      "text": "물의 뿌리와 그의 영양물 흡\n취“, „종곡과 그의 발아“,\n„기경은 고수확의 담보“, „어\n떻게하면 곡물의 질을 보전\n할가?“, „세모양 축산업“ 등\n영화를 관람할것이다.\n그리고 영화상영전에 영\n화제재와 관련된 담화를 조\n직할것이다."
+    },
+    {
+      "bbox": [
+        2693,
+        3697,
+        458,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "byline",
+      "marks": [],
+      "text": "—르. 이브라기모브—"
+    },
+    {
+      "bbox": [
+        2252,
+        3813,
+        617,
+        81
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "headline",
+      "marks": [],
+      "text": "가축과동이 잘 진행된다"
+    },
+    {
+      "bbox": [
+        1937,
+        3898,
+        621,
+        645
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "쩨렌우샤크구역 꼴호스\n들은 금년에 가축과동을 성과\n있게 진행하기 위하여 벌서\n작년가을부터 그 준비에 전력\n하엿던바, 가축과동의 첫날부\n터 좋은 성적을 나타낸다.\n축산업자들은 가축들을\n덥고 깨끗한 축사에서 사양\n한다.\n사료를 가축과동처에 거\n의 다 운반하엿으며 또한 사"
+    },
+    {
+      "bbox": [
+        2576,
+        3911,
+        615,
+        576
+      ],
+      "damage": "The second zero of 1500 is thin and broken on the left.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "료를 절약함에 최대 주목을\n가한다.\n근자에 꼴호스들은 국가\n에서 내여준 여물 1500쩬뜨\n네르를 매입하여 가축과동처\n에루 운반하엿다.\n현금 축산업자들은 가축\n비육정도의 보전을 위하여\n자기의 전체 힘을 가축과동의\n성과적 진행에 다하고있다."
+    },
+    {
+      "bbox": [
+        2917,
+        4488,
+        234,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "byline",
+      "marks": [],
+      "text": "—고병호—"
+    }
+  ],
+  "sha256": "90c69cd08085fa70d52fbc9b307f32ea238fd1a16afbc19d7e77dcffe8a119e8",
+  "source": "lenin_kichi/1952/1952-01-08-02.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3210
+}
