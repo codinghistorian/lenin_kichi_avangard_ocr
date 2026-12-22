@@ -1,0 +1,1 @@
+Broad question hook occupies the last display position.

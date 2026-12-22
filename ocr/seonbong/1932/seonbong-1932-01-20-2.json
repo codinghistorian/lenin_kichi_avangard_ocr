@@ -1,0 +1,951 @@
+{
+  "counts": {
+    "a": 58,
+    "b": 58,
+    "disputed": 38,
+    "final": 58,
+    "nontext": 0,
+    "paired": 58,
+    "tentative": 21,
+    "text": 58
+  },
+  "date": "1932-01-20",
+  "frame": 1,
+  "git_blob": "eb48088180bccbd0f2a82326bed1f5b4a1074514",
+  "height": 4862,
+  "id": "seonbong-1932-01-20-2",
+  "image": "reviewed/seonbong-1932-01-20-2.png",
+  "image_sha256": "051996dc9e29cdb48321ae51a90dc4a8c18caed11e674ed9defb12fa83e7c12d",
+  "page": 2,
+  "page_note": "",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        282,
+        237,
+        463,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "一九三二년一월二十일"
+    },
+    {
+      "bbox": [
+        1588,
+        217,
+        282,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "선 봉"
+    },
+    {
+      "bbox": [
+        2390,
+        207,
+        332,
+        56
+      ],
+      "damage": "The top of the last block before the closing parenthesis is inked together.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r03",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦호?⟧",
+          "offset": 7
+        }
+      ],
+      "text": "10(제六九五⟦호?⟧)"
+    },
+    {
+      "bbox": [
+        3080,
+        204,
+        168,
+        44
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "— 2 —"
+    },
+    {
+      "bbox": [
+        1594,
+        294,
+        346,
+        62
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "꼬뻬라찌야"
+    },
+    {
+      "bbox": [
+        219,
+        392,
+        539,
+        130
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "전동맹볼셰비끼공산\n당중앙간부쁠레눔의"
+    },
+    {
+      "bbox": [
+        758,
+        380,
+        1274,
+        127
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "headline",
+      "marks": [],
+      "text": "결정을위반하는꼬뻬라찌"
+    },
+    {
+      "bbox": [
+        369,
+        499,
+        1605,
+        135
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "headline",
+      "marks": [],
+      "text": "야일군들에게굳센타격을주자！"
+    },
+    {
+      "bbox": [
+        508,
+        666,
+        1180,
+        192
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "headline",
+      "marks": [],
+      "text": "쏘베트상업에대한당의결정을\n진정하게실행하라！"
+    },
+    {
+      "bbox": [
+        195,
+        871,
+        627,
+        860
+      ],
+      "damage": "The left end of 맛나는 and the right end of the next line are pale.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦밀재?⟧",
+          "offset": 190
+        }
+      ],
+      "text": "변강내의 하급꼬뻬라찌야\n기관들은 쏘베트상업을 전개\n함에대한 전동맹공산당중앙간\n부10월쁠레눔의결정을 원만히\n실행하지아니한다。아직까지도\n여러 소비꼬뻬라찌야기관들에\n는《네쁘만적정신》이 완전한타\n격을 받지못하고 남아있으며\n그외에도 공급을더듸게하거\n나,또는바루하지못하는등결점\n들과여러경우에서 우리가자조\n맛나는 친족적, 민족주의적공\n급들에 소비자들을 ⟦밀재?⟧하여\n당의결정을약화하는일들을 얼\n마던지볼수있으니 이는아래에\n렬거하는 여러지방들의통신을\n종합하여보아 알수있다."
+    },
+    {
+      "bbox": [
+        316,
+        1731,
+        418,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "《네쁘만적정신》"
+    },
+    {
+      "bbox": [
+        198,
+        1799,
+        627,
+        671
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "상품가격을 낫후라는 당\n의결정과반대로 뽀크롭까구역\n소비공리조합동맹은 12월18일\n붙어 상품가격을 50%에까지\n높이엿고; 그로제깝으구역 라\n숩까소비공리사는 상품의가격\n을 50—75%에까지 높이엿으\n며; 쳬르니곱까구역태양촌소\n비공리사도 50—60%에까지높\n이엿고; 쓰빠쓰크구역북봉호\n리공리사는 두달동안에 근\n거없는돈으로583원을 수입하\n엿다。"
+    },
+    {
+      "bbox": [
+        233,
+        2470,
+        541,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "바루하지못하는공급"
+    },
+    {
+      "bbox": [
+        198,
+        2531,
+        627,
+        868
+      ],
+      "damage": "A faded band runs through the goods list on lines 11–13, particularly the letters before 동 and 80.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦덕?⟧",
+          "offset": 74
+        },
+        {
+          "mark": "⟦슐?⟧",
+          "offset": 151
+        },
+        {
+          "mark": "⟦뚝?⟧",
+          "offset": 172
+        },
+        {
+          "mark": "⟦등잔?⟧",
+          "offset": 179
+        },
+        {
+          "mark": "⟦거구?⟧",
+          "offset": 192
+        }
+      ],
+      "text": "한까이구역 소비공리조합\n동맹은 같은쎌뽀에대하여상품\n을자조주면서도 씬두힌까쎌뽀\n에는 일년동안에천한메뜨르도\n보내지아니엿으며; 뽀로숩까\n와⟦덕?⟧만공리사들은 교원들에게\n와학생공동겨숙실에 가루공급\n하는일을 과소평가하고 몃달\n채니어공급하지아니엿으며;레\n닌구역소비공리조합동맹은 적\n⟦슐?⟧동쎌뽀에 녀들에쓰는모자,\n수백개⟦뚝?⟧이없는⟦등잔?⟧수백개,값\n높은⟦거구?⟧80여개,넥타이수천원\n어채,향수분들을—다시말하면\n소비자들에게 요구되지아니\n는것들만을공급하엿으며;소용"
+    },
+    {
+      "bbox": [
+        826,
+        859,
+        622,
+        214
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "령시내수롱쏩호즈공리사는 상\n품을개인시장으로 내여보내면\n서로동자들에게는 잘공급하지\n아니는것이다。"
+    },
+    {
+      "bbox": [
+        944,
+        1073,
+        428,
+        65
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "민족주의적분배"
+    },
+    {
+      "bbox": [
+        830,
+        1138,
+        624,
+        967
+      ],
+      "damage": "The start of line 6 and the strokes of 동 are exceptionally light.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "레닌구역 약찬보리숩까와\n소왕령구역 추판목재소공리사\n일군들은 모든상품, 심지어식\n료까지도 로써야인로동자들에\n게만저주고 남는것이있으면말\n막으로 동방로동자들에게공급\n하는것이며;야꼽을렙까구역쓰\n쏘엽까촌 공리사회장제라빈은\n로써야인과고려인농촌,학교들\n에대한공급을 대로써야민족주\n의적으로하고있는것이며;한까\n이구역소비공리조합동맹도 로\n써야인,고려인교원들에게대한\n상품공급을 차별있게, 다시말\n하면 로써야인교원들에게낫게\n하는것이며; 뽀크롭까구역홍\n리성소비공리사주임 유광주는\n중국인로동자(학교를 건축하\n는로동자)들에게 식료공급을\n여러날동안끊은일이있다。"
+    },
+    {
+      "bbox": [
+        914,
+        2105,
+        541,
+        136
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "관료주의적이며천족\n적인분배"
+    },
+    {
+      "bbox": [
+        830,
+        2241,
+        625,
+        1154
+      ],
+      "damage": "The first consonants after the parenthesis on line 5 and the bottom of the third block on line 11 are clogged.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦격?⟧",
+          "offset": 53
+        },
+        {
+          "mark": "⟦배?⟧",
+          "offset": 69
+        },
+        {
+          "mark": "⟦없?⟧",
+          "offset": 157
+        }
+      ],
+      "text": "한까이구역 알섬공리사판\n매원강두한은 자기와친한사람\n이라하야 투기업자김황삼에게\n천과꿀로써(꼴호즈 ⟦격?⟧대원들\n에게루온것)를 ⟦배?⟧밀히주엇으\n며; 그로제깝으구역 라숩까\n촌소비공리사회장 최두성은국\n가에주려고삿던계란을 개인에\n게산매하엿으며,꼴호즈회원에\n게로오는 외투(본값에) 물자\n리가⟦없?⟧엇으며,상품을24일동안\n이나창고에거더넣고 꼴호즈회\n원들에게 분배하여주지아니엇\n으며,교원들에게루오는힌가루\n를 자기가잠식하고만일이있는\n것이고; 한까이구역 씬두힌\n까공리사판매원김동희는 공리\n사일군들이닙는외의(外衣) 를\n뜨더서 자기의적오리를하여닙\n엇으며,공동식당에루온쏘다여\n슷봉중에서 세봉을자기가정에\n서먹어버리엇으며,학교식당으"
+    },
+    {
+      "bbox": [
+        1456,
+        856,
+        626,
+        1482
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "루오는 싸할두낄로를자기와친\n한사람이라하야 박용문에게주\n엇으며,그외에도 좋은상품이\n면 자기친족들에게먼저놓아주\n는일이빈々하다。\n사건들은 사소한것같으지\n만은 사실에서는 이것들이 모\n다쏘베트상업의발전을 장애하\n며당의방향과결정을 약화하는\n것으로되는것이니 여기에 무\n산자적날쎈타격을힘있게 나리\n여야될것이다。 공산당중앙간\n부십월쁠레눔의결정과 로력국\n방쏘베트내 정가위원회의결정\n대로 상품가격을속히낫후는동\n시에 일이그에대하야범죄한자\n들을 상당히처벌하여야되며\n공급을더듸하거나, 또는바루\n하지못하는등병점들을 속히퇴\n치하는일에 공리기관마다 특\n별한주의를집중하며 특히공급\n을 친족적관념과민족주의적으\n로하는범죄자들을 용서없이따\n리고 당의결정에맛후어 꼬뻬\n라찌야기관들의사업을 개조향\n상하여야될것이다。"
+    },
+    {
+      "bbox": [
+        1548,
+        2338,
+        429,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "byline",
+      "marks": [],
+      "text": "(지방재료들을보고)"
+    },
+    {
+      "bbox": [
+        313,
+        3416,
+        1007,
+        196
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "변강집행위원회쁠레눔은\n2월7일에소집된다"
+    },
+    {
+      "bbox": [
+        264,
+        3612,
+        1131,
+        859
+      ],
+      "damage": "Pale vertical patches through the first list item near 제2 and the middle of 그리고리에브.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "변강집행위원회는 2월7일에 원동변강집행위원회\n정기쁠레눔을 소집하기로 결정하엿다。쁠레눔의 순\n서는다음과같다:\n—떼쎄페쎄르 중앙행집위원회 제2차쎄씨야의 결\n정과 그를실시함에대한것。보고자부첸꼬\n—1932년큰건축계획。보고자 꼬루또브。\n—1932년파종준비에대한준비。보고자 수보\n—비로—비드산구역집행위원회의 사업형편과 당\n면과업。보고자 그리고리에브\n—변강의시경리와 그의과업。보고자 꼬루또브。\n—조직문제。\n쁠레눔으로 정원과 후보외에 현, 구역, 시집\n행위원회대표들, 구역집행위원회에 복종하는 촌, 시\n의부락적쏘베트의 대표, 농촌쏘베트의 대표들을소집\n한다。쁠레눔사업에 북뜨변강, 우크라이나, 동부—씨\n비리야변강, 백로서야대표들이 참가하기를 청한다。\n쁠레눔에 참가할인원수는 249명으로 지적하엿다"
+    },
+    {
+      "bbox": [
+        2147,
+        300,
+        1097,
+        89
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "재정모집에공격적활동을전개하라！"
+    },
+    {
+      "bbox": [
+        2090,
+        392,
+        620,
+        649
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "▬우ㅅ수이푼구역 홍리성의\n재정모집깜빠니야는 자연발전\n적으로 진행된다。 그에대한결\n정수ㅅ자는 8000원인데 정월\n3일에와서 1400원의재정을거\n우모집하엿으니 곳계획의16%\n가실현되엿음을말한다。 더욱\n맛으막20일동안에 12원의재정\n만을모집하엿다。 이것이 자연\n발전적이아니고무엇이냐？ 이\n럼에도불구하고 당, 공청회야\n체이까들과 쏘베트기관은눈을\n막고앉어있다。 이사업에서 속"
+    },
+    {
+      "bbox": [
+        2090,
+        1041,
+        378,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "한전환이있으라！"
+    },
+    {
+      "bbox": [
+        2478,
+        1038,
+        230,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—B—"
+    },
+    {
+      "bbox": [
+        2090,
+        1092,
+        625,
+        472
+      ],
+      "damage": "The first syllable before 까촌 is very lightly printed.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦놈?⟧",
+          "offset": 14
+        }
+      ],
+      "text": "▬비로비드산쓰크구역 나우\n⟦놈?⟧까촌『삼일』꼴호즈는 재정\n모집을 속히끝막기위하야 초\n담배25뿌드와 꿀30뿌드를 인\n공리사에 팔엇던바 인공리사\n당국은 조건없이그값2291원을\n꼴호즈에내여주지아닌다。 이\n는비법적일뿐만아니라,재정모\n집깜빠니야에대한 꼴호즈들에\n열성을 말살시키는것이며동시"
+    },
+    {
+      "bbox": [
+        2720,
+        388,
+        621,
+        195
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "에 재정모집계획실현을 장애\n하는것이니 구역국가검사기관\n은 이공리사당국자들에게 법\n적대책을 취하여야될것이다。"
+    },
+    {
+      "bbox": [
+        2914,
+        579,
+        286,
+        47
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—Gim—"
+    },
+    {
+      "bbox": [
+        2720,
+        626,
+        620,
+        295
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦액?⟧",
+          "offset": 27
+        }
+      ],
+      "text": "▬소왕령시내에있는 마차군\n조합은 구역으로붙어 공채⟦액?⟧\n대한결정수자15.500원을 팔엇\n는데 회원들에열성으로20천원\n에치까지실행하엿다。 그리고\n그값을수봉하는일도 잘되여간"
+    },
+    {
+      "bbox": [
+        2720,
+        919,
+        90,
+        47
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "다。"
+    },
+    {
+      "bbox": [
+        2918,
+        913,
+        332,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—채규하—"
+    },
+    {
+      "bbox": [
+        2720,
+        966,
+        622,
+        298
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦목?⟧",
+          "offset": 8
+        }
+      ],
+      "text": "▬깔린구역 깔발⟦목?⟧쏘베트의\n재정모집계획은 11.365원인데\n지난12월25일까지에 8474원을\n모집하엿으니 이것이더딘속도\n이다。 속히 새활동을전개하므\n로써 계획을실현하며또는넘채"
+    },
+    {
+      "bbox": [
+        2720,
+        1261,
+        275,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "여실행하라！"
+    },
+    {
+      "bbox": [
+        3014,
+        1253,
+        328,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—조상필—"
+    },
+    {
+      "bbox": [
+        2720,
+        1308,
+        623,
+        199
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "body",
+      "marks": [],
+      "text": "▬야꼽을렙쓰크구역 목재산\n업기관제일우차스뜨크내 21호\n바라크에있는 고려인로동자21\n명은 공채535원에치를삿다。"
+    },
+    {
+      "bbox": [
+        2878,
+        1507,
+        336,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r38",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—한송제—"
+    },
+    {
+      "bbox": [
+        2339,
+        1585,
+        766,
+        85
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "headline",
+      "marks": [],
+      "text": "재정모집의성과를위하야"
+    },
+    {
+      "bbox": [
+        2090,
+        1680,
+        627,
+        714
+      ],
+      "damage": "Almost all of 서 between 에 and 준 is washed out on line 7.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r40",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦서?⟧",
+          "offset": 100
+        },
+        {
+          "mark": "⟦녁?⟧",
+          "offset": 144
+        }
+      ],
+      "text": "변강은 1931년맛으막기에\n와서 재정모집에대한 변강계\n획의98,6%를 실현하엿다。 그\n리고 떼쎄페쎄르재정인민위원\n회에서 준자다니야에대하여\n는—108.2%; 쎄々々르재정인\n민위원회에⟦서?⟧준 자다니야에대\n하여는 119.8%를 실현하엿다\n이수ㅅ자는 우리가만족히\n⟦녁?⟧이는수ㅅ자가 아닐뿐더러어\n떤구역들은 이깜빠니야에서큰\n수치를 가지엇다。 다시말하면\n1931년맛으막기에와서 어떤구\n역은 200%를 넘치여248,8%\n(부렌쓰끼구역)까지 실행하엿"
+    },
+    {
+      "bbox": [
+        2723,
+        1677,
+        622,
+        663
+      ],
+      "damage": "A diagonal crack crosses the lower lines and the right edge darkens near the ends of lines 13–15.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r41",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦똘?⟧",
+          "offset": 19
+        },
+        {
+          "mark": "⟦튀여?⟧",
+          "offset": 204
+        }
+      ],
+      "text": "는데 부분적구역들은 54,6%\n(아⟦똘?⟧—이와늅으)만을실현한\n일도있다。\n여기로붙어 우리에게는어\n떤과업이나선다。 다시말하면\n떨어진구역들은 앞선구역들을\n딸아가며 앞선구역들은 떨어\n진구역들에게 북시르가될책임\n이나선다。 이사업의성과를위\n하야 당、 공청회단체들과 쏘\n베트,긔타경제기관, 일반로력\n자마다 투쟁적으로 나서야된\n다。 이렁게하므로써 변강을경\n리적결함으로붙어 안전히⟦튀여?⟧\n나오도록 볼셰위끼적투쟁을전"
+    },
+    {
+      "bbox": [
+        2723,
+        2340,
+        192,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r42",
+      "kind": "body",
+      "marks": [],
+      "text": "개하자！"
+    },
+    {
+      "bbox": [
+        2927,
+        2336,
+        333,
+        56
+      ],
+      "damage": "The crack cuts through the right edge of 서 and descends beneath a small dash fragment.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r43",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦—?⟧",
+          "offset": 6
+        }
+      ],
+      "text": "—생산부에서⟦—?⟧"
+    },
+    {
+      "bbox": [
+        2705,
+        2458,
+        266,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r44",
+      "kind": "header",
+      "marks": [],
+      "text": "토지문제"
+    },
+    {
+      "bbox": [
+        1490,
+        2589,
+        1818,
+        178
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r45",
+      "kind": "headline",
+      "marks": [],
+      "text": "토지문제를빨리해결하지아님은전반적단합화와\n춘긔파종계획실현에큰장애가된다"
+    },
+    {
+      "bbox": [
+        1495,
+        2806,
+        560,
+        178
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r46",
+      "kind": "headline",
+      "marks": [],
+      "text": "토지문제는그러고\n말터이냐？"
+    },
+    {
+      "bbox": [
+        1452,
+        2990,
+        632,
+        1443
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r47",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦베안꼬?⟧",
+          "offset": 106
+        }
+      ],
+      "text": "체르니곱까구역에 고려인\n꼴호즈가14개소나있으나 토지\n가좋지못할뿐만아니라 더욱히\n면적이적어서 많은수확을얻지\n못하니 일반로력군중의 창발\n력이약함을딸아 단합화운동에\n적지아닌지장이생긴다。더군다\n나 ⟦베안꼬?⟧ „엔겔쓰“ 꼼무나에\n서 토지문제를 31년도봄붙어\n구역토지부에 극열히세우엇던\n것이다。 그러나 구역토지부당\n국은 완전한해결이없엇으니단\n합살림의 경제을든々히할방법\n을 무엇으로써보장한다는말이\n냐？ 구역토지부당국들아,정\n신을좀차리고 관료주의적행위\n를 근본적으로퇴치하라！ 토지\n문제에관련되는 32년도생산계\n획은 무엇을근거하여 편성할\n가？ 변강토지부에서는 이문\n제를시급히 해결하여주기를바"
+    },
+    {
+      "bbox": [
+        1452,
+        4433,
+        143,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r48",
+      "kind": "body",
+      "marks": [],
+      "text": "란다。"
+    },
+    {
+      "bbox": [
+        1771,
+        4433,
+        207,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r49",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자 양"
+    },
+    {
+      "bbox": [
+        2265,
+        2800,
+        911,
+        85
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r50",
+      "kind": "headline",
+      "marks": [],
+      "text": "토대없는조합은유지할수없다"
+    },
+    {
+      "bbox": [
+        2091,
+        2890,
+        622,
+        1035
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r51",
+      "kind": "body",
+      "marks": [],
+      "text": "스빠쓰크구역 진동촌„진\n동“조합은 93호의주민 137명\n의인구를망라하엿다。 그는31\n년에 싼다헤즈쏩호즈토대우에\n조직되엿는바 쏩호즈토지320\n겍따르를 화세물고경작하엿다\n그리하여 그의경제가든든히보\n장되기어려운중에 더욱히쏩호\n즈당국은 파종, 락곡시긔까지\n모든계약을위반하여 조합의수\n확도손해준것이 적지않엇다。\n지금전반적단합화를 실시\n하는동시에 자각있는빈농, 중\n농이 자원적으로단합경리를조\n직함은 레닌당의옳은정책을감\n복한까닭이다。 그런데 토지가\n없어 화세맡아경작하거나 또\n는토지가좁아서 파종지면을확\n장못하는일이있으니 이것이얼\n마나한모순이냐？ 구역토지부"
+    },
+    {
+      "bbox": [
+        2720,
+        2889,
+        625,
+        971
+      ],
+      "damage": "The second block after 보아 on line 14 has lost most of its interior strokes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r52",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦은?⟧",
+          "offset": 206
+        }
+      ],
+      "text": "당국들아 정신을차리라！ 변강\n당간부의결정을아느냐？ 지금\n토지문제가해결되지아니면 32\n년파종설계를작성못하고 그외\n준비를완전히할수없다。„진동“\n조합에서 구역토지부에 토지\n문제의해결을 수삼번요구하엿\n으나 아직도 여하한대답이없\n으니 새해생산계획을잡지못하\n고있다。 우리는 변강토지부에\n이렁게제의한다—『진동조합\n회원93호의주택과 기타건축물\n이삼만원가격에달하니 경제방\n면으로보아 달⟦은?⟧지방에루이주\n시키지말고 그지방의토지를요\n구한다』 그리고 화세토지에서\n단합경리를든든히못함과 또는\n단합화운동에있어 옳지못한현"
+    },
+    {
+      "bbox": [
+        2720,
+        3860,
+        458,
+        62
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r53",
+      "kind": "body",
+      "marks": [],
+      "text": "상을퇴치하여야된다。"
+    },
+    {
+      "bbox": [
+        3190,
+        3860,
+        155,
+        62
+      ],
+      "damage": "Ink fills the center of the final name block.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r54",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦권?⟧",
+          "offset": 2
+        }
+      ],
+      "text": "박진⟦권?⟧"
+    },
+    {
+      "bbox": [
+        2321,
+        4014,
+        769,
+        90
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r55",
+      "kind": "headline",
+      "marks": [],
+      "text": "토지문제를속히해결하라"
+    },
+    {
+      "bbox": [
+        2089,
+        4110,
+        627,
+        382
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r56",
+      "kind": "body",
+      "marks": [],
+      "text": "스마꼽까구역 순개처 „야\n꼽을렙으“꼴호즈는 쏩호즈토\n지를넘기여가지엇으나 토지가\n넘우좁아서 파종면적을확장할\n수없으니 그부근에있는황무지\n를떼여달나고구역토지부에 요\n구한지는 오라스나 아직도완"
+    },
+    {
+      "bbox": [
+        2721,
+        4100,
+        624,
+        325
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r57",
+      "kind": "body",
+      "marks": [],
+      "text": "전한 해결이없으니 조합장성\n에 큰난관을보이고있다。 변강\n토지부에서는 이문제를신속히\n해결하여 32년도파종계획장성\n에 지장이없게하여야된다。"
+    },
+    {
+      "bbox": [
+        2900,
+        4425,
+        254,
+        67
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r58",
+      "kind": "byline",
+      "marks": [],
+      "text": "—문병우—"
+    }
+  ],
+  "sha256": "bb0efb812efc1df4f18869e56e545c51c2c821d3aeef342085957b70bd6c35f1",
+  "source": "seonbong/1932.01.20-2.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3615
+}

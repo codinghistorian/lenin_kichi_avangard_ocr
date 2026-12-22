@@ -1286,6 +1286,54 @@ Irregular paper edges, a top-center abrasion, and a broad shadow along the right
 
 - [r44 · line 1 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-20-1/r44/1) `⟦1?⟧0`
 
+## Seonbong · 1932-01-20 · file page 2
+
+**r03** The top of the last block before the closing parenthesis is inked together.
+
+- [r03 · line 1 · ⟦호?⟧](../viewer/index.html#seonbong-1932-01-20-2/r03/1) `10(제六九五⟦호?⟧)`
+**r10** The left end of 맛나는 and the right end of the next line are pale.
+
+- [r10 · line 13 · ⟦밀재?⟧](../viewer/index.html#seonbong-1932-01-20-2/r10/1) `급들에 소비자들을 ⟦밀재?⟧하여`
+**r14** A faded band runs through the goods list on lines 11–13, particularly the letters before 동 and 80.
+
+- [r14 · line 6 · ⟦덕?⟧](../viewer/index.html#seonbong-1932-01-20-2/r14/1) `와⟦덕?⟧만공리사들은 교원들에게`
+- [r14 · line 11 · ⟦슐?⟧](../viewer/index.html#seonbong-1932-01-20-2/r14/2) `⟦슐?⟧동쎌뽀에 녀들에쓰는모자,`
+- [r14 · line 12 · ⟦뚝?⟧](../viewer/index.html#seonbong-1932-01-20-2/r14/3) `수백개⟦뚝?⟧이없는⟦등잔?⟧수백개,값`
+- [r14 · line 12 · ⟦등잔?⟧](../viewer/index.html#seonbong-1932-01-20-2/r14/4) `수백개⟦뚝?⟧이없는⟦등잔?⟧수백개,값`
+- [r14 · line 13 · ⟦거구?⟧](../viewer/index.html#seonbong-1932-01-20-2/r14/5) `높은⟦거구?⟧80여개,넥타이수천원`
+**r17** The start of line 6 and the strokes of 동 are exceptionally light.
+
+**r19** The first consonants after the parenthesis on line 5 and the bottom of the third block on line 11 are clogged.
+
+- [r19 · line 4 · ⟦격?⟧](../viewer/index.html#seonbong-1932-01-20-2/r19/1) `천과꿀로써(꼴호즈 ⟦격?⟧대원들`
+- [r19 · line 5 · ⟦배?⟧](../viewer/index.html#seonbong-1932-01-20-2/r19/2) `에게루온것)를 ⟦배?⟧밀히주엇으`
+- [r19 · line 11 · ⟦없?⟧](../viewer/index.html#seonbong-1932-01-20-2/r19/3) `리가⟦없?⟧엇으며,상품을24일동안`
+**r23** Pale vertical patches through the first list item near 제2 and the middle of 그리고리에브.
+
+**r28** The first syllable before 까촌 is very lightly printed.
+
+- [r28 · line 2 · ⟦놈?⟧](../viewer/index.html#seonbong-1932-01-20-2/r28/1) `⟦놈?⟧까촌『삼일』꼴호즈는 재정`
+- [r31 · line 2 · ⟦액?⟧](../viewer/index.html#seonbong-1932-01-20-2/r31/1) `조합은 구역으로붙어 공채⟦액?⟧`
+- [r34 · line 1 · ⟦목?⟧](../viewer/index.html#seonbong-1932-01-20-2/r34/1) `▬깔린구역 깔발⟦목?⟧쏘베트의`
+**r40** Almost all of 서 between 에 and 준 is washed out on line 7.
+
+- [r40 · line 7 · ⟦서?⟧](../viewer/index.html#seonbong-1932-01-20-2/r40/1) `민위원회에⟦서?⟧준 자다니야에대`
+- [r40 · line 10 · ⟦녁?⟧](../viewer/index.html#seonbong-1932-01-20-2/r40/2) `⟦녁?⟧이는수ㅅ자가 아닐뿐더러어`
+**r41** A diagonal crack crosses the lower lines and the right edge darkens near the ends of lines 13–15.
+
+- [r41 · line 2 · ⟦똘?⟧](../viewer/index.html#seonbong-1932-01-20-2/r41/1) `(아⟦똘?⟧—이와늅으)만을실현한`
+- [r41 · line 14 · ⟦튀여?⟧](../viewer/index.html#seonbong-1932-01-20-2/r41/2) `리적결함으로붙어 안전히⟦튀여?⟧`
+**r43** The crack cuts through the right edge of 서 and descends beneath a small dash fragment.
+
+- [r43 · line 1 · ⟦—?⟧](../viewer/index.html#seonbong-1932-01-20-2/r43/1) `—생산부에서⟦—?⟧`
+- [r47 · line 8 · ⟦베안꼬?⟧](../viewer/index.html#seonbong-1932-01-20-2/r47/1) `나 ⟦베안꼬?⟧ „엔겔쓰“ 꼼무나에`
+**r52** The second block after 보아 on line 14 has lost most of its interior strokes.
+
+- [r52 · line 14 · ⟦은?⟧](../viewer/index.html#seonbong-1932-01-20-2/r52/1) `면으로보아 달⟦은?⟧지방에루이주`
+**r54** Ink fills the center of the final name block.
+
+- [r54 · line 1 · ⟦권?⟧](../viewer/index.html#seonbong-1932-01-20-2/r54/1) `박진⟦권?⟧`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
