@@ -1660,6 +1660,45 @@ The date box prints January 20 in both languages.
 - [r50 · line 1 · ⟦國?⟧](../viewer/index.html#seonbong-1932-01-24-2/r50/1) `⟦國?⟧⟦圖?⟧`
 - [r50 · line 1 · ⟦圖?⟧](../viewer/index.html#seonbong-1932-01-24-2/r50/2) `⟦國?⟧⟦圖?⟧`
 
+## Seonbong · 1932-01-24 · file page 3
+
+Several dark punctures along the left edge and a horizontal fold near mid-height. The deepest break extends into the left grain article.
+
+**r02** Ink joins the 2 and the opening parenthesis in the issue number.
+
+**r10** Ink fills the upper strokes of the last two name blocks.
+
+- [r10 · line 1 · ⟦뜰?⟧](../viewer/index.html#seonbong-1932-01-24-3/r10/1) `긔자—박뽀⟦뜰?⟧`
+**r12** Grey mottling and weak ink across the lower left column, particularly the last line around 꼴호즈.
+
+**r16** A dark diagonal line cuts through the first two headline blocks.
+
+**r17** A branching dark scar crosses the opening place name and curves down past 수ㅅ자 toward the percentage lines.
+
+- [r17 · line 1 · ⟦니곱?⟧](../viewer/index.html#seonbong-1932-01-24-3/r17/1) `체르⟦니곱?⟧까구역 북경동쏘`
+**r26** A thin descending scratch crosses the crowded type following 감주가. The denominator before % is filled in.
+
+- [r26 · line 7 · ⟦픽출매?⟧](../viewer/index.html#seonbong-1932-01-24-3/r26/1) `등에술,감주가⟦픽출매?⟧하엿던것`
+- [r26 · line 15 · ⟦⅓?⟧](../viewer/index.html#seonbong-1932-01-24-3/r26/2) `는 구실로써 발악하야⟦⅓?⟧%의`
+**r27** The last line has uneven ink in the two blocks before 의한다.
+
+- [r27 · line 5 · ⟦파융화?⟧](../viewer/index.html#seonbong-1932-01-24-3/r27/1) `⟦파융화?⟧되야 쏘베트사무시간을`
+- [r27 · line 14 · ⟦교재?⟧](../viewer/index.html#seonbong-1932-01-24-3/r27/2) `보다⟦교재?⟧의한다。`
+**r37** A fine curved line runs through the right ends of the lines around 원료가. Smaller scratches cross the lower training paragraph.
+
+- [r37 · line 21 · ⟦버지깨?⟧](../viewer/index.html#seonbong-1932-01-24-3/r37/1) `다。 우리에게있어 ⟦버지깨?⟧만`
+**r38** A diagonal stroke crosses the join between 체결하엿읍니다 and the following line. The base after 없이 is heavily inked.
+
+- [r38 · line 21 · ⟦징?⟧](../viewer/index.html#seonbong-1932-01-24-3/r38/1) `없이⟦징?⟧은것입니다。 해삼은 어`
+**r41** Grey stain darkens the lower right column over the first 꼬뻬라찌야 and the district names. Several consonants merge.
+
+- [r41 · line 27 · ⟦얇븐?⟧](../viewer/index.html#seonbong-1932-01-24-3/r41/1) `불구하고 지금도 ⟦얇븐?⟧사실들`
+- [r41 · line 58 · ⟦긔학?⟧](../viewer/index.html#seonbong-1932-01-24-3/r41/2) `대한 수정, 쑤이푼⟦긔학?⟧구역들`
+**r43** Both isolated marginal impressions have nearly solid interiors.
+
+- [r43 · line 1 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-24-3/r43/1) `⟦?⟧⟦?⟧`
+- [r43 · line 1 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-24-3/r43/2) `⟦?⟧⟦?⟧`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.

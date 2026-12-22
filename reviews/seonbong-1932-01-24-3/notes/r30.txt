@@ -1,0 +1,1 @@
+A solid rule fills the remaining measure after 과. Two parallel rules fill the inset before 그. Their lengths follow the free space on each line, so I treated them as layout ornaments.
