@@ -1,0 +1,629 @@
+{
+  "counts": {
+    "a": 30,
+    "b": 30,
+    "disputed": 17,
+    "final": 30,
+    "nontext": 0,
+    "paired": 30,
+    "tentative": 33,
+    "text": 30,
+    "unreadable": 4
+  },
+  "date": "1932-04-08",
+  "frame": 1,
+  "git_blob": "d938e6efa3ef1cfd8352762187336243b55fb7fc",
+  "height": 4686,
+  "id": "seonbong-1932-04-08-1",
+  "image": "reviewed/seonbong-1932-04-08-1.png",
+  "image_sha256": "a4d81403d6f5b51606f381af82c1550239d54b29f1761b113fad11eb469271da",
+  "page": 1,
+  "page_note": "Irregular black voids along both margins and a broad uneven shadow on the upper right. No continuous line of marginal type.",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        162,
+        220,
+        547,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계무산자는단합하라！"
+    },
+    {
+      "bbox": [
+        1158,
+        218,
+        258,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "발행제 십년"
+    },
+    {
+      "bbox": [
+        167,
+        283,
+        788,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "先 „АВАНГАРД“鋒"
+    },
+    {
+      "bbox": [
+        180,
+        410,
+        736,
+        358
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "선봉"
+    },
+    {
+      "bbox": [
+        1008,
+        301,
+        341,
+        123
+      ],
+      "damage": "The opening parenthesis between 48 and 733 is reduced to separated traces.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦(?⟧",
+          "offset": 4
+        }
+      ],
+      "text": "№ 48⟦(?⟧733)\n1932년 4월8일"
+    },
+    {
+      "bbox": [
+        1008,
+        440,
+        272,
+        133
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "8 Апреля\n1932 г"
+    },
+    {
+      "bbox": [
+        1032,
+        596,
+        334,
+        180
+      ],
+      "damage": "A light streak interrupts the middle price and weakens the numeral 3.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "table",
+      "marks": [],
+      "text": "신 문 대 금\n일년………6원\n반년…… …3원\n한달… ……50전"
+    },
+    {
+      "bbox": [
+        192,
+        824,
+        587,
+        151
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "imprint",
+      "marks": [],
+      "text": "발 행 기 관\n전동맹공산당원동변강위원회\n와 직업동맹원동변강쏘베트"
+    },
+    {
+      "bbox": [
+        800,
+        824,
+        618,
+        146
+      ],
+      "damage": "The closing parenthesis at the right edge of the Cyrillic second line is almost gone.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "imprint",
+      "marks": [
+        {
+          "mark": "⟦)?⟧",
+          "offset": 35
+        }
+      ],
+      "text": "Корейская газета\nДАЛЬКРАЙКОМА ВКП(б⟦)?⟧\nи ДАЛЬКРАЙСОВПРОФА"
+    },
+    {
+      "bbox": [
+        395,
+        999,
+        824,
+        210
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "headline",
+      "marks": [],
+      "text": "17차당꼰페렌찌야의\n결정을군중속에"
+    },
+    {
+      "bbox": [
+        172,
+        1216,
+        641,
+        3351
+      ],
+      "damage": "A diagonal dark mottled band and fine scratches obscure the first half of line 12 and the area around 제조 on line 29. Heavy ink fills parts of the last line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦꼰?⟧",
+          "offset": 167
+        },
+        {
+          "mark": "⟦찌?⟧",
+          "offset": 173
+        },
+        {
+          "mark": "⟦업?⟧",
+          "offset": 426
+        },
+        {
+          "mark": "⟦군?⟧",
+          "offset": 728
+        },
+        {
+          "mark": "⟦운?⟧",
+          "offset": 918
+        }
+      ],
+      "text": "17차당꼰페렌찌야의 결정\n은32년도의강령과함께 력사적\n새전환긔의 과업을밝게내세우\n엇다。14차대회에서 출연하엿\n던 반혁명적 뜨로쯔끼—지노\n브예브의련합반대파들은 이미\n(16차당대회에서)청산되고쎄\n쎄쎄르의 사회주의건설의토대\n는 대체적으로완성되고 국내\n에남아있는 자본주의적요소의\n뿌리를 뽑아내이는 행정에서\n⟦꼰?⟧페렌⟦찌?⟧야의총화는 최근장래\n에 계급없는사회를창설하는궤\n도우에올리여놓앗다。\n첫재오년계획을 사년에달\n성할 그의마즈막경제년도—32\n년도생산비중을 더훨신높일만\n한내부적가능을 보장하고있다\n32년도의 생산계획은37,5밀리\n알드루블리에서 물품을산출하\n며그의원가는7%를락하시키고\n로동자의수효는1,200천명을장\n성시키며 그들의임금은 11%\n(건축에는5,6%) 를향상시키\n고 생산능력은22%를장성시킬\n것이다。\n32년도 전인민경제에중심\n과업은 흑색금속, 석탄채굴,\n긔계제조⟦업?⟧건축강령들이며 경\n공업, 식료생산,시경리건설등\n을발전시킬과업도 또한중요한\n부분이다。이에원료원천을 잘\n보장하며 생산의질적가치를높\n이며 재료절약하는일에 주목\n을집중하며 철도및강해운수업\n을확장하며 쏘베트상업에서의\n상품류통을 민활히하므로써로\n력군중의 물질상요구가 향상\n될것이며 농촌경리에있어 사\n회주의적속도가 빨리나아가고\n대규모적경리가 날로발전되는\n동시에 전반적단합화를기초로\n하여 토호를계급으로보아청산\n하엿으며 또하는것이다。\n그리고생산부문에 광대한\n로력군중으로하여곰 새긔술을\n무장시키며 정치교양사업을넓\n히전개하며 쓰딸린동무의여슷\n가지훈시를 ⟦군?⟧준히실행하며우\n리건설에해독주는—«좌경» 우\n경긔변주의,뜨로쯔끼주의자들\n과의 결단적투쟁으로 그들을\n박멸할것이다。 이상에지적한\n생산계획의 실현으로써 첫재\n오년계획 승리의전체총화를맟\n추고 둘재오년의새계단에들어\n설것이다。\n전쎄쎄쎄르의 둘재오년계\n획은 몰로또브동무의보고에명\n확한설명이있엇다。 그대체를\n들어말하면 전긔화, 긔계제조\n업과금속생산,⟦운?⟧수업, 농촌경"
+    },
+    {
+      "bbox": [
+        817,
+        1210,
+        628,
+        3357
+      ],
+      "damage": "The second block on line 7 is pale. Only the right curves of the first digit inside the parentheses on line 17 remain. A pale patch crosses line 47.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦희?⟧",
+          "offset": 95
+        },
+        {
+          "mark": "⟦3?⟧",
+          "offset": 251
+        },
+        {
+          "mark": "⟦위?⟧",
+          "offset": 696
+        }
+      ],
+      "text": "리개조,쏩호즈발전, 긔술개혁\n정치적방향, (자본주의요소를\n청산) 계급없는사회로 나아가\n는 긔타중요문제들이다。 (이\n에생략한조건들은선봉을참고)\n이과업에서 위대한승리를 전\n취⟦희?⟧온 로력군중의용력으로넓\n은범위에서 새긔술을소유하며\n새산업을 확대하는일에 실제\n적으로착수하며 또진정하게전\n진시키어야될것이다。\n원동변강 둘재오년계획에\n대하여 베르가위노브동무는당\n열성자협의회서 연설할때에\n아래와같은조건들을 지적하엿\n다。 오년계획말에가서는 주민\n을지금보다 두곱 (⟦3?⟧밀리온반\n으로붇어 4밀리온까지) 이나\n장성시키며 붉은군인을꼴호즈\n건설에 이민시키는사업을 넓\n히전개할것이니 이에식료후비\n를위하여 파종지면은 32년에\n정계획: 1 밀리온200천겍따르\n로붇어 3밀리온반까지하고수\n확고를높은한도에 니르게하며\n목재 어업, 원유, 석탄, 금속\n과 전긔화, 긔타생산업을볼세\n위끼적 속도로발전시킬것이다\n원동에있는 자연부원을리\n용하기위한 탐구사업을중요과\n업으로 내세우어야되겟다。우\n리는 6%의 탐구지리면적에서\n발서 원유,석탄,금, 소곰등을\n얻어내이엇으니 장래에100%\n의지면을 탐구한다면 좋은결\n과를많이취득할것이다。\n이상에말한 17차당꼰페렌\n찌야의결정과 이와관련되는베\n르가위노브동무의 연설한조건\n들이 로력군중의실제생활에서\n강령이되어야한다。 이에군중\n은 얼마나한 연구가있엇으며\n또는 그를실현하기위한 창발\n력을 얼마나준비하고있는가？\n우리는 이에모든주목을 돌리\n어야되겟다。\n볼세⟦위?⟧끼의지혜롭은 전술\n은 전취못할요색이없고 로력\n대중의억센근육은 승리못할공\n격이없나니 우리로력군중은당\n의지도하에서 당선에떨어지는\n악경향자들을 정복하며 둘재\n오년계획맞는행진을 각부문에\n조직하여 단체나 각개브리가\n다사이에 부르며대답할것이다\n이와같은전취로써 원동변강의\n건설에 새전환을주며 쎄쎄쎄\n르에 계급없는사회를 창조하\n는데 동력이될것이다。발서변\n강행진에 발맛후어나아가는공\n격대원들은 17차당꼰페렌찌야\n의결정과 쓰딸린동무의훈시를\n실행하는것이니 다수로력군중\n은 모든정력을이에집중하여야\n될것이다。"
+    },
+    {
+      "bbox": [
+        1609,
+        193,
+        1556,
+        210
+      ],
+      "damage": "The left side of the upper circle of 업 fades into the paper.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "꼴호즈를튼튼히함에대한중요한과업을\n한분동안이라도잊지말자"
+    },
+    {
+      "bbox": [
+        1506,
+        407,
+        1734,
+        165
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "땀봅쓰크구역지도자들은이과업을잊어버리엇으며구역을\n수치스럽은결함으로인도하엿다。"
+    },
+    {
+      "bbox": [
+        1533,
+        595,
+        1622,
+        215
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "headline",
+      "marks": [],
+      "text": "파종준비 와땀봅쓰크구역꼴호즈들의형편\n에대한변강당간부의 결정"
+    },
+    {
+      "bbox": [
+        1449,
+        820,
+        634,
+        2346
+      ],
+      "damage": "Light patches weaken the fifth block on line 9 and the vowel in the second block of line 11.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦수?⟧",
+          "offset": 125
+        },
+        {
+          "mark": "⟦힘?⟧",
+          "offset": 155
+        }
+      ],
+      "text": "춘긔파종준비의진행과 땀\n뽑쓰크구역꼴호즈들의 형편에\n대한 수브와베르나동무의통신\n보고를듣고 변강당간부는 구\n역당간부, 구역집행위원회 들\n이 추수, 마당질, 곡물매수특\n히종곡준비를 진행할때에 꼴\n호즈들과촌들에 구체적지도를\n보장하여⟦수?⟧지아니하엿으며,꼴\n호즈를 조직—경제적으로튼튼\n히⟦힘?⟧에 땀뽑쓰크에있는볼세위\n끼들과 꼴호즈열성자들을 동\n원하지아니하엿으며 어떤꼴호\n즈에기어들어 그의사업을 와\n해시키는토호들에게 계급적예\n민성을 나타내지아니하엿다。\n(노보알렉싼드롭쓰크,길천,똘\n쓰뜹끼) 고지적한다。\n구역단체들도역시 사업하\n지아니하엿으며 개인농민들가\n운데서 곡물매수를진행할때에\n실착들이있엇다。\n이러한지도의결과로 곡물\n의많은손실을보앗나니 곡물의\n몃부분을 걷우지못하엿으며\n(10천겍따르이상)여러꼴호즈\n들에서는 곡물을 많이도적을\n맞히엇다。 전동맹 볼세비끼공\n산당중앙간부의 이월사일결정\n을실현하지아니하는것이니 꼴\n호즈에 브리가다및열성자들을\n조직하지아니하엿으며 개인농\n민들이자긔경리를 바리고 구\n역으로붓어떠난일까지 있엇다\n이모든것은 이구역에서의종곡\n준비와 춘긔파종을 직접파탄\n될란판중에 처하여있게하엿다\n변강당간부는담과같이 결\n정한다。\n1. 춘긔파종준비에 대한\n조직을잘못하엿으며,꼴호즈를\n조직경제적으로 튼튼히함에대\n한 중앙간부와 변강간부의결"
+    },
+    {
+      "bbox": [
+        2087,
+        819,
+        631,
+        2347
+      ],
+      "damage": "The left side of the name after 루멘 on line 22 is broken. Ink collects below the circle in the second name on line 36.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦치?⟧",
+          "offset": 311
+        },
+        {
+          "mark": "⟦야?⟧",
+          "offset": 526
+        },
+        {
+          "mark": "⟦입?⟧",
+          "offset": 558
+        }
+      ],
+      "text": "정을 멸시하엿으며,계급적방\n향을악화 실착하엿음으로 구\n역당간부서긔 보이나롭쓰크와\n구역집행부 위원회회장 라뿌\n동무를 해직시키어 이들에게\n당적책임을 지울것이다。\n벌서해직시긴 구역검사위\n원회회장 을호위초동무를 당\n적책임에 처하라고 변강검사\n위원회에 요구한다。\n구역당간부비서로 꼬왈동\n무, 구역집행위원회 회장으로\n싸린동무를 승인할것이다。\n2. 루멘친까, 랴민, 록제\n브동무들은 땀뽑쓰크구역에변\n강전임위원의책임을 가지고있\n으면서 이구역 꼴호즈들의어\n즈럽은형편에 대하여 제때에\n신호를주지아니하엿으며,이구\n역에있는 굵은결점들을 퇴치\n함에 대책을취하지아니하엿음\n으로 루멘⟦치?⟧크동무와 랴민동\n무에게는 견책을줄것이며, 변\n강당간부위원 록쩨브동무에게\n는 주의를줄것이다。\n3. 전변강을통하여 농촌\n경리의 거대한의의가 있는이\n땀뽑쓰크구역에 변강꼴호즈동\n맹, 뜨락또르중앙,변강토지부\n로붇어 구체적지도가 없엇다\n는것을 지적할것이다。꼴호즈\n에 브리가다를조직하며, 춘긔\n파종을 진행하기위하여 적어\n도10명의인원을가진 책임일군\n들의브리가다를 파견하라고노\n보란쓰크동무와 ⟦야?⟧뜨낀동무에\n게 제의한다。\n4. 모도지나간실책들을금\n⟦입?⟧에대한 군중적사업을 농촌\n에서 전개하며 근본적주의를\n브리가다조직,종곡폰드준비에\n집중함으로 꼴호즈를조직—경\n제적으로 튼튼케함에대한 중\n앙간부,변강간부, 꼴호즈중앙"
+    },
+    {
+      "bbox": [
+        2722,
+        811,
+        638,
+        2355
+      ],
+      "damage": "Darkening along the right edge and missing strokes between 할 and 이 on line 6 and at the end of line 8.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦것?⟧",
+          "offset": 81
+        },
+        {
+          "mark": "⟦달?⟧",
+          "offset": 115
+        }
+      ],
+      "text": "의 결정을 실지로실행할대책\n임을 변강간부는 구역당간부\n와 땀뽑쓰크구역에있는모든당\n단체들에 지운다。 브리가다조\n직과 종곡폰드준비는사월15일\n에 필할⟦것?⟧이다。\n이구역당단체들은 반듯이\n꼴호즈에서 리류분자들을 ⟦달?⟧\n구어던지며 또는 꼴호즈열성\n자들을교양시키며 어떤꼴호즈\n회원들중에있는 긔생적경향을\n반대하여 투쟁하며 이들을사\n회주의적 새교양을시김에대한\n군중적사업을 전개하며 마치\n한가지로 개인농민, 빈농및중\n농민들가운데서도 사업을전개\n할것이다。 이과업들을 성과있\n게 실현하기위하여 반듯이꼴\n호즈내당,공청회야체이크들을\n결정적으로튼튼히하며 농촌쏘\n베트들의 사업을 소생시킬것\n이다。\n5. 꼴호즈의통계를정리하\n며 그들의생산계획을 작성할\n때에 방조를주기위하여 땀뽑\n쓰크구역으로 삼일긔한내에\n20명의 긔술있는회계원들을파\n견하라고 변강꼴호즈동맹과변\n강로력부에 책임을지운다。\n6. 땀뽑쓰크구역당단체들\n에게 이결정을 해석하며 파\n종준비사업에 방조를주기위하\n여 이구역으로 10명의변강책\n임일군들구루빠와함께 변강당\n간부비서 이와노브동무를 파\n견할것이다。\n7. 변강에있는 모든당단\n체들은 땀뽑쓰크구역의 우로\n크를 타산하며이것을넓은당회\n의에서 토의하며 세번재볼세\n위끼적 춘긔파종을 진행함에\n대한 투쟁적속도를 달성하라\n고 변강간부는제의한다。"
+    },
+    {
+      "bbox": [
+        1683,
+        3203,
+        786,
+        84
+      ],
+      "damage": "The lower strokes of 즛 are very light.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "headline",
+      "marks": [],
+      "text": "파종준비사업에거즛통계"
+    },
+    {
+      "bbox": [
+        1459,
+        3290,
+        625,
+        822
+      ],
+      "damage": "The date figures on lines 6 and 7 are partly erased. A light streak breaks the two blocks before 군중 on the last line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦3?⟧",
+          "offset": 82
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 88
+        },
+        {
+          "mark": "⟦3?⟧",
+          "offset": 107
+        },
+        {
+          "mark": "⟦의?⟧",
+          "offset": 263
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 267
+        }
+      ],
+      "text": "체르니곱까구역 북장동꼴\n호즈 (이미있는두꼴호즈가 금\n년에련합되엿음)의춘긔파종준\n비사업은몃달동안,잠을자다가\n삼월중순에야정신을 깨게되엿\n다。로력조직은 ⟦3?⟧월1⟦?⟧일에,\n긔계수선과 종곡선택은 ⟦3?⟧월15\n일에 시작하엿는데 실행한것\n은 아모것도없다。(3월25일까\n지) 그러나 꼴호즈당국들은발\n서 3월8일에 파종준비에대한\n거즛통계를 만들어 구역꼴호\n즈동맹에루 보내엿다。뿐만아\n니라 이류분자들의선동에 의\n식이약한꼴호즈회원들이 부분\n적으로동요되니 계급투쟁에날\n카롭지못하고또는 ⟦의?⟧⟦?⟧군중에"
+    },
+    {
+      "bbox": [
+        2093,
+        3290,
+        623,
+        770
+      ],
+      "damage": "A nearly blank type position follows 있 on line 4. The lower part of the corresponding block on line 6 is faint.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦는?⟧",
+          "offset": 55
+        },
+        {
+          "mark": "⟦있?⟧",
+          "offset": 80
+        }
+      ],
+      "text": "해석사업이 약한것이며두꼴호\n즈가 한데련합되는때에도군중\n적해석이없엇음으로 오해하는\n회원이 부분적으로있⟦는?⟧것이다\n파종준비사업을 자연성에\n방임하고⟦있?⟧다가 거즛통계를만\n들어 자긔의허물을 엄페하려\n하여 단합경리를파괴하려는이\n류분자들과의 투쟁이맹렬하지\n못한조건들을 보아서 그꼴호\n스당국은 어김없는우경긔변주\n의자들이다。 구역꼴호즈동맹\n에서는 이에상당한대책을 강\n구하고 그들의파종준비사업을\n검열하여야되겟다。"
+    },
+    {
+      "bbox": [
+        2228,
+        4060,
+        339,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "byline",
+      "marks": [],
+      "text": "브리가다 박"
+    },
+    {
+      "bbox": [
+        2818,
+        3244,
+        428,
+        155
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "100%로 준 비\n되엇다"
+    },
+    {
+      "bbox": [
+        2762,
+        3400,
+        567,
+        480
+      ],
+      "damage": "Loss of ink affects the zero beside 4, the figures after 콩 and both dashes on line 6, and the percentage on the last line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦0?⟧",
+          "offset": 32
+        },
+        {
+          "mark": "⟦7?⟧",
+          "offset": 73
+        },
+        {
+          "mark": "⟦5?⟧",
+          "offset": 83
+        },
+        {
+          "mark": "⟦모?⟧",
+          "offset": 89
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 95
+        }
+      ],
+      "text": "비로비드산스크 구역\n『넌』 고려촌„로력“ 꼴호즈\n는로력자4⟦0?⟧명으로 32년도파\n종지면90겍따르에 감자—35\n귀밀 15조이, 8콩⟦7?⟧, 채마\n—⟦5?⟧, ⟦모?⟧밀—⟦?⟧겍따르식파종\n하기로계획한다 이에대한파\n종준비는 사월 5일까지에\n100%를실현하엿다"
+    },
+    {
+      "bbox": [
+        2925,
+        3880,
+        387,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "byline",
+      "marks": [],
+      "text": "(긔자—양춘식—)"
+    },
+    {
+      "bbox": [
+        1495,
+        4116,
+        1203,
+        88
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "꼴호즈 „사회주의길“ 에파종지면을다구"
+    },
+    {
+      "bbox": [
+        1463,
+        4209,
+        624,
+        356
+      ],
+      "damage": "A digit between 19 and 0 has vanished. The first digit after the dash on line 4 and the first block on line 7 are smudged.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦“?⟧",
+          "offset": 18
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 29
+        },
+        {
+          "mark": "⟦심?⟧",
+          "offset": 38
+        },
+        {
+          "mark": "⟦3?⟧",
+          "offset": 60
+        },
+        {
+          "mark": "⟦불?⟧",
+          "offset": 104
+        }
+      ],
+      "text": "체르니곱까구역 북장동\n„사회주의길⟦“?⟧ 꼴호즈는19⟦?⟧0년\n도에조⟦심?⟧되엿는데 자긔토지없\n음으로 30—⟦3?⟧1두해 농작을쓰\n빠쓰크구역에있는 쏩호즈의토\n대에서하엿던바 32년도 경작\n⟦불?⟧어는 쏩호즈에서 허락지아"
+    },
+    {
+      "bbox": [
+        2097,
+        4209,
+        625,
+        356
+      ],
+      "damage": "The two blocks at the far right of line 3 have pale and merged horizontals.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦도?⟧",
+          "offset": 42
+        },
+        {
+          "mark": "⟦붇?⟧",
+          "offset": 46
+        }
+      ],
+      "text": "니함으로 토지문제해결을구역\n토지부에 요구하엿다 그리하\n여서 구역긔관의당국자들⟦도?⟧⟦붇?⟧\n어 속히해결하여주리던것이지\n금까지도해결이없음으로 춘긔\n파종준비를할수없으며 더욱히\n회원들이 부분적으로 류동성"
+    },
+    {
+      "bbox": [
+        2735,
+        4028,
+        631,
+        456
+      ],
+      "damage": "The upper part of the first numeral on line 5 is pale.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦3?⟧",
+          "offset": 57
+        }
+      ],
+      "text": "을가지고있다\n구역토지부와 꼴호즈동맹\n에서는„사회주의길“ 꼴호즈의\n토지문제를 신속히해결하여주\n지아니하면 ⟦3?⟧2년도생산설계가\n파탄되는동시에 꼴호즈가 해\n산될위험이 있는것을 알아야\n된다"
+    },
+    {
+      "bbox": [
+        2864,
+        4500,
+        393,
+        65
+      ],
+      "damage": "Dark mottling partly fills the central characters of the credit.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "byline",
+      "marks": [],
+      "text": "(북장동에서—박)"
+    }
+  ],
+  "sha256": "32f7156af1b221719b947b2aa7bc2a6a322a5ef206ab74b30c9516a11134793c",
+  "source": "seonbong/1932.04.08-1.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3528
+}

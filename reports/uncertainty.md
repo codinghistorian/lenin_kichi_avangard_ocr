@@ -2657,6 +2657,82 @@ A pale torn patch interrupts the top margin. The right edge has several dark hol
 
 - [r58 · line 1 · ⟦лит?⟧](../viewer/index.html#seonbong-1932-02-12-4/r58/1) `г. Хабаровск, Дальполиграфтрест, г-⟦лит?⟧. № 2, ул. Льва Толстого`
 
+## Seonbong · 1932-04-08 · file page 1
+
+Irregular black voids along both margins and a broad uneven shadow on the upper right. No continuous line of marginal type.
+
+**r05** The opening parenthesis between 48 and 733 is reduced to separated traces.
+
+- [r05 · line 1 · ⟦(?⟧](../viewer/index.html#seonbong-1932-04-08-1/r05/1) `№ 48⟦(?⟧733)`
+**r07** A light streak interrupts the middle price and weakens the numeral 3.
+
+**r09** The closing parenthesis at the right edge of the Cyrillic second line is almost gone.
+
+- [r09 · line 2 · ⟦)?⟧](../viewer/index.html#seonbong-1932-04-08-1/r09/1) `ДАЛЬКРАЙКОМА ВКП(б⟦)?⟧`
+**r11** A diagonal dark mottled band and fine scratches obscure the first half of line 12 and the area around 제조 on line 29. Heavy ink fills parts of the last line.
+
+- [r11 · line 12 · ⟦꼰?⟧](../viewer/index.html#seonbong-1932-04-08-1/r11/1) `⟦꼰?⟧페렌⟦찌?⟧야의총화는 최근장래`
+- [r11 · line 12 · ⟦찌?⟧](../viewer/index.html#seonbong-1932-04-08-1/r11/2) `⟦꼰?⟧페렌⟦찌?⟧야의총화는 최근장래`
+- [r11 · line 29 · ⟦업?⟧](../viewer/index.html#seonbong-1932-04-08-1/r11/3) `긔계제조⟦업?⟧건축강령들이며 경`
+- [r11 · line 49 · ⟦군?⟧](../viewer/index.html#seonbong-1932-04-08-1/r11/4) `가지훈시를 ⟦군?⟧준히실행하며우`
+- [r11 · line 62 · ⟦운?⟧](../viewer/index.html#seonbong-1932-04-08-1/r11/5) `업과금속생산,⟦운?⟧수업, 농촌경`
+**r12** The second block on line 7 is pale. Only the right curves of the first digit inside the parentheses on line 17 remain. A pale patch crosses line 47.
+
+- [r12 · line 7 · ⟦희?⟧](../viewer/index.html#seonbong-1932-04-08-1/r12/1) `취⟦희?⟧온 로력군중의용력으로넓`
+- [r12 · line 17 · ⟦3?⟧](../viewer/index.html#seonbong-1932-04-08-1/r12/2) `을지금보다 두곱 (⟦3?⟧밀리온반`
+- [r12 · line 47 · ⟦위?⟧](../viewer/index.html#seonbong-1932-04-08-1/r12/3) `볼세⟦위?⟧끼의지혜롭은 전술`
+**r13** The left side of the upper circle of 업 fades into the paper.
+
+**r16** Light patches weaken the fifth block on line 9 and the vowel in the second block of line 11.
+
+- [r16 · line 9 · ⟦수?⟧](../viewer/index.html#seonbong-1932-04-08-1/r16/1) `보장하여⟦수?⟧지아니하엿으며,꼴`
+- [r16 · line 11 · ⟦힘?⟧](../viewer/index.html#seonbong-1932-04-08-1/r16/2) `히⟦힘?⟧에 땀뽑쓰크에있는볼세위`
+**r17** The left side of the name after 루멘 on line 22 is broken. Ink collects below the circle in the second name on line 36.
+
+- [r17 · line 22 · ⟦치?⟧](../viewer/index.html#seonbong-1932-04-08-1/r17/1) `으로 루멘⟦치?⟧크동무와 랴민동`
+- [r17 · line 36 · ⟦야?⟧](../viewer/index.html#seonbong-1932-04-08-1/r17/2) `보란쓰크동무와 ⟦야?⟧뜨낀동무에`
+- [r17 · line 39 · ⟦입?⟧](../viewer/index.html#seonbong-1932-04-08-1/r17/3) `⟦입?⟧에대한 군중적사업을 농촌`
+**r18** Darkening along the right edge and missing strokes between 할 and 이 on line 6 and at the end of line 8.
+
+- [r18 · line 6 · ⟦것?⟧](../viewer/index.html#seonbong-1932-04-08-1/r18/1) `에 필할⟦것?⟧이다。`
+- [r18 · line 8 · ⟦달?⟧](../viewer/index.html#seonbong-1932-04-08-1/r18/2) `꼴호즈에서 리류분자들을 ⟦달?⟧`
+**r19** The lower strokes of 즛 are very light.
+
+**r20** The date figures on lines 6 and 7 are partly erased. A light streak breaks the two blocks before 군중 on the last line.
+
+- [r20 · line 6 · ⟦3?⟧](../viewer/index.html#seonbong-1932-04-08-1/r20/1) `다。로력조직은 ⟦3?⟧월1⟦?⟧일에,`
+- [r20 · line 6 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-08-1/r20/2) `다。로력조직은 ⟦3?⟧월1⟦?⟧일에,`
+- [r20 · line 7 · ⟦3?⟧](../viewer/index.html#seonbong-1932-04-08-1/r20/3) `긔계수선과 종곡선택은 ⟦3?⟧월15`
+- [r20 · line 17 · ⟦의?⟧](../viewer/index.html#seonbong-1932-04-08-1/r20/4) `카롭지못하고또는 ⟦의?⟧⟦?⟧군중에`
+- [r20 · line 17 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-08-1/r20/5) `카롭지못하고또는 ⟦의?⟧⟦?⟧군중에`
+**r21** A nearly blank type position follows 있 on line 4. The lower part of the corresponding block on line 6 is faint.
+
+- [r21 · line 4 · ⟦는?⟧](../viewer/index.html#seonbong-1932-04-08-1/r21/1) `회원이 부분적으로있⟦는?⟧것이다`
+- [r21 · line 6 · ⟦있?⟧](../viewer/index.html#seonbong-1932-04-08-1/r21/2) `방임하고⟦있?⟧다가 거즛통계를만`
+**r24** Loss of ink affects the zero beside 4, the figures after 콩 and both dashes on line 6, and the percentage on the last line.
+
+- [r24 · line 3 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-08-1/r24/1) `는로력자4⟦0?⟧명으로 32년도파`
+- [r24 · line 5 · ⟦7?⟧](../viewer/index.html#seonbong-1932-04-08-1/r24/2) `귀밀 15조이, 8콩⟦7?⟧, 채마`
+- [r24 · line 6 · ⟦5?⟧](../viewer/index.html#seonbong-1932-04-08-1/r24/3) `—⟦5?⟧, ⟦모?⟧밀—⟦?⟧겍따르식파종`
+- [r24 · line 6 · ⟦모?⟧](../viewer/index.html#seonbong-1932-04-08-1/r24/4) `—⟦5?⟧, ⟦모?⟧밀—⟦?⟧겍따르식파종`
+- [r24 · line 6 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-08-1/r24/5) `—⟦5?⟧, ⟦모?⟧밀—⟦?⟧겍따르식파종`
+**r27** A digit between 19 and 0 has vanished. The first digit after the dash on line 4 and the first block on line 7 are smudged.
+
+- [r27 · line 2 · ⟦“?⟧](../viewer/index.html#seonbong-1932-04-08-1/r27/1) `„사회주의길⟦“?⟧ 꼴호즈는19⟦?⟧0년`
+- [r27 · line 2 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-08-1/r27/2) `„사회주의길⟦“?⟧ 꼴호즈는19⟦?⟧0년`
+- [r27 · line 3 · ⟦심?⟧](../viewer/index.html#seonbong-1932-04-08-1/r27/3) `도에조⟦심?⟧되엿는데 자긔토지없`
+- [r27 · line 4 · ⟦3?⟧](../viewer/index.html#seonbong-1932-04-08-1/r27/4) `음으로 30—⟦3?⟧1두해 농작을쓰`
+- [r27 · line 7 · ⟦불?⟧](../viewer/index.html#seonbong-1932-04-08-1/r27/5) `⟦불?⟧어는 쏩호즈에서 허락지아`
+**r28** The two blocks at the far right of line 3 have pale and merged horizontals.
+
+- [r28 · line 3 · ⟦도?⟧](../viewer/index.html#seonbong-1932-04-08-1/r28/1) `여서 구역긔관의당국자들⟦도?⟧⟦붇?⟧`
+- [r28 · line 3 · ⟦붇?⟧](../viewer/index.html#seonbong-1932-04-08-1/r28/2) `여서 구역긔관의당국자들⟦도?⟧⟦붇?⟧`
+**r29** The upper part of the first numeral on line 5 is pale.
+
+- [r29 · line 5 · ⟦3?⟧](../viewer/index.html#seonbong-1932-04-08-1/r29/1) `지아니하면 ⟦3?⟧2년도생산설계가`
+**r30** Dark mottling partly fills the central characters of the credit.
+
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
