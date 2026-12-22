@@ -1,0 +1,43 @@
+{
+  "width": 3198,
+  "height": 4542,
+  "mode": "1",
+  "frame": 1,
+  "sha256": "0347387c03fb42da7fdef9b7598fba05d19cdf3af7e1e18dc800da0a2e917a48",
+  "git_blob": "813df1449d9fbd8a195a4afd2940c5e8d91e080c",
+  "xprotect": "5380",
+  "rules": {
+    "XProtect.yara": "493b5641c05f6c854652e5c8360e0a730b8f3a107ba461dd06cdd4798f75cfe0",
+    "XPScripts.yr": "509a5949adca2c2073b8f0f16ca690c6c8d64ffc9ed8f1173b2d5825fd9458b5"
+  },
+  "tags": [
+    256,
+    257,
+    259,
+    273,
+    274,
+    279,
+    282,
+    283,
+    284,
+    296,
+    305,
+    306
+  ],
+  "compression": 4,
+  "pixel_sha256": "c71989e169c4abd10514a4cca7471a2acca2d3c6671342a4ddc89865248e80b2",
+  "source": "lenin_kichi/1952/1952-03-15-04.tif",
+  "image": "reviewed/lenin_kichi-1952-03-15-4.png",
+  "image_sha256": "9fdfb258902e05db48028a2c6b6fd50157ca4527c3bec5f022e4f077b191c944",
+  "reviewed_at": "2026-12-22T03:23:03.886189+00:00",
+  "provenance": "South Korean public archive (owner supplied)",
+  "checks": [
+    "Seatbelt deny-default with probes",
+    "Git blob identity",
+    "local XProtect YARA and XPScripts with self-test",
+    "size, frame and format checks",
+    "metadata screening and discard",
+    "pixel-only PNG round trip and SHA-256"
+  ],
+  "limitations": "No independent archive digest or publisher signature supplied. No claim of complete malware detection."
+}
