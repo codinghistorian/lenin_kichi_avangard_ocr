@@ -1,0 +1,632 @@
+{
+  "counts": {
+    "a": 36,
+    "b": 36,
+    "disputed": 17,
+    "final": 36,
+    "nontext": 0,
+    "paired": 36,
+    "tentative": 18,
+    "text": 36,
+    "unreadable": 2
+  },
+  "date": "1932-04-08",
+  "frame": 1,
+  "git_blob": "dc6c64b3477cb2c8660de10dd71aed21a224ef42",
+  "height": 4712,
+  "id": "seonbong-1932-04-08-3",
+  "image": "reviewed/seonbong-1932-04-08-3.png",
+  "image_sha256": "349dcfd52b9cfe43528b4944c1d6bbafc68bdfcf611ceb6303d4ff1b66d8acd4",
+  "page": 3,
+  "page_note": "",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        270,
+        172,
+        133,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "—3—"
+    },
+    {
+      "bbox": [
+        564,
+        171,
+        418,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "一九三二년四월八일"
+    },
+    {
+      "bbox": [
+        1553,
+        172,
+        287,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "선 봉"
+    },
+    {
+      "bbox": [
+        2871,
+        174,
+        425,
+        57
+      ],
+      "damage": "Ink thins across 二 and the following block in the issue number.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "48 (제七三二호) ."
+    },
+    {
+      "bbox": [
+        878,
+        266,
+        368,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "로농긔자운동"
+    },
+    {
+      "bbox": [
+        407,
+        363,
+        911,
+        100
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "벽신문편즙부사업검렬"
+    },
+    {
+      "bbox": [
+        314,
+        464,
+        1096,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "headline",
+      "marks": [],
+      "text": "구역„선봉“ 부리가다중에서첫모범"
+    },
+    {
+      "bbox": [
+        318,
+        539,
+        1117,
+        271
+      ],
+      "damage": "Patchy impression in 봉 and the names on the second and fourth lines.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "그로제꼽으구역 „선봉“ 부리가다에서는 자긔의지\n도아래에있는 크라쓰노뽈너, 쩌모페엡쓰크, 신남동,\n동흥평, 창신리, 신흥리, 취영동, 꼴호즈청년학교, 쓰\n페엡쓰크, 원풍리, 라쫍까등벽신문편즙부사업을 아래\n의조건과같이검렬한다"
+    },
+    {
+      "bbox": [
+        334,
+        824,
+        1034,
+        176
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "1. 벽신문일홈………소재지………그촌의호수……\n개인빈중농민………총인구………녀자………\n꼴호즈호수…………"
+    },
+    {
+      "bbox": [
+        244,
+        1000,
+        1124,
+        328
+      ],
+      "damage": "The first block of 긔타로 and lower half of 대표 are pale.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "table",
+      "marks": [],
+      "text": "\t꼴호즈\t\t\t녀자\t공격\t\t긔타로\n2.\t\t당\t공청\t\t\t교원\t\t비고\n\t회 원\t\t\t대표\t대원\t\t력 자\n총인원수\n그중에서\n긔자수효"
+    },
+    {
+      "bbox": [
+        239,
+        1338,
+        1135,
+        2878
+      ],
+      "damage": "A dark rectangular patch and branching breaks cut through the end of question 7, the number and register entry of 8 and the left edge of 9. Uneven shading continues through the reporting question and the left ends of the production list.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 143
+        },
+        {
+          "mark": "⟦8?⟧",
+          "offset": 148
+        },
+        {
+          "mark": "⟦등?⟧",
+          "offset": 179
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 183
+        },
+        {
+          "mark": "⟦쓰는?⟧",
+          "offset": 219
+        },
+        {
+          "mark": "⟦웟?⟧",
+          "offset": 286
+        },
+        {
+          "mark": "⟦여?⟧",
+          "offset": 410
+        },
+        {
+          "mark": "⟦리?⟧",
+          "offset": 494
+        },
+        {
+          "mark": "⟦떤?⟧",
+          "offset": 867
+        }
+      ],
+      "text": "3. 편즙부에 뭇은뭇은부를두엇는가?…편즙부장,\n서긔와각부부장의성명?\n4. 사업설계안이있는가?(어느때붙어어느때까지)\n실행은몃%\n5. 긔자총회는몃번?편즙부회의는몃번?\n6. 벽신문은한달에 평균몃번식발간하는가?\n7. 재료수집할때에 각쎅또르가딸로하는가?합하\n여하는가⟦?⟧—\n⟦8?⟧. 편즙부에 긔자명부, 회록, 긔사등록부, 성과\n⟦등?⟧⟦?⟧부등이있는가?\n9. 계속적으로 글쓰는긔자가몃명?……전부안이\n⟦쓰는?⟧«긔자»가몃명?……그에대하여 어떤방침을쓰\n엿는가?\n10. 벽신문사업보고를 당에, 공청회에, 군중회에\n각각몃번식세⟦웟?⟧는가?\n11. 당과공청회에서 어떵게지도하며 후원하\n는가?\n12. 편즙부장이 편즙부책임외에 또뭇은책임이\n있는가?\n13. 긔자교양크루소크는 몃번이나하엿는가?\n14. 긔자들이생산을위한 실지적활동을어떵게하엿\n는가 (목축업장⟦여?⟧에, 로력조직에, 로력통계에, 여유\n로력리용에, 추수에, 타곡에, 곡물매수에, 생산에서얻\n은경험긔록, 사회주의베기, 공격운동, 북시르조직, 합\n⟦리?⟧화, 생산협의회의참가, 모든재정동원, 파종준비사업—\n긔계수선과종곡선택급 그들의준비, 농학문맹퇴치, 농\n학상긔술을위한투쟁, 긔타준비—등)?\n15. „선봉“ 독자몃명? 물질적후원? „선봉“ 긔\n자등록, 랑독회와 독자크루소크를조직 하엿는가?\n16. 긔자들의군사화 사업에대하여: 오쏘회원총\n수?붉은군대후원사업?오쏘사냐치야를몃번? 화학문\n맹퇴치?이에로농긔자들의동원이 어떠하엿는가?\n17. 당교양사업?이에긔자들의참가?\n18. 벽신문비판회의를 몃번하엿는가?\n19. 쓰딸린6개훈시를실지화시키엿는가?또는어떠\n한방법으로 그훈시의실행여하를검렬하엿는가?\n20. 17차당꼰페렌치야재료를 어떵게군중화시키\n엿는가?\n21. 의무교육이어떵게실시되는가?\n22. 위생사업을 어떵게조직하엿으며 어⟦떤?⟧게진행\n되는가?\n23. 아동공원, 탁아소, 식당이조직되엿는가? 또\n는어떵게진행되는가?\n24. 당야체이까로붙어 각긔관사회단체들의사업이\n어떠한가?\n25. 공리사사업에 군중을끄어디리는일과 또는분\n배하는일이어떠한가?\n26. „선봉“ 과벽신문에 나는지방재료들의효과를\n위하여 어떵게투쟁하엿는가?\n이상의조건으로써 31년10월붙어32년2월30일까지\n진행한사업을검렬할것이다。"
+    },
+    {
+      "bbox": [
+        327,
+        4216,
+        883,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "byline",
+      "marks": [],
+      "text": "—그로제꼽으구역 „선봉“ 부리가다에서—"
+    },
+    {
+      "bbox": [
+        241,
+        4265,
+        1131,
+        153
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "『이는그로제꼽으구역에만적용될것이아니다。 지\n대와생산긔관을따라 다소간가감은있을지언정 근본적\n으로전원동에적용할만한것이다。』"
+    },
+    {
+      "bbox": [
+        627,
+        4418,
+        405,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "byline",
+      "marks": [],
+      "text": "„선봉“ 군중부에서"
+    },
+    {
+      "bbox": [
+        2556,
+        271,
+        367,
+        120
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "header",
+      "marks": [],
+      "text": "당 생 활"
+    },
+    {
+      "bbox": [
+        1450,
+        389,
+        1885,
+        182
+      ],
+      "damage": "A dark blot touches the lower left of 당 at the start of the headline.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "당원 및 공청회원들은 자긔로써 자긔의 사업을 검열함으로\n허물을곧히며 긔변주의자들과의 투쟁을 더높이자!"
+    },
+    {
+      "bbox": [
+        1451,
+        596,
+        1250,
+        111
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "볼세비크—레닌주의자—혁명자"
+    },
+    {
+      "bbox": [
+        1441,
+        708,
+        627,
+        1946
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "전동맹레닌공산청년회 중\n앙위원회 책임서긔—볼세비크\n레닌주의자—꼬싸레브 동무는\n새회원증을 받으면서 아래와\n같은 볼세비끼적 서약의모범\n을 주엇다。\n꼬싸레브동무는 암물적긔\n함대의 우승한 공격대원에게\n서 회원증을 받으면서 말하\n기를:\n«나는 우리단체의 회원증\n을 당신들에게서 받으면서몃\n마듸말을 하려고하며 그것을\n동맹내 모든공청회원들에게전\n하려고한다。\n회원증을 주고받는것이보\n통 형식적일이 아니다 돌오\n혀 나는 회원증을 사람마다\n다 받지못하리라고 깊이생가\n한다。 정치적단체의 증명을가\n질권리가—레닌 공산청년회의\n것을—당이지우는 어떠한 책\n임이던지 두말없이 실행하는\n그러한 공청회원에게라야 있\n다。 나는 새회원증을 받으면\n서 아래와같은 책임을 가지\n려고 하나니: 당의 총방향을\n위한 가장 낫은 모범자로.\n가장낫은 투사로 되려고한다\n나와더부러 일하며 나를 둘\n러싸고 있는동무에게 볼세비\n끼당의 방향을위한 투쟁의정\n신으로 교양시키려고한다。\n어떠한 란관을 불구하고\n어대서던지 레닌당을위하여,\n그의 대렬의 볼세비끼적 유"
+    },
+    {
+      "bbox": [
+        2075,
+        708,
+        628,
+        1946
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦만?⟧",
+          "offset": 338
+        }
+      ],
+      "text": "일성을위하여 투쟁하겟다는—\n책임을 가진다。 우리당의 원\n수들로더부러 투쟁하겟다고책\n임을 가진다。 이렇게 또한누\n가 나와같이 일하는자들을교\n양시키겟다。 볼세비끼—국제\n주의자의선진대렬에 서며 국\n제 쁘로레따리아트 련대성의\n정신으로 자라나는후진을 교\n양시키려고한다。 당이 나에게\n지우는 모든과업의 실행에대\n한 공격대원으로 어느때던지\n어대서던지 항상되려고하며이\n정신으로 사회주의를 건설하\n는 국가의 로력청년들을 교\n양시키겟다고 책임을진다。\n위대한사회주의 건설의선\n진자로 되겟다。\n볼세비크—혁명자인 나는\n붉은함대와 우리 붉은군대의\n전투적 전통성을 튼튼히하겟\n다。 세계 자본으로더부러 앞\n으로 불피코 있을 싸홈에서\n⟦만?⟧으막 탄환까지, 한개의 탄\n환도 공연히 허비하지 않으\n면서 투쟁하겟다。 (박수)만\n일 당을위한, 쁘로레따리혁명\n을위한, 계급없는 사회주의사\n회의 건설을위한투쟁에서 죽\n어야 필요할때에는 나의몸을\n받이겟다고 책임을진다。 이렇\n게레닌공산청년회 여러밀리온\n의군중을 교양.시키겟다。\n우리당과 쓰딸린동무를수\n령으로한 그의 레닌적 중앙\n위원회 만세!(울리는박수)"
+    },
+    {
+      "bbox": [
+        2783,
+        604,
+        469,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "성과가좋다"
+    },
+    {
+      "bbox": [
+        2712,
+        711,
+        628,
+        610
+      ],
+      "damage": "Faint type at the right ends of lines 3–5 and a nearly blank digit between 18 and the last zero.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦며?⟧",
+          "offset": 56
+        },
+        {
+          "mark": "⟦0?⟧",
+          "offset": 107
+        }
+      ],
+      "text": "이와놉까구역 리포촌공청\n회꼴렉찌브는꼴호즈운동과 로\n력조직에 열성적활동으로성과\n를얻엇으며 당지에있는학교⟦며?⟧\n긔숙사에대한설비가 완전하지\n못하여 유지못할형편을보고각\n방면으로활동한결과에 현금\n18⟦0?⟧0을모집하고 물질상후원에\n대한 활동을계속하는중에있으\n니 그들의열성을가히칭찬할만\n하다。"
+    },
+    {
+      "bbox": [
+        2869,
+        1321,
+        380,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—림알렉세이"
+    },
+    {
+      "bbox": [
+        2784,
+        1396,
+        539,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "붓구럽지아니하냐?"
+    },
+    {
+      "bbox": [
+        2711,
+        1467,
+        629,
+        1131
+      ],
+      "damage": "The right edge fades across the final letters near 엄밀한 and 들추어내.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "야꼽렙스끼구역 추진놉까\n공청회야체이까에서는 1930년\n도에 녀자대표, 소탑대로더부\n러콩반겍따르를 공동경작하엿\n는데 곡물매수의계획을실행한\n후에콩30뿌드값은 누구기잠식\n하고말엇는지 저금까지도알지\n못하고있으니 실로공청회의체\n면으로붓그럽은일이다 더욱히\n소탑대원들은그콩값으로 공채\n권을사려고 하는데돈썻다는사\n람은 한아도없고 공청회야체\n이까에서도알아보자는 사람이\n또한없으니소탑대원보기 실로\n붓구럽을것이다。 당그루빠와\n공청회야체의까에서는 엄밀한\n검렬이있어야되겟다。 딸아서\n공금에대한범과자를 들추어내\n이고 엄정한대책이 있기를바\n란다。"
+    },
+    {
+      "bbox": [
+        2841,
+        2598,
+        370,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—ㄱ, ㅂ, ㅂ"
+    },
+    {
+      "bbox": [
+        1844,
+        2697,
+        1056,
+        93
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "김응세동무의실지사업을검토하라"
+    },
+    {
+      "bbox": [
+        1439,
+        2790,
+        626,
+        1690
+      ],
+      "damage": "Weak strokes in the second block after 에게 and the lower lines about seed potatoes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦군은?⟧",
+          "offset": 150
+        },
+        {
+          "mark": "⟦윰?⟧",
+          "offset": 176
+        },
+        {
+          "mark": "⟦윰?⟧",
+          "offset": 186
+        }
+      ],
+      "text": "소왕령이급당학교학생 김\n응세동무는 당학교로붙어 목\n재준비, 파종준비, 꼴호즈운동\n문화—풍습에대한과제들을 맡\n아가지고 쏘꼬똠으구역—신흥\n중동촌에루 실지사업에나갓던\n것인데 우경긔변주의적실습으\n로 자긔가맡은과업을 실현하\n지안엇으니 그실례를들면:\n1. 목재준비에있어 로호\n에게⟦군은?⟧자다니야를주어 실행\n시킬대신에 로호—김⟦윰?⟧호, 김\n정⟦윰?⟧등이 목재로력을회피하나\n아모대책도 없엇을뿐만아니라\n오히려그를싸고돌앗으며\n2. 파종준비긔에 12개의\n농호가 류동함에도불구하고\n수수방관하엿으며\n3. 재정모집에있어 그실\n행이심히약하엿을뿐만 아니라\n위선고려인로력군중에게 넓히\n전개되는 비행긔건조금모집에\n대한사업을 전부하지안엇다。\n4. 꼴호즈파종준비에있어\n생산설계작성,농구, 종곡통계\n사업을 3월3일까지 실행하지\n안엇으며 더군다나꼴호즈당국\n의불찰로 종자감자—20여뿌드\n는 잃어버리고 30여뿌드는 썩\n이어버리엇으며귀리종곡, 사양\n료가부족된나 아모연구없이잠\n자고있엇으며"
+    },
+    {
+      "bbox": [
+        2075,
+        2790,
+        625,
+        480
+      ],
+      "damage": "The second date has weakly printed digits, especially the 3 before 일.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "5. 지방벽신문은 31년초\n붙어32년도3월3일까지 한도막\n에더발간하지못하엿으나 김동\n무는아모지도없엇다。\n김응세동무는 반성하라!\n지금정치적중요한 깜빠니야에\n자연발전을 긔다리고 아모활\n동, 또는지시가없엇으며 당학"
+    },
+    {
+      "bbox": [
+        2710,
+        2790,
+        630,
+        425
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "교에서배혼학리를 실제에련쇄\n시키는방면에와 또는학교당국\n으로붙어 맡긴자다니야를 실\n행하지아닌 사실은우경긔변주\n의적실습이 아니라고말할수없\n으니 당학교로붙어 김동무를\n출학시키며 그가소속된 단체\n에서는 엄중한대책이있어야되"
+    },
+    {
+      "bbox": [
+        2710,
+        3215,
+        138,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "겟다。"
+    },
+    {
+      "bbox": [
+        2863,
+        3215,
+        423,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—선봉부리가다"
+    },
+    {
+      "bbox": [
+        2240,
+        3288,
+        907,
+        97
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "headline",
+      "marks": [],
+      "text": "민족문화사업에주목을돌리라"
+    },
+    {
+      "bbox": [
+        2075,
+        3385,
+        625,
+        1095
+      ],
+      "damage": "A diagonal mark crosses the first block of line 10. The impression after 공장 nearly disappears.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦려?⟧",
+          "offset": 137
+        },
+        {
+          "mark": "⟦을?⟧",
+          "offset": 264
+        }
+      ],
+      "text": "치따는 중국,고려로력자\n1400여명이 있는구역이다그러\n나소ㅅ수민족 문화사업이그닥\n지훌융하게되어간다고 말할수\n없다。 군중문화사업은 국제구\n락부를 중심으로하고진행하나\n모든도서, 긔타설비가 원만하\n지못하여 국제교양이약하며구\n락부전체사업이 생산에날을들\n⟦려?⟧지못한 결점들을숨기고말할\n수없다。 그런데 시구역긔관당\n국들은 소수민족사업에있어다\n만소ㅅ수민족일군들만믿고 자\n긔들은 책임적으로지도하며그\n의결함을퇴치하는데 힘있는주\n목을돌리지안엇다。\n그리고 동방로동자들을치\n따, 뻬뜨롭쓰크공장⟦을?⟧ 중심으\n로하고 긔술견학을 힘있게실\n현하여야되겟다。 레닌 민족정"
+    },
+    {
+      "bbox": [
+        2710,
+        3390,
+        630,
+        1033
+      ],
+      "damage": "Mottling obscures the two blocks following 그 on line 15 and the word before 문제 on line 17.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦슳?⟧",
+          "offset": 158
+        },
+        {
+          "mark": "⟦경향?⟧",
+          "offset": 220
+        },
+        {
+          "mark": "⟦입분?⟧",
+          "offset": 253
+        }
+      ],
+      "text": "책을 옳게실현하기위하여 대\n로씨야애국주의,지방민족주의\n와의 맹렬한투쟁을 전개하면\n서국제교양사업을 높이여야되\n나니첼놉쓰끼—석탄광에서 로\n씨야로동자들이 힘든다고 안\n하는일에 동양로동자를 강제\n로시긴일과 또는 동방로동자\n들의긔숙사에 중생을넣어함께\n유숙시키는동시에 그들이 반\n대하엿음으로 『⟦슳?⟧거든 너의\n만주로가라』는 말까지한일이\n있엇다 그래서 시구역당간부\n로붙어 원만한해결이있엇으나\n아직까지는 그⟦경향?⟧들이 영영\n소멸되엇다고 말할수없다。 동\n방로동자의 ⟦입분?⟧문제를 구역\n긔관당국에서는 완전히해결하"
+    },
+    {
+      "bbox": [
+        2710,
+        4423,
+        276,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "여야되겟다。"
+    },
+    {
+      "bbox": [
+        3123,
+        4423,
+        151,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "byline",
+      "marks": [],
+      "text": "김효봉"
+    }
+  ],
+  "sha256": "2154fc3cf19fdd5e667a6cff650c263b0471bcceb253623ce9f9e63d80a63c3d",
+  "source": "seonbong/1932.04.08-3.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3535
+}

@@ -2775,6 +2775,51 @@ Irregular black voids along both margins and a broad uneven shadow on the upper 
 - [r40 · line 1 · ⟦묵?⟧](../viewer/index.html#seonbong-1932-04-08-2/r40/1) `깔리닌구역 깔반⟦묵?⟧모쁘르`
 - [r40 · line 4 · ⟦5?⟧](../viewer/index.html#seonbong-1932-04-08-2/r40/2) `방에대한후원금 85원0⟦5?⟧전을모`
 
+## Seonbong · 1932-04-08 · file page 3
+
+**r04** Ink thins across 二 and the following block in the issue number.
+
+**r08** Patchy impression in 봉 and the names on the second and fourth lines.
+
+**r10** The first block of 긔타로 and lower half of 대표 are pale.
+
+**r11** A dark rectangular patch and branching breaks cut through the end of question 7, the number and register entry of 8 and the left edge of 9. Uneven shading continues through the reporting question and the left ends of the production list.
+
+- [r11 · line 8 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-08-3/r11/1) `여하는가⟦?⟧—`
+- [r11 · line 9 · ⟦8?⟧](../viewer/index.html#seonbong-1932-04-08-3/r11/2) `⟦8?⟧. 편즙부에 긔자명부, 회록, 긔사등록부, 성과`
+- [r11 · line 10 · ⟦등?⟧](../viewer/index.html#seonbong-1932-04-08-3/r11/3) `⟦등?⟧⟦?⟧부등이있는가?`
+- [r11 · line 10 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-08-3/r11/4) `⟦등?⟧⟦?⟧부등이있는가?`
+- [r11 · line 12 · ⟦쓰는?⟧](../viewer/index.html#seonbong-1932-04-08-3/r11/5) `⟦쓰는?⟧«긔자»가몃명?……그에대하여 어떤방침을쓰`
+- [r11 · line 15 · ⟦웟?⟧](../viewer/index.html#seonbong-1932-04-08-3/r11/6) `각각몃번식세⟦웟?⟧는가?`
+- [r11 · line 22 · ⟦여?⟧](../viewer/index.html#seonbong-1932-04-08-3/r11/7) `는가 (목축업장⟦여?⟧에, 로력조직에, 로력통계에, 여유`
+- [r11 · line 25 · ⟦리?⟧](../viewer/index.html#seonbong-1932-04-08-3/r11/8) `⟦리?⟧화, 생산협의회의참가, 모든재정동원, 파종준비사업—`
+- [r11 · line 40 · ⟦떤?⟧](../viewer/index.html#seonbong-1932-04-08-3/r11/9) `22. 위생사업을 어떵게조직하엿으며 어⟦떤?⟧게진행`
+**r16** A dark blot touches the lower left of 당 at the start of the headline.
+
+- [r19 · line 24 · ⟦만?⟧](../viewer/index.html#seonbong-1932-04-08-3/r19/1) `⟦만?⟧으막 탄환까지, 한개의 탄`
+**r21** Faint type at the right ends of lines 3–5 and a nearly blank digit between 18 and the last zero.
+
+- [r21 · line 4 · ⟦며?⟧](../viewer/index.html#seonbong-1932-04-08-3/r21/1) `를얻엇으며 당지에있는학교⟦며?⟧`
+- [r21 · line 8 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-08-3/r21/2) `18⟦0?⟧0을모집하고 물질상후원에`
+**r24** The right edge fades across the final letters near 엄밀한 and 들추어내.
+
+**r27** Weak strokes in the second block after 에게 and the lower lines about seed potatoes.
+
+- [r27 · line 11 · ⟦군은?⟧](../viewer/index.html#seonbong-1932-04-08-3/r27/1) `에게⟦군은?⟧자다니야를주어 실행`
+- [r27 · line 12 · ⟦윰?⟧](../viewer/index.html#seonbong-1932-04-08-3/r27/2) `시킬대신에 로호—김⟦윰?⟧호, 김`
+- [r27 · line 13 · ⟦윰?⟧](../viewer/index.html#seonbong-1932-04-08-3/r27/3) `정⟦윰?⟧등이 목재로력을회피하나`
+**r28** The second date has weakly printed digits, especially the 3 before 일.
+
+**r33** A diagonal mark crosses the first block of line 10. The impression after 공장 nearly disappears.
+
+- [r33 · line 10 · ⟦려?⟧](../viewer/index.html#seonbong-1932-04-08-3/r33/1) `⟦려?⟧지못한 결점들을숨기고말할`
+- [r33 · line 18 · ⟦을?⟧](../viewer/index.html#seonbong-1932-04-08-3/r33/2) `따, 뻬뜨롭쓰크공장⟦을?⟧ 중심으`
+**r34** Mottling obscures the two blocks following 그 on line 15 and the word before 문제 on line 17.
+
+- [r34 · line 11 · ⟦슳?⟧](../viewer/index.html#seonbong-1932-04-08-3/r34/1) `대하엿음으로 『⟦슳?⟧거든 너의`
+- [r34 · line 15 · ⟦경향?⟧](../viewer/index.html#seonbong-1932-04-08-3/r34/2) `아직까지는 그⟦경향?⟧들이 영영`
+- [r34 · line 17 · ⟦입분?⟧](../viewer/index.html#seonbong-1932-04-08-3/r34/3) `방로동자의 ⟦입분?⟧문제를 구역`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
