@@ -1,0 +1,4 @@
+11, 13 Both line endings have a plain angled ㄱ before ㅔ in 게. The short bar immediately to its right belongs to the vowel.
+12, 57 The circle after 내 touches one central horizontal in both 어세울 and 어놓는.
+22 Enlargement resolves the identical ㅈ over ㅡ in both blocks, with a closed box below the first and two spreading legs below the second. Retained 즘즛.
+26, 27 The opening curve sits midway in a wide gap after 라. The closing curve is followed by a similarly wide gap before 라는것이다.

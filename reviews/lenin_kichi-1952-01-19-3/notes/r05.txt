@@ -1,0 +1,1 @@
+At double scale the regular letter spacing widens after 구 and 차. The centres of the adjoining blocks there are about 145 original pixels apart versus about 110 within each group. Kept the two larger gaps.

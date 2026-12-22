@@ -4047,6 +4047,12 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 **r27** A stripe cuts across the organization name above the signature.
 
 
+## Lenin Kichi · 1952-01-19 · file page 3
+
+**r08** A dark diagonal mark crosses 말로 on line 12. A horizontal smear touches 나 on line 27. Heavy ink bridges parts of 각한다 and 단은 on lines 69–70 near the speckled left edge. The final block of line 47 has merged strokes.
+
+- [r08 · line 47 · ⟦틀?⟧](../viewer/index.html#lenin_kichi-1952-01-19-3/r08/1) `맞다나, „제동기(制動機)를 ⟦틀?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
