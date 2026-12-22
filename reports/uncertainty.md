@@ -2419,6 +2419,67 @@ The black upper left corner, several small right-edge holes and lower margin spe
 - [r41 · line 1 · ⟦올?⟧](../viewer/index.html#seonbong-1932-02-10-3/r41/1) `야꼽⟦올?⟧렙까구역 추진롭까`
 - [r41 · line 17 · ⟦무?⟧](../viewer/index.html#seonbong-1932-02-10-3/r41/2) `20일동안에⟦무?⟧루한개도(계획은`
 
+## Seonbong · 1932-02-10 · file page 4
+
+**r07** Broken ink and stray dots between 만 and 닐.
+
+- [r07 · line 1 · ⟦떠?⟧](../viewer/index.html#seonbong-1932-02-10-4/r07/1) `와싱그똔통신에의하면 만닐가⟦떠?⟧ 낫는바이중에는9개의철갑`
+**r08** A pale diagonal streak passes through the first two line starts. A dark smear joins the final two lines at left.
+
+- [r08 · line 1 · ⟦서?⟧](../viewer/index.html#seonbong-1932-02-10-4/r08/1) `에⟦서?⟧ 상해루천명의고정륙군대`
+- [r08 · line 8 · ⟦쩌?⟧](../viewer/index.html#seonbong-1932-02-10-4/r08/2) `국파괴함은반듯이 안⟦쩌?⟧강에잇`
+**r09** The zero in 30 has a faint broken outline.
+
+**r11** A thin vertical scratch crosses the start of the line beginning 싸고.
+
+- [r11 · line 6 · ⟦웰?⟧](../viewer/index.html#seonbong-1932-02-10-4/r11/1) `의자들의 수령—완제르⟦웰?⟧제,`
+- [r11 · line 7 · ⟦젬?⟧](../viewer/index.html#seonbong-1932-02-10-4/r11/2) `수오, 레노⟦젬?⟧, 뽈 、포르, 블룸`
+- [r12 · line 4 · ⟦영?⟧](../viewer/index.html#seonbong-1932-02-10-4/r12/1) `동자들은 합동민족가⟦영?⟧도접하`
+- [r12 · line 12 · ⟦대?⟧](../viewer/index.html#seonbong-1932-02-10-4/r12/2) `산당원, 비당원들이 회집한⟦대?⟧`
+**r17** The type after 행이 is faint and interrupted.
+
+- [r17 · line 4 · ⟦그라?⟧](../viewer/index.html#seonbong-1932-02-10-4/r17/1) `로안으루실어갓으며⟦그라?⟧ 상해`
+- [r17 · line 5 · ⟦대?⟧](../viewer/index.html#seonbong-1932-02-10-4/r17/2) `⟦대?⟧하여놓은설비와 남경에잇는`
+- [r17 · line 8 · ⟦끈?⟧](../viewer/index.html#seonbong-1932-02-10-4/r17/3) `행이⟦끈?⟧지엿는데그리유는 명백`
+**r20** Weak ink at the left ends of the lines beginning 라 and 술.
+
+- [r24 · line 2 · ⟦떼?⟧](../viewer/index.html#seonbong-1932-02-10-4/r24/1) `이딸리야대사와 시쏘⟦떼?⟧트회장`
+**r29** Heavy ink fills the two syllables between 며 and 두번.
+
+- [r29 · line 5 · ⟦픅씩?⟧](../viewer/index.html#seonbong-1932-02-10-4/r29/1) `벽신문은 매월48⟦픅씩?⟧정긔`
+- [r29 · line 9 · ⟦열남?⟧](../viewer/index.html#seonbong-1932-02-10-4/r29/2) `며⟦열남?⟧두번꼰꾸르쓰에서 첫자`
+- [r30 · line 1 · ⟦정?⟧](../viewer/index.html#seonbong-1932-02-10-4/r30/1) `⟦정?⟧두진`
+**r32** Broad dark streak over the opening place name and ink filling the first square sort.
+
+- [r32 · line 4 · ⟦재?⟧](../viewer/index.html#seonbong-1932-02-10-4/r32/1) `신긔자운동⟦재?⟧개조—과 원동`
+- [r32 · line 7 · ⟦방?⟧](../viewer/index.html#seonbong-1932-02-10-4/r32/2) `업의새⟦방?⟧책—대로 새전환을전`
+- [r33 · line 8 · ⟦말?⟧](../viewer/index.html#seonbong-1932-02-10-4/r33/1) `리가다들은 20일동안에 ⟦말?⟧기`
+- [r33 · line 9 · ⟦술?⟧](../viewer/index.html#seonbong-1932-02-10-4/r33/2) `⟦술?⟧ (검정수자) 를 15일동안`
+**r36** Only a thin curved remnant between 월 and 일. The day cannot be established securely.
+
+- [r36 · line 3 · ⟦3?⟧](../viewer/index.html#seonbong-1932-02-10-4/r36/1) `의회는 1월⟦3?⟧일 ⟦뻬?⟧사커우에열`
+- [r36 · line 3 · ⟦뻬?⟧](../viewer/index.html#seonbong-1932-02-10-4/r36/2) `의회는 1월⟦3?⟧일 ⟦뻬?⟧사커우에열`
+- [r36 · line 14 · ⟦섯?⟧](../viewer/index.html#seonbong-1932-02-10-4/r36/3) `를조직하며 쏘딸린동무의여⟦섯?⟧`
+- [r36 · line 18 · ⟦발?⟧](../viewer/index.html#seonbong-1932-02-10-4/r36/4) `판하며 „선봉“ 에 ⟦발?⟧영시키자`
+**r37** Black pointed mark above the final 미 touches the upper strokes.
+
+**r39** Diagonal crease from the fourth line through the right half of the letter, with grey abrasion across the end of the line containing 재료와함께.
+
+- [r39 · line 2 · ⟦돕?⟧](../viewer/index.html#seonbong-1932-02-10-4/r39/1) `에도르미똔⟦돕?⟧까 공청회책임서`
+- [r39 · line 5 · ⟦긔?⟧](../viewer/index.html#seonbong-1932-02-10-4/r39/2) `니다。 그⟦긔?⟧사는 사실에적당치`
+- [r39 · line 11 · ⟦수색한?⟧](../viewer/index.html#seonbong-1932-02-10-4/r39/3) `하기위하여 재료와함께⟦수색한?⟧`
+**r43** Two dark drops touch and trail off the last character of the first line.
+
+- [r45 · line 2 · ⟦곧해?⟧](../viewer/index.html#seonbong-1932-02-10-4/r45/1) `된 „비판을 받고허물을 ⟦곧해?⟧`
+- [r49 · line 3 · ⟦겍?⟧](../viewer/index.html#seonbong-1932-02-10-4/r49/1) `자한⟦겍?⟧따르는 본긔자로붙어빼`
+**r54** Unusual broken outline between 입 and 국 with a long right vertical and very little left detail.
+
+- [r54 · line 8 · ⟦?⟧](../viewer/index.html#seonbong-1932-02-10-4/r54/1) `긔입⟦?⟧국적을 청원에첨부하여`
+**r60** Ink spread in the printing abbreviation and pale first digit of the circulation figure.
+
+- [r60 · line 1 · ⟦т?⟧](../viewer/index.html#seonbong-1932-02-10-4/r60/1) `г. Хабаровск, Дальполиграфтрест, ⟦т?⟧-лит. № 2, ул. Льва Толстого`
+- [r60 · line 2 · ⟦54?⟧](../viewer/index.html#seonbong-1932-02-10-4/r60/2) `№ ⟦54?⟧ Заказ № 4256. Дальлит № 1. Тираж 11.600`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`

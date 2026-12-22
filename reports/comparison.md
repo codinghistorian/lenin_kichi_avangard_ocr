@@ -47,6 +47,7 @@ Counts cover pages with a current coverage check. Differences show how often the
 | seonbong-1932-02-10-1 | 60 | 36 | 361 | 21 | 209 / 4218 | 4.95% |
 | seonbong-1932-02-10-2 | 27 | 18 | 357 | 17 | 80 / 4350 | 1.84% |
 | seonbong-1932-02-10-3 | 43 | 26 | 341 | 19 | 132 / 4161 | 3.17% |
+| seonbong-1932-02-10-4 | 60 | 31 | 343 | 30 | 142 / 4058 | 3.50% |
 | seonbong-1932-04-18-4 | 44 | 36 | 310 | 13 | 136 / 3606 | 3.77% |
 | lenin_kichi-1952-01-01-1 | 15 | 12 | 282 | 2 | 41 / 2749 | 1.49% |
 | lenin_kichi-1952-01-01-3 | 12 | 8 | 267 | 12 | 74 / 3059 | 2.42% |
@@ -93,7 +94,7 @@ Counts cover pages with a current coverage check. Differences show how often the
 | lenin_kichi-1952-01-16-3 | 14 | 7 | 385 | 2 | 80 / 4282 | 1.87% |
 | lenin_kichi-1952-03-05-3 | 16 | 13 | 391 | 4 | 77 / 4466 | 1.72% |
 | lenin_kichi-1953-03-06-5 | 22 | 13 | 250 | 5 | 78 / 4187 | 1.86% |
-| **Total** | 2789 | 1584 | 30455 | 1610 | 9115 / 357477 | 2.55% |
+| **Total** | 2849 | 1615 | 30798 | 1640 | 9257 / 361535 | 2.56% |
 
 **Different** counts any change within a region, including spacing, line divisions and punctuation. **Printed lines** counts lines of transcribed text within regions, including separate masthead blocks. **Marks** counts tentative and unreadable readings in the reconciled text.
 

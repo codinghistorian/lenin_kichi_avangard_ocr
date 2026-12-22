@@ -1,0 +1,1021 @@
+{
+  "counts": {
+    "a": 60,
+    "b": 60,
+    "disputed": 31,
+    "final": 60,
+    "nontext": 0,
+    "paired": 60,
+    "tentative": 29,
+    "text": 60,
+    "unreadable": 1
+  },
+  "date": "1932-02-10",
+  "frame": 1,
+  "git_blob": "ee406df28d0924a851dd73609fb04917a815357b",
+  "height": 4725,
+  "id": "seonbong-1932-02-10-4",
+  "image": "reviewed/seonbong-1932-02-10-4.png",
+  "image_sha256": "47b94d6436418094901118b8c88afc4d143ef2ed9463a56e278f569ec688efba",
+  "page": 4,
+  "page_note": "",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        445,
+        210,
+        461,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "一九三二년二월一〇일"
+    },
+    {
+      "bbox": [
+        1783,
+        220,
+        286,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "선 봉"
+    },
+    {
+      "bbox": [
+        2829,
+        234,
+        274,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "제20(705호)"
+    },
+    {
+      "bbox": [
+        3260,
+        237,
+        135,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "—4—"
+    },
+    {
+      "bbox": [
+        975,
+        326,
+        349,
+        81
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "국 제 소 식"
+    },
+    {
+      "bbox": [
+        488,
+        429,
+        999,
+        103
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "구별의군대는준비되엿다"
+    },
+    {
+      "bbox": [
+        391,
+        534,
+        1206,
+        64
+      ],
+      "damage": "Broken ink and stray dots between 만 and 닐.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦떠?⟧",
+          "offset": 14
+        }
+      ],
+      "text": "와싱그똔통신에의하면 만닐가⟦떠?⟧ 낫는바이중에는9개의철갑"
+    },
+    {
+      "bbox": [
+        337,
+        575,
+        628,
+        670
+      ],
+      "damage": "A pale diagonal streak passes through the first two line starts. A dark smear joins the final two lines at left.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦서?⟧",
+          "offset": 1
+        },
+        {
+          "mark": "⟦쩌?⟧",
+          "offset": 121
+        }
+      ],
+      "text": "에⟦서?⟧ 상해루천명의고정륙군대\n와4백명의해군을 보내리라는정\n부의통신을광포하엿는데 고정\n적군대성분에는 씨베리루련합\n군이출동하엿을때에 참가하엿\n든31제련대를 보내라고하엿다\n하며 만닐에서나아간 4척의미\n국파괴함은반듯이 안⟦쩌?⟧강에잇\n는경관대의함대를 힘잇게하여\n주라고미국국가의원에서 지적\n하엿으며, 싼지에고(깔리포르\n냐)로붙어65단위의해상포병대"
+    },
+    {
+      "bbox": [
+        974,
+        594,
+        616,
+        657
+      ],
+      "damage": "The zero in 30 has a faint broken outline.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "차, 200척의비행긔 4척의군함\n30척의파괴함 6척의잠수정긔\n타모든것이잇다하며 이외에가\n와이섬근방으로 야외련습하러\n군함들을보내라는 명령을받엇\n다한다。\n니우오르크 통신에의하면\n가와이섬근방으로 야외련습하\n러나아간65단위의 해상포병대\n는 뭇슨사변에든지다준비되엿\n으며,두해동안수응할 식료를\n준비하여가지고 야외련습하러\n나아간다한다。"
+    },
+    {
+      "bbox": [
+        478,
+        1260,
+        931,
+        206
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "headline",
+      "marks": [],
+      "text": "파리에서반〔反〕전쟁\n시위행렬을사격"
+    },
+    {
+      "bbox": [
+        325,
+        1460,
+        626,
+        886
+      ],
+      "damage": "A thin vertical scratch crosses the start of the line beginning 싸고.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦웰?⟧",
+          "offset": 85
+        },
+        {
+          "mark": "⟦젬?⟧",
+          "offset": 98
+        }
+      ],
+      "text": "파리통신에의하면 파리에\n서는 《평화와무장해제를》란민\n주주의적표어밑에서 사회민주\n당의연설회가진행되엿는데 이\n연설대에는 국제사회—국수주\n의자들의 수령—완제르⟦웰?⟧제,\n수오, 레노⟦젬?⟧, 뽈 、포르, 블룸\n등이출연하엿다한다。\n공산당은 연설회의에참가\n하여 제국주의적전쟁준비에서\n의사회주의자들의역할을 폭로\n시키라고 공산주의적로동자들\n을부르엇다한다。\n이집회실은 경관들로둘리\n싸고다만 사회민주당이청첩한\n자들에게만출석을 허가하엿는\n바경관들과의충돌이잇어 집회"
+    },
+    {
+      "bbox": [
+        957,
+        1476,
+        625,
+        872
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦영?⟧",
+          "offset": 44
+        },
+        {
+          "mark": "⟦대?⟧",
+          "offset": 164
+        }
+      ],
+      "text": "하는로동자들을 향하여사격하\n엿다한다。\n도레오동무가 나타나자로\n동자들은 합동민족가⟦영?⟧도접하\n여 반제국주의전쟁시위를 하\n면서 집합장으로향하엿는데경\n관들은 시위행렬을와해시키려\n고총질하엿는바 부상된로동자\n들이잇엇다한다。\n도레오동무는 발을상하엿\n다그때나 몇천명의로동자, 공\n산당원, 비당원들이 회집한⟦대?⟧\n서 연설하기시작하엿는데 열\n광적환영을 받엇으며, 연설회\n가진행되는동안에 55명로동자\n가 공산당에 들겟다는 요구\n를 광포하엿다한다。"
+    },
+    {
+      "bbox": [
+        592,
+        2368,
+        700,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "비 전 조 약 을 추 억"
+    },
+    {
+      "bbox": [
+        315,
+        2451,
+        626,
+        467
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "상해통신에의하면 남경정\n부는북미합중국으로붙어 담과\n같은통첩을받엇다:\n1. 일본과중국은반듯이앞\n으로의 대립적동작을 끈절것\n이다。\n2. 두국가군대는 반듯이접\n시작된전세루물러갈것이다。\n3. 철퇴한 지역을보호하는"
+    },
+    {
+      "bbox": [
+        946,
+        2455,
+        615,
+        469
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "일은 중립부분에줄것이다.\n4. 일본과중국은반듯이 오\n상쟁론을 해결하기위하여국제\n련맹의강령과또는 비전조약의\n기초우에서 각국의참가로계약\n을 체결하는일에착수하여야할\n것이다。\n소문에의하면 일본정부에\n도 이런통첩을보내엿다한다。"
+    },
+    {
+      "bbox": [
+        427,
+        2936,
+        1033,
+        89
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "남경정부는상해를직히지아니한다"
+    },
+    {
+      "bbox": [
+        307,
+        3021,
+        621,
+        432
+      ],
+      "damage": "The type after 행이 is faint and interrupted.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦그라?⟧",
+          "offset": 53
+        },
+        {
+          "mark": "⟦대?⟧",
+          "offset": 62
+        },
+        {
+          "mark": "⟦끈?⟧",
+          "offset": 109
+        }
+      ],
+      "text": "상해통신에의하면 남경정\n부는 상해루 군대를 보내지아\n니하고 남경에잇든모든군대는\n로안으루실어갓으며⟦그라?⟧ 상해\n⟦대?⟧하여놓은설비와 남경에잇는\n무긔고를 음기어갓다한다。\n△상해에서는 전차들의통\n행이⟦끈?⟧지엿는데그리유는 명백"
+    },
+    {
+      "bbox": [
+        933,
+        3033,
+        625,
+        424
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "치못하다。추상컨대 전차수들\n이동맹휴업하엿는 까닭이라고\n한다。\n△4척의일본군함이남경에\n도착되엿다하며 이딸리야정부\n도두척의군함을 상해루보내엿\n는데 이군함에는군대를실엇다\n한다."
+    },
+    {
+      "bbox": [
+        387,
+        3474,
+        496,
+        155
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "headline",
+      "marks": [],
+      "text": "차뻬루네시동안\n대포질"
+    },
+    {
+      "bbox": [
+        289,
+        3636,
+        630,
+        491
+      ],
+      "damage": "Weak ink at the left ends of the lines beginning 라 and 술.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "상해통신에 의하면 일본\n군대는 공중정탐을진행하면서\n차뻬를 옹호하는중국군대를향\n하여 폭탄들을뿌리엇으며네시\n동안 새힘잇는불을걸엇다하며\n몇개의여섯주임짜리대포와 커\n라긔계들을 혼끼구역에잇는전\n술상요새지에 배치하여놓앗다\n한다。"
+    },
+    {
+      "bbox": [
+        963,
+        3479,
+        562,
+        165
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "headline",
+      "marks": [],
+      "text": "중동철도는제대로\n일 한 다"
+    },
+    {
+      "bbox": [
+        923,
+        3653,
+        619,
+        481
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "영국기타 구라파국가들의\n출판물에 중동철도로붙어씨베\n리루가는화차운전은 정지되엿\n다고한사실은 근본없는사실이\n다。 화차의운전 이중에급행\n렬차의운전도 제대로되여나아\n간다만주사변이생긴동안에 아\n모지도없엇다。"
+    },
+    {
+      "bbox": [
+        589,
+        4174,
+        627,
+        84
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "또 한 번 항 의"
+    },
+    {
+      "bbox": [
+        280,
+        4261,
+        624,
+        266
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦떼?⟧",
+          "offset": 23
+        }
+      ],
+      "text": "상해에서아메리까,영국,\n이딸리야대사와 시쏘⟦떼?⟧트회장\n밋영국밋미국군대지휘자와 마\n저한가지로조차지에잇는 경찰"
+    },
+    {
+      "bbox": [
+        912,
+        4267,
+        627,
+        263
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "대대장들은 일본해군들이 외\n국경관대들과 조차지에잇는외\n국군대사업에 간섭하는일을반\n대하는항의서를 또한번 일본\n주권에게보내엿다。"
+    },
+    {
+      "bbox": [
+        2464,
+        321,
+        887,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "header",
+      "marks": [],
+      "text": "전 동 맹 하 급 출 판 물 꼰 꾸 르 쓰"
+    },
+    {
+      "bbox": [
+        1792,
+        406,
+        913,
+        103
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "headline",
+      "marks": [],
+      "text": "로농긔자운동의큰전환"
+    },
+    {
+      "bbox": [
+        1611,
+        514,
+        616,
+        970
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "한까이구역 모로좁까로농\n긔자와 벽신문편즙부사업은전\n부죽엇다고 „선봉“ 은 이미비\n판하엿다。 이비판을 모로좁까\n로농통신긔자와 벽신문편즙부\n는 볼셰비크적으로 달게받고\n당야체이까의 지도아래에서벽\n신문편즙부를개선하며 „선봉“\n의지도대로 벽신문편즙부를쎅\n또르방식으로; 로농긔자운동\n을 부리가다제로 넘기엇다。\n120여명의로농긔자를 망\n라한 부리가다들은 꼴호즈경\n리를 튼々이하는일과 새문화\n를 건설하며 낡은풍습을개조\n하는등 모든전선에서 산활동\n을 하고잇으며; 편즙부의주최\n로 로농긔자검열부리가다를조"
+    },
+    {
+      "bbox": [
+        2234,
+        514,
+        627,
+        923
+      ],
+      "damage": "Heavy ink fills the two syllables between 며 and 두번.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦픅씩?⟧",
+          "offset": 67
+        },
+        {
+          "mark": "⟦열남?⟧",
+          "offset": 120
+        }
+      ],
+      "text": "직하여 꼴호즈각경리부문과\n지방사회단체들을 검열, 비판\n하엿으며 그들이앞으로의사업\n에 막대한도움을주엇다。\n벽신문은 매월48⟦픅씩?⟧정긔\n적으로 발간하며 이번전동맹\n하급출판물꼰꾸르쓰에 큰성\n과—큰교양과 경험을 얻엇으\n며⟦열남?⟧두번꼰꾸르쓰에서 첫자\n리를 차지하엿다。\n모로좁까 로농통신긔자들\n과 벽신문편즙부일동은선언하\n기를 „이사업을 우리는 깜빠\n니야적으로할것이아니라 모든\n전선에서 한거름도 물너서지\n말고 또는일시라도늣지말고계\n속활동하자!“ 고하면서 모든\n사업을 날로새롭게하고잇다。"
+    },
+    {
+      "bbox": [
+        2498,
+        1437,
+        156,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦정?⟧",
+          "offset": 0
+        }
+      ],
+      "text": "⟦정?⟧두진"
+    },
+    {
+      "bbox": [
+        1611,
+        1502,
+        1197,
+        168
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "headline",
+      "marks": [],
+      "text": "전동맹하급출판물꼰꾸르쓰에서모범적\n벽신문편즙부와로농긔자들사업"
+    },
+    {
+      "bbox": [
+        1584,
+        1668,
+        621,
+        1124
+      ],
+      "damage": "Broad dark streak over the opening place name and ink filling the first square sort.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦재?⟧",
+          "offset": 47
+        },
+        {
+          "mark": "⟦방?⟧",
+          "offset": 92
+        }
+      ],
+      "text": "뽀쎄여트구역 새농촌벽신\n문편즙부와 로농통신긔자들\n은 중앙당간부의결정—로농통\n신긔자운동⟦재?⟧개조—과 원동\n제3차로농긔자협의회의지시—\n로농긔자운동과 하급출판물사\n업의새⟦방?⟧책—대로 새전환을전\n취하엿다。 이제그들의한사업\n을대략소개하면 아래와갓다。\n1. 등록된긔자가 116명중\n에충격대원이 34명이며 편즙\n부사업을 새방식인 쎅또르제\n와 부리가다방식으로 전환하\n엿을뿐만아니라 각생산부문마\n다 로농긔자 „뽀쓰트“ 여듧개\n를 조직하엿으며 벽신문은 6\n개월동안에 17호 (특별호두호\n까지) 를 발간하엿는데 그신\n문전체가 꼴호즈경리를 튼々\n게하기위하여 옳은로력조직,\n떼싹제실행, 수확분배밋 기술"
+    },
+    {
+      "bbox": [
+        2213,
+        1679,
+        628,
+        1066
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦말?⟧",
+          "offset": 111
+        },
+        {
+          "mark": "⟦술?⟧",
+          "offset": 117
+        }
+      ],
+      "text": "선전에 적극적투쟁을 전개\n하엿다。\n2. 지난추수, 추경, 새매\n수, 곡물매수, 재정모집과 기\n타경제, 정치적깜빠니야에 로\n농긔자들이 크게활동하엿다\n이제실례를 들면: 로농긔자부\n리가다들은 20일동안에 ⟦말?⟧기\n⟦술?⟧ (검정수자) 를 15일동안\n에필하엿으며 20일동안에 밀\n새를 16일동안에 필하엿다。\n뿐만아니라 곡물매수때에 5개\n의 로농통신긔자부리가다들이\n대々적활동을 한결과에 벼—\n45쩬트네르를 곡물저장소에루\n가져어갓다。\n3. 전동맹하급출판물꼰꾸\n르쓰에 „쁘라브다“ 의 지도대\n로 100%의실행을 굳게맹약하\n고 로농긔자부리가다들을 조\n직하고 크게활동중이다。"
+    },
+    {
+      "bbox": [
+        2270,
+        2745,
+        515,
+        62
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "byline",
+      "marks": [],
+      "text": "구역꼬미씨야에서—남—"
+    },
+    {
+      "bbox": [
+        2911,
+        416,
+        563,
+        234
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "headline",
+      "marks": [],
+      "text": "하급출판물꼰꾸르\n쓰를위한구역로농\n긔자협의회"
+    },
+    {
+      "bbox": [
+        2865,
+        657,
+        621,
+        952
+      ],
+      "damage": "Only a thin curved remnant between 월 and 일. The day cannot be established securely.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦3?⟧",
+          "offset": 34
+        },
+        {
+          "mark": "⟦뻬?⟧",
+          "offset": 40
+        },
+        {
+          "mark": "⟦섯?⟧",
+          "offset": 207
+        },
+        {
+          "mark": "⟦발?⟧",
+          "offset": 270
+        }
+      ],
+      "text": "일이본보에 보도된바와한\n가지로 깔리닌구역로농긔자협\n의회는 1월⟦3?⟧일 ⟦뻬?⟧사커우에열\n리엿다。 이대회에 참가한각지\n방대표들은 다음과같이 굳게\n맹약하엿다。\n„쁘라브다“ 와„선봉“ 의\n지도대로 이번하급출판물꼰꾸\n르쓰를 원만히진행하는동시에\n로농긔자운동을 새방식—부리\n가다제로 전환시키며; 출판물\n꼰꾸르쓰를 위하여 각지방대\n표들은 돌아가는즉시에레이드\n를조직하며 쏘딸린동무의여⟦섯?⟧\n가지훈시의실행을 중심문제로\n써하며 이꼰꾸르쓰진행에 대\n한사업을 항상보조, 검열, 비\n판하며 „선봉“ 에 ⟦발?⟧영시키자\n고결정하엿다。"
+    },
+    {
+      "bbox": [
+        2866,
+        1609,
+        610,
+        109
+      ],
+      "damage": "Black pointed mark above the final 미 touches the upper strokes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "byline",
+      "marks": [],
+      "text": "출판물꼰꾸르쓰구역 꼬미\n씨야회장 —한—"
+    },
+    {
+      "bbox": [
+        2947,
+        1745,
+        497,
+        78
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "headline",
+      "marks": [],
+      "text": "„선봉“ 주필에게"
+    },
+    {
+      "bbox": [
+        2851,
+        1823,
+        617,
+        758
+      ],
+      "damage": "Diagonal crease from the fourth line through the right half of the letter, with grey abrasion across the end of the line containing 재료와함께.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r39",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦돕?⟧",
+          "offset": 20
+        },
+        {
+          "mark": "⟦긔?⟧",
+          "offset": 69
+        },
+        {
+          "mark": "⟦수색한?⟧",
+          "offset": 171
+        }
+      ],
+      "text": "당신이편즙한 12월28일호\n에도르미똔⟦돕?⟧까 공청회책임서\n긔정홍범에게서내가금400원을\n가지엇다는 긔사가보도되엿읍\n니다。 그⟦긔?⟧사는 사실에적당치\n안인것이니 11월에정홍범이가\n금을싸스며, 아편을 판혐의로\n내가지도하는 딜로보이 오뻬\n라찌브노이 구루빠가붓잡앗는\n데 그동무를 법적으로 처벌\n하기위하여 재료와함께⟦수색한?⟧\n모든것을 님명에의하여넘겨준\n것입니다。 당신이편즙한긔사\n를 경유하여 이사실를지체말\n고 심사하여보기를원합니다。"
+    },
+    {
+      "bbox": [
+        3127,
+        2581,
+        252,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "byline",
+      "marks": [],
+      "text": "—채득주—"
+    },
+    {
+      "bbox": [
+        2901,
+        2643,
+        538,
+        159
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "headline",
+      "marks": [],
+      "text": "ㄴ선봉ㄱ 사주필에\n게루"
+    },
+    {
+      "bbox": [
+        2834,
+        2811,
+        628,
+        500
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r42",
+      "kind": "body",
+      "marks": [],
+      "text": "딜로보이오뻬라찌브노이\n구루빠에지원인 채동무의편지\n에첨부하여 올니면서지금통지\n하는바:\n정홍범동무가금을 싸스며\n또아편파는것을 우리딜로보이\n구루빠에서는붓잡앗다。 붓잡\n아수색한물건과 함께모든재료\n를 딜로보이구루빠는지정한제\n때에보내엿다。"
+    },
+    {
+      "bbox": [
+        2830,
+        3311,
+        622,
+        111
+      ],
+      "damage": "Two dark drops touch and trail off the last character of the first line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r43",
+      "kind": "byline",
+      "marks": [],
+      "text": "하바롭쓰크 정치보안부국경수\n비대 나찰니크 깔리닌"
+    },
+    {
+      "bbox": [
+        3037,
+        3442,
+        220,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r44",
+      "kind": "headline",
+      "marks": [],
+      "text": "정 오"
+    },
+    {
+      "bbox": [
+        2825,
+        3532,
+        624,
+        244
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r45",
+      "kind": "notice",
+      "marks": [
+        {
+          "mark": "⟦곧해?⟧",
+          "offset": 28
+        }
+      ],
+      "text": "„선봉“ 제693호에 게재\n된 „비판을 받고허물을 ⟦곧해?⟧\n라“ 제목하에 감자사매한자들\n중에 정남윤동무의일홈은 긔\n사한긔자로붙어 잘못된것으로"
+    },
+    {
+      "bbox": [
+        2825,
+        3776,
+        475,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r46",
+      "kind": "notice",
+      "marks": [],
+      "text": "인정하고빼여놓습니다。"
+    },
+    {
+      "bbox": [
+        3332,
+        3776,
+        107,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r47",
+      "kind": "byline",
+      "marks": [],
+      "text": "칼날"
+    },
+    {
+      "bbox": [
+        2877,
+        3849,
+        558,
+        83
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r48",
+      "kind": "headline",
+      "marks": [],
+      "text": "긔사를곧혀주시오"
+    },
+    {
+      "bbox": [
+        2818,
+        3931,
+        622,
+        161
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r49",
+      "kind": "notice",
+      "marks": [
+        {
+          "mark": "⟦겍?⟧",
+          "offset": 34
+        }
+      ],
+      "text": "„선봉“ 694호— „붉은군\n대에선물“ 제목하에긔재된 감\n자한⟦겍?⟧따르는 본긔자로붙어빼"
+    },
+    {
+      "bbox": [
+        2818,
+        4092,
+        312,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r50",
+      "kind": "notice",
+      "marks": [],
+      "text": "여놓습니다。"
+    },
+    {
+      "bbox": [
+        3174,
+        4092,
+        158,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r51",
+      "kind": "byline",
+      "marks": [],
+      "text": "한홍봉"
+    },
+    {
+      "bbox": [
+        1752,
+        2838,
+        917,
+        109
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r52",
+      "kind": "headline",
+      "marks": [],
+      "text": "청원수속을빨리하시오"
+    },
+    {
+      "bbox": [
+        1550,
+        2946,
+        638,
+        1596
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r53",
+      "kind": "body",
+      "marks": [],
+      "text": "양식제2(푸른빗)거주증에\n의하여 쎄쎄쎄르안에 거주하\n며 외국적에속한공민(그중에\n이전전쟁시에 포로되여온자\n들) 들은 외국공민대로잇다\n는 청원을1932년2월15일전으\n로 시, 구역쏘베트밋현집행위\n원회내 외무부에 제출하되자\n긔의국적과 외국입적권에대한\n증명과 기타증서들을 첨부할\n것이다。\n쎄쎄쎄르국내에자국공사,\n령사, 꼬미씨야가잇는공민들이\n국적증이없는자는 국적증을내\n는수속은 자국공사, 령사, 꼬\n미씨야에 청원을제출하라고제\n의한다。 이상예정한긔간후에\n는 외무부에서는 그들의청원\n을받지아니한다。\n쎄쎄쎄르에자긔국가공사,\n령사가잇는 공민중에국적증서\n가없는자들은 자긔들의령사관\n에서 증서를받아야된다。 외국\n공민으로인정하여달나는 청원\n서를 정한긔간내에 외무부에\n제출하되 상당한증명이잇어야\n되며 이청원서는 당자로 외무\n부에와서 친전하여야된다。"
+    },
+    {
+      "bbox": [
+        2190,
+        2956,
+        630,
+        994
+      ],
+      "damage": "Unusual broken outline between 입 and 국 with a long right vertical and very little left detail.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r54",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 106
+        }
+      ],
+      "text": "만일신병,신체불구밋기타의\n중요한원인으로 청원자가친전\n하지못하는경우에는 다른사람\n을경유하여 우편에도보낼수잇\n지만은 꼭의사의진단서와기타\n원인에대한 지방기관의증서를\n첨부할것이다。 부인의성명이\n긔입⟦?⟧국적을 청원에첨부하여\n보내는 공민들은자긔의부인이\n쏘베트국적에서 나왓다는증서\n들을 또첨부할것이다。 „제일\n양식“ (붉은빗)거주증서에의\n하여 지금까지거주하는공민들\n은 이에대한수속이없으니 외\n무부에 청원하지아닐것이다。"
+    },
+    {
+      "bbox": [
+        2189,
+        3950,
+        617,
+        193
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r55",
+      "kind": "byline",
+      "marks": [],
+      "text": "원동변강집행위원회내 외\n무부에서\n—빠블로바—"
+    },
+    {
+      "bbox": [
+        2354,
+        4202,
+        271,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r56",
+      "kind": "header",
+      "marks": [],
+      "text": "본 사 번 지"
+    },
+    {
+      "bbox": [
+        2265,
+        4254,
+        531,
+        142
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r57",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Хабаровск Шевченко 24\nРед. „АВАНГАРД“\nтел. 11—63"
+    },
+    {
+      "bbox": [
+        2813,
+        4230,
+        620,
+        66
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r58",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Врид.Отв.редактора КимДин"
+    },
+    {
+      "bbox": [
+        2813,
+        4304,
+        565,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r59",
+      "kind": "imprint",
+      "marks": [],
+      "text": "임 시 책 임 주 필 김 진"
+    },
+    {
+      "bbox": [
+        2202,
+        4445,
+        1207,
+        102
+      ],
+      "damage": "Ink spread in the printing abbreviation and pale first digit of the circulation figure.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r60",
+      "kind": "imprint",
+      "marks": [
+        {
+          "mark": "⟦т?⟧",
+          "offset": 33
+        },
+        {
+          "mark": "⟦54?⟧",
+          "offset": 68
+        }
+      ],
+      "text": "г. Хабаровск, Дальполиграфтрест, ⟦т?⟧-лит. № 2, ул. Льва Толстого\n№ ⟦54?⟧ Заказ № 4256. Дальлит № 1. Тираж 11.600"
+    }
+  ],
+  "sha256": "107acf47b5dace9df9d09f3dac2052ffc10f94e5bd412c43314aa02921575e5e",
+  "source": "seonbong/1932.02.10-4.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3585
+}
