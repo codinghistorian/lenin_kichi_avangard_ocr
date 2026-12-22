@@ -1535,6 +1535,53 @@ The black upper-right corner falls outside the running head. Dark edge wear is s
 - [r26 · line 9 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-22-3/r26/6) `야뽀니야 — — 0,3 19,⟦?⟧ 0,4 53,0 0,7 ⟦7?⟧2,7`
 - [r26 · line 9 · ⟦7?⟧](../viewer/index.html#seonbong-1932-01-22-3/r26/7) `야뽀니야 — — 0,3 19,⟦?⟧ 0,4 53,0 0,7 ⟦7?⟧2,7`
 
+## Seonbong · 1932-01-22 · file page 4
+
+Black loss at the upper left corner is outside the date. The outer right edge has a broad dark patch beside the article and small splits near the imprint.
+
+**r07** Very pale left edge on the first type of the lines starting 에서 and 낄로.
+
+**r15** Thin incomplete type between 그 and 꼴 on line 2 and before 힐 on line 13.
+
+- [r15 · line 2 · ⟦곧?⟧](../viewer/index.html#seonbong-1932-01-22-4/r15/1) `하는 리보익동무는 그⟦곧?⟧꼴호`
+- [r15 · line 13 · ⟦곧?⟧](../viewer/index.html#seonbong-1932-01-22-4/r15/2) `되면 예정한수ㅅ자를 ⟦곧?⟧힐수`
+**r16** Faint diagonal in the name in parentheses on line 8.
+
+**r24** Dark scuff over the last syllable inside the closing parenthesis.
+
+**r25** Faded last character beside the column rule on line 2.
+
+- [r25 · line 2 · ⟦서?⟧](../viewer/index.html#seonbong-1932-01-22-4/r25/1) `가는 자기의국가에서자기로⟦서?⟧`
+**r31** Partial loss of ink in 한 near the end of 개시한다.
+
+- [r31 · line 31 · ⟦내?⟧](../viewer/index.html#seonbong-1932-01-22-4/r31/1) `위하여 사회주의적 ⟦내?⟧기를체`
+**r36** Branching cracks run across the lower half of the column, through 이상두곳, the middle of 볼세비끼적 and the space before 누가.
+
+- [r36 · line 10 · ⟦이?⟧](../viewer/index.html#seonbong-1932-01-22-4/r36/1) `사업은 ⟦이?⟧상두곳 벽신문편즙`
+- [r36 · line 11 · ⟦:?⟧](../viewer/index.html#seonbong-1932-01-22-4/r36/2) `부와 동일하다。⟦:?⟧`
+- [r36 · line 13 · ⟦끼?⟧](../viewer/index.html#seonbong-1932-01-22-4/r36/3) `상결정을 볼세비⟦끼?⟧⟦적?⟧으로 실`
+- [r36 · line 13 · ⟦적?⟧](../viewer/index.html#seonbong-1932-01-22-4/r36/4) `상결정을 볼세비⟦끼?⟧⟦적?⟧으로 실`
+- [r36 · line 15 · ⟦내?⟧](../viewer/index.html#seonbong-1932-01-22-4/r36/5) `적 ⟦내?⟧기를 체결하엿다⟦…⟧누가`
+- [r36 · line 15 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-22-4/r36/6) `적 ⟦내?⟧기를 체결하엿다⟦…⟧누가`
+**r47** Thin diagonal line through the upper stanza and a partly faded 을 after 길.
+
+**r48** A break at the right edge destroys most of the type after 노 and touches the exclamation below.
+
+- [r48 · line 6 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-22-4/r48/1) `혁명에 피말은이 눈감엇노⟦?⟧`
+- [r48 · line 9 · ⟦움?⟧](../viewer/index.html#seonbong-1932-01-22-4/r48/2) `승리의노래를 괴⟦움?⟧껏뿜으라!`
+**r49** Weak and broken strokes in the first abbreviation and Ким.
+
+- [r49 · line 1 · ⟦д?⟧](../viewer/index.html#seonbong-1932-01-22-4/r49/1) `Ври⟦д?⟧. Отв.редактора Ким Дин`
+**r50** Heavy mottling in the larger last two Korean types.
+
+- [r50 · line 1 · ⟦진?⟧](../viewer/index.html#seonbong-1932-01-22-4/r50/1) `임 시 책 임 주 필 김 ⟦진?⟧`
+**r52** The final street digit has a weak upper outline.
+
+- [r52 · line 1 · ⟦4?⟧](../viewer/index.html#seonbong-1932-01-22-4/r52/1) `абаровск Шевченко 2⟦4?⟧`
+**r53** An uneven pale strip and dark ink obscure the middle digit of the circulation figure.
+
+- [r53 · line 2 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-22-4/r53/1) `№ 45. Заказ № 4006. Дальлит № 1. Тираж 11⟦?⟧00`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.

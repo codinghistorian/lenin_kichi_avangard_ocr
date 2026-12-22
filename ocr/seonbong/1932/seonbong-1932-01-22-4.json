@@ -1,0 +1,860 @@
+{
+  "counts": {
+    "a": 53,
+    "b": 53,
+    "disputed": 27,
+    "final": 53,
+    "nontext": 0,
+    "paired": 53,
+    "spans": 1,
+    "tentative": 13,
+    "text": 53,
+    "unreadable": 2
+  },
+  "date": "1932-01-22",
+  "frame": 1,
+  "git_blob": "eb34bfc31881cc4f395ebdd7f08a22cf6e8fd041",
+  "height": 4624,
+  "id": "seonbong-1932-01-22-4",
+  "image": "reviewed/seonbong-1932-01-22-4.png",
+  "image_sha256": "ae3b9475e403008f3dd08771f2452e296a8496e2159e117b04f6a168d66168f5",
+  "page": 4,
+  "page_note": "Black loss at the upper left corner is outside the date. The outer right edge has a broad dark patch beside the article and small splits near the imprint.",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        430,
+        188,
+        460,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "一九三二년一월二二일"
+    },
+    {
+      "bbox": [
+        1725,
+        193,
+        293,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "선 봉"
+    },
+    {
+      "bbox": [
+        2714,
+        194,
+        388,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "제 11 (六九六호)"
+    },
+    {
+      "bbox": [
+        3210,
+        197,
+        180,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "— 4 —"
+    },
+    {
+      "bbox": [
+        344,
+        284,
+        1242,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r05",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "한쩬트네르의곡물도개인시장으루내보내지말자"
+    },
+    {
+      "bbox": [
+        404,
+        367,
+        1092,
+        198
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "운반못한곡물은매수한것이\n아 니 다"
+    },
+    {
+      "bbox": [
+        339,
+        566,
+        622,
+        961
+      ],
+      "damage": "Very pale left edge on the first type of the lines starting 에서 and 낄로.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "레닌구역적산동„다수파 „\n조합에서는 곡물매수사업을제\n때에 다실행하기위하여 남녀\n로력자와 사무원 및학생들이\n밤낮계속적으로 16일동안이나\n타곡하여 량호한성적을 보이\n엇으나 결국에는 매수기관에\n다운반하지못하엿다。 이조합\n에서 마차 20여채를 목재소\n루 보내고 15,18파리로서 35\n낄로메뜨르되는 철로역으루운\n반하는데 계획대로 실행하지\n못한다。 그부근에있는 „모범“\n„새살림“조합들이 말파리10\n여채를 가지고와서 2—3번이\n나 방조하엿으나 아직까지운\n반계획을 필하지 못하엿으니\n집행당국으로불어 구체적대책"
+    },
+    {
+      "bbox": [
+        340,
+        1527,
+        427,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "을 강구하여야된다。"
+    },
+    {
+      "bbox": [
+        770,
+        1527,
+        191,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "byline",
+      "marks": [],
+      "text": "—장명길"
+    },
+    {
+      "bbox": [
+        435,
+        1580,
+        527,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "비로비드싼스까 구역나우"
+    },
+    {
+      "bbox": [
+        972,
+        570,
+        619,
+        1011
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "몸까촌 „삼일“조합은 끄으는\n힘이 부족되어 75낄로메뜨르\n되는 철로역으루 곡물을계획\n대로 운반하기 실로어려운일\n이다。 그리하여 12월28일에지\n방열성자들의 협의회에서 대\n표를 구역기관에 파견하여끄\n으는힘을 요구하기로 하엿으\n나 구역기관에서는 아직까지\n아모대책도없이 듯고만 있으\n니 궁벽한산촌의 곡물은매수\n할작정이 아니냐？만일 그렇\n다면 구역기관당국은 곡물매\n수계획을 파탄시키는 것이오\n또는 „삼일“조합자체의 힘만\n믿는다면 곡물은 50%도 운\n반할수없으니 이것은 자연생\n장성을 기대하는 경향이라고\n말하는동시에 끄으는힘을 속"
+    },
+    {
+      "bbox": [
+        974,
+        1581,
+        515,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "히준비하여주기를바란다"
+    },
+    {
+      "bbox": [
+        1495,
+        1581,
+        96,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "byline",
+      "marks": [],
+      "text": "—강"
+    },
+    {
+      "bbox": [
+        410,
+        1678,
+        1120,
+        85
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "리보익은형법61조에의하여처벌하라"
+    },
+    {
+      "bbox": [
+        335,
+        1765,
+        622,
+        1351
+      ],
+      "damage": "Thin incomplete type between 그 and 꼴 on line 2 and before 힐 on line 13.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦곧?⟧",
+          "offset": 24
+        },
+        {
+          "mark": "⟦곧?⟧",
+          "offset": 193
+        }
+      ],
+      "text": "깔리닌구역 신농평에거주\n하는 리보익동무는 그⟦곧?⟧꼴호\n즈에 들지않고 개인경리로서\n벼농사하엿는데 그수확고가적\n지않게 산출되엿다。 지방곡물\n매수꼬미씨야는 그지방에나온\n검정수ㅅ자를 각개농호에게배\n정하엿는데 특히 리보익동무\n는 벼의 수확량이 적게낫다\n는 빙자로서 그수ㅅ자를실행\n못하겟다고 말하엿다。 그래\n서 꼬미씨야는 벼가적게산출\n되면 예정한수ㅅ자를 ⟦곧?⟧힐수\n도있으나 전체수확량에서80%\n는 꼭매수기관에 받히어야된\n다고 해석하여 주엇다。\n그런데 리보익동무는 벼\n5---6커우대를 감추어놓고 그\n저없다는 말밖에 하지않더니\n꼬미씨야로불어 그 감춘벼를\n발견하여 그계획을 실행시키\n고 구역으로불어나온 곡물매\n수첨부계획을 주민총회에서접\n수하고 다시 배정하는동시에\n리보익동무는 벼 300여낄로를"
+    },
+    {
+      "bbox": [
+        966,
+        1768,
+        624,
+        1290
+      ],
+      "damage": "Faint diagonal in the name in parentheses on line 8.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "두고도없다는 핑계로써 겨우\n64낄로만 실행하엿다。 그리\n하여 주민총회에서 리보익동\n무의 곡물감춘사실을 구역곡\n물매수꼬미씨야에 넘기여처치\n하기로 결정하엿다。\n그리고 리보익동무의 아\n들리응룡(일명은 리지모페이)\n동무는 지금 원동공산대학에\n서 공부하는바 자기부친의년\n령이 60쎄라는 빙자와 그모\n친이 팔을상하여 한달동안일\n하지못하엿다는 모든 조건들\n로서 가족생활비를 남과같이\n타는것은 실로 옳지못한일이\n다。 리보익동무는 가정에서농\n사한것으로 자기와 그가족까\n지 넉넉한생활을 지지하고있\n으며 더욱히 당원의가정에곡\n물매수를 반대하여 벼를 감\n추거나 곡물이 없다고 엄살\n한사실들은 실로 수치한일이\n다。 리응룡동무는 자기가정에\n통신상으로라도 해석사업을좀"
+    },
+    {
+      "bbox": [
+        968,
+        3058,
+        312,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "힘써야되겟다。"
+    },
+    {
+      "bbox": [
+        1301,
+        3058,
+        201,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "byline",
+      "marks": [],
+      "text": "—전거동"
+    },
+    {
+      "bbox": [
+        601,
+        3158,
+        712,
+        85
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "headline",
+      "marks": [],
+      "text": "향응계획을내어놓으라"
+    },
+    {
+      "bbox": [
+        333,
+        3244,
+        622,
+        387
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "하바롭쓰크구역자유촌 공\n격“조합에서는 곡물매수결정\n수ㅅ자 254쩬트네르대신에261\n쩬트네르41낄로그람을 12월15\n일에 국가매수기관에 받히엇\n으니 곳계획에서 7쩬트네르\n41낄로는 향응계획으로 실행"
+    },
+    {
+      "bbox": [
+        966,
+        3248,
+        621,
+        329
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "한것이다。 동구역 „삼일“조합\n에서는 곡물매수계획을 얼마\n나실행하엿으며 향응계획을얼\n마나내놓앗는지 알고저하나니\n만일 향응계획을 실현못하엿\n으면 빨리내놓으라고권고한다"
+    },
+    {
+      "bbox": [
+        1098,
+        3577,
+        335,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "byline",
+      "marks": [],
+      "text": "자유촌—장범준"
+    },
+    {
+      "bbox": [
+        598,
+        3672,
+        743,
+        107
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "피압박민족의해방"
+    },
+    {
+      "bbox": [
+        796,
+        3780,
+        366,
+        75
+      ],
+      "damage": "Dark scuff over the last syllable inside the closing parenthesis.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "(三면의계속)"
+    },
+    {
+      "bbox": [
+        325,
+        3857,
+        622,
+        598
+      ],
+      "damage": "Faded last character beside the column rule on line 2.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦서?⟧",
+          "offset": 29
+        }
+      ],
+      "text": "이렇게 1914년에 9개의국\n가는 자기의국가에서자기로⟦서?⟧\n의 뿌리를잡은것이니—16,5밀\n리온평방낄로메뜨르의 토지에\n437,2밀리온주민을가진것이다\n이6국가가 식민지에서 그\n해1914년에 점령한토지가65,\n밀리온낄로메뜨르 평방 (다시\n말하면 이6국가의본토의4배가\n더되는것) 에523,4밀리온주민\n이엇다。 이수자들이불수아의"
+    },
+    {
+      "bbox": [
+        954,
+        3859,
+        623,
+        608
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "„자유적경애“ 의 경향을명확\n히해석하는것이다 65,0밀리온\n낄로메뜨르평방의토지에523,4\n밀리온 주민을점령, 그주민\n을자기의식민지노예로 변하고\n민족적감의 신성에대하여 말\n하는것이 거즛장식이다。\n레닌동무와공산당은 불수\n아자유주의자양반들보다 달리\n민족문제에 들어선다(또있소)\n„위대한선생“ 이란책에서"
+    },
+    {
+      "bbox": [
+        2620,
+        290,
+        727,
+        85
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "전동맹하급출판물꼰꾸르쓰"
+    },
+    {
+      "bbox": [
+        1713,
+        377,
+        1688,
+        134
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "headline",
+      "marks": [],
+      "text": "로농긔자운동을새방식으루"
+    },
+    {
+      "bbox": [
+        1997,
+        512,
+        1090,
+        100
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "출판물꼰꾸르쓰에용감하게"
+    },
+    {
+      "bbox": [
+        2098,
+        614,
+        845,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "byline",
+      "marks": [],
+      "text": "꾸르딸긴쓰크각벽신문편즙부들"
+    },
+    {
+      "bbox": [
+        1607,
+        692,
+        620,
+        1848
+      ],
+      "damage": "Partial loss of ink in 한 near the end of 개시한다.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦내?⟧",
+          "offset": 462
+        }
+      ],
+      "text": "오년계획을 사년에필하는\n마즈막년도 32년을 당면하여\n볼세비끼적속도로 건설의 큰\n성과와 결정적전환을줄 하급\n출판물꼰꾸르쓰에„꾸르—다르\n진“ 벽신문편즙부들은 향응하\n여 진격적 활동을 개시한다\n동편깔리놉까 벽신문편즙\n부는 „부리가다“적새방식으로\n넘어가면서 전동맹 하급출판\n물꼰꾸르쓰에대한 보고를로농\n기자총회에서 듣고 자기들의\n지나온사업의 결점과 실착들\n을 지적하며 앞으로 사업을\n높이여야된다는것을 토론한후\n„쁘라브다“가 지시한경쟁과\n업을 제때에100%로 실행하\n며 경쟁에우승자가 될것을군\n중적으로 힘있게 맹서하엿다\n그들은 꼰꾸르쓰에 나서는첫\n거름으로 콩 66쩬뜨네르로써\n모범적 붉은곡물수레를 조직\n하고 곡물매수의 검정수자실\n현을위하여 공격대를 조직하\n엿으며; 이사업에 군중을동원\n식히기위하여 „날카롭은붓“\n이라는 예제로써연극을놀앗으\n며 그뒤에는담화로써해석사업\n을하엿으며 편즙부내각쎅또르\n사이에서 성과있게 사업하기\n위하여 사회주의적 ⟦내?⟧기를체\n결하엿는데 의이는부에는 종\n람소에서상급을주기로 하엿으\n며; 신문은6일에일도식발행하"
+    },
+    {
+      "bbox": [
+        2236,
+        696,
+        622,
+        733
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "여 내이는신문들을 순회하며\n문저벽신문경쟁호를 발행하여\n„선봉“사로 보내자………이\n상과같이결정하고 앞으로계속\n활동할것을 맹서하엿다。\n꼰꾸르쓰에 나선편즙부의\n사업을 방조하며 사업의 결\n과를 검열할 „레이드“를\n리춘삼, 김재율, 리동일\n등 동무들로 조직하엿다。 이\n레이드들은 편즙부사업을 보\n조, 검열, 비판,결산만할것이\n아니라 7일에한번식 재료를\n선봉에 반영할것이다。"
+    },
+    {
+      "bbox": [
+        2236,
+        1430,
+        623,
+        1110
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "새 예브게니예브까\n꼴호즈벽신문편즙부에서도 부\n리가다적 새방식으로 넘어\n가면서 전동맹하급출판물꼰\n꾸르쓰에 나선다:\n12월25일 로농기자총회에\n서 꼰꾸르쓰에대한 보고를듯\n고 „선봉“ 의지도대로 구체\n적결정을 접수하는동시에 아\n래와같이 사업에 착수하엿다\n레이드에 선거된동무들은\n최빈, 최영호, 박\n승만 등이다。\n레이드사업과 꼰꾸르쓰에\n해석사업(연극, 담화등) 은동\n편깔리놉까와 동일하며, „선\n봉“신문의 후원을위하여 연\n극을 놀기로하엿다。\n아직실행하지못한 곡물매\n수계획을 원만히실현하기 위\n하여 공격대를 조직하며 피"
+    },
+    {
+      "bbox": [
+        2870,
+        700,
+        620,
+        280
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "낫 11,25쩬트네르로써 „북써\n르“적붉은곡물수레를 조직하\n면서 개인농호들을 동원식하\n여 계속적으로 곡물수레를조\n직하기로 결정하엿다。"
+    },
+    {
+      "bbox": [
+        2870,
+        983,
+        620,
+        446
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "올리야놉까 „또즈“조\n합벽신문편즙부도 로농기자부\n리가다적 새방식으로 넘어가\n면서 하급출판물 꼰꾸르쓰에\n대한 보고를듯고 원만한토론\n과 문답이있은후 경쟁과업을\n제기한에 다실행하기로 결정\n하엿다、"
+    },
+    {
+      "bbox": [
+        2870,
+        1431,
+        625,
+        1057
+      ],
+      "damage": "Branching cracks run across the lower half of the column, through 이상두곳, the middle of 볼세비끼적 and the space before 누가.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦이?⟧",
+          "offset": 127
+        },
+        {
+          "mark": "⟦:?⟧",
+          "offset": 149
+        },
+        {
+          "mark": "⟦끼?⟧",
+          "offset": 175
+        },
+        {
+          "mark": "⟦적?⟧",
+          "offset": 179
+        },
+        {
+          "mark": "⟦내?⟧",
+          "offset": 205
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 217
+        }
+      ],
+      "text": "레이드: 안이완, 장빠\n벨, 주은선 등임。\n목재사업을 위하여 공격\n대를 조직하엿는데 로농기자\n들로써 15대마차와 20명부리\n가다로 근방목재소와 조약을\n체결하고 정월10일에 출발하\n기로 맹약하엿다。\n꼰꾸르쓰를 위한 기타의\n사업은 ⟦이?⟧상두곳 벽신문편즙\n부와 동일하다。⟦:?⟧\n이상세벽신문편즙부는 이\n상결정을 볼세비⟦끼?⟧⟦적?⟧으로 실\n행하기위하여 서로 사회주의\n적 ⟦내?⟧기를 체결하엿다⟦…⟧누가\n승리할까？\n전동맹하급출판물 변강고려\n인 꼬미씨야부리가다"
+    },
+    {
+      "bbox": [
+        3336,
+        2491,
+        157,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "byline",
+      "marks": [],
+      "text": "—박—"
+    },
+    {
+      "bbox": [
+        1613,
+        2563,
+        609,
+        238
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "headline",
+      "marks": [],
+      "text": "하급출판물꼰꾸르쓰\n를위하여열린룩셈부\n르그로농기자총회"
+    },
+    {
+      "bbox": [
+        1642,
+        2804,
+        569,
+        202
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "„일등상은우리\n의것“"
+    },
+    {
+      "bbox": [
+        1591,
+        3010,
+        623,
+        1465
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r40",
+      "kind": "body",
+      "marks": [],
+      "text": "하바롭쓰크구역 룩셈부르\n그로농기자들은1월5일에 기자\n70여명으로써 로농기자총회가\n열니엿다。그들은로농기자운동\n과 벽신문사업의개조에대한보\n고와 전동맹하급출판물꼰꾸르\n쓰에대한 보고를 듯고많은문\n답과 토론이있은후 10여종유\n의 구체적결정을 접수하는동\n시에„일등상은 우리의것\n이다“ 라고 선언하엿다。\n1.벽신문편즙부사업과 로\n농기자운동을 더힘있게 전개\n하기위하여 벽신문편즙부에아\n래와같은동무들로써 개선하엿\n다 조정호,석원식,려성\n진, 김뾰뜰, 리만억,김\n정의,최득선 등7명으로써\n개선하엿으며;\n2.재정동원에있어서 말로\n만아니라 실지로써 모집하기\n위하여 최득선,량은파,\n김정의. 등동무로써 재정모\n집부리가다를조직하엿으며;\n3.벽신문편즙부사업을 돕"
+    },
+    {
+      "bbox": [
+        2216,
+        3716,
+        627,
+        548
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r41",
+      "kind": "body",
+      "marks": [],
+      "text": "으며 검렬,비판,결산하여„선\n봉“에 반영시키기위하여\n남명호,김신호,백영호\n등동무로써 레이드를조직하엿\n으며; 4.개인농호에 여유곡물\n이있음을 발견한로농통신기자\n들은그를국가에 주도록선전할\n부리가다: 김정의,리만억\n김알렉세이등동무로써 조직"
+    },
+    {
+      "bbox": [
+        2215,
+        4265,
+        186,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r42",
+      "kind": "body",
+      "marks": [],
+      "text": "하엿다。"
+    },
+    {
+      "bbox": [
+        2480,
+        4265,
+        256,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r43",
+      "kind": "byline",
+      "marks": [],
+      "text": "—정현도—"
+    },
+    {
+      "bbox": [
+        3175,
+        2578,
+        256,
+        81
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r44",
+      "kind": "header",
+      "marks": [],
+      "text": "독자문예"
+    },
+    {
+      "bbox": [
+        2410,
+        2664,
+        901,
+        110
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r45",
+      "kind": "headline",
+      "marks": [],
+      "text": "레닌주의는살앗다"
+    },
+    {
+      "bbox": [
+        2589,
+        2775,
+        551,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r46",
+      "kind": "byline",
+      "marks": [],
+      "text": "하바롭쓰크 김도영"
+    },
+    {
+      "bbox": [
+        2230,
+        2850,
+        625,
+        826
+      ],
+      "damage": "Thin diagonal line through the upper stanza and a partly faded 을 after 길.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r47",
+      "kind": "body",
+      "marks": [],
+      "text": "문허지는 마지막때!\n싸홈에썩는땅온 햇불도없는데\n칼얼음땅머리에 큰별이되여\n빈궁의저주의날을 걸우어놓은\n새나라의창조자,우리의수령!\n무산자의덥은눈물 싸이엇나니\n오! 어진스승이여! 그는—\n1924년정월스므하루날!\n끝없는죽음길을 떠나섯다。\n★\n갈나진인류의한편에 지도자!\n혁명에끓는숨을 천땅에흘니며\n씨비리—검은산림 토굴속에서\n전제나라 류형살이도하엿나니\n삼십여년액김없이 짜놓은땀!"
+    },
+    {
+      "bbox": [
+        2860,
+        2855,
+        632,
+        821
+      ],
+      "damage": "A break at the right edge destroys most of the type after 노 and touches the exclamation below.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r48",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 73
+        },
+        {
+          "mark": "⟦움?⟧",
+          "offset": 114
+        }
+      ],
+      "text": "오새나라는 받아품고일하지만\n야듧해채 그를잃은섧음깊어라\n★\n손대어하던일 끝못내고,\n뒤끓는세상의근심을 품은채로\n혁명에 피말은이 눈감엇노⟦?⟧\n오년의마지막해이날의아참아!\n무겁은유언에 큰뿌리박은—\n승리의노래를 괴⟦움?⟧껏뿜으라!\n싸홈의한평생에목숨주엇으니\n위대한 스승의냇길을걸으며—\n쇠빗에무르닉는 새나라를보라\n뜻깊이남겨놓은 유언살아있다"
+    },
+    {
+      "bbox": [
+        2857,
+        3752,
+        626,
+        66
+      ],
+      "damage": "Weak and broken strokes in the first abbreviation and Ким.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r49",
+      "kind": "imprint",
+      "marks": [
+        {
+          "mark": "⟦д?⟧",
+          "offset": 3
+        }
+      ],
+      "text": "Ври⟦д?⟧. Отв.редактора Ким Дин"
+    },
+    {
+      "bbox": [
+        2857,
+        3833,
+        563,
+        82
+      ],
+      "damage": "Heavy mottling in the larger last two Korean types.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r50",
+      "kind": "imprint",
+      "marks": [
+        {
+          "mark": "⟦진?⟧",
+          "offset": 14
+        }
+      ],
+      "text": "임 시 책 임 주 필 김 ⟦진?⟧"
+    },
+    {
+      "bbox": [
+        3030,
+        3970,
+        272,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r51",
+      "kind": "imprint",
+      "marks": [],
+      "text": "본 사 번 지"
+    },
+    {
+      "bbox": [
+        2940,
+        4045,
+        543,
+        199
+      ],
+      "damage": "The final street digit has a weak upper outline.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r52",
+      "kind": "imprint",
+      "marks": [
+        {
+          "mark": "⟦4?⟧",
+          "offset": 19
+        }
+      ],
+      "text": "абаровск Шевченко 2⟦4?⟧\nРед. „АВАНГАРД“\nтел. 11—63"
+    },
+    {
+      "bbox": [
+        2250,
+        4360,
+        1215,
+        98
+      ],
+      "damage": "An uneven pale strip and dark ink obscure the middle digit of the circulation figure.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r53",
+      "kind": "imprint",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 105
+        }
+      ],
+      "text": "г. Хабаровск, Дальполиграфтрест, т.-лит. № 2, ул. Льва Толстого\n№ 45. Заказ № 4006. Дальлит № 1. Тираж 11⟦?⟧00"
+    }
+  ],
+  "sha256": "df79c954f4816b85128245dd29bfe10e88696e94f463a20b6fee25f84a789d83",
+  "source": "seonbong/1932.01.22-4.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3598
+}
