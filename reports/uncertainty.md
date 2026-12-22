@@ -2991,6 +2991,59 @@ Irregular black losses at the top and outer right edge stay outside the main typ
 
 - [r25 · line 15 · ⟦데?⟧](../viewer/index.html#seonbong-1932-04-10-2/r25/1) `체이까결정에의하여 회원들⟦데?⟧`
 
+## Seonbong · 1932-04-10 · file page 3
+
+Dark losses along the top and right edges lie outside the type. A horizontal fold runs across the middle of the sheet.
+
+**r07** An irregular pale area removes much of lines 23–29. A dark patch surrounds the surviving left ends and a narrow crack crosses the lower paragraph.
+
+- [r07 · line 8 · ⟦게?⟧](../viewer/index.html#seonbong-1932-04-10-3/r07/1) `부긔원에⟦게?⟧ 가서 그것을 (설`
+- [r07 · line 23 · ⟦교당국은?⟧](../viewer/index.html#seonbong-1932-04-10-3/r07/2) `루 갓으니 학⟦교당국은?⟧ ⟦옳?⟧케`
+- [r07 · line 23 · ⟦옳?⟧](../viewer/index.html#seonbong-1932-04-10-3/r07/3) `루 갓으니 학⟦교당국은?⟧ ⟦옳?⟧케`
+- [r07 · line 24 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-10-3/r07/4) `해결하여야⟦…⟧`
+- [r07 · line 25 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-10-3/r07/5) `⟦…⟧학`
+- [r07 · line 26 · ⟦교책임?⟧](../viewer/index.html#seonbong-1932-04-10-3/r07/6) `⟦교책임?⟧⟦…⟧`
+- [r07 · line 26 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-10-3/r07/7) `⟦교책임?⟧⟦…⟧`
+- [r07 · line 27 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-10-3/r07/8) `로 금전이⟦…⟧`
+- [r07 · line 28 · ⟦수?⟧](../viewer/index.html#seonbong-1932-04-10-3/r07/9) `수있는 학교⟦수?⟧⟦…⟧`
+- [r07 · line 28 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-10-3/r07/10) `수있는 학교⟦수?⟧⟦…⟧`
+- [r07 · line 29 · ⟦묵?⟧](../viewer/index.html#seonbong-1932-04-10-3/r07/11) `화⟦묵?⟧등이 전혀없다。 이⟦…⟧`
+- [r07 · line 29 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-10-3/r07/12) `화⟦묵?⟧등이 전혀없다。 이⟦…⟧`
+- [r07 · line 39 · ⟦라?⟧](../viewer/index.html#seonbong-1932-04-10-3/r07/13) `⟦라?⟧ 긔한이되엿음으로 결산총`
+**r08** A light horizontal crease crosses the end of the quotation near line 33, washing out punctuation.
+
+- [r08 · line 18 · ⟦탑협?⟧](../viewer/index.html#seonbong-1932-04-10-3/r08/1) `85원식주면서 ⟦탑협?⟧동, 올리야`
+- [r08 · line 33 · ⟦“?⟧](../viewer/index.html#seonbong-1932-04-10-3/r08/2) `을찻고있다⟦“?⟧。`
+**r11** A thin dark split reaches 첫재 from the left. The following lines have patchy weak ink, particularly after 위생상.
+
+- [r11 · line 6 · ⟦보?⟧](../viewer/index.html#seonbong-1932-04-10-3/r11/1) `있는집은 ⟦보?⟧다회칠을때때로하`
+- [r11 · line 8 · ⟦밋?⟧](../viewer/index.html#seonbong-1932-04-10-3/r11/2) `수선하여줌으로 위생상⟦밋?⟧긔타`
+**r12** Pale patches affect 서 in the opening line and the strokes of 끗 near the bottom.
+
+- [r12 · line 2 · ⟦겸?⟧](../viewer/index.html#seonbong-1932-04-10-3/r12/1) `리부장과말하니 ⟦겸?⟧에십장 (일`
+- [r13 · line 1 · ⟦동?⟧](../viewer/index.html#seonbong-1932-04-10-3/r13/1) `긔자—⟦동?⟧탕 —`
+**r21** Only scattered ink remains in the digit position before 05 on line 10.
+
+- [r21 · line 10 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-10-3/r21/1) `변강으로붙어⟦?⟧05명의학생`
+**r25** A horizontal band cuts through the place name in line 2.
+
+- [r25 · line 2 · ⟦쩌?⟧](../viewer/index.html#seonbong-1932-04-10-3/r25/1) `재산업소의관내 똘레⟦쩌?⟧우차스`
+**r26** The band from the preceding column runs through 위협 at the start of the second line.
+
+**r30** Locally faint type in the middle of 준비는 and 바다에 contrasts with the darker adjacent blocks.
+
+- [r35 · line 5 · ⟦뚜?⟧](../viewer/index.html#seonbong-1932-04-10-3/r35/1) `한사람의 힘과 10필의말을 ⟦뚜?⟧`
+- [r38 · line 14 · ⟦겻?⟧](../viewer/index.html#seonbong-1932-04-10-3/r38/1) `긔들끼리, 또는총점⟦겻?⟧에 있는`
+- [r38 · line 15 · ⟦농?⟧](../viewer/index.html#seonbong-1932-04-10-3/r38/2) `사원들끼리⟦농?⟧아쓰엇으며; 교`
+- [r38 · line 17 · ⟦겻?⟧](../viewer/index.html#seonbong-1932-04-10-3/r38/3) `것을 총점⟦겻?⟧에 있는지방교원`
+**r41** Light mottling breaks up 교 and 에서 in the last lines.
+
+**r46** The paired consonants in 쁘 on line 3 are very faint.
+
+**r47** Uneven ink obscures the bottom of the second syllable of the credit.
+
+- [r47 · line 1 · ⟦탐?⟧](../viewer/index.html#seonbong-1932-04-10-3/r47/1) `—소⟦탐?⟧대에서`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
