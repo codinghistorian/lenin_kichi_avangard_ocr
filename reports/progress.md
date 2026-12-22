@@ -2,13 +2,13 @@
 
 329 tracked scans across 103 issue dates. 6 scans are in the pilot.
 
-329 source files have released images. 61 of 329 released frames have a current coverage check.
+329 source files have released images. 62 of 329 released frames have a current coverage check.
 
 ## Source coverage
 
 | Newspaper | Year | Files | OCR reviewed | Dates | Dates with page gaps |
 |---|---|---:|---:|---:|---:|
-| Seonbong | 1932 | 68 | 30 | 17 | 0 |
+| Seonbong | 1932 | 68 | 31 | 17 | 0 |
 | Lenin Kichi | 1952 | 235 | 30 | 71 | 30 |
 | Lenin Kichi | 1953 | 26 | 1 | 15 | 13 |
 
@@ -46,7 +46,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | seonbong-1932-01-22-2 | reviewed | 18 | 18 | 18 | 18 | 12 / 18 | 9 | 0 | 0 |
 | seonbong-1932-01-22-3 | reviewed | 27 | 27 | 27 | 27 | 19 / 27 | 14 | 2 | 0 |
 | seonbong-1932-01-22-4 | reviewed | 53 | 53 | 53 | 53 | 27 / 53 | 13 | 2 | 1 |
-| seonbong-1932-01-24-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
+| seonbong-1932-01-24-1 | reviewed | 41 | 41 | 41 | 41 | 21 / 41 | 9 | 0 | 0 |
 | seonbong-1932-01-24-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | seonbong-1932-01-24-3 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | seonbong-1932-01-24-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
@@ -347,8 +347,8 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1953-07-19-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-09-23-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-11-07-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
-| Total | — | 1713 | 1713 | 1713 | 1713 | 1025 / 1713 | 1026 | 57 | 111 |
+| Total | — | 1754 | 1754 | 1754 | 1754 | 1046 / 1754 | 1035 | 57 | 111 |
 
-Readings differ on 59.8% of paired regions. This measures disagreement, not transcription accuracy.
+Readings differ on 59.6% of paired regions. This measures disagreement, not transcription accuracy.
 
 Page files include only reconciled passages. Issue and newspaper text includes only pages with a current coverage check. A changed check requires a new visual review.

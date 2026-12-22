@@ -1582,6 +1582,44 @@ Black loss at the upper left corner is outside the date. The outer right edge ha
 
 - [r53 · line 2 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-22-4/r53/1) `№ 45. Заказ № 4006. Дальлит № 1. Тираж 11⟦?⟧00`
 
+## Seonbong · 1932-01-24 · file page 1
+
+The date box prints January 20 in both languages.
+
+**r01** Small slogan letters merge through the middle after 산.
+
+- [r01 · line 1 · ⟦자는?⟧](../viewer/index.html#seonbong-1932-01-24-1/r01/1) `세계무산⟦자는?⟧단결하라`
+**r02** Ink fills much of the first three small blocks.
+
+**r05** Only the foot of a curved mark remains before 697.
+
+- [r05 · line 1 · ⟦(?⟧](../viewer/index.html#seonbong-1932-01-24-1/r05/1) `№12⟦(?⟧697)`
+**r12** A branching diagonal tear crosses 청산, 개인경리 and 생산토대 and runs out through the left margin.
+
+- [r12 · line 18 · ⟦리?⟧](../viewer/index.html#seonbong-1932-01-24-1/r12/1) `중농 개인경⟦리?⟧들을 대규모적`
+- [r12 · line 19 · ⟦대?⟧](../viewer/index.html#seonbong-1932-01-24-1/r12/2) `생산토⟦대?⟧인 공동경리루 전환`
+- [r12 · line 47 · ⟦삯?⟧](../viewer/index.html#seonbong-1932-01-24-1/r12/3) `떼⟦삯?⟧제로진행됨으로써 경제향`
+**r13** Patchy pale type around 소비된 and the first 떼 group.
+
+**r19** Fading through the middle of the 채벌 line.
+
+**r21** A horizontal fold crosses 84, 06 and the adjacent type.
+
+**r27** The fold weakens the line starting 30명식.
+
+**r28** Smudged final below 거 before 임없이.
+
+- [r28 · line 20 · ⟦것?⟧](../viewer/index.html#seonbong-1932-01-24-1/r28/1) `을속이어주는일을 ⟦것?⟧임없이하`
+**r31** Pale letter before 획 on line 4 and dark streak at 낫게.
+
+- [r31 · line 4 · ⟦계?⟧](../viewer/index.html#seonbong-1932-01-24-1/r31/1) `대한목재⟦계?⟧획을가지엿다。그러`
+**r33** Only a left arc is visible after 다.
+
+- [r33 · line 1 · ⟦。?⟧](../viewer/index.html#seonbong-1932-01-24-1/r33/1) `다⟦。?⟧`
+**r38** The block between 상 and 이에 is very faint compared with both neighbors.
+
+- [r38 · line 10 · ⟦밥?⟧](../viewer/index.html#seonbong-1932-01-24-1/r38/1) `공문을상⟦밥?⟧이에넣고 군중화시`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
