@@ -2061,6 +2061,39 @@ Long horizontal streaks continue across gutters at several heights. Short irregu
 
 - [r13 · line 2 · ⟦마?⟧](../viewer/index.html#lenin_kichi-1952-01-09-3/r13/1) `부교수 프. 쁘. 쁠라또노브와 조수 이. 아. 꼬⟦마?⟧세브는`
 
+## Lenin Kichi · 1952-01-09 · file page 4
+
+**r07** Heavy ink surrounds 낄 on line 54 and the first block immediately before isolated ㅂ on line 41 has a distorted top.
+
+- [r07 · line 41 · ⟦뚤?⟧](../viewer/index.html#lenin_kichi-1952-01-09-4/r07/1) `그들은 거기에 구멍도 ⟦뚤?⟧ㅂ`
+**r08** Strokes merge after the separate ㄴ on line 4. The circular base in 총 on line 44 is broken.
+
+- [r08 · line 4 · ⟦서?⟧](../viewer/index.html#lenin_kichi-1952-01-09-4/r08/1) `뻬ㄴ⟦서?⟧곤의 장관들과 백`
+**r11** Rightmost types lose strokes along a pale vertical band, especially lines 11 and 22. The last block before the final period on line 47 is largely erased.
+
+- [r11 · line 11 · ⟦슈?⟧](../viewer/index.html#lenin_kichi-1952-01-09-4/r11/1) `위선—이는 미국 부르⟦슈?⟧`
+- [r11 · line 22 · ⟦니?⟧](../viewer/index.html#lenin_kichi-1952-01-09-4/r11/2) `우지 못할것이며 맹수의 ⟦니?⟧`
+- [r11 · line 43 · ⟦웬?⟧](../viewer/index.html#lenin_kichi-1952-01-09-4/r11/3) `조선 강우에 빛⟦웬?⟧다. 그러나`
+- [r11 · line 47 · ⟦다?⟧](../viewer/index.html#lenin_kichi-1952-01-09-4/r11/4) `알며 믿는⟦다?⟧.`
+**r12** Only short fragments of the closing parenthesis remain.
+
+**r14** Ink fills the first sort before 쓰. The space after 통신 is blank before the dot and the closing mark after 안동 is fragmentary.
+
+- [r14 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-09-4/r14/1) `(북경, 정월 7일발 ⟦따?⟧쓰`
+- [r14 · line 3 · ⟦)?⟧](../viewer/index.html#lenin_kichi-1952-01-09-4/r14/2) `(안동⟦)?⟧으로부터 다음과 같`
+**r15** Thin broken strokes at right ends including 날 on the penultimate line.
+
+- [r15 · line 12 · ⟦돌?⟧](../viewer/index.html#lenin_kichi-1952-01-09-4/r15/1) `가 조선 방향으로 ⟦돌?⟧우 날`
+**r21** Middle letters of the street name merge and the last telephone digits are thin at the top.
+
+**r23** The tops of several letters of the first word are faint.
+
+**r24** Most of the upper part of the word preceding № 55 is missing.
+
+- [r24 · line 1 · ⟦Заказ?⟧](../viewer/index.html#lenin_kichi-1952-01-09-4/r24/1) `⟦Заказ?⟧ № 55`
+**r25** Several verticals in Тираж are interrupted and the upper left of 5 is pale.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
