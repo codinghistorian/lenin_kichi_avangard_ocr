@@ -1,0 +1,480 @@
+{
+  "counts": {
+    "a": 29,
+    "b": 29,
+    "disputed": 13,
+    "final": 29,
+    "nontext": 0,
+    "paired": 29,
+    "tentative": 6,
+    "text": 29
+  },
+  "date": "1952-01-12",
+  "frame": 1,
+  "git_blob": "a73ca9b4f9a5bbdbd242ffe3013cb1bc4d77400f",
+  "height": 4566,
+  "id": "lenin_kichi-1952-01-12-2",
+  "image": "reviewed/lenin_kichi-1952-01-12-2.png",
+  "image_sha256": "1921f5b77d90488aa59dafd54e5dbf8db60179b9a56e7502b9dd3cb43cf5e369",
+  "page": 2,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        84,
+        50,
+        166,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 2 면"
+    },
+    {
+      "bbox": [
+        1095,
+        53,
+        225,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        1974,
+        41,
+        233,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 9(1961)"
+    },
+    {
+      "bbox": [
+        2682,
+        29,
+        385,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 12일"
+    },
+    {
+      "bbox": [
+        189,
+        168,
+        875,
+        93
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "레닌 사망 기념일 준비"
+    },
+    {
+      "bbox": [
+        111,
+        278,
+        396,
+        65
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "레닌그라드에서"
+    },
+    {
+      "bbox": [
+        0,
+        358,
+        620,
+        1395
+      ],
+      "damage": "Horizontal speckled bands cross the indented word before 중앙박물관 and the top of 600천명이상.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦래년?⟧",
+          "offset": 264
+        }
+      ],
+      "text": "레닌 중앙박물관 레닌그\n라드 지부와 뻬쩨르부르그\n에서의 블라지미르 일리츠의\n혁명적 활동을 보여주는 진\n렬관들은 간단없이 진렬품들\n을 보충한다.\n최근시기에 와서 외국 무\n력간섭과 국내 전쟁시기에 일\n리츠의 활동을 반영하는 진렬\n부가 현저히 보충되엿다. 젊\n은 쏘베트 공화국을 전복하려\n고 발악한 미영불 제국주의와\n네메츠 침략가들을 폭로하는\n문건들을 많이 진렬하엿다.\n문건들은 무력간섭 조직에서\n미제국주의자들의 추악한 역\n할과 그들이 로시야 북방점\n령에 참가한것을 보여준다.\n⟦래년?⟧ 중앙박물관 레닌\n그라드 지부와 진렬관들을\n600천명이상 사람들이 방문\n하엿다. 래빈들은 „브. 이.\n레닌의 생애와 혁명적 활\n동“, „브. 이. 레닌과 이.\n웨. 쓰딸린의 위대한 우의“에\n대한 강연과 „전련맹 볼쉐위"
+    },
+    {
+      "bbox": [
+        636,
+        277,
+        613,
+        111
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "크 공산당 략사“에 관한 강\n연들을 청취하엿다."
+    },
+    {
+      "bbox": [
+        739,
+        394,
+        394,
+        66
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "headline",
+      "marks": [],
+      "text": "우크라이나에서"
+    },
+    {
+      "bbox": [
+        634,
+        467,
+        621,
+        1286
+      ],
+      "damage": "Multiple fine rules cut through the lower halves of 쏩호스 and 엠떼쓰.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "우크라이나의 기업소, 꼴\n호스, 쏩호스, 엠떼쓰, 생산\n기관과 학교들에서 레닌 사\n망기념일 준비가 넓이 전개\n된다. 브. 이. 레닌의 생애와\n혁명적 활동, 레닌적 유언의\n실천, 레닌 사업의 위대한 후\n계자인 이. 웨. 쓰딸린의 령\n도하에서 쟁취한 쏘베트 인\n민의 전세계 력사적 승리에\n대한 강연, 보고 및 담화들\n을 진행한다.\n우크라이나 볼쉐위크 공\n산당 끼예브 시위원회와 구\n역 당위원회들은 800명이상의\n공산당원들을 선발하엿는바\n그들은 „레닌 없이 28년간\n쓰딸린의 령도하에서 레닌\n의 길대로“, „브. 이. 레닌과\n이. 웨. 쓰딸린의 위대한 우\n의“ 및 기타 제재들을 가지\n고 보고한다. 문화회관, 구락\n부, 도서관, 구역 당교양실들\n에서 전람회들이 열리엿다."
+    },
+    {
+      "bbox": [
+        1320,
+        159,
+        529,
+        139
+      ],
+      "damage": "A stripe runs through the upper strokes of the entire first headline line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "사야흐메또브 동무의\n보고를 토의"
+    },
+    {
+      "bbox": [
+        1263,
+        331,
+        637,
+        2494
+      ],
+      "damage": "Closely spaced dark lines cross the second line of the final paragraph, particularly 보고에.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "근자의 치일리구역 „선\n봉“ 꼴호스내 당단체 총회에\n서는 카사흐쓰딴 볼쉐위크\n공산당 제V차 대회에서 진\n술한 사야흐메또브 동무의 보\n고를 토의하엿다.\n당단체 비서 권성호 동\n무는 사야흐메또브 동무의 보\n고를 자세히 해석하엿다. 공\n산당원들은 권성호 동무의 해\n석을 듣고 사야흐메또브 동무\n가 지적한 사업상 모든 결점\n들이 현지 자기들의 사업에도\n있음을 지적하엿고 그 결점\n들을 퇴치할 방침을 강구하\n엿다.\n토론한 동무들은 축산페\n르마의 사업을 비판하엿다.\n축산업 일군들이 공유축산업\n삼개년 계획실행을 위하여\n불만족하게 투쟁하엿으며 가\n축과동에 불주의하엿음으로\n일부 페르마 가축들이 수척\n하엿고 수의들과 축산기수들\n이 가축들의 사양, 간호, 가\n축유행병 예방 또는 가축과\n동 진행등에 등한하다는것을\n지적하엿다.\n이와함께 그들은 꼴호스\n집행부와 브리가지르들이 파\n종준비에 주력하지 않으며\n그를 자연생장에 방임한다\n는것을 역시 비판하엿다.\n당회의에서는 사야흐메\n또브 동무의 보고에 의한\n제V차 대회의 결정에 맞추\n어 당사업을 개조하여 특\n히 꼴호스의 경리사업에 관\n한 당적 지도와 감시를 더\n욱 개선할데 대한 구체적 방\n책들을 지정하엿으며 사야흐\n메또브 동무의 보고를 꼴호스\n원들사이에서 더 넓이 해석\n할데 대한 정결을 채택하\n엿다."
+    },
+    {
+      "bbox": [
+        1511,
+        2826,
+        298,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "byline",
+      "marks": [],
+      "text": "—본사기자—"
+    },
+    {
+      "bbox": [
+        2088,
+        149,
+        850,
+        221
+      ],
+      "damage": "Several parallel streaks touch the tops of 통신생들과의.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "통신생들과의 사업을\n개 선 하 라"
+    },
+    {
+      "bbox": [
+        1901,
+        430,
+        641,
+        2451
+      ],
+      "damage": "A dark band crosses the vowels in the opening of line 3. The foot before 념 is split and the type after 쎄 is blotchy.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦져?⟧",
+          "offset": 28
+        },
+        {
+          "mark": "⟦현?⟧",
+          "offset": 89
+        },
+        {
+          "mark": "⟦씨?⟧",
+          "offset": 504
+        }
+      ],
+      "text": "교원들의 자격 향상문제\n는 막대한 국가적 의의를\n가⟦져?⟧엿다. 우리 당과 쏘베\n트 정부는 교육 인재들의\n사상——리론적 또는 과학상\n지식수준 제고에 일상적으로\n⟦현?⟧념한다.\n통신교육에 대한 당과\n정부의 결정을 실행함에서\n크슬오르다 사범대학과 사범\n전문학교 통신과들은 적지않\n은 사업을 수행하엿다.\n만일 1946년도에 사범대\n학 통신과 졸업생 수효가\n전부 4명이엿다면 1951년도\n에는 33명이엿다. 현재 크슬\n오르다 사범대학, 사범전문\n학교 통신과들에서 989명의\n교원들과 교육계 일군들이\n공부한다. 그중에서 46명은\n국정시험을 준비하며 79명은\n5년급에서 공부한다.\n공지하는바, 교육인재들\n의 자격을 일상적으로 제고\n하는것은 아동들을 공산주의\n적으로 교양, 교육하는 사업\n의 기본으로 된다.\n그러나 우리에게는 아직\n도 통신교육 사업상 많은\n결점이 있음을 볼수있다. 례\n하면 아랄, 카살리, 야늬꾸\n르간 및 잘라가스구역들에\n서 일하는 수십명 교원들은\n여러가지 구실하에서 1951—\n1952년 하기 쎄⟦씨?⟧야에 출석\n하지 않엇다. 하지만 구역\n학무부들은 이 사실을 묵과하\n엿다. 통신교육 사업에 관한\n이러한 관계는 참을수없는\n일이다. 일부 통신생들은 해\n마다 시험을 치르지않는다.\n례하면 교수—통신생들인 신\n안. , 허가이 브. (크슬오르\n다)동무들과 아빠두로와, 자"
+    },
+    {
+      "bbox": [
+        2543,
+        410,
+        633,
+        2356
+      ],
+      "damage": "The line with 1948 has horizontal dropout. Rules cross the baseline around 크어 and the lower part of 견학품들.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "까노와, 데르보날리예브 및\n예르까노와 (아랄구역)등 동\n무들은 1948년부터 이때까지\n대학 일년급에서 공부한다.\n이것은 통신과 지도자들\n과 교수들이 통신생들과의\n사업하지 않는다는것을 말하\n여준다. 통신생들이 과제를\n실행하며 그를 파악함에 있\n어 상담소들의 역할이 크어\n야 할것이다.\n학과 강령들과 견학품들\n을 상담소에 구비하게 갖추\n어 놓아야 할것이며 그에서\n는 통신생들과의 어려운 리\n론적 문제들을 해부하며 상\n담, 강연 및 보고등을 정기\n적으로 진행하여야 할것이다.\n상담소는 통신생들에게\n백방으로 방조할 의무를 가지\n엇다. 그러함에도 불구하고\n어느 구역에던지 이러한 상\n담소가 조직되지않엇다.\n뿐만아니라 통신생들에게\n교과서들을 보장하지않엇다.\n사범전문학교 당국은 통신생\n들에게 서면상 과제들을 제\n때에 주지않는다. 이러한 현\n상은 사범대학 통신과에서도\n볼수있다. 이것은 통신생들의\n작업을 어렵게한다. 더욱히\n쎄미나르에는 통신생들에게\n기숙사, 침의, 식사문제를 완\n전히 해결하여 주지않는 사\n실이 있다.\n지금 통신생들의 동기간\n쎄씨야가 진행되는 이때에\n통신과 책임자들과 구역교육\n부 지도자들은 통신생들의\n학업을 옳게 조직, 진행함에\n자기들의 주목을 가하여야할\n것이다."
+    },
+    {
+      "bbox": [
+        2650,
+        2771,
+        525,
+        110
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "byline",
+      "marks": [],
+      "text": "주당위원회 인쓰뜨룩또르\n크. 아베노브"
+    },
+    {
+      "bbox": [
+        318,
+        1846,
+        632,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "당교양실에서 영화 상영"
+    },
+    {
+      "bbox": [
+        6,
+        1955,
+        622,
+        925
+      ],
+      "damage": "Heavy stippling fills the left half of the column, particularly 련대된 and the speaker’s name on line 12.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦대?⟧",
+          "offset": 109
+        }
+      ],
+      "text": "카사흐쓰딴 볼쉐위크 공\n산당 시위원회는 전련맹 볼\n쉐위크 공산당 력사를 자수\n양하는 자들에게 방조를 주\n기 위하여 당교양실에서 강\n연한다.\n거기에서 매일에 두번식\n강연하는데 강연과 동시에\n그와 련⟦대?⟧된 영화를 관람시\n킬것이다.\n일전에 시당위원회 강사\n이쓰뜨레우오브 동무가 „일\n—로전쟁과 로시야의 제일차\n혁명시기에 볼쉐위크들과 멘\n쉐위크들“이란 제재에 관하\n여 강연하엿다. 강연이 끝나\n자 청강자들은 „승리자들의"
+    },
+    {
+      "bbox": [
+        643,
+        1955,
+        617,
+        869
+      ],
+      "damage": "A double stripe runs through the film title at the column head and across the lower portions of 궤도기.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "후진“이란 예술적 영화를 관\n람하엿다.\n근자에 „국내전쟁과 외국\n무력간섭 시기에 볼쉐위크\n당“, „인민경제 부흥을 위한\n평화적 로력 궤도기에서의 볼\n쉐위크당“,„위대한 조국전 시\n기에의 볼쉐위크당“ 및 기타\n제재에 관한 강연이 있을것\n이다.\n청강자들은 „짜리찐 방\n어“, „서약“, „쓰딸린그라드\n전역“, „제8차 쏘베트 비상\n대회에서 진술한 쓰딸린 동\n무의 보고“등 영화를 관람\n하게 될것이다."
+    },
+    {
+      "bbox": [
+        816,
+        2826,
+        380,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "byline",
+      "marks": [],
+      "text": "르. 이브라기모브"
+    },
+    {
+      "bbox": [
+        432,
+        2938,
+        452,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "header",
+      "marks": [],
+      "text": "벼농사 경험소개"
+    },
+    {
+      "bbox": [
+        94,
+        3029,
+        1103,
+        207
+      ],
+      "damage": "Several parallel lines run through the large display letters on both lines.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "„극성“ 꼴호스는 벼농사의\n발전을 위한 투쟁에서"
+    },
+    {
+      "bbox": [
+        4,
+        3271,
+        626,
+        1256
+      ],
+      "damage": "Bands obscure parts of 벼논, 널려있엇고 and the word between 한 and 에 on line 20.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦떼?⟧",
+          "offset": 294
+        }
+      ],
+      "text": "따스껜드주 중칠칙구\n역 „극성“ 꼴호스가 조직된\n초기에는 0,5—1,0가에 이르\n는 조소한 벼논들이 여기\n저기 널려있엇고 지하수가\n벼밭 표면에까지 올라와서\n여러가지 농작업을 기계화할\n수도 없엇으며 따라서 벼의\n수확고가 매가 평균 32쩬뜨\n네르에 넘지못하엿엇다. 때\n문에 꼴호스 당국과 꼴호스\n내 당단체앞에는 관개망 시\n설, 벼의 파종면적 확장, 그\n의 수확고 제고에 대한 긴\n절한 과업이 나섯던것이다.\n그러므로 꼴호스 회장 김병\n하 동무의 지도하에서 1940년\n도에 기술적으로 관개망을\n시설한 결과 700겍따르의 전\n지가 한 ⟦떼?⟧전에 연결되엿고\n지하수가 표면으로부터 1,5—\n2메뜨르에까지 나려갓으며 이\n전에 기경하지 못하던 땅들"
+    },
+    {
+      "bbox": [
+        643,
+        3271,
+        620,
+        1254
+      ],
+      "damage": "Stippling and lines cut the irrigation terms on lines 3–5 and the bottoms of 봄밭가리.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "을 기경하게 되엿으며 지금\n에 와서는 새 관개방식으로\n넘어가서 대들, 샛들, 뺄들들\n이 규측적으로 시설되고 샛\n들 어간의 벼밭 떼전들이 25\n—30가에까지 확장되엿으며\n추경, 파종, 추수등 작업을\n기계로 실시할수 있게되엿다.\n우리는 수확고 제고의\n중요한 조건인 추경에 극히\n주의하여 추수가 끝나기만하\n면 즉시 뜨락또르로 벼밭 추\n경을 시작하여 십이월 10일전\n으로 30—35싼찌메뜨르 깊이\n가 되게 갈아놓되 벌서 추경\n전에 유기비료를 벼밭 매가\n에 20—40똔까지 낸다. 그 결\n과로 수확고가 현저히 제고\n된것은, 일례로 1948년도에\n봄밭가리하고 파종한 지면에\n서 매가의 평균 수확고가\n36,4쩬뜨네르이엿다면 이미\n추경한 벼밭에 파종하여 얻"
+    },
+    {
+      "bbox": [
+        1276,
+        2941,
+        623,
+        1590
+      ],
+      "damage": "A horizontal band touches the bottoms of both repeated 렁 blocks on line 10 and cuts through the repeat on line 12.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "은 수확고가 45,0쩬뜨네르라\n는 이 수짜만 보아도 가히\n알만할것이다.\n그리고 이른 봄에 토양\n의 표면이 건조하게되면 뜨\n락또르로 걸기 두벌을 놓으\n며 이월말이나 삼월초부터\n작답을 시작하여 삼월말에\n완필한다. 그런데 벼밭의 장\n드렁과 간드렁들을 년년이\n새 곳에 짓는다. 이것은, 여\n름동안 그 드렁들에 유기질\n이 더많이 저장되고 공기류\n통이 더잘 되엿던것으로 인\n하여 그자리에 벼가 잘 자\n라게 되는때문이다. 작답후에\n는 파종전까지 계속하여 논\n판을 고누어 추후에 물대일\n때에 수심이 일정케하고 벼\n씨가 일정한 깊이에 묻히도\n록 준비한다.\n파종은 물론 제때에 행하\n되 근본적으로 사월 10일부터\n오월 1일까지에 완필하되 매\n가에 벼씨 130—140낄로그람\n을 뿌린다. 하기는, „우스로쓰\n0,7“ 벼종자를 매가에 100낄\n로그람까지 산파하라고 농학\n상으로 소개하는것이지마는\n우리는 140낄로그람까지 파\n종하여 벼ㅅ대의 들어선 밀"
+    },
+    {
+      "bbox": [
+        1909,
+        2941,
+        631,
+        1608
+      ],
+      "damage": "A dark double line masks the top of the last block 물 on line 27.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "도를 더 원만히 보장하게한\n다. 종자는, 종곡지단에서 특\n별히 잘 배양하여 추수, 타\n작 및 정선을 농학상 기술\n에 적합하게 행하여 얻은것\n을 겨울동안 따로 보관하엿\n던것으로 파종하는것이다.\n파종후 발아시기까지는\n논판에 수심이 8—12싼찌메\n뜨르까지 되게하고 발아후\n에는 벼가 아지를 차기전까\n지 수심을 20—25싼찌메뜨르\n까지 깊게하엿다가 아지를\n차는시기에는 10—12싼찌메\n뜨르가 되게 수준을 낮후며\n벼가 완전히 아지를 찬후에\n는 결실초기까지 수심을 20—\n25싼찌메뜨르가 되게한다.\n제초는 세벌을 하는데\n잡초를 뽑아서는 논판에 파\n묻으며 제초시에 벼뿌리 밑\n을 손으로 피워준다.\n수확고 제고에 있어 중\n요한 조건으로서 비료를 적\n당히 주는것이 큰 의의를\n가진것은 물론이다. 그리하\n여 우리는 벼가 발아되어 물\n우에 뜨면 즉시 질소비료와\n린산비료를 준다. 이 첫번\n시비에 있어 매가에 질소비\n료 50낄로그람과 120낄로그"
+    },
+    {
+      "bbox": [
+        2553,
+        2941,
+        625,
+        1507
+      ],
+      "damage": "A stripe crosses the final under 격 on line 24.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "람의 린산비료를 준다. 두번\n째로는, 벼가 아지를 차기\n시작할때에 질소비료 100낄\n로그람을 주는것이다. 그리\n고 벼가 아지를 백파센트로\n다 찬후 10—15일이 지난다\n음에 매가에 질소비료 30낄\n로그람과 린산비료 150낄로\n그람과 가리 비료 200낄로\n그람식 준다.\n이 밖에도 벼농사에 관\n한 여러가지 농학상 선진기\n술을 적용한 결과 수확고가\n현저히 높아지엿다.\n벼의 파종면적을 확장하\n엿고 수확고를 제고시키면\n서 벼농사에서 특수한 성적\n을 표시한 공로에 의하여 꼴\n호스내 15명이 사회주의 로\n력영웅의 고상한 칭호를 받\n앗다.\n농업발전에 대한 당과\n정부의 일상적 현념과 후원\n에 격려된 꼴호스 농부들과\n꼴호스 당국은 이미 얻은 그\n성과에 안심하지않고 앞으로\n더욱더 높은 확고한 수확을\n얻기 위하여 적극적으로 투\n쟁하고있다."
+    },
+    {
+      "bbox": [
+        2734,
+        4449,
+        370,
+        109
+      ],
+      "damage": "A thin horizontal line passes through the bottom credit including 김창세.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "byline",
+      "marks": [],
+      "text": "„극성“ 꼴호스\n농학기사 김창세"
+    }
+  ],
+  "sha256": "b4532cf7a95cb004c12d4644388c9ba8820a512b519b5161baf45ad2942da82e",
+  "source": "lenin_kichi/1952/1952-01-12-02.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3192
+}

@@ -2460,6 +2460,47 @@ Speckles and a dark angular mark below the left end of the header rule are clear
 **r33** The right stem of the first name block has small gaps and ink protrusions.
 
 
+## Lenin Kichi · 1952-01-12 · file page 2
+
+**r07** Horizontal speckled bands cross the indented word before 중앙박물관 and the top of 600천명이상.
+
+- [r07 · line 19 · ⟦래년?⟧](../viewer/index.html#lenin_kichi-1952-01-12-2/r07/1) `⟦래년?⟧ 중앙박물관 레닌`
+**r10** Multiple fine rules cut through the lower halves of 쏩호스 and 엠떼쓰.
+
+**r11** A stripe runs through the upper strokes of the entire first headline line.
+
+**r12** Closely spaced dark lines cross the second line of the final paragraph, particularly 보고에.
+
+**r14** Several parallel streaks touch the tops of 통신생들과의.
+
+**r15** A dark band crosses the vowels in the opening of line 3. The foot before 념 is split and the type after 쎄 is blotchy.
+
+- [r15 · line 3 · ⟦져?⟧](../viewer/index.html#lenin_kichi-1952-01-12-2/r15/1) `가⟦져?⟧엿다. 우리 당과 쏘베`
+- [r15 · line 7 · ⟦현?⟧](../viewer/index.html#lenin_kichi-1952-01-12-2/r15/2) `⟦현?⟧념한다.`
+- [r15 · line 35 · ⟦씨?⟧](../viewer/index.html#lenin_kichi-1952-01-12-2/r15/3) `1952년 하기 쎄⟦씨?⟧야에 출석`
+**r16** The line with 1948 has horizontal dropout. Rules cross the baseline around 크어 and the lower part of 견학품들.
+
+**r19** Heavy stippling fills the left half of the column, particularly 련대된 and the speaker’s name on line 12.
+
+- [r19 · line 9 · ⟦대?⟧](../viewer/index.html#lenin_kichi-1952-01-12-2/r19/1) `그와 련⟦대?⟧된 영화를 관람시`
+**r20** A double stripe runs through the film title at the column head and across the lower portions of 궤도기.
+
+**r23** Several parallel lines run through the large display letters on both lines.
+
+**r24** Bands obscure parts of 벼논, 널려있엇고 and the word between 한 and 에 on line 20.
+
+- [r24 · line 20 · ⟦떼?⟧](../viewer/index.html#lenin_kichi-1952-01-12-2/r24/1) `지가 한 ⟦떼?⟧전에 연결되엿고`
+**r25** Stippling and lines cut the irrigation terms on lines 3–5 and the bottoms of 봄밭가리.
+
+**r26** A horizontal band touches the bottoms of both repeated 렁 blocks on line 10 and cuts through the repeat on line 12.
+
+**r27** A dark double line masks the top of the last block 물 on line 27.
+
+**r28** A stripe crosses the final under 격 on line 24.
+
+**r29** A thin horizontal line passes through the bottom credit including 김창세.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
