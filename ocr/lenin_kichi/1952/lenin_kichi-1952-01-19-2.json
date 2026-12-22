@@ -1,0 +1,472 @@
+{
+  "counts": {
+    "a": 27,
+    "b": 27,
+    "disputed": 15,
+    "final": 27,
+    "nontext": 0,
+    "paired": 27,
+    "tentative": 10,
+    "text": 27
+  },
+  "date": "1952-01-19",
+  "frame": 1,
+  "git_blob": "474ec6695e79c40299ea65e2d62c170812698913",
+  "height": 6041,
+  "id": "lenin_kichi-1952-01-19-2",
+  "image": "reviewed/lenin_kichi-1952-01-19-2.png",
+  "image_sha256": "7a38120d266998b81eaee4e179c35ab2b132cc1dde2cf94cbcf0ede927250c8c",
+  "page": 2,
+  "page_note": "The horizontal streaks extend across gutters and margins. The page is slightly tilted with scattered black flecks above the masthead and along the lower edge.",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        110,
+        53,
+        218,
+        69
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 2 면"
+    },
+    {
+      "bbox": [
+        1450,
+        49,
+        306,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2624,
+        34,
+        341,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 14(1966)"
+    },
+    {
+      "bbox": [
+        3565,
+        6,
+        535,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 19일"
+    },
+    {
+      "bbox": [
+        905,
+        202,
+        705,
+        127
+      ],
+      "damage": "Parallel lines run through all three large characters inside the box.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "당 생 활"
+    },
+    {
+      "bbox": [
+        580,
+        410,
+        1303,
+        129
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "당내정 정리에 명심하라"
+    },
+    {
+      "bbox": [
+        2,
+        595,
+        841,
+        2705
+      ],
+      "damage": "Dense horizontal bands cross the membership quotation and the final line ending in 결.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "주내 당단체들은 당내정\n정리에 관한 전련맹 볼쉐위\n크 공산당 중앙위원회의 지\n시를 지도로 삼으면서 이 사\n업에서 약간의 성과를 도득하\n엿다.\n실례를 들면 아랄, 잘라\n가스 구역당위원회와 시당위\n원회는 당내정 정리에 일상\n주목하고 있다. 이 구역당위\n원회들과 시당위원회는 당문\n부 정리에 관한 전련맹 볼\n쉐위크 공산당 중앙위원회와\n주당위원회의 결정을 뷰로회\n의에서 토의하고 이 결정실\n행에 관한 해당한 방침을\n취하엿다. 아랄 구역당위원회\n는 1951년도에 당문부 상태에\n대하여 뷰로회의에서 10번\n토의하엿으며 초급당단체 비\n서들의 회의를 4번 진행하\n엿다. 크슬오르다 시당위원회\n는 초급당단체 비서들과 더\n브러 „당원 및 후보당원 통\n계“, „당원 및 후보당원이 한\n당단체로부터 다른 당단체에\n루 이전하는 절차“에 대하\n여 담화하엿다.\n이 모든 방책들은 상기\n구역 및 시내 당단체들의\n당문부 작성상태 개선에 조\n장되엿다.\n그렇지만 주내 일부 당\n단체들의 당문부 정리사업에\n는 심중한 결점들이 있다.\n검열에서 나타난바와 같\n이, 까르막치 구역당위원회는\n공산당원들의 통계에 있어 결"
+    },
+    {
+      "bbox": [
+        844,
+        594,
+        849,
+        2706
+      ],
+      "damage": "Fine lines pass through the opening 책 and the tops of the names on the last line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "책을 용허하엿는바, 그의 공\n산당원 명부에는 현재 구역\n내 당원수효보다 12명이 더\n많게되엿으며 후보당원 수효\n는 13명이 적게 되엿다. 당\n문부 정리에 있어 이런 상\n스럽지못한 형편을 쩨렌우샤\n크, 씨르다리야, 치일리 및\n야늬꾸르간 구역 당위원회의\n사업에서도 볼수있다.\n공산당원들의 통계상 생\n기는 차이점은 위선 공산당\n원들이 다른 곳으로 전입하\n거나 혹은 새로 오는때에\n구역당위원회가 공산당원 명\n부에서 삭제하며 기입하는\n일을 제때에 수행하지않는데\n있다. 다수 구역당위원회들\n이 공산당원들의 통계에 있\n어 전련맹 볼쉐위크 공산당\n중앙위원회의 지시를 위반하\n며 특히 구역당위원회 비서\n가 새로 오는 공산당원들을\n당 이동증서에 의하여 그들과\n더브러 담화하며 또는 받\n아야할대신에 오직 당증권에\n의하여만 그들을 기계적으로\n공산당원들의 명부에 기입하\n는 사실이 있다.\n실례를 들면 치일리 구역\n당위원회와 동구역 다수 당\n단체들에서는 상부 당기관의\n허가가 없이 당명부에서 공\n산당원들을 함부로 삭제하엿\n다. 말하자면 „크슬뚜“ 꼴호\n스 당단체에 소속된 공산당\n원 아르띄ㄴ바예브, 오쓰빠\n노브, 사우께바예브, „선봉“"
+    },
+    {
+      "bbox": [
+        1692,
+        583,
+        851,
+        2557
+      ],
+      "damage": "A narrow line intersects the tops of the first two blocks of the name before 바예. Several strokes run together.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦브샤?⟧",
+          "offset": 9
+        }
+      ],
+      "text": "꼴호스 당단체내 ⟦브샤?⟧바예\n브, 리 웨라, 오명봉등은 아\n모말도 없이 갓다고하여 그\n들을 구역당위원회에 통지하\n지않고 당명부에서 맘대로\n삭제하엿다.\n시당위원회와 일부 구역\n당 위원회들은 새로 입당한\n공산당원들과 복당한 공산당\n원들에게 십개일이내에 당증\n권을 내여 주라는 전련맹 볼\n쉐위크 공산당 중앙위원회\n의 지시를 위반한다. 이런\n사실은 특히 카살리, 치일\n리, 쩨렌우샤크 구역당위원회\n들의 사업에서 볼수있다. 여\n기에서는 새로 입당한 당원\n들에게 당증권을 2개월 내지\n3개월까지 연체하여 내여\n준다.\n상기 결점들은 위선 구\n역당위원회들이 당문부 정리\n에 무관심한데 있다.\n당문부 및 통계가 바로\n정돈되자면 각개 당원 및\n후보당원들이 당규약상 요구\n를 준수하며 자기의 책임을\n실행함에 달리엿다. 당단체들\n의 의무는 공산당원들에게\n당통계 절차와 한당단체로\n부터 다른 당단체루 이전하\n는 규정을 체계적으로 해석\n함으로써 당사업상 중요부문\n인 당문부 정리의 사업을\n가일층 개선할것이다."
+    },
+    {
+      "bbox": [
+        1848,
+        3144,
+        694,
+        156
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "byline",
+      "marks": [],
+      "text": "주당위원회 인쓰뜨룩또르\n스. 오쓰빠노브"
+    },
+    {
+      "bbox": [
+        575,
+        3430,
+        1440,
+        131
+      ],
+      "damage": "A thin horizontal line crosses the upper parts of the headline.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "당월연금 수봉에 주목하라"
+    },
+    {
+      "bbox": [
+        23,
+        3617,
+        844,
+        2379
+      ],
+      "damage": "Broad speckled stripes darken the first paragraph and cut through the school name and the last collective farm name.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦꼴?⟧",
+          "offset": 195
+        },
+        {
+          "mark": "⟦꼴?⟧",
+          "offset": 395
+        },
+        {
+          "mark": "⟦몰?⟧",
+          "offset": 479
+        }
+      ],
+      "text": "당월연금을 제때에 납부\n하는것은 각개 공산당원의\n의무이다. 전련맹 볼쉐위크\n공산당 규약에는 쓰기를, 당\n원과 후보당원이 연고없이\n당월연금을 삼개월 동안 납\n부하지않은 경우에는 당에서\n나간것으로 인정한다고 하\n엿다.\n그렇지만 일부 공산당원\n들은 이 당규약상 의무를\n망각하고 당월연금을 제때에\n물지않은 사실이 있다.\n실례를 들면 쩨렌우샤크\n구역 „산다이⟦꼴?⟧리“ 칠년제 학\n교 당단체에 소속된 공산당원\n하쓰까로브, 아우께노브 및\n하쓰까로와등은 3—5개월치\n의 당월연금을 물지않엇다.\n그러나 당단체 비서 싸듸꼬\n브 동무는 하등의 대책을 취\n하지않고 묵과하엿다.\n일부 초급당단체 비서들\n은 당월연금 수봉에 대한 전\n련맹 볼쉐위크 공산당 중앙\n위원회의 지령을 위반한다.\n잘라가스 구역문화계몽부,\n구역농업부, „막빨⟦꼴?⟧리“ 중학\n교내 당단체 비서들과 쩨렌\n우샤크구역 체신부, „인민재\n판소, 구역검사부, „아크아릐\n크“ 칠년제학교, 쓰딸린 꼴호\n스, „꼼쏘몰“ ⟦몰?⟧호스내 당단"
+    },
+    {
+      "bbox": [
+        880,
+        3616,
+        834,
+        1437
+      ],
+      "damage": "Parallel dark lines pass through the vowels on the line ending 받엇다.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "체 비서들은 당월연금을 2—\n3개월치식 단번에 받엇다.\n당월연금 수봉에 대한\n지도서에 의하면 시내 당단\n체들은 매월 21일전에 한번\n식, 농촌 당단체들은 1개월\n에 한번식 수봉한 당월연금\n을 저금국에 납부하며 동시\n에 그 결과에 대하여 시 및\n구역당위원회에 통지해야하\n는것이다. 그렇지만 쩨렌우\n샤크 구역학무부내 당단체\n비서 무라사예브 동무는 지난\n해에 수봉한 정월 및 이월\n치 당월연금을 삼월에, 륙\n월, 칠월 및 팔월치는 구\n월에 가서 저금국에 납부하\n엿다.\n일부 초급당단체 비서들\n은 심지어 당월연금을 횡령"
+    },
+    {
+      "bbox": [
+        1720,
+        3616,
+        841,
+        1285
+      ],
+      "damage": "Double bands cut the school name and the former secretary's name on the line with 425.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦꼴?⟧",
+          "offset": 25
+        },
+        {
+          "mark": "⟦따?⟧",
+          "offset": 53
+        }
+      ],
+      "text": "한 사실까지 있엇다. 쩨렌우\n샤크구역 „산다이⟦꼴?⟧리“ 칠년\n제 학교 당단체의 이전 비서\n무쓰⟦따?⟧파예브는 425루블리의\n당월연금을 횡령한것이 발각\n되엿다.\n상기 결점들은 수다한\n초급당단체 및 구역당위원\n회들이 공산당원들에게서 당\n월연금을 수봉하는 이 중요\n한 일에 대하여 무관심하며\n구역당위원회가 역시 이것을\n감시 지도하지않는다.\n당단체들은 당월연금 수\n봉에서 용허한 결점들을 신\n속히 퇴치할 구체적 방침을\n강구하고 해당한 결론을 장\n여야 할것이다."
+    },
+    {
+      "bbox": [
+        1860,
+        4904,
+        700,
+        142
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "byline",
+      "marks": [],
+      "text": "주당위원회 인쓰뜨룩또르\n스. 베끼세브."
+    },
+    {
+      "bbox": [
+        1110,
+        5217,
+        1185,
+        98
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "독일 민주주의 공화국 영화 축전"
+    },
+    {
+      "bbox": [
+        895,
+        5335,
+        832,
+        652
+      ],
+      "damage": "A grainy band crosses the top of the last line where the film list starts.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "정월 23일부터 31일까지\n크슬오르다역 레닌 구락부에\n서 독일 민주주의 공화국\n영화 축전이 진행될것이다.\n축전진행 기간에 영화촬\n영소—„페파“에서 제작한,\n독일 민주주의 공화국의\n특수한 다음과 같은 영화\n들: „저들은 숨기지 않는"
+    },
+    {
+      "bbox": [
+        1747,
+        5325,
+        829,
+        577
+      ],
+      "damage": "Two lines graze the top of the first line and another stripe touches the bottom of the last.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "다“, „갈색 거미줄“, „곡물\n은 우리한테 적절한것이다“,\n„한가정 력사“, „위험한 항\n로“등 영화들이 상영될것\n이다.\n구락부에는 독일 민주주\n의 공화국 영화에 관한 사\n진게시판이 설치되엿다."
+    },
+    {
+      "bbox": [
+        1950,
+        5904,
+        627,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "byline",
+      "marks": [],
+      "text": "—르. 이브라기모브—"
+    },
+    {
+      "bbox": [
+        2630,
+        156,
+        1528,
+        291
+      ],
+      "damage": "Thin lines pass through the upper row of heavy headline type.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "산업꼬뻬라찌야들의 지난해\n사업과 장래 과업"
+    },
+    {
+      "bbox": [
+        2539,
+        501,
+        846,
+        1728
+      ],
+      "damage": "Horizontal scoring crosses the million-ruble figure and the upper part of 받엇으며.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "본주 산업 꼬뻬라찌야들\n은 1951년도에 적지않은 사업\n적 성과를 달성하엿다.\n주산업동맹 체계에서는\n1951년도 생산계획의 100,9%\n를 실행하여 계획이상 일용\n품 206천 루블리치를 주민\n들에게 더 주엇다.\n1951년도에는 1950년도에\n비하여 총산품량이 20%가\n증가되엿다.\n지난해에 절대다수의 산\n업아르쩰리들이 수익성있게\n작업하엿던 결과에 순리익\n1밀리온 루블리를 받엇으며\n로동생산능률은 12% 가량 제\n고시키엿다.\n1951년도 생산계획 실행\n에서 시내 „레신씨크“, „달\n리네워쓰또츠니크“, „셋재 오\n년계획“, 카살리구역 „레닌의\n길“ 산업아르쩰리들이 특수한\n성과를 달성하엿다. 이 산업아\n르쩰리들은 년간생산계획 119\n—148,9%까지 실행하엿다."
+    },
+    {
+      "bbox": [
+        2565,
+        2230,
+        839,
+        1804
+      ],
+      "damage": "Several closely spaced lines cross the quoted names and the word following 경.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦단?⟧",
+          "offset": 164
+        }
+      ],
+      "text": "그러나 주산업동맹 체계\n에는 1951년도 생산계획을 실\n행하지못한 산업아르쩰리들\n이 없지않다. 례하면 시내\n„뜨루세니크“, „삼월 8일“ 산\n업아르쩰리와 아랄시내 „둘재\n오년계획“ 산업아르쩰리들은\n1951년도 생산계획을 실행\n하지못하엿을뿐더러 일용품\n1936천 루블리치를 내 주지\n못하엿다. 뿐⟦단?⟧아니라 이 아\n르쩰리들은 17종의 중요생산\n품중에서 6종의 품종을 실행\n하지못하엿으며 소매상품 류\n통계획 94%를 실행하엿다.\n„삼월 8일“ 산업아르쩰리와\n„뜨루세니크“ 산업아르쩰리들\n은 경리년도간에 리익내기는\n고사하고 도로혀 손해를 당\n하엿다.\n주산업동맹 체계에는 아\n르쩰리 재정을 랑비, 절취\n하는 사실이 계속되고 있다.\n1951년도간에 절취 및 랑비\n한 금액이 150천 루블리에\n달한다."
+    },
+    {
+      "bbox": [
+        2577,
+        4035,
+        855,
+        1958
+      ],
+      "damage": "A dark stripe crosses the lower strokes in the expression before 9번 and another cuts the quoted name before 생활.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦계?⟧",
+          "offset": 112
+        }
+      ],
+      "text": "주내 일부 산업아르쩰리\n들에서는 생산설비를 완전히\n리용하지못한다. 례하면 시내\n„건축재료“산업아르쩰리는 피\n치기 아그레가트를 거이 전\n부 리용하지 않엇으며 야\n늬꾸르간구역 „로동자“ 산업\n아르쩰리는 한⟦계?⟧절동안에 피\n장 9번을 굽어낼대신에 두\n번밖에는 더 굽어내지못하엿\n다. 이와 상사한 사실을 주\n내 여러 산업아르쩰리들에서\n도 역시 볼수있다.\n본주 일부 산업아르쩰리\n들에서는 공업 혁신자들의 경\n험을 넓이 보급시키지 않으\n며 사회주의 경쟁을 형식적\n으로 전개한다. 례하면 쩨렌\n우샤크구역 „카사흐쓰딴 생\n활“, 야늬꾸르간구역 „로동\n자“, 시내 „삼월 8일“산업아\n르쩰리들에서는 사회주의 경\n쟁 조약은 체결하엿으나 그\n의 실행행정을 체계적으로\n검열, 총화하지 않엇다.\n카살리구역 „산업련합“,\n아랄시내 „둘재 오년계획“ 및\n기타 산업아르쩰리들에서 생"
+    },
+    {
+      "bbox": [
+        3387,
+        480,
+        851,
+        1750
+      ],
+      "damage": "Uneven ink joins the onset after 유르. Several rules cross the percentages lower down.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦두?⟧",
+          "offset": 79
+        },
+        {
+          "mark": "⟦따?⟧",
+          "offset": 112
+        }
+      ],
+      "text": "산계획을 실행치못한 근본\n원인은, 지방산 원료를 완전\n히 리용하지못한데 있다. 이\n산업아르쩰리들에서는 깔을\n생산에 매우 적게 리용하엿\n으며 화⟦두?⟧준비와 벽돌생산에\n신중한 주목을 돌리지않엇으\n며 유르⟦따?⟧ 건축과 기타 각\n종 제품생산에 지방산 나무\n들을 리용하지않엇다.\n카스공화국 대신의회는,\n1952년도에 주산업동맹 체계\n에서의 실행할 생산계획을\n승인하엿다.\n1952년도 생산계획에는,\n본주 산업아르쩰리들에서\n1951년도에 비하여 금년에 총\n생산량 10%까지 제고시킬것\n이 예견되엿다.\n1952년도에 본주 산업꼬\n뻬라찌야 체계에서 고무장화\n생산 47%, 벽돌생산 122%,\n석회생산 45%, 면직물생산\n30%까지 더 증산하여야 할\n것이다."
+    },
+    {
+      "bbox": [
+        3412,
+        2231,
+        845,
+        1611
+      ],
+      "damage": "A band runs along the base of the first occurrence of 쩨흐.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "본주 산업아르쩰리들은\n1952년도 생산계획을 성과적\n으로 실행하기 위하여서는\n위선 기술적 장비를 현저히\n개선하여야 할것이다.\n금년도에 „건축재료“ 산\n업아르쩰리는 깔배재 공장,\n시내 „레신씨크“ 산업아르쩰\n리는 고무공장을 신축하여야\n할것이다. 기타 여러 산업아\n르쩰리들에서도 기술적 장비\n를 현저히 개선하여야 할\n것이다.\n새 생산쩨흐들을 조직하\n며 필요되는 생산설비품들을\n보충하며 작업중에 있는 일\n부 쩨흐들을 개조함과 동시\n에 현존한 생산설비를 완전\n히 리용하여야 할것이다. 이\n것이 1952년도에 본주 산업\n아르쩰리들에서 산업을 보다\n더 확장시킬 전제조건으로\n된다."
+    },
+    {
+      "bbox": [
+        3426,
+        3843,
+        858,
+        2004
+      ],
+      "damage": "Horizontal bands obscure parts of the percentage lines and the rightmost characters of lines 13 and 14.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "1952년도에 본주 산업아\n르쩰리들은 로동생산능률 10\n파센트를 제고시키며 생산품\n의 원가를 3%까지 인하시\n키여 1200천 루블리의 저축\n을 보장하여야 할것이다.\n본주 산업아르쩰리들에는\n금년에 주민들의 풍습상 수\n용을 현저히 개선시킬 중대\n한 과업이 부담되엿다. 그런\n데 이 과업을 실행하려면,\n위선 주문실행 기한을 촉진\n시키며 작업술을 개선하며 불\n족되는 설비품들을 보충하여\n사진관과 리발소들을 확장하\n여야 할것이다.\n우리에게는 이 과업들\n을 꾸준히 실행할만한 가능\n성이 구비하다.\n본주 산업아르쩰리 지도\n자들은 금년도에 산업아르쩰\n리들앞에 나선 전투적 과업을\n성과적으로 실행하기 위하여\n공업혁신자들의 선진적 경\n험을 넓이 보급시키며 사\n회주의 경쟁을 더 넓이 전\n개함으로써 새해의 생산계획\n을 절대 실행할것이다."
+    },
+    {
+      "bbox": [
+        3640,
+        5848,
+        645,
+        148
+      ],
+      "damage": "A stripe cuts across the organization name above the signature.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "byline",
+      "marks": [],
+      "text": "주산업동맹 상임위원회\n의장 빠낀"
+    }
+  ],
+  "sha256": "df38eaa9b115727bba5b3c776a514a4917175fd1049bce5797ffa4451119fcab",
+  "source": "lenin_kichi/1952/1952-01-19-02.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 4303
+}

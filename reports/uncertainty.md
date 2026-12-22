@@ -3951,6 +3951,57 @@ Scattered pinpoints and small breaks in column rules. The lower imprint rises sl
 **r30** A thin stray line trails right from 하 in 지도하엿다 toward the numeral column.
 
 
+## Lenin Kichi · 1952-01-19 · file page 2
+
+The horizontal streaks extend across gutters and margins. The page is slightly tilted with scattered black flecks above the masthead and along the lower edge.
+
+**r05** Parallel lines run through all three large characters inside the box.
+
+**r07** Dense horizontal bands cross the membership quotation and the final line ending in 결.
+
+**r08** Fine lines pass through the opening 책 and the tops of the names on the last line.
+
+**r09** A narrow line intersects the tops of the first two blocks of the name before 바예. Several strokes run together.
+
+- [r09 · line 1 · ⟦브샤?⟧](../viewer/index.html#lenin_kichi-1952-01-19-2/r09/1) `꼴호스 당단체내 ⟦브샤?⟧바예`
+**r11** A thin horizontal line crosses the upper parts of the headline.
+
+**r12** Broad speckled stripes darken the first paragraph and cut through the school name and the last collective farm name.
+
+- [r12 · line 15 · ⟦꼴?⟧](../viewer/index.html#lenin_kichi-1952-01-19-2/r12/1) `구역 „산다이⟦꼴?⟧리“ 칠년제 학`
+- [r12 · line 28 · ⟦꼴?⟧](../viewer/index.html#lenin_kichi-1952-01-19-2/r12/2) `구역농업부, „막빨⟦꼴?⟧리“ 중학`
+- [r12 · line 33 · ⟦몰?⟧](../viewer/index.html#lenin_kichi-1952-01-19-2/r12/3) `스, „꼼쏘몰“ ⟦몰?⟧호스내 당단`
+**r13** Parallel dark lines pass through the vowels on the line ending 받엇다.
+
+**r14** Double bands cut the school name and the former secretary's name on the line with 425.
+
+- [r14 · line 2 · ⟦꼴?⟧](../viewer/index.html#lenin_kichi-1952-01-19-2/r14/1) `샤크구역 „산다이⟦꼴?⟧리“ 칠년`
+- [r14 · line 4 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-19-2/r14/2) `무쓰⟦따?⟧파예브는 425루블리의`
+**r17** A grainy band crosses the top of the last line where the film list starts.
+
+**r18** Two lines graze the top of the first line and another stripe touches the bottom of the last.
+
+**r20** Thin lines pass through the upper row of heavy headline type.
+
+**r21** Horizontal scoring crosses the million-ruble figure and the upper part of 받엇으며.
+
+**r22** Several closely spaced lines cross the quoted names and the word following 경.
+
+- [r22 · line 11 · ⟦단?⟧](../viewer/index.html#lenin_kichi-1952-01-19-2/r22/1) `못하엿다. 뿐⟦단?⟧아니라 이 아`
+**r23** A dark stripe crosses the lower strokes in the expression before 9번 and another cuts the quoted name before 생활.
+
+- [r23 · line 8 · ⟦계?⟧](../viewer/index.html#lenin_kichi-1952-01-19-2/r23/1) `아르쩰리는 한⟦계?⟧절동안에 피`
+**r24** Uneven ink joins the onset after 유르. Several rules cross the percentages lower down.
+
+- [r24 · line 6 · ⟦두?⟧](../viewer/index.html#lenin_kichi-1952-01-19-2/r24/1) `으며 화⟦두?⟧준비와 벽돌생산에`
+- [r24 · line 8 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-19-2/r24/2) `며 유르⟦따?⟧ 건축과 기타 각`
+**r25** A band runs along the base of the first occurrence of 쩨흐.
+
+**r26** Horizontal bands obscure parts of the percentage lines and the rightmost characters of lines 13 and 14.
+
+**r27** A stripe cuts across the organization name above the signature.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
