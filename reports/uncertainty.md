@@ -2138,6 +2138,29 @@ Long horizontal streaks continue across gutters at several heights. Short irregu
 **r25** Several verticals in Тираж are interrupted and the upper left of 5 is pale.
 
 
+## Lenin Kichi · 1952-01-11 · file page 1
+
+**r02** Fine white pinholes throughout the large black masthead strokes and ragged horizontal ink patches above them.
+
+**r06** Heavy ink joins several strokes at the start of the first line, especially in 까자.
+
+**r18** Local ink fill in 위한 near the top and 실제생활 near mid-column. Some thin strokes break up around 직사업과.
+
+**r24** Patchy loss of thin strokes in 전화기와 전화시설품들 in the lower paragraph.
+
+**r29** Broken diagonals and faint verticals in the first name on line 10. Small marks above the first letter of line 13.
+
+- [r29 · line 10 · ⟦섹?⟧](../viewer/index.html#lenin_kichi-1952-01-11-1/r29/1) `들인 ⟦섹?⟧쩨르, 게라씨모브 및`
+- [r29 · line 13 · ⟦자?⟧](../viewer/index.html#lenin_kichi-1952-01-11-1/r29/2) `⟦자?⟧에 계획에 의한 유효 용`
+**r30** The lower right diagonal of the last block of line 8 is detached. Several strokes of 엿 on line 14 are interrupted.
+
+- [r30 · line 7 · ⟦ᄯᅦᆫ?⟧](../viewer/index.html#lenin_kichi-1952-01-11-1/r30/1) `생산한다. 제1호 마르⟦ᄯᅦᆫ?⟧로 쩨`
+- [r30 · line 13 · ⟦ᄯᅦᆫ?⟧](../viewer/index.html#lenin_kichi-1952-01-11-1/r30/2) `마르⟦ᄯᅦᆫ?⟧로 로동자들은 20번이`
+**r36** Dense ink across the middle of 롭 and the adjacent 첸 in the first line.
+
+**r39** The inner vertical in 셉 breaks above the final box in the first line.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

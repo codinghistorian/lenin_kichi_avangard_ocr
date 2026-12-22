@@ -1,0 +1,1 @@
+The gap after г. is about 90 pixels, several letters wide. Retained the five spaces.

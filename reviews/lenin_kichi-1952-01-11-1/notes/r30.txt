@@ -1,0 +1,1 @@
+L7 and L13 both have a pointed left element and an open rectangular right element before ㅔ over ㄴ. Tentatively encoded the unusual ㅅㄷ initial with conjoining jamo. L8 a horizontal bar spans the lower fork, giving final ㅈ in 찾. L9 two lower peaks clearly show 있.

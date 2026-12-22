@@ -1,0 +1,602 @@
+{
+  "counts": {
+    "a": 39,
+    "b": 39,
+    "disputed": 19,
+    "final": 39,
+    "nontext": 0,
+    "paired": 39,
+    "tentative": 4,
+    "text": 39
+  },
+  "date": "1952-01-11",
+  "frame": 1,
+  "git_blob": "d17f336bb084663a9db8c44e8681ee0e9190337f",
+  "height": 4554,
+  "id": "lenin_kichi-1952-01-11-1",
+  "image": "reviewed/lenin_kichi-1952-01-11-1.png",
+  "image_sha256": "256d349b30c300333906db51e328a878d62667b900e602804bd29418e37b2b95",
+  "page": 1,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        344,
+        66,
+        763,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계 쁘롤레따리들은 단합하라!"
+    },
+    {
+      "bbox": [
+        30,
+        139,
+        1103,
+        321
+      ],
+      "damage": "Fine white pinholes throughout the large black masthead strokes and ragged horizontal ink patches above them.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌기치"
+    },
+    {
+      "bbox": [
+        272,
+        466,
+        687,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "ЛЕНИН КИЧИ"
+    },
+    {
+      "bbox": [
+        1230,
+        57,
+        270,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "발행 제 15년"
+    },
+    {
+      "bbox": [
+        1220,
+        152,
+        283,
+        342
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 8(1960)\n1952년\n정월 11일\n금 요 일"
+    },
+    {
+      "bbox": [
+        70,
+        563,
+        670,
+        169
+      ],
+      "damage": "Heavy ink joins several strokes at the start of the first line, especially in 까자.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "까자흐쓰딴 공산당(볼) 크슬오\n르다 주위원회 및 시위원회, 로\n력자 대의원 주쏘베트 기관지"
+    },
+    {
+      "bbox": [
+        802,
+        562,
+        711,
+        170
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "header",
+      "marks": [],
+      "text": "Орган Кзыл-Ординского обкома,\nгоркома КП(б)К и облсовета депутатов\nтрудящихся"
+    },
+    {
+      "bbox": [
+        61,
+        740,
+        318,
+        38
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "header",
+      "marks": [],
+      "text": "15-й год издания"
+    },
+    {
+      "bbox": [
+        561,
+        740,
+        546,
+        41
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "header",
+      "marks": [],
+      "text": "11 января 1952 г.     пятница"
+    },
+    {
+      "bbox": [
+        1276,
+        739,
+        233,
+        39
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "header",
+      "marks": [],
+      "text": "цена 20 коп."
+    },
+    {
+      "bbox": [
+        1674,
+        46,
+        1446,
+        199
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "카스 공화국 최고쏘베트 상임위원회\n정 령"
+    },
+    {
+      "bbox": [
+        1838,
+        265,
+        1125,
+        146
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "headline",
+      "marks": [],
+      "text": "사우껜바예브 그. 동무를 카스공화국 국가\n계획위원회 의장으로 임명함에 대하여"
+    },
+    {
+      "bbox": [
+        1629,
+        422,
+        1551,
+        115
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "사우껜바예브 가르바이동무를 카스공화국 국가 계획위원회 회장으로\n임명할것."
+    },
+    {
+      "bbox": [
+        1819,
+        533,
+        1361,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "byline",
+      "marks": [],
+      "text": "카스공화국 최고쏘베트 상임위원회 부의장 아. 루끼야네츠"
+    },
+    {
+      "bbox": [
+        1776,
+        608,
+        1405,
+        78
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "byline",
+      "marks": [],
+      "text": "카스공화국 최고쏘베트 상임위원회 대리 비서 아. 네클류도브"
+    },
+    {
+      "bbox": [
+        1886,
+        694,
+        759,
+        65
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "dateline",
+      "marks": [],
+      "text": "알마아따시, 1952년 정월 5일."
+    },
+    {
+      "bbox": [
+        161,
+        848,
+        998,
+        232
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "생산에서의 공산당원들의\n솔선적 역할을 높이라"
+    },
+    {
+      "bbox": [
+        32,
+        1123,
+        644,
+        3407
+      ],
+      "damage": "Local ink fill in 위한 near the top and 실제생활 near mid-column. Some thin strokes break up around 직사업과.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "레닌—쓰딸린당은 쏘베\n트 사회의 지도적 및 향도\n적 력량이다. 그는 전투에서\n시련된 쏘베트 인민의 선봉\n대다. 볼쉐위크당은 우리 나\n라의 공산주의 건설을 지도\n하면서 인민경제의 거의 향\n상과 문화 및 과학의 발흥\n을 위한 투쟁에 쏘베트 인\n민들의 힘과 열성을 동원\n한다.\n공산주의 건설을 위한\n투쟁에서의 경제 및 문화건\n설 각분야의 어떤 우차쓰크\n에서나 물론하고 공산당원\n들의 열성이 높아가며 그들\n의 선봉적, 인솔적 역할이\n크어간다. 어데에서나 공산\n당원들은 새 운동, 전진 운\n동의 솔선자로 나서며 생산\n계획 실행을 위한 사회주의\n경쟁에서 조직자로 나서며\n자기의 헌신적 로력으로써\n로력에 대하여 공산주의적\n관계를 가지며 사회주의 조\n국의 위력을 공고케하기 위\n한 투쟁에서 애국주의적 모\n범을 대중에게 보인다.\n실제생활의 경험이 증시\n하는바, 당단체들이 당—조\n직사업과 당—정치사업을 세\n과업의 요구에 맞추어 설정\n하며 생산에서의 공산당원\n들의 인솔적 역할을 높이고\n그들이 자기의 실제 모범으\n로써 국정계획 실행을 위한\n투쟁에 군중을 동원한 그\n런 기업소, 꼴호스, 기관들에\n서는 항상 자기 앞에 나선\n과업을 성실히 실행한다.\n이러한 사업의 허다한\n실례중에서 시내 몇개 기업\n소내 당단체의 활동과 공산\n당원들의 역할에 대하여 말\n할수 있다.\n시내 제혁공장은 초급당\n단체의 적극적 활동과 공산\n당원들의 열성적 참가하에\n서 지난해에 훌륭한 생산적\n성과를 달성하엿다. 년간 생\n산계획의 110,8%를 실행하\n엿고 원가는 계획보다 5,6%\n를 더 인하시키엇으며 로동생\n산능률을 1950년보다 10,8%\n나 더 높이엇다. 기관쩨흐의\n상급기공 야꼬웬꼬 (근일에\n그는 공장의 지도적 사업에\n등용되엇다), 기술검열원 일\n리이나, 가죽니기는 일꾼 잠\n베르시예브 및 기타 공산당\n원들은 자기에게 부담된 생"
+    },
+    {
+      "bbox": [
+        672,
+        1124,
+        642,
+        3390
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "산과제를 항상 넘쳐실행하\n면서 자체의 로력적 모범과\n볼쉐위크적 선동사업으로써\n생산계획 실행을 위한 투쟁\n에 군중을 인솔하엿다. 야꼬\n웬꼬 및 일리이나 동무들은\n기사—기술일꾼들과 합력하\n여 10여종의 혁신적, 합리화\n적 의견을 제출하엿던바,\n그것은 생산에 적용되여 공\n장으로하여곰 한해동안에 약\n200천루블리의 재정을 절약\n하게 하엿다.\n시내 „뜨루도위크“ 산업\n아르쩰리는 4개의 생산쩨흐\n를 가지고있다. 그런데 그중\n2개의 쩨흐—국수쩨흐와 사\n탕쩨흐를 공산당원 씨뜨니꼬\n와 및 쏘블꼬와 동무들이\n지도하는바, 그들은 다른 쩨\n흐들과의 사회주의 경쟁에서\n승리자로 나섯다. 그들은 자\n기사업의 실제 모범을 보이\n며 또 로력자들 사이에서의\n군중해석사업, 정치선동사업\n을 열성적으로 수행하면서\n군중을 생산계획 실행을 위\n한 투쟁에 동원한다. 이런\n사업의 결과는 아르쩰리의\n전체 생산을 추어세움에 조\n장되엇으며 년간 생산계획\n113,4%를 실행하도록 하엿\n다. 아르쩰리는 계획에 반하\n여 로동생산능률 12%를 더\n높이엇고 산품의 원가 9%를\n더 낮추엇다. 이런 모범적\n실례들은 수다하다.\n그런데 우리에게는 생\n산에서의 공산당원들의 솔\n선적 역할을 보장하지못하\n는 그런 생산기업소, 꼴호\n스, 기관들도 있음을 시인하\n지않을수 없다.\n당단체들은 당사업을 정\n당히 조직하며 우리 생활의\n각 분야에서 공산당원들의\n선봉적 역할을 보장함에 중\n심적 주목을 돌리여야할것\n이다. 이것이 즉 우리의 일\n반사업의 성과를 결정하는\n중요한 조건들중 하나로 되\n는것이다.\n공산당원은 어데에서던\n지 자체의 로력과 모범으로\n써, 조직자적 사업으로써 군\n중을 고취시키면서 항상 그\n들의 선두에 서서 나가야한\n다. 레닌—쓰딸린당의 당원이\n란 고귀한 칭호는 군중의\n솔선자가 되여야할 책임을\n그에게 부담시키엇다."
+    },
+    {
+      "bbox": [
+        1922,
+        841,
+        656,
+        99
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "header",
+      "marks": [],
+      "text": "쏘베트련맹 소식"
+    },
+    {
+      "bbox": [
+        1340,
+        994,
+        548,
+        142
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "headline",
+      "marks": [],
+      "text": "모쓰크와는 공산주의\n의 위대한 건물들에"
+    },
+    {
+      "bbox": [
+        1308,
+        1137,
+        626,
+        2056
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "정월 9일에 모쓰크와 변\n압기 제조공장은 쓰딸린그라\n드 수력발전소 건축자들에게\n두개의 대규모적 변압기를\n보내엇다. 이것은 월가건축을\n위하여 1952년도에 처음으로\n제조한 전기기계들이다.\n기업소 꼴렉찌브는 위대\n한 건축소들의 새 주문을 실\n행하기 위하여 대 증산의욕\n을 뽐낸다. 찌믈랸쓰크 수공\n관구를 위한 전기기계들을\n제조하는 자동조립 쩨흐에서\n는 수다한 조립공들이 한 쓰\n메나에 예정한 과제 두배이\n상식 실행한다. 새해 첫주일\n간에 수도 전압기 공장은 찌\n믈랸쓰크 수공관구에 10개의\n대규모적 전기기계를 보내\n엇다.\n모쓰크와 수십개의 공업\n기업소들은 월가, 드네쁘르강\n수력발전소, 뚜르크메니야 대\n운하, „월가돈쓰뜨로이“ 건\n축자들의 새 주문을 실행함\n에 착수하엿다. 그곧으로\n자동차, 건축기계, 전기설비\n품 및 각종 물품과 기구들\n을 보낸다.\n모쓰크와 „꼼쁘레쏘르“공\n장에서 제조한 기계들이 위대\n한 건축소들에서 성과있게\n작업한다. 지금 이 기업소 쩨\n흐에서는 꾸이븨세브 수공관\n구 건축자들을 위하여 대규\n모적 공기압착기들을 제조한\n다. 공장은 이런 기계들을\n제일 사분기에 실어보낼것\n이다."
+    },
+    {
+      "bbox": [
+        1374,
+        3238,
+        494,
+        80
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "위대한 건축소들에"
+    },
+    {
+      "bbox": [
+        1326,
+        3319,
+        625,
+        1183
+      ],
+      "damage": "Patchy loss of thin strokes in 전화기와 전화시설품들 in the lower paragraph.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "(리가, 정월 9일발 따쓰\n통신). 오늘 리가 편석공장\n철도지선에서는 까홉까 수력\n발전소 건축광장에 편석 15천\n장을 실어보내엇으며 „쓰딸린\n그라드 수공건축국“ 에 50천\n장을 실어보내엇다.\n새해 첫날부터 라트위야\n기업소 꼴렉찌브들은 공산주\n의의 위대한 건물건축자들의\n주문을 실행하기 위하여 열\n성있게 일한다. „웨프“ 공장\n에서는 월가돈 항행운하 건\n축자들에게 보낼 자동 전화\n기를 준비하엿다. 이 공장은\n제일 사분기에 여러개의 이\n러한 전화기와 전화시설품들\n을 위대한 건물들에 줄것이\n다. „로스“ 공장에서는 찌믈\n랸쓰크 수력발전소 건축장에\n이동철교 기중기 기관들을\n보내엇다."
+    },
+    {
+      "bbox": [
+        2304,
+        989,
+        499,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "headline",
+      "marks": [],
+      "text": "립곡작물 파종"
+    },
+    {
+      "bbox": [
+        1937,
+        1071,
+        614,
+        305
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "(까르시, 정월 8일발 따\n쓰통신). 치락친쓰크구역내\n꼴호스들은 선양한 일기를 리\n용하여 작년보다 22개일이나\n앞서 립곡작물 파종에 들\n어섯다. „꼼무니슴“, „꼼무"
+    },
+    {
+      "bbox": [
+        2569,
+        1071,
+        618,
+        305
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "나“ 꼴호스들 및 기타 농업아\n르쩰리들은 처음 십여가를\n파종하엿다. 잘 소독하엿고\n태양광선에 쪼인 개량 채밀\n종자를 심은다."
+    },
+    {
+      "bbox": [
+        2179,
+        1437,
+        772,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "headline",
+      "marks": [],
+      "text": "꾸스네쯔크 야금공들의 경쟁"
+    },
+    {
+      "bbox": [
+        1941,
+        1520,
+        623,
+        863
+      ],
+      "damage": "Broken diagonals and faint verticals in the first name on line 10. Small marks above the first letter of line 13.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦섹?⟧",
+          "offset": 128
+        },
+        {
+          "mark": "⟦자?⟧",
+          "offset": 175
+        }
+      ],
+      "text": "(쓰딸린쓰크 (께메로브\n주), 정월 9일발 따쓰통신).\n꾸스네쯔크 야금공들은 조직\n적으로 새해를 맞이하엿는바\n금속용해 속도를 계속 증가\n시키엇다.\n용광로 로동자들은 정월\n8개일간에 수백똔의 선철을\n계획이상 용해하엿다. 기공\n들인 ⟦섹?⟧쩨르, 게라씨모브 및\n위유노브등 동무들이 일하는\n제3호 용광로 꼴렉찌브는 근\n⟦자?⟧에 계획에 의한 유효 용\n적 0,83립방메뜨르 대신에 매\n0,79립방메뜨르에서 선철 1똔\n식 생산하여내엇다. 제1호"
+    },
+    {
+      "bbox": [
+        2578,
+        1519,
+        618,
+        864
+      ],
+      "damage": "The lower right diagonal of the last block of line 8 is detached. Several strokes of 엿 on line 14 are interrupted.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦ᄯᅦᆫ?⟧",
+          "offset": 91
+        },
+        {
+          "mark": "⟦ᄯᅦᆫ?⟧",
+          "offset": 181
+        }
+      ],
+      "text": "용광로 브리가다들이 역시 높\n은 생산능률을 도득하면서\n로력한다.\n강철용해공들은 매번 용\n해시간 절약을 위하여 경쟁\n하며 계획이상 금속을 계속\n생산한다. 제1호 마르⟦ᄯᅦᆫ?⟧로 쩨\n흐 꼴렉찌브가 첫자리를 찾\n이하고 있는바 로상의 매 평\n방 메뜨르에서 진보적 정량\n보담 330낄로그람의 강철을\n더 용해한다. 이달 첫날부터\n마르⟦ᄯᅦᆫ?⟧로 로동자들은 20번이\n상의 금속을 용해하엿는바\n그에서 4회의 로동교번을 절\n약하엿다."
+    },
+    {
+      "bbox": [
+        2323,
+        2443,
+        496,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "headline",
+      "marks": [],
+      "text": "건물운반기"
+    },
+    {
+      "bbox": [
+        1953,
+        2534,
+        619,
+        837
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "꾸이븨세브와 쓰딸린그라\n드 수력발전소 저수지 구역\n들로부터 수십천좌의 건물들\n을 신지루 이전시킬것이다.\n건물을 분해하고 그를 신지\n에서 조립하는 일은 많은 시\n간을 요한다. 이 작업을 쉽\n게하기 위하여와 또는 건축재\n료의 절약을 위하여 쏘련 건\n축술 아까제미야의 과학일꾼\n들과 기사 꼴렉찌브는 건물을\n해부하지않고 그를 운반하는\n새 방식을 강구하엿다. 벌서\n건물운반기를 제조하여 실제\n에서 실험하여보앗다."
+    },
+    {
+      "bbox": [
+        2590,
+        2533,
+        618,
+        832
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "이 기계의 운동은 한시\n동안에 7—10낄로메뜨르의 속\n도를 가진 무한궤도 뜨락또\n르의 보조하에서 실시된다.\n그는 건물들을 여름과 겨울\n동안에 운반할 가능을 짛어\n준다. 건물을 실어다가 신지\n에 세우는 일은 다만 몇시\n동안 걸린다.\n지금 건축술 아까제미야\n의 건축기술 과학 연구소에\n서 건물운반기의 대량적 생\n산에 관한 작업설계안 작성을\n완수하엿다. 이 기계들을 국\n내 여러 공장들에서 제조할\n것이다."
+    },
+    {
+      "bbox": [
+        2305,
+        3428,
+        566,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "headline",
+      "marks": [],
+      "text": "빙극 경주가 끝낫다"
+    },
+    {
+      "bbox": [
+        1959,
+        3508,
+        622,
+        387
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "(알마아따, 정월 9일발\n따쓰통신). 금일 고산지 빙극\n장에서 카스공화국 대신의회\n시상 쟁취를 위한 전통적 빙\n극경주가 끝낫다.\n녀성들중에서는 마리야\n아니까노와 (모쓰크와), 남자"
+    },
+    {
+      "bbox": [
+        2597,
+        3507,
+        616,
+        385
+      ],
+      "damage": "Dense ink across the middle of 롭 and the adjacent 첸 in the first line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "body",
+      "marks": [],
+      "text": "들중에서는 유리 골롭첸꼬(옴\n쓰크)가 경쟁에서 승리하\n엿다.\n경쟁이후에 카스공화국\n대신의회 의장 므. 쓰. 누름\n바예와 동무가 승리자들에게\n상을 수여하엿다."
+    },
+    {
+      "bbox": [
+        2313,
+        3972,
+        554,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "headline",
+      "marks": [],
+      "text": "제유공업 새 기업소들"
+    },
+    {
+      "bbox": [
+        1969,
+        4053,
+        622,
+        442
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r38",
+      "kind": "body",
+      "marks": [],
+      "text": "(노워씨비르쓰크, 정월\n9일발 따쓰통신). 노워씨비르\n쓰크주 바라빈쓰크 초원구역\n들과 중앙지대에서는 새 제\n유공업 기업소들을 건축한다\n출림쓰크구역에서는 쎄레\n브랸쓰크 제유공장이 시업하\n엿다. 바라빈쓰크구역에 두개"
+    },
+    {
+      "bbox": [
+        2610,
+        4050,
+        613,
+        435
+      ],
+      "damage": "The inner vertical in 셉 breaks above the final box in the first line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r39",
+      "kind": "body",
+      "marks": [],
+      "text": "의 기업소—꼬셉니꼬브 및\n바라빈쓰크 기름, 우유통\n조림 공장을 시설하엿다. 체\n레빠놉쓰크구역에서도 제유공\n장을 조업시키엇다.\n1952년도에 주내에서는\n5개소의 제유공장을 시설할것\n이다."
+    }
+  ],
+  "sha256": "9d19b103444fd5cb051130174fd22e20dadf4524cba452860039dd643f5d3fc4",
+  "source": "lenin_kichi/1952/1952-01-11-01.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3234
+}
