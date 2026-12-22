@@ -2237,6 +2237,52 @@ The printed page number appears to be 3. The source filename ends in -2, which i
 
 - [r56 · line 15 · ⟦라?⟧](../viewer/index.html#seonbong-1932-02-08-3/r56/1) `을 굳건히조직하므로써 오⟦라?⟧`
 
+## Seonbong · 1932-02-08 · file page 4
+
+**r01** Right side of the round numeral after 七 is faint and open.
+
+**r07** Small pale patch in the underlined line 46 leaves only a reduced impression before 리로.
+
+- [r07 · line 16 · ⟦장?⟧](../viewer/index.html#seonbong-1932-02-08-4/r07/1) `전세계의 가⟦장?⟧굳은선진농업국`
+- [r07 · line 24 · ⟦퇴?⟧](../viewer/index.html#seonbong-1932-02-08-4/r07/2) `을 ⟦퇴?⟧치하고 꼴호즈를 굳튼`
+- [r07 · line 46 · ⟦경?⟧](../viewer/index.html#seonbong-1932-02-08-4/r07/3) `조직적 ⟦경?⟧리로 볼수없다。그럼`
+**r08** Ink loss across 들의 in line 45 and the first syllable of 쓰딸린 in line 47.
+
+**r09** Abraded block between 어 and 이 on line 33. A white band interrupts the lower strokes of the syllable after 후 on line 58.
+
+- [r09 · line 33 · ⟦들?⟧](../viewer/index.html#seonbong-1932-02-08-4/r09/1) `다끄어⟦들?⟧이고 로농통신긔자공`
+- [r09 · line 44 · ⟦으?⟧](../viewer/index.html#seonbong-1932-02-08-4/r09/2) `행하는 맛⟦으?⟧막해—32년 꼴호`
+- [r09 · line 58 · ⟦밋?⟧](../viewer/index.html#seonbong-1932-02-08-4/r09/3) `꼴호즈생산에 후⟦밋?⟧여 개조`
+**r13** Weak impression between 이 and 꼰 on line 5 and at the start of the name before 빠벨 on line 27.
+
+- [r13 · line 5 · ⟦번?⟧](../viewer/index.html#seonbong-1932-02-08-4/r13/1) `들은후 이⟦번?⟧꼰꾸르쓰에열성참`
+- [r13 · line 15 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-02-08-4/r13/2) `⟦끝?⟧은 5개의부리가다를 조직하`
+- [r13 · line 27 · ⟦김?⟧](../viewer/index.html#seonbong-1932-02-08-4/r13/3) `지를: ⟦김?⟧빠벨。위원; 최경섭,`
+- [r13 · line 34 · ⟦뜰?⟧](../viewer/index.html#seonbong-1932-02-08-4/r13/4) `가지르: 강빠⟦뜰?⟧。위원: 조옥,`
+**r14** White break after 조직 on line 10 leaves little of the block before 엿.
+
+- [r14 · line 1 · ⟦메?⟧](../viewer/index.html#seonbong-1932-02-08-4/r14/1) `하기위하여 부리가지르: 강⟦메?⟧`
+- [r14 · line 10 · ⟦하?⟧](../viewer/index.html#seonbong-1932-02-08-4/r14/2) `가다를조직⟦하?⟧엿으며;`
+**r15** Heavy fill in the rightmost name characters, particularly after 김춘.
+
+- [r15 · line 3 · ⟦현?⟧](../viewer/index.html#seonbong-1932-02-08-4/r15/1) `농업대학준비강습소 김춘⟦현?⟧`
+- [r15 · line 4 · ⟦저?⟧](../viewer/index.html#seonbong-1932-02-08-4/r15/2) `문화직업회 치쩨렌⟦저?⟧`
+**r16** Diagonal crease runs through the special issue notice and widens across the meeting dates. The ends of lines 14 and 16 are partly erased and a dark tear crosses the latter.
+
+- [r16 · line 7 · ⟦차?⟧](../viewer/index.html#seonbong-1932-02-08-4/r16/1) `렬 총화하며 이⟦차?⟧의 부리가다`
+- [r16 · line 10 · ⟦이되?⟧](../viewer/index.html#seonbong-1932-02-08-4/r16/2) `를내⟦이되?⟧; „새농촌“ ,농업대`
+- [r16 · line 14 · ⟦…⟧](../viewer/index.html#seonbong-1932-02-08-4/r16/3) `도를 내일것이⟦…⟧`
+- [r16 · line 16 · ⟦며?⟧](../viewer/index.html#seonbong-1932-02-08-4/r16/4) `에 다시소집할것이⟦며?⟧ ⟦꼬?⟧⟦…⟧`
+- [r16 · line 16 · ⟦꼬?⟧](../viewer/index.html#seonbong-1932-02-08-4/r16/5) `에 다시소집할것이⟦며?⟧ ⟦꼬?⟧⟦…⟧`
+- [r16 · line 16 · ⟦…⟧](../viewer/index.html#seonbong-1932-02-08-4/r16/6) `에 다시소집할것이⟦며?⟧ ⟦꼬?⟧⟦…⟧`
+**r19** Ink pools at the right edge of the opening lines, especially after 긔타. A light vertical streak crosses 민 near the end of line 13.
+
+- [r19 · line 1 · ⟦매?⟧](../viewer/index.html#seonbong-1932-02-08-4/r19/1) `만일신병,신체불구및긔타⟦매?⟧`
+**r27** White void and dark oval blot between 김 and the last printed block obscure the name.
+
+- [r27 · line 1 · ⟦?⟧](../viewer/index.html#seonbong-1932-02-08-4/r27/1) `임시 책임주필 김 ⟦?⟧⟦정?⟧`
+- [r27 · line 1 · ⟦정?⟧](../viewer/index.html#seonbong-1932-02-08-4/r27/2) `임시 책임주필 김 ⟦?⟧⟦정?⟧`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`

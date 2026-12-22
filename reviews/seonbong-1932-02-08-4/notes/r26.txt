@@ -1,0 +1,1 @@
+Cyrillic line has close points after abbreviations and a wider break between Ким and Дин.
