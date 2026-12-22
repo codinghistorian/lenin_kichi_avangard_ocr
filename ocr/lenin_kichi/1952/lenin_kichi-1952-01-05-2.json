@@ -1,0 +1,410 @@
+{
+  "counts": {
+    "a": 25,
+    "b": 25,
+    "disputed": 11,
+    "final": 25,
+    "nontext": 1,
+    "paired": 25,
+    "tentative": 3,
+    "text": 25
+  },
+  "date": "1952-01-05",
+  "frame": 1,
+  "git_blob": "8d1f9845aeef37820de4b7462feaf51b28333a59",
+  "height": 6049,
+  "id": "lenin_kichi-1952-01-05-2",
+  "image": "reviewed/lenin_kichi-1952-01-05-2.png",
+  "image_sha256": "48f0c1b27a035f0c3490b0941055324b6ecd1a7776b961f58ecabc6ee2c5f10b",
+  "page": 2,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        125,
+        76,
+        215,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 2 면"
+    },
+    {
+      "bbox": [
+        1460,
+        66,
+        314,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2638,
+        46,
+        317,
+        80
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 4(1956)"
+    },
+    {
+      "bbox": [
+        3590,
+        25,
+        512,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 5일"
+    },
+    {
+      "bbox": [
+        596,
+        253,
+        524,
+        96
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "당 생 활"
+    },
+    {
+      "bbox": [
+        130,
+        458,
+        1454,
+        316
+      ],
+      "damage": "Multiple parallel lines cross the upper strokes of 높이라.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "강연식 선전사업의 수준을\n높이라"
+    },
+    {
+      "bbox": [
+        10,
+        823,
+        849,
+        5179
+      ],
+      "damage": "A dark streak crosses the place name on line 7. Broad granular bands obscure parts of the quoted titles and the line beginning 위크당은.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦븨?⟧",
+          "offset": 81
+        }
+      ],
+      "text": "주지하는바와 같이, 쏘베\n트 인재들로 하여금 레닌—\n쓰딸린당의 혁명적 리론을\n파악하게하는 사업에 있어\n강연식 선전이 큰 역할을\n행하는것이다.\n꾸이⟦븨?⟧새브주에서의 강연\n사업상태와 그의 개선책에 대\n하여란 전련맹 볼쉐위크 공산\n당 중앙위원회의 결정에 지\n적하기를, 맑쓰—레닌주의적\n리론문제에 관한 강연식 선\n전은 공산당원, 인쩰리겐치야\n및 로력자들의 사상—정치\n적 교양의 중요한 조건으로\n된다고 하엿다.\n이 지시를 지도로 삼아\n크슬오르다 주당위원회내 강\n사단은 이 방면에서 적지않\n은 사업을 수행하엿다.\n1951년 한해동안에 주당\n위원회와 시당위원회 유급\n및 무급강사들은 3000번 이\n상 강연하엿다.\n그중에서 전련맹 볼쉐위\n크 공산당 력사에 관하여\n1125번 강연하엿다. 강연\n의 주요 제재들로는 „맑쓰주\n의의 강령적 문헌“, 레닌의\n저서 „무엇을 할가 ?“는 볼쉐\n위크당의 사상적 기초, „한\n거름 앞으로, 두거름 뒤으\n로“는 볼쉐위크당의 조직적\n기초, 쓰딸린의 저서— „레\n닌주의 기본에 대하여“, „레\n닌주의 제 문제“, „쏘련에서\n의 농업정책 문제“, „볼쉐\n위크당은 공산주의 승리를\n위한 투쟁에서의 쏘베트 인\n민들의 교취자이며 조직자“\n등과 철학, 정치경제학, 카\n사흐쓰딴 력사문제등 몇 기\n타이엿다.\n강사들에게 실무적 방조\n를 주기 위하여 주당위원회\n강사단은 무급강사들의 강연\n을 일상적으로 토의하며 평\n론하는 사업을 수행한 결과\n에 최근에 와서 강연의 사\n상 리론적 내용이 현저히\n개선되엿다.\n주당위원회 강사단은 구\n역당위원회 무급강사들을 방\n조하기 위하여 그들에게 전\n련맹 볼쉐위크 공산당 력\n사, 카사흐쓰딴 력사에 관한\n강연안을 보내는 일을 조직\n하엿으며 주당위원회의 유급\n강사들을 보내는 일을 실습\n한다.\n다수 구역당위원회 비서\n들과 구역쏘베트 집행위원회\n의장들이 군중들앞에서 일상\n적으로 강연한다.실례를 들면\n까르막치 구역당위원회 비서\n오쓰빠노브, 카살리 구역당위\n원회 비서 이만꿀로브, 잘\n라가스 구역쏘베트 집행위원\n회 의장 예기스바예브 동무\n들은 열성있는 강사들이다."
+    },
+    {
+      "bbox": [
+        861,
+        817,
+        841,
+        5013
+      ],
+      "damage": "Horizontal bands run across the first paragraph and the lower halves of letters in the paragraph about individual lecturers.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "구역당위원회 강사단은\n당 및 쏘베트 열성자들을\n위하여 체계적으로 강연을\n조직한다. 이 방면에 있어\n까르막치 및 야늬꾸르간 구\n역당위원회들이 적지않은 성\n과를 달성하엿다.\n주당위원회 강사단은 강\n연식 선전외에 출판물 선전사\n업을 광범히 실시한다. 1951\n년도에 주신문 지상에 100종\n이상의 리론적 론문들과 강\n좌들을 게재하엿는데 그중에\n는 „요지를 어떻게 작성할\n가 ?“, „자습하는자들과 더브\n러 어떻게 담화를 진행할가 ?“\n및 기타등등을 게재하엿다.\n정치경제학을 독학방식으\n로 연구하는자들을 위하여\n„쏘베트 사회주의 경제제도\n의 기본 형태“, „사회주의적\n인민경제와 그의 경제법측의\n특성“등 론문을 게재하엿다.\n이 반면에 강연식 선전\n사업에는 아직도 적지않은\n결점이 있다. 일부 강사들\n의 강연의 사상—리론적 내용\n은 아주 빈약하다.\n일부 구역당위원회 비서\n들은 강연식 선전사업에 심\n중한 주목을 돌리지않으며\n그 사업을 형식적으로 지도\n하며 구역당위원회 유급강사\n들을, 사업에 관계없는 일\n에 리용하는 사실이 적지\n않다.\n씨르다리야, 쩨렌우샤크\n및 잘라가스 구역당위원회\n들은 강연식 선전사업을 아\n조 불만족하게 진행한다. 상\n기구역들에서는 강사단이 무\n계획적으로 사업하며 다수\n강사들은 경리사업에 주중하\n고 있다.\n주문화계몽부내 강사단,\n주농무국내 선전—선동부와\n정치 및 과학지식 보급협회의\n주 지부가 역시 불만족하게\n사업한다.\n과업은 현존한 결점들을\n시급히 퇴치하여야 할것이\n다. 전련맹 볼쉐위크 공산당\n력사, 철학, 정치경제학, 농\n업문제에 관하여 자조 강연\n하며 특히 카사흐쓰딴 력사\n문제의 맑쓰—레닌적 해명에\n대하여 특별히 강연하여야할\n것이다.\n사상문제에 관한 카사흐\n쓰딴 볼쉐위크 공산당 제V\n차 대회와 카사흐쓰딴 볼쉐\n위크 공산당 중앙위원회 제\nVIII차 쁠레눔의 지시를 실\n천하는 행정에서 강연식 선\n전사업을 가일층 높은 수준\n에 올려세울것이 우리의 중요\n과업이다."
+    },
+    {
+      "bbox": [
+        1068,
+        5833,
+        580,
+        156
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "byline",
+      "marks": [],
+      "text": "주당위원회 강사단장\n코새우바예브"
+    },
+    {
+      "bbox": [
+        1873,
+        175,
+        2147,
+        170
+      ],
+      "damage": "Patchy vertical ink smears around 마다 and 재 extend beyond the headline.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "headline",
+      "marks": [],
+      "text": "매 작업행정에서마다 재료를 절약하라"
+    },
+    {
+      "bbox": [
+        1702,
+        387,
+        837,
+        2566
+      ],
+      "damage": "Fine double lines cross the example naming the cooperative and the last syllable of line 13.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "크슬오르다주내 산업아르\n쩰리들은 1951년도 자금저축\n계획을 계속 실행치못하엿다.\n이에 대한 실례로 시내 „삼\n월 8일“ 아르쩰리를 말할수있\n다. 그는 지난 년말에 이\n르러 생산계획실행에 있어\n다소간 전환이 있엇으나 적\n지않은 결점을 그냥 가지고\n있다. 1951년 10개월간에 그\n가 손해당한 금액이 21천 루\n블리에 달한다.\n전 주를 통하여 지나\n간해 9개월간에 손해액이\n244천 루블리에 달한다. 일\n부 아르쩰리들은 재료소비\n절약을 위하여 강경하게 투\n쟁하지 않는것이 손해당한 중\n요한 원인중 하나로 되는것\n이엿다. 생산에서의 재료소비\n절약은 쩨흐에서마다, 매 생\n산행정에서마다 굳센 투쟁\n으로 달성되는것이다.\n그런데 일부 아르쩰리들\n은 리익을 높이는 기본방침\n으로서 다만 생산관리비 축\n소에만 주중하는것이다. 물\n론 이것이 수입을 높임에 있\n어서 없지못할 조건이지만\n그러나 이 일개의 방법으로\n만은 부족한것이다. 생산에\n서의 재료소비를 절약하고\n수입을 높이자면 분업방법의\n기초우에서 각 생산 작업행정\n에서 재료소비를 절약하여야\n되는것이다."
+    },
+    {
+      "bbox": [
+        2543,
+        370,
+        849,
+        2576
+      ],
+      "damage": "Dark vertical smudging around 벽돌제조 at the top and a pale band through the production example on line 12.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "례하면 벽돌제조 행정에\n서 생벽돌제조로부터 그를\n말리워 축적하며 또 그를 벽\n돌가마에 운반하여 재적하고\n굽고 또 그 굽은 벽돌을 끄\n어내여 쌓는 등 모든 작업\n행정에서마다 제조품의 질을\n높이기 위한, 파제품을 없이\n기 위한 강경한 투쟁과 엄\n정한 감시가 있어야한다.\n이와 마찬가지로 다른 생\n산기업소들에서도 그 생산\n행정에 따라 원료와 재료를\n절약하며 페물들을 옳게리용\n하며 생산품의 질을 높이며\n파제품을 최소한도까지 적게\n또는 전부없도록 투쟁하는등\n혁신자들의 의견과 로력방법\n을 채용하는 일에 절대 주\n심하여야 하겟다.\n원료 및 재료절약과 함\n께 로동생산 능률을 높이는\n문제에 역시 신중한 주의를\n돌리어야 되겟다. 생산행정을\n기계화하며 분업 방법을 채\n용하며 로동조건들을 개선하\n며 로동자들의 기능을 향상\n시키는 등 상당한 투쟁적 방\n책이 없이는 로동생산 능률\n을 높임에 대하여 생각하지\n도 말어야한다.\n크슬오르다시내 6개소 아\n르쩰리가 1951년도에 이상에\n지적한 방책들을 취하엿던\n결과에 148,5천 루블리치의\n재료, 원료 및 연료등을 절"
+    },
+    {
+      "bbox": [
+        3396,
+        352,
+        854,
+        2446
+      ],
+      "damage": "Parallel streaks cut through the cloth measure before 9589 and through 전제조건 near the foot.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "약하엿다. 그중 „전련맹 레닌\n공청동맹 25주년“ 산업아르쩰\n리는 1951년 십일월에 이르\n러 재봉에서 헌겁 9589메뜨\n르를 절약하엿던것이니 즉 금\n액으로 환산한다면 95,9천 루\n블리가 되는것이엿다. „붉은\n별“ 아르쩰리는 절약쪼로 헌\n겁 1064메뜨르와 실 589낄로\n그람을 생산하엿던것이니 이\n것은 금액으로 환산한다면\n20,8천 루블리가 되엿던것\n이다.\n주내 아르쩰리들이 생산\n행정을 기계화하며 재료소비\n를 절약하며 로동 생산능률을\n최대한도로 높이는것은 로동\n자들의 임금쪼에서도 수십천\n루블리를 절약하는것이된다.\n반제품과 완제품들을 운\n반하는때에도 절약하는 문제\n를 역시 신중하게 보아야하\n는것이다.\n주내 아르쩰리마다 자본\n저축계획을 실행하며 넘처 실\n행할 가능이 얼마던지 있는\n것이다. 만일 아르쩰리가 전\n적으로 이 과업을 실행할 가\n능을 못가지엿다 할지라도\n몇개의 쩨흐에서나 또는 부\n분적 작업행정에서는 실행할\n수있는것이다. 그런즉 우리\n사업에서의 리익을 높일 기본\n적 전제조건들이 있음이 명\n확한것이다."
+    },
+    {
+      "bbox": [
+        3609,
+        2799,
+        521,
+        145
+      ],
+      "damage": "A narrow horizontal band crosses the title above the surname.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "byline",
+      "marks": [],
+      "text": "주산업동맹 기사장\n무르살리예브"
+    },
+    {
+      "bbox": [
+        2290,
+        3011,
+        1332,
+        113
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "headline",
+      "marks": [],
+      "text": "연료와 재료의 소비를 절약하라"
+    },
+    {
+      "bbox": [
+        1722,
+        3153,
+        824,
+        1564
+      ],
+      "damage": "Dark lines cross the month on line 1 and the name split after 렙. Speckled bands recur above the last two lines.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦어?⟧",
+          "offset": 7
+        }
+      ],
+      "text": "1951년 십⟦어?⟧월 11일에 본\n주 지방산업은 년간생산계획\n을 전적으로 실행하엿다.\n지방 생산기업소들에서의\n원료와 재료의 소비를 절약\n하는것은 상품제조를 확장시\n키는 원천중 하나로 되는\n것이다.\n크슬오르다시내 산업꼼비\n나트 재봉쩨흐는 혁신자 렙\n첸꼬와 두하노브의 로력방법\n을 적용하면서 자기 사업을\n훨신 개선시키엿다. 크슬오르\n다시 산업꼼비나트의 직조공\n들——이쓸라모브,꼴로쏘브,\n이싸예브, 미나예브는 원료와\n재료의 소비를 절약하며 공\n예행정을 정당하게 리용하엿\n음으로 십일월에 34낄로그람\n의 방사를 절약하엿는바, 그\n로써.120메뜨르의 헌겁을 더\n직조하엿다."
+    },
+    {
+      "bbox": [
+        2572,
+        3150,
+        828,
+        1576
+      ],
+      "damage": "Horizontal bands cross the percentage line and the lower lines containing 1951 and 꾸준히.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦래?⟧",
+          "offset": 23
+        }
+      ],
+      "text": "크슬오르다시 식료꼼비나\n트 꼴력찌브는 최근⟦래?⟧ 이르\n러 로동생산능률 향상에서와\n식료품 제조의 증산에서 현\n저한 성과를 달성하엿다. 그\n는 지난 시기에 락후되엿던\n기업소로서 지금은 주내 선진\n기업소들중 하나인바, 매월\n생산계획을 120—140%식 실\n행하며 계획이상 저축금 20천\n루블리를 주엇다.\n원료와 재료의 절약을\n위한 투쟁은 산품제조의 증가\n를 위한 투쟁인것만큼 그를\n매 생산작업 행정에서마다\n강경하게 수행하여야 될것이\n다. 그러나 일부 기업소들에\n서는 1951년도의 전 기간을\n통하여 원료와 재료의 절약을\n위하여 꾸준히 투쟁하지 아\n니하엿다.\n이에 대한 실례로 크슬"
+    },
+    {
+      "bbox": [
+        3425,
+        3151,
+        826,
+        1426
+      ],
+      "damage": "Bands cut through the upper lines on weaving and through the closing instruction.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "오르다시 산업꼼비나트내 직\n조쩨흐 사업을 말할수있\n다. 이 쩨흐는 선진로력방법\n을 채용하는 일에 아주 등\n한함으로 다수 직조공들이\n원료와 재료를 예정한 정량\n보다 더 많이 소비하고 있\n다. 1951년 십일월간에만 하\n더라도 녀직조공 오까로와는\n2,5낄로그람의 방사를 랑비하\n엿는데,이것은 그 기업소내\n에서 제일 적게 랑비한 실례\n이다.\n산업꼼비나트 지도자들은\n위선 선진로력방법을 채용하\n는 일에 주의할것이다. 동\n시에 원료와 재료의 절약에\n대하여 상시적으로 감시하며\n사회주의 경쟁을 넓혀 전\n개하여야 하겟다."
+    },
+    {
+      "bbox": [
+        3606,
+        4578,
+        641,
+        147
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "byline",
+      "marks": [],
+      "text": "크슬오르다주 지방산업\n관리국장 아니긴"
+    },
+    {
+      "bbox": [
+        4031,
+        4992,
+        93,
+        1025
+      ],
+      "damage": "A sloping line crosses 에 at the foot.",
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r21",
+      "kind": "caption",
+      "marks": [],
+      "text": "딸듸꾸르간주。 젖소 十三머리에"
+    },
+    {
+      "bbox": [
+        3935,
+        4832,
+        83,
+        1188
+      ],
+      "damage": "The bottom line crosses 신.",
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r22",
+      "kind": "caption",
+      "marks": [],
+      "text": "게서 년간착유계획 九六〇〇 리뜨르대신"
+    },
+    {
+      "bbox": [
+        3840,
+        4832,
+        83,
+        1186
+      ],
+      "damage": "The bottom line crosses 구.",
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r23",
+      "kind": "caption",
+      "marks": [],
+      "text": "에 一〇〇〇〇리뜨르를 짜낸 까라딸구"
+    },
+    {
+      "bbox": [
+        3744,
+        4832,
+        85,
+        1189
+      ],
+      "damage": "The bottom line merges with the horizontal stroke of 수.",
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r24",
+      "kind": "caption",
+      "marks": [],
+      "text": "역 몰로또브 꼴호스 소페르마의 우수"
+    },
+    {
+      "bbox": [
+        3648,
+        4832,
+        83,
+        783
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r25",
+      "kind": "caption",
+      "marks": [],
+      "text": "한 도야르까 김 나제스다。"
+    },
+    {
+      "bbox": [
+        3515,
+        5324,
+        84,
+        597
+      ],
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r26",
+      "kind": "byline",
+      "marks": [],
+      "text": "사진수 김 싸프론。"
+    }
+  ],
+  "sha256": "710813aa7eac004eb50409196ec00d6d36bbd702ccf817f786ea8292272071ac",
+  "source": "lenin_kichi/1952/1952-01-05-02.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 4279
+}

@@ -905,6 +905,42 @@ The rules rise toward the right. Speckling is strongest along the left edge and 
 **r43** Small Cyrillic letters vary in density, especially in the street and printer names.
 
 
+## Lenin Kichi · 1952-01-05 · file page 2
+
+**r06** Multiple parallel lines cross the upper strokes of 높이라.
+
+**r07** A dark streak crosses the place name on line 7. Broad granular bands obscure parts of the quoted titles and the line beginning 위크당은.
+
+- [r07 · line 7 · ⟦븨?⟧](../viewer/index.html#lenin_kichi-1952-01-05-2/r07/1) `꾸이⟦븨?⟧새브주에서의 강연`
+**r08** Horizontal bands run across the first paragraph and the lower halves of letters in the paragraph about individual lecturers.
+
+**r10** Patchy vertical ink smears around 마다 and 재 extend beyond the headline.
+
+**r11** Fine double lines cross the example naming the cooperative and the last syllable of line 13.
+
+**r12** Dark vertical smudging around 벽돌제조 at the top and a pale band through the production example on line 12.
+
+**r13** Parallel streaks cut through the cloth measure before 9589 and through 전제조건 near the foot.
+
+**r14** A narrow horizontal band crosses the title above the surname.
+
+**r16** Dark lines cross the month on line 1 and the name split after 렙. Speckled bands recur above the last two lines.
+
+- [r16 · line 1 · ⟦어?⟧](../viewer/index.html#lenin_kichi-1952-01-05-2/r16/1) `1951년 십⟦어?⟧월 11일에 본`
+**r17** Horizontal bands cross the percentage line and the lower lines containing 1951 and 꾸준히.
+
+- [r17 · line 2 · ⟦래?⟧](../viewer/index.html#lenin_kichi-1952-01-05-2/r17/1) `트 꼴력찌브는 최근⟦래?⟧ 이르`
+**r18** Bands cut through the upper lines on weaving and through the closing instruction.
+
+**r21** A sloping line crosses 에 at the foot.
+
+**r22** The bottom line crosses 신.
+
+**r23** The bottom line crosses 구.
+
+**r24** The bottom line merges with the horizontal stroke of 수.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
