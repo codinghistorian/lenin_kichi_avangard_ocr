@@ -1,0 +1,5 @@
+10 Only a single upright with a right tick follows ㅈ, giving 자미.
+15 The stop and next 다 are only a few pixels apart compared with the word gap before 학용.
+22 Two distinct peaks stand on ㅡ after 수이.
+26 A low paired mark survives inside the parenthesis before 토, fainter than the one before 해.
+43 The isolated first syllable has two adjacent uprights and a left tick for ㅔ. The bottom is an open ㄴ with a long foot, giving 넨.

@@ -2,14 +2,14 @@
 
 329 tracked scans across 103 issue dates. 6 scans are in the pilot.
 
-329 source files have released images. 50 of 329 released frames have a current coverage check.
+329 source files have released images. 51 of 329 released frames have a current coverage check.
 
 ## Source coverage
 
 | Newspaper | Year | Files | OCR reviewed | Dates | Dates with page gaps |
 |---|---|---:|---:|---:|---:|
 | Seonbong | 1932 | 68 | 25 | 17 | 0 |
-| Lenin Kichi | 1952 | 235 | 24 | 71 | 30 |
+| Lenin Kichi | 1952 | 235 | 25 | 71 | 30 |
 | Lenin Kichi | 1953 | 26 | 1 | 15 | 13 |
 
 Gaps describe numbers absent from filenames between page 1 and the greater of 4 or the highest supplied page. Actual issue lengths are unverified.
@@ -109,7 +109,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1952-01-08-4 | reviewed | 45 | 45 | 45 | 45 | 13 / 45 | 5 | 1 | 0 |
 | lenin_kichi-1952-01-09-1 | reviewed | 31 | 31 | 31 | 31 | 9 / 31 | 6 | 0 | 0 |
 | lenin_kichi-1952-01-09-2 | reviewed | 30 | 30 | 30 | 30 | 16 / 30 | 7 | 1 | 0 |
-| lenin_kichi-1952-01-09-3 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
+| lenin_kichi-1952-01-09-3 | reviewed | 13 | 13 | 13 | 13 | 7 / 13 | 11 | 0 | 1 |
 | lenin_kichi-1952-01-09-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-01-11-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-01-11-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
@@ -347,7 +347,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1953-07-19-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-09-23-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-11-07-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
-| Total | — | 1384 | 1384 | 1384 | 1384 | 838 / 1384 | 906 | 51 | 104 |
+| Total | — | 1397 | 1397 | 1397 | 1397 | 845 / 1397 | 917 | 51 | 105 |
 
 Readings differ on 60.5% of paired regions. This measures disagreement, not transcription accuracy.
 

@@ -1978,6 +1978,39 @@ Long horizontal streaks continue across gutters at several heights. Short irregu
 
 - [r29 · line 1 · ⟦얀?⟧](../viewer/index.html#lenin_kichi-1952-01-09-2/r29/1) `서 자래운 말 《네⟦얀?⟧》을 손님들에게 보`
 
+## Lenin Kichi · 1952-01-09 · file page 3
+
+**r01** A horizontal smear crosses the first digit of 1952.
+
+**r05** Thin broken strokes in 원 and beneath 습 in the headline.
+
+**r06** Dense ink and edge mottling merge the beginnings of lines 2–4 and 18–19. Smaller dark streaks recur beside the quotation.
+
+- [r06 · line 2 · ⟦쏩호?⟧](../viewer/index.html#lenin_kichi-1952-01-09-3/r06/1) `⟦쏩호?⟧스들앞에는 각종 농작물`
+- [r06 · line 3 · ⟦의?⟧](../viewer/index.html#lenin_kichi-1952-01-09-3/r06/2) `⟦의?⟧ 수확고를 증가하며 공유`
+- [r06 · line 16 · ⟦서?⟧](../viewer/index.html#lenin_kichi-1952-01-09-3/r06/3) `다. 동카⟦서?⟧흐쓰딴주 ⟦쉬랴늅?⟧쓰`
+- [r06 · line 16 · ⟦쉬랴늅?⟧](../viewer/index.html#lenin_kichi-1952-01-09-3/r06/4) `다. 동카⟦서?⟧흐쓰딴주 ⟦쉬랴늅?⟧쓰`
+- [r06 · line 18 · ⟦리?⟧](../viewer/index.html#lenin_kichi-1952-01-09-3/r06/5) `⟦리?⟧가지르 ⟦씨?⟧위트쓰낀은 다음`
+- [r06 · line 18 · ⟦씨?⟧](../viewer/index.html#lenin_kichi-1952-01-09-3/r06/6) `⟦리?⟧가지르 ⟦씨?⟧위트쓰낀은 다음`
+- [r06 · line 37 · ⟦게?⟧](../viewer/index.html#lenin_kichi-1952-01-09-3/r06/7) `영농 - 축산술 강습⟦게?⟧서의`
+- [r06 · line 64 · ⟦되여?⟧](../viewer/index.html#lenin_kichi-1952-01-09-3/r06/8) `⟦되여?⟧야할것이다. 그는 꼴호스`
+**r07** A streak cuts across the space before 강습생 on line 38.
+
+- [r07 · line 50 · ⟦쨔?⟧](../viewer/index.html#lenin_kichi-1952-01-09-3/r07/1) `믜어쓰크구역 „노와 시⟦쨔?⟧“ 꼴`
+**r08** A horizontal band of speckling crosses 낮은 on line 38. A blot follows 과정에 on line 59.
+
+**r09** The low opening quotation before 토양처리 is faint and partly broken.
+
+**r10** Missing ink in 치 on line 39 and the last block of line 41.
+
+- [r10 · line 41 · ⟦감?⟧](../viewer/index.html#lenin_kichi-1952-01-09-3/r10/1) `기관들의 일상적 주목과 ⟦감?⟧`
+**r11** A rectangular patch of broken ink at the left of the second line leaves no legible sequence before 총관리국장.
+
+- [r11 · line 2 · ⟦…⟧](../viewer/index.html#lenin_kichi-1952-01-09-3/r11/1) `⟦…⟧ 총관리국장 대리`
+**r13** Small broken marks at the end of the quoted university name and above the gap before 효력있는.
+
+- [r13 · line 2 · ⟦마?⟧](../viewer/index.html#lenin_kichi-1952-01-09-3/r13/1) `부교수 프. 쁘. 쁠라또노브와 조수 이. 아. 꼬⟦마?⟧세브는`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

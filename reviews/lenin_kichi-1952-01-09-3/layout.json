@@ -1,0 +1,156 @@
+[
+  {
+    "bbox": [
+      139,
+      44,
+      523,
+      78
+    ],
+    "direction": "horizontal-tb",
+    "id": "r01",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      1676,
+      75,
+      304,
+      75
+    ],
+    "direction": "horizontal-tb",
+    "id": "r02",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      2683,
+      65,
+      347,
+      93
+    ],
+    "direction": "horizontal-tb",
+    "id": "r03",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      3905,
+      86,
+      219,
+      77
+    ],
+    "direction": "horizontal-tb",
+    "id": "r04",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      558,
+      201,
+      3197,
+      184
+    ],
+    "direction": "horizontal-tb",
+    "id": "r05",
+    "kind": "headline"
+  },
+  {
+    "bbox": [
+      0,
+      386,
+      851,
+      5714
+    ],
+    "direction": "horizontal-tb",
+    "id": "r06",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      870,
+      383,
+      826,
+      5697
+    ],
+    "direction": "horizontal-tb",
+    "id": "r07",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      1720,
+      402,
+      822,
+      5658
+    ],
+    "direction": "horizontal-tb",
+    "id": "r08",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      2566,
+      410,
+      832,
+      3233
+    ],
+    "direction": "horizontal-tb",
+    "id": "r09",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      3418,
+      410,
+      828,
+      3011
+    ],
+    "direction": "horizontal-tb",
+    "id": "r10",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      3422,
+      3422,
+      816,
+      221
+    ],
+    "direction": "horizontal-tb",
+    "id": "r11",
+    "kind": "byline"
+  },
+  {
+    "bbox": [
+      2626,
+      3877,
+      1548,
+      983
+    ],
+    "direction": "horizontal-tb",
+    "id": "r12",
+    "kind": "nontext"
+  },
+  {
+    "bbox": [
+      2612,
+      4948,
+      1565,
+      1012
+    ],
+    "direction": "horizontal-tb",
+    "id": "r13",
+    "kind": "caption"
+  },
+  {
+    "bbox": [
+      3526,
+      5961,
+      561,
+      75
+    ],
+    "direction": "horizontal-tb",
+    "id": "r14",
+    "kind": "credit"
+  }
+]
