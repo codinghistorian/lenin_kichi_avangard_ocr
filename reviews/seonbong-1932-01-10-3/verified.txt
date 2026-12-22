@@ -1,0 +1,2 @@
+sha256 f2da08cf7da5db21879b897032dbf1db2baa4ca35869f30e8115c3bac68cd694
+Checked the full scan including the folio, issue and date, underlined heading, title and byline. Reviewed all five columns in order and checked the starts and ends at each join. Preserved the separate continuation line and marked the torn first-column openings.

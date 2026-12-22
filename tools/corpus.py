@@ -209,13 +209,15 @@ def progress(files, issues, pages):
              f"{sum(p['status'] == 'reviewed' for p in pages)} of {len(pages)} released frames "
              "have a current coverage check.", "",
              "## Source coverage", "",
-             "| Newspaper | Year | Files | Dates | Dates with page gaps |",
-             "|---|---|---:|---:|---:|"]
+             "| Newspaper | Year | Files | OCR reviewed | Dates | Dates with page gaps |",
+             "|---|---|---:|---:|---:|---:|"]
     grouped = defaultdict(list)
     for issue in issues:
         grouped[issue["paper"], issue["date"][:4]].append(issue)
     for (paper, year), group in grouped.items():
-        lines.append(f"| {PAPERS[paper]} | {year} | {sum(len(i['pages']) for i in group)} | "
+        reviewed = sum(p["status"] == "reviewed" and p["paper"] == paper
+                       and p["date"].startswith(year) for p in pages)
+        lines.append(f"| {PAPERS[paper]} | {year} | {sum(len(i['pages']) for i in group)} | {reviewed} | "
                      f"{len(group)} | {sum(bool(i['unrepresented']) for i in group)} |")
     lines += ["", "Gaps describe numbers absent from filenames between page 1 and the greater of "
               "4 or the highest supplied page. Actual issue lengths are unverified.", "",
@@ -246,6 +248,8 @@ def uncertainty(pages):
              "Line numbers count from the start of the cited region. The viewer highlights "
              "the whole passage and scrolls toward the selected line.", ""]
     for page in pages:
+        if not page["regions"] and not page["page_note"]:
+            continue
         lines += [f"## {PAPERS[page['paper']]} · {page['date']} · file page {page['page']}", ""]
         if page["page_note"]:
             lines.extend([page["page_note"], ""])

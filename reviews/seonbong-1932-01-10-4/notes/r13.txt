@@ -1,0 +1,1 @@
+No wider gap is visible between 의 and 보고 in the centered second line.

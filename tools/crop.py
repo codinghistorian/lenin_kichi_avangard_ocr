@@ -17,6 +17,8 @@ parser.add_argument("--scale",type=float,default=1,help="magnification for a box
 parser.add_argument("--pad",type=int,default=0)
 parser.add_argument("--output",type=Path)
 parser.add_argument("--contrast",action="store_true")
+parser.add_argument("--uncovered",action="store_true",
+                    help="mask all layout rectangles to inspect margins and gutters")
 args = parser.parse_args()
 if not re.fullmatch(r"(seonbong|lenin_kichi)-[0-9-]+(?:-f[0-9]+)?",args.page):
     parser.error("expected a release id")
@@ -28,6 +30,15 @@ raw = path.read_bytes()
 if hashlib.sha256(raw).hexdigest() != record["image_sha256"]:
     parser.error("reviewed image changed")
 im = Image.open(BytesIO(raw), formats=['PNG'])
+if args.uncovered:
+    if args.region:
+        parser.error("use a box or overview for uncovered areas")
+    layout = json.loads((root/f"reviews/{args.page}/layout.json").read_text())
+    for region in layout:
+        x,y,w,h = region["bbox"]
+        if not (0 <= x < x+w <= im.width and 0 <= y < y+h <= im.height):
+            parser.error("box outside raster")
+        im.paste(255 if im.mode != "RGB" else (255,255,255), (x,y,x+w,y+h))
 if args.region:
     layout = json.loads((root/f"reviews/{args.page}/layout.json").read_text())
     args.box = next(r['bbox'] for r in layout if r['id']==args.region)

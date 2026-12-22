@@ -1,0 +1,1 @@
+The opening list continues r05 with 어업, 수출. The small glyph at the end of line 13 cannot be resolved. The next line starts 주에주어야. The damaged glyph after 여긔로 remains tentative. Retained the round point after 12%, the final ㅅ in 멈추엇다, and the doubled final in 있는. Rechecked the compressed 긔 in 긔분 and the ㄴ in 긔변 against r14. The last syllable 땀 joins 봅쓰끼 at the next column.

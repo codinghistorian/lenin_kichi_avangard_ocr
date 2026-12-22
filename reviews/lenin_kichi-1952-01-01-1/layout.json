@@ -1,0 +1,17 @@
+[
+  {"id":"r01","kind":"masthead","direction":"horizontal-tb","bbox":[27,47,1506,740]},
+  {"id":"r02","kind":"headline","direction":"horizontal-tb","bbox":[1624,191,1480,334]},
+  {"id":"r03","kind":"annotation","direction":"horizontal-tb","bbox":[1570,571,330,217]},
+  {"id":"r04","kind":"headline","direction":"horizontal-tb","bbox":[302,850,665,124]},
+  {"id":"r05","kind":"body","direction":"horizontal-tb","bbox":[19,981,649,3540]},
+  {"id":"r06","kind":"body","direction":"horizontal-tb","bbox":[660,981,642,3540]},
+  {"id":"r07","kind":"illustration","direction":"horizontal-tb","bbox":[1305,869,1206,1557]},
+  {"id":"r08","kind":"headline","direction":"horizontal-tb","bbox":[1735,2555,620,192]},
+  {"id":"r09","kind":"poem","direction":"horizontal-tb","bbox":[1347,2754,540,1762]},
+  {"id":"r10","kind":"poem","direction":"horizontal-tb","bbox":[1986,2754,564,1762]},
+  {"id":"r11","kind":"headline","direction":"horizontal-tb","bbox":[2568,857,607,195]},
+  {"id":"r12","kind":"headline","direction":"horizontal-tb","bbox":[2620,1062,501,94]},
+  {"id":"r13","kind":"body","direction":"horizontal-tb","bbox":[2562,1174,637,1556]},
+  {"id":"r14","kind":"headline","direction":"horizontal-tb","bbox":[2672,2815,389,84]},
+  {"id":"r15","kind":"body","direction":"horizontal-tb","bbox":[2576,2912,633,1615]}
+]

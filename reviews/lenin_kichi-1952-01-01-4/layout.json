@@ -1,0 +1,17 @@
+[
+  {"id":"r01","kind":"header","direction":"horizontal-tb","bbox":[140,50,4000,96]},
+  {"id":"r02","kind":"headline","direction":"horizontal-tb","bbox":[797,214,1857,188]},
+  {"id":"r03","kind":"byline","direction":"horizontal-tb","bbox":[895,465,1539,104]},
+  {"id":"r04","kind":"body","direction":"horizontal-tb","bbox":[35,600,870,5248]},
+  {"id":"r05","kind":"body","direction":"horizontal-tb","bbox":[880,600,868,5248]},
+  {"id":"r06","kind":"body","direction":"horizontal-tb","bbox":[1728,600,869,5248]},
+  {"id":"r07","kind":"body","direction":"horizontal-tb","bbox":[2577,600,869,5137]},
+  {"id":"r08","kind":"headline","direction":"horizontal-tb","bbox":[3494,204,680,298]},
+  {"id":"r09","kind":"body","direction":"horizontal-tb","bbox":[3435,522,835,1234]},
+  {"id":"r10","kind":"headline","direction":"horizontal-tb","bbox":[3460,1918,785,281]},
+  {"id":"r11","kind":"body","direction":"horizontal-tb","bbox":[3441,2215,838,1892]},
+  {"id":"r12","kind":"headline","direction":"horizontal-tb","bbox":[3515,4194,702,205]},
+  {"id":"r13","kind":"body","direction":"horizontal-tb","bbox":[3454,4411,832,1328]},
+  {"id":"r14","kind":"editor","direction":"horizontal-tb","bbox":[2850,5770,1384,79]},
+  {"id":"r15","kind":"imprint","direction":"horizontal-tb","bbox":[181,5871,3698,134]}
+]

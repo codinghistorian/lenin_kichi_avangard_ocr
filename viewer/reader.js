@@ -24,9 +24,12 @@
   let rows = new Map();
   let doubts = [], reviewIndex = -1;
   let startSize;
-  const sources = new Set(pages.map(p => p.source)).size;
+  const reviewed = pages.filter(p => p.status === "reviewed");
+  const scope = $("reviewedOnly");
+  const visiblePages = () => scope.checked ? reviewed : pages;
+  scope.disabled = !reviewed.length || reviewed.length === pages.length;
   $("coverage").textContent = archive.totalFiles == null ? "" :
-    (sources === archive.pilotFiles ? "Pilot · " : "") + sources + " of " + archive.totalFiles + " scans";
+    reviewed.length + " reviewed · " + pages.length + " of " + archive.totalFiles + " scans";
 
   function showCatalog(open) {
     document.body.classList.toggle("browsing", open && mobile.matches);
@@ -40,7 +43,7 @@
 
   // Narrow dependent options to values that exist in the selected newspaper and year.
   function options(changed) {
-    let pool = pages;
+    let pool = visiblePages();
     for (const key of keys) {
       const select = $(key);
       if (keys.indexOf(key) > changed) {
@@ -54,7 +57,7 @@
   function runSearch() {
     const filters = Object.fromEntries(keys.map(key => [key, $(key).value]));
     const query = $("query").value;
-    entries = archiveSearch.search(pages, filters, query, document.querySelector('[value="exact"]').checked);
+    entries = archiveSearch.search(visiblePages(), filters, query, document.querySelector('[value="exact"]').checked);
     const matching = entries.reduce((n, entry) => n + entry.hits.size, 0);
     $("matches").textContent = query.trim() ? count(matching, "passage") : count(entries.length, "page");
     $("matchPages").textContent = query.trim() ? count(entries.length, "page") : "";
@@ -64,7 +67,8 @@
       const {page, hits} = entry;
       const node = element("div", "entry");
       entry.button = element("button","summary",titles[page.paper]);
-      entry.button.append(element("small","",locationLabel(page)));
+      const state = page.status === "reviewed" ? "" : " · " + statuses[page.status];
+      entry.button.append(element("small","",locationLabel(page) + state));
       entry.button.onclick = () => openEntry(index);
       node.append(entry.button);
       entry.links = new Map();
@@ -97,7 +101,8 @@
     openEntry(0, null, true);
   }
 
-  function reset() {
+  function reset(includePending = false) {
+    scope.checked = reviewed.length > 0 && !includePending;
     $("query").value = "";
     document.querySelector('[value="loose"]').checked = true;
     options(-1);
@@ -106,7 +111,8 @@
   keys.forEach((key, i) => {
     $(key).onchange = () => { options(i); runSearch(); };
   });
-  $("reset").onclick = $("clear").onclick = reset;
+  scope.onchange = () => { options(-1); runSearch(); };
+  $("reset").onclick = $("clear").onclick = () => reset();
   for (const input of document.querySelectorAll('[name="match"]')) input.onchange = runSearch;
   $("query").addEventListener("input", event => { if (!event.isComposing) runSearch(); });
   $("query").addEventListener("compositionend", runSearch);
@@ -367,8 +373,8 @@
     else if (current && event.key === "ArrowRight") move(1);
   });
   function followReference() {
-    reset();
     const [key, rid, mark] = location.hash.slice(1).split("/");
+    reset(pages.some(p => p.id === key && p.status !== "reviewed"));
     const i = entries.findIndex(entry => entry.page.id === key);
     if (i < 0) return;
     const region = entries[i].page.regions.find(item => item.id === rid);

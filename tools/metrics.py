@@ -10,8 +10,22 @@ TYPOGRAPHY = str.maketrans("，！？：％（）．；｡", ",!?:%().;。")
 
 def distance(a, b):
     """Levenshtein distance between two strings of Unicode code points."""
+    if a == b:
+        return 0
+    # Long article columns often disagree at just one or two characters.
+    start = 0
+    while start < min(len(a), len(b)) and a[start] == b[start]:
+        start += 1
+    a, b = a[start:], b[start:]
+    end = 0
+    while end < min(len(a), len(b)) and a[-end-1] == b[-end-1]:
+        end += 1
+    if end:
+        a, b = a[:-end], b[:-end]
     if len(a) > len(b):
         a, b = b, a
+    if not a:
+        return len(b)
     prior = list(range(len(a) + 1))
     for i, v in enumerate(b, start=1):
         row = [i]

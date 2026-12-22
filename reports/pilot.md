@@ -1,6 +1,6 @@
 # Six-page OCR pilot
 
-All six selected scans have a reconciled transcription and a coverage check. The other 323 scans are inventoried and await the pilot decision. [Open the reader](../viewer/index.html) or [see a search example](viewer-preview.png).
+All six selected scans have a reconciled transcription and a coverage check. The pilot was approved. Counts below describe the original sample. See [current progress](progress.md), [open the reader](../viewer/index.html) or [see a search example](viewer-preview.png).
 
 | Newspaper | Scans read | Text regions | Printed lines | Tentative readings | Unreadable characters | Unreadable spans |
 |---|---:|---:|---:|---:|---:|---:|
@@ -31,6 +31,6 @@ All six PNG handoffs were reproduced with matching hashes. Inspecting the areas 
 
 The interval from the first saved layout to the final coverage check was 18 minutes 33 seconds on December 22, 2026, with four concurrent Codex sessions. This included interleaved tool development and comparison work. Inspection setup and final browser tests were outside that interval. The sample yielded 286 individual region readings plus 143 reconciliations.
 
-At the same throughput, the remaining 323 scans would take roughly **17 hours of active work with similar concurrency**. This is a simple extrapolation from six selected images. It excludes queue delays, user review, unusual image formats and time spent resolving new layout problems. No unattended run has been scheduled.
+At the same throughput, the remaining 323 scans would take roughly **17 hours of active work with similar concurrency**. This is a simple extrapolation from six selected images. It excludes queue delays, user review, unusual image formats and time spent resolving new layout problems.
 
-After review, continue by issue date, skipping the six completed pages. Start with Seonbong, January 10, pages 2–4, and Lenin Kichi, January 1, 1952, pages 1, 3 and 4. Keep a separate record of missing filename numbers. The [workflow](../README.md) describes how to resume, verify and regenerate the files.
+The first batch after approval covers Seonbong, January 10, pages 2–4, and Lenin Kichi, January 1, 1952, pages 1, 3 and 4. The [workflow](../README.md) describes how to resume, verify and regenerate the files.

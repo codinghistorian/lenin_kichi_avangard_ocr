@@ -1,0 +1,11 @@
+[
+  {"id":"r01","kind":"masthead","direction":"horizontal-tb","bbox":[233,153,3009,82]},
+  {"id":"r02","kind":"kicker","direction":"horizontal-tb","bbox":[2098,256,955,98]},
+  {"id":"r03","kind":"headline","direction":"horizontal-tb","bbox":[269,353,2917,144]},
+  {"id":"r04","kind":"byline","direction":"horizontal-tb","bbox":[876,491,1663,105]},
+  {"id":"r05","kind":"body","direction":"horizontal-tb","bbox":[142,598,667,3899]},
+  {"id":"r06","kind":"body","direction":"horizontal-tb","bbox":[789,598,653,3899]},
+  {"id":"r07","kind":"body","direction":"horizontal-tb","bbox":[1420,598,665,3899]},
+  {"id":"r08","kind":"body","direction":"horizontal-tb","bbox":[2064,598,648,3899]},
+  {"id":"r09","kind":"body","direction":"horizontal-tb","bbox":[2701,598,646,3899]}
+]

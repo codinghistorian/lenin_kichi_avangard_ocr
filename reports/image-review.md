@@ -1,8 +1,8 @@
-# Pilot image review
+# Image review for both newspapers
 
 On December 22, 2026, six existing files identified by the owner as South Korean public archive scans were reviewed locally. No new archive downloads, packages or external OCR services were used. The exact archive collection URL, publisher signatures and independent checksums were unavailable. The review covers these local copies. It cannot establish the conditions of their original acquisition or prove absence of malware.
 
-The [six individual records](releases/) preserve the source paths, Git identities, input SHA-256, dimensions, image metadata profile, rule hashes, raw pixel SHA-256 and final PNG SHA-256. All passed. No other original image was decoded for the pilot.
+After pilot approval, the same offline process reviewed the other 323 files. All 68 JPEGs and 261 TIFFs passed the image checks. Each yielded a single PNG. The [individual records](releases/) preserve the source paths, Git identities, input SHA-256, dimensions, image metadata profile, rule hashes, raw pixel SHA-256 and final PNG SHA-256. All 329 input digests and all 329 pixel digests were distinct. See [OCR progress](progress.md) for the separate transcription checks.
 
 ## Checks and limitations
 

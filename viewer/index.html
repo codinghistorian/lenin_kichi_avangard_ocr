@@ -54,6 +54,7 @@
           <label>Issue date<select id="date"></select></label>
           <label>Page<select id="page"></select></label>
         </div>
+        <label class="scope"><input type="checkbox" id="reviewedOnly"> Reviewed pages only</label>
       </div>
       <div class="row count"><span id="matches" role="status"></span><span id="matchPages"></span></div>
       <nav id="results" aria-label="Pages and matching passages"></nav>
@@ -120,7 +121,7 @@
     <p>Select a passage on the scan or in the transcript to locate it in both panes. Use <strong>Fit passage</strong> to enlarge the selected column. Drag the scan to pan. The other fit controls return to the whole page or fill its width.</p>
     <p><strong>Ignore spacing</strong> matches across spaces and line breaks within a passage. <strong>Exact</strong> keeps printed spacing. Both are case sensitive. The transcription always retains printed line breaks.</p>
     <p><span class="uncertain">⟦글?⟧</span> marks a tentative reading, <span class="uncertain">⟦?⟧</span> one unreadable character and <span class="uncertain">⟦…⟧</span> an unreadable passage. Select the uncertainty count above the text to visit each marked reading.</p>
-    <p>Page filters use source filenames. “Reviewed” means two independent visual readings were compared against the scan. Historical spelling is retained. A reading can still contain errors.</p>
+    <p>Uncheck <strong>Reviewed pages only</strong> to browse scans still awaiting transcription. Search covers transcribed passages. Page filters use source filenames. “Reviewed” means two independent visual readings were compared against the scan. Historical spelling is retained. A reading can still contain errors.</p>
     <p><kbd>/</kbd> Search &nbsp; <kbd>←</kbd> <kbd>→</kbd> Change page &nbsp; <kbd>Esc</kbd> Close</p>
   </dialog>
 </body>

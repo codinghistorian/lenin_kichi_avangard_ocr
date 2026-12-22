@@ -51,6 +51,8 @@ input[type=search] { padding: 8px 10px 8px 36px; width: 100%; height: 42px; }
 .modes input:focus-visible + span { outline: 2px solid var(--accent); }
 .limits { display: grid; grid-template-columns: minmax(0,1.6fr) minmax(72px,1fr); gap: 10px; }
 .limits label { font-size: 12px; font-weight: 500; color: var(--muted); }
+.scope { font-size: 13px; display: flex; align-items: center; gap: 7px; cursor: pointer; }
+.scope input { accent-color: var(--accent); width: 16px; height: 16px; }
 select { margin-top: 5px; display: block; padding: 7px 5px; width: 100%; height: 35px; font-weight: 400; font-size: 13px; color: var(--ink); }
 .count { padding: 11px 19px; border-block: 1px solid var(--rule); background: var(--paper); font-size: 12px; color: var(--muted); }
 #matchPages { font-weight: 400; }

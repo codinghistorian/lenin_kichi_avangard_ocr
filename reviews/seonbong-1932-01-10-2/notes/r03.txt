@@ -1,0 +1,1 @@
+The space before 당면과업 is wider than the other spaces around the heavy headline type. Kept the solid dash after 검사위원회.

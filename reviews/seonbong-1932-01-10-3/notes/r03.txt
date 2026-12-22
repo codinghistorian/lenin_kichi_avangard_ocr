@@ -1,0 +1,1 @@
+The wide, regular gaps between the large headline types are represented as spaces.
