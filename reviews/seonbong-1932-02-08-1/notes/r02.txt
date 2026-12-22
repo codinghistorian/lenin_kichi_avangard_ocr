@@ -1,0 +1,1 @@
+Low opening and high closing quotes surround the Cyrillic between two Chinese characters.

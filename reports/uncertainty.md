@@ -2078,6 +2078,71 @@ Irregular dark notch in the top margin. The right edge has small tears and a lar
 
 - [r63 · line 1 · ⟦번?⟧](../viewer/index.html#seonbong-1932-01-26-4/r63/1) `본 사 ⟦번?⟧ 지`
 
+## Seonbong · 1932-02-08 · file page 1
+
+**r02** Broken thin verticals within the Cyrillic title.
+
+**r07** Ink fills the first characters beside the dotted price leaders.
+
+- [r07 · line 2 · ⟦일?⟧](../viewer/index.html#seonbong-1932-02-08-1/r07/1) `⟦일?⟧ 년 . . . . . 6원`
+**r08** First block of the last line is pale and incomplete.
+
+- [r08 · line 3 · ⟦와?⟧](../viewer/index.html#seonbong-1932-02-08-1/r08/1) `⟦와?⟧ 직업동맹원동변강쏘베트`
+**r09** Several letters of the small Russian heading lose their vertical strokes.
+
+**r12** Minute digit is faint. Ink drops out after 갈채 and before the stops on lines 8 and 20. A diagonal crease crosses the opening paragraphs.
+
+- [r12 · line 1 · ⟦5?⟧](../viewer/index.html#seonbong-1932-02-08-1/r12/1) `모쓰크바2월1일17시⟦5?⟧분에`
+- [r12 · line 7 · ⟦를?⟧](../viewer/index.html#seonbong-1932-02-08-1/r12/2) `수갈채⟦를?⟧ 받으면서 꼰페렌치야`
+- [r12 · line 8 · ⟦…⟧](../viewer/index.html#seonbong-1932-02-08-1/r12/3) `를개회하엿⟦…⟧。`
+- [r12 · line 20 · ⟦…⟧](../viewer/index.html#seonbong-1932-02-08-1/r12/4) `명백히알립니⟦…⟧。`
+**r13** Patchy horizontal loss at 수만의 and through the lines around 우리국가를. The block before 강도 is almost gone.
+
+- [r13 · line 7 · ⟦로?⟧](../viewer/index.html#seonbong-1932-02-08-1/r13/1) `급, 또는 수만의⟦로?⟧력대중들은`
+- [r13 · line 8 · ⟦계?⟧](../viewer/index.html#seonbong-1932-02-08-1/r13/2) `첫오년⟦계?⟧획의승리적 전개를보`
+- [r13 · line 32 · ⟦도?⟧](../viewer/index.html#seonbong-1932-02-08-1/r13/3) `일정한외국보호자들 지⟦도?⟧아래`
+- [r13 · line 37 · ⟦의?⟧](../viewer/index.html#seonbong-1932-02-08-1/r13/4) `얻어 장교가이드와 그⟦의?⟧강도`
+- [r13 · line 58 · ⟦싯?⟧](../viewer/index.html#seonbong-1932-02-08-1/r13/5) `전쟁사이의한계가 점점⟦싯?⟧어지`
+**r14** The rightmost block on line 23 is reduced to short stacked traces.
+
+- [r14 · line 1 · ⟦도?⟧](../viewer/index.html#seonbong-1932-02-08-1/r14/1) `군벌들의발⟦도?⟧ 위대한국민들의`
+- [r14 · line 19 · ⟦좀?⟧](../viewer/index.html#seonbong-1932-02-08-1/r14/2) `보다 ⟦좀?⟧약하엿읍니다。 그러나`
+- [r14 · line 23 · ⟦붙?⟧](../viewer/index.html#seonbong-1932-02-08-1/r14/3) `을 전개시키면서 한승리로⟦붙?⟧`
+**r15** Broken block after 길을 and a dark spot below 리 in the applause parenthesis.
+
+- [r15 · line 11 · ⟦침?⟧](../viewer/index.html#seonbong-1932-02-08-1/r15/1) `야 하겟읍니다。 ⟦침?⟧있는 쁘로`
+- [r15 · line 14 · ⟦빛?⟧](../viewer/index.html#seonbong-1932-02-08-1/r15/2) `레닌주의로 길을⟦빛?⟧의여주면서`
+**r16** Heavy ink merges the rightmost names on lines 8 and 9. A scratch crosses 같 and a dark patch touches 년 after 1931.
+
+- [r16 · line 8 · ⟦제?⟧](../viewer/index.html#seonbong-1932-02-08-1/r16/1) `까민쓰끼,까라쯔끼, 예누끼⟦제?⟧`
+- [r16 · line 9 · ⟦틴?⟧](../viewer/index.html#seonbong-1932-02-08-1/r16/2) `미르조안, 뿔론쓰끼,⟦틴?⟧진, ⟦랴?⟧`
+- [r16 · line 9 · ⟦랴?⟧](../viewer/index.html#seonbong-1932-02-08-1/r16/3) `미르조안, 뿔론쓰끼,⟦틴?⟧진, ⟦랴?⟧`
+- [r16 · line 12 · ⟦면?⟧](../viewer/index.html#seonbong-1932-02-08-1/r16/4) `⟦면?⟧⟦증?⟧꼬미씨야는 담과같이`
+- [r16 · line 12 · ⟦증?⟧](../viewer/index.html#seonbong-1932-02-08-1/r16/5) `⟦면?⟧⟦증?⟧꼬미씨야는 담과같이`
+- [r16 · line 19 · ⟦맞?⟧](../viewer/index.html#seonbong-1932-02-08-1/r16/6) `⟦맞?⟧엇다。 대표들과 긔자출석인`
+**r18** Interrupted horizontal stroke above the last square final.
+
+**r19** Thin impression in the block before 통첩 and in the second block of 이에대하여.
+
+- [r19 · line 5 · ⟦제?⟧](../viewer/index.html#seonbong-1932-02-08-1/r19/1) `대사에⟦제?⟧통첩을보내엿는데 그`
+**r20** The 다 immediately following 있 on the last line is very faint.
+
+**r21** Curved hairline beside 양.
+
+**r22** Broken strokes after 로얀으 and heavy filling at the ends of lines 5 and 14.
+
+- [r22 · line 3 · ⟦헤?⟧](../viewer/index.html#seonbong-1932-02-08-1/r22/1) `워하여 로얀도시 (⟦헤?⟧난성에있`
+- [r22 · line 5 · ⟦원?⟧](../viewer/index.html#seonbong-1932-02-08-1/r22/2) `무대신—호이닌,외무대신로⟦원?⟧`
+- [r22 · line 8 · ⟦낀?⟧](../viewer/index.html#seonbong-1932-02-08-1/r22/3) `한과완⟦낀?⟧웨이는 남경정부가다`
+- [r22 · line 14 · ⟦거?⟧](../viewer/index.html#seonbong-1932-02-08-1/r22/4) `동시에일본주권은 남경과⟦거?⟧딱`
+**r23** Partial loss on the left of 된.
+
+**r24** Open, pale top on the second digit of the number before 척 on line 10.
+
+- [r24 · line 10 · ⟦9?⟧](../viewer/index.html#seonbong-1932-02-08-1/r24/1) `쓰크섬에 3⟦9?⟧척의북미합중국군`
+**r26** Uneven impression of 2306 and a blank inside the French troop figure.
+
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
