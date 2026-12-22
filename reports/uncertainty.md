@@ -364,6 +364,64 @@ The introduction mentions 19 districts. Only 18 data rows are visible below the 
 - [r21 · line 6 · ⟦등?⟧](../viewer/index.html#seonbong-1932-01-12-3/r21/3) `력의 수량님금제와 상급제⟦등?⟧`
 - [r21 · line 11 · ⟦스?⟧](../viewer/index.html#seonbong-1932-01-12-3/r21/4) `지어진 수치⟦스?⟧러운 실례에의`
 
+## Seonbong · 1932-01-12 · file page 4
+
+**r01** A tear obscures the issue number and a crease touches the folio.
+
+- [r01 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-4/r01/1) `一九三二년一월一二일	선 봉	⟦…⟧⟦6?⟧ (六九一호)	— ⟦4?⟧`
+- [r01 · line 1 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-12-4/r01/2) `一九三二년一월一二일	선 봉	⟦…⟧⟦6?⟧ (六九一호)	— ⟦4?⟧`
+- [r01 · line 1 · ⟦4?⟧](../viewer/index.html#seonbong-1932-01-12-4/r01/3) `一九三二년一월一二일	선 봉	⟦…⟧⟦6?⟧ (六九一호)	— ⟦4?⟧`
+- [r05 · line 2 · ⟦제?⟧](../viewer/index.html#seonbong-1932-01-12-4/r05/1) `하바롭쓰크시구역 새⟦제?⟧렌 동원부리가다를조직하엿으며;`
+**r06** Faint ink affects a personal name on line 36.
+
+- [r06 · line 36 · ⟦송?⟧](../viewer/index.html#seonbong-1932-01-12-4/r06/1) `위하여 박⟦송?⟧세, 로영달,`
+**r07** Ink loss affects the amount, short words and a numeral in the lower half.
+
+- [r07 · line 22 · ⟦2?⟧](../viewer/index.html#seonbong-1932-01-12-4/r07/1) `있는감자⟦2?⟧000뿌드로 로농통신`
+- [r07 · line 23 · ⟦자?⟧](../viewer/index.html#seonbong-1932-01-12-4/r07/2) `긔⟦자?⟧ 붉은곡물수레를 조직하`
+- [r07 · line 33 · ⟦5?⟧](../viewer/index.html#seonbong-1932-01-12-4/r07/3) `번꼰꾸르쓰진행을 ⟦5?⟧일에 한`
+- [r07 · line 36 · ⟦게?⟧](../viewer/index.html#seonbong-1932-01-12-4/r07/4) `을 굳⟦게?⟧맹약하엿다。`
+- [r10 · line 4 · ⟦픽?⟧](../viewer/index.html#seonbong-1932-01-12-4/r10/1) `탄산업이 있는구역에서 ⟦픽?⟧확`
+- [r13 · line 26 · ⟦늠?⟧](../viewer/index.html#seonbong-1932-01-12-4/r13/1) `알⟦늠?⟧ 석탄광에와 사할린원유`
+- [r14 · line 3 · ⟦학?⟧](../viewer/index.html#seonbong-1932-01-12-4/r14/1) `처소와 어업소의⟦학?⟧상으로⟦후?⟧원`
+- [r14 · line 3 · ⟦후?⟧](../viewer/index.html#seonbong-1932-01-12-4/r14/2) `처소와 어업소의⟦학?⟧상으로⟦후?⟧원`
+**r21** The first paragraph has faded numerals and uneven ink after the amount.
+
+- [r21 · line 4 · ⟦3?⟧](../viewer/index.html#seonbong-1932-01-12-4/r21/1) `오년계획 결정적⟦3?⟧년의 공채`
+- [r21 · line 5 · ⟦것?⟧](../viewer/index.html#seonbong-1932-01-12-4/r21/2) `권을 50밀리온의⟦것?⟧을 개인농`
+**r22** Punctuation and several numerals have partly vanished from lines 12–15.
+
+- [r22 · line 12 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-12-4/r22/1) `되여있는가⟦?⟧ 중앙모쁘르로붙`
+- [r22 · line 13 · ⟦0?⟧](../viewer/index.html#seonbong-1932-01-12-4/r22/2) `어우리변강에준 수자는 7⟦0?⟧만`
+- [r22 · line 15 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-12-4/r22/3) `787⟦?⟧5원이다이러함에불구하고`
+- [r23 · line 3 · ⟦꼭?⟧](../viewer/index.html#seonbong-1932-01-12-4/r23/1) `를 ⟦꼭?⟧실행하자고 결정하엿다。`
+**r24** Part of the receipt instructions in line 18 is nearly blank.
+
+- [r24 · line 18 · ⟦이?⟧](../viewer/index.html#seonbong-1932-01-12-4/r24/1) `수증을 맡을것⟦이?⟧며 이영수⟦?⟧모`
+- [r24 · line 18 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-12-4/r24/2) `수증을 맡을것⟦이?⟧며 이영수⟦?⟧모`
+- [r27 · line 1 · ⟦건?⟧](../viewer/index.html#seonbong-1932-01-12-4/r27/1) `변강 사회주의⟦건?⟧설에서의`
+- [r27 · line 10 · ⟦4?⟧](../viewer/index.html#seonbong-1932-01-12-4/r27/2) `하여, 이미⟦4?⟧개학생이 100원`
+- [r31 · line 1 · ⟦민?⟧](../viewer/index.html#seonbong-1932-01-12-4/r31/1) `야깝을⟦민?⟧까구역 목재산업`
+- [r31 · line 2 · ⟦치?⟧](../viewer/index.html#seonbong-1932-01-12-4/r31/2) `경리긔관내 제일우⟦치?⟧스드까21`
+- [r32 · line 2 · ⟦통?⟧](../viewer/index.html#seonbong-1932-01-12-4/r32/1) `동력의류⟦통?⟧과 힘있게투쟁할것`
+- [r32 · line 3 · ⟦듧?⟧](../viewer/index.html#seonbong-1932-01-12-4/r32/2) `3. 매일여⟦듧?⟧시동안을 로`
+- [r35 · line 10 · ⟦스?⟧](../viewer/index.html#seonbong-1932-01-12-4/r35/1) `일본군대가 쑤이⟦스?⟧순의 북방`
+**r37** A diagonal split crosses line 5. Damage at the right edge removes the ends of lines 4–6.
+
+- [r37 · line 3 · ⟦적?⟧](../viewer/index.html#seonbong-1932-01-12-4/r37/1) `의 고려인및중국인공산주의⟦적?⟧`
+- [r37 · line 4 · ⟦도?⟧](../viewer/index.html#seonbong-1932-01-12-4/r37/2) `단체를폭로하엿다。 재판⟦도?⟧⟦…⟧`
+- [r37 · line 4 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-4/r37/3) `단체를폭로하엿다。 재판⟦도?⟧⟦…⟧`
+- [r37 · line 5 · ⟦공?⟧](../viewer/index.html#seonbong-1932-01-12-4/r37/4) `이 벌서많은 ⟦공?⟧산주의자들⟦…⟧`
+- [r37 · line 5 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-4/r37/5) `이 벌서많은 ⟦공?⟧산주의자들⟦…⟧`
+- [r37 · line 6 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-4/r37/6) `살되엿으며, 이들의집에⟦…⟧`
+**r38** The tear at the right edge reaches the punctuation of the boxed heading.
+
+- [r38 · line 1 · ⟦,?⟧](../viewer/index.html#seonbong-1932-01-12-4/r38/1) `모든모쁘르구역⟦,?⟧`
+**r46** The left of the Russian imprint and a numeral on the second line are faint.
+
+- [r46 · line 1 · ⟦г.?⟧](../viewer/index.html#seonbong-1932-01-12-4/r46/1) `⟦г.?⟧ Хабаровск, Дальполиграфтрест, т.-лит. № 2, ул. Льва Толстого`
+- [r46 · line 2 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-12-4/r46/2) `№ 4⟦6?⟧ Заказ № 4006. Дальлит № 1. Тираж 11.000`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
@@ -524,6 +582,25 @@ The lower photograph has a caption set vertically from right to left. The figure
 - [r13 · line 42 · ⟦빼?⟧](../viewer/index.html#lenin_kichi-1952-01-03-4/r13/2) `자본주의 멍에를 ⟦빼?⟧서던`
 **r14** Some right-edge characters are lightly speckled, most notably in the last paragraph.
 
+
+## Lenin Kichi · 1952-01-04 · file page 1
+
+**r01** Faint, fragmentary marks appear before the underlined slogan and above a separate rule. Similar traces appear at the far right over the contents.
+
+**r11** Dark patches along the left edge affect several line starts, especially lines 17–19. Ink partly joins the strokes after 높 on line 37.
+
+- [r11 · line 37 · ⟦이?⟧](../viewer/index.html#lenin_kichi-1952-01-04-1/r11/1) `을 높⟦이?⟧엇다. 이에 있어 몇`
+**r16** A broken opening parenthesis appears before 성과 on line 11 without a visible closing mark.
+
+**r17** A short diagonal crosses the date’s final point.
+
+**r19** The vowel bar and lower strokes meet in the first syllable of the name on line 8.
+
+- [r19 · line 8 · ⟦눌?⟧](../viewer/index.html#lenin_kichi-1952-01-04-1/r19/1) `⟦눌?⟧라민 동무는 야늬꾸르간구`
+**r26** The teacher’s first initial is broken and the first syllable of the credit has joined strokes.
+
+- [r26 · line 3 · ⟦그?⟧](../viewer/index.html#lenin_kichi-1952-01-04-1/r26/1) `그림에는: 축산학 강실. 교원 ⟦그?⟧. 이. 로쎄브가 제이`
+- [r26 · line 5 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-04-1/r26/2) `경.	⟦따?⟧쓰쁘레쓰글리세.`
 
 ## Lenin Kichi · 1952-03-05 · file page 3
 

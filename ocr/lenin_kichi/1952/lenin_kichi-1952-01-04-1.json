@@ -1,0 +1,405 @@
+{
+  "counts": {
+    "a": 25,
+    "b": 25,
+    "disputed": 16,
+    "final": 25,
+    "nontext": 1,
+    "paired": 25,
+    "tentative": 4,
+    "text": 25
+  },
+  "date": "1952-01-04",
+  "frame": 1,
+  "git_blob": "8a64c24a508db23101f195d9d9734d37e5964ab8",
+  "height": 4554,
+  "id": "lenin_kichi-1952-01-04-1",
+  "image": "reviewed/lenin_kichi-1952-01-04-1.png",
+  "image_sha256": "cbfbc2a5a0c9ae21e81ce9ce8967f552edee4772b192025787b41d2851cd64d4",
+  "page": 1,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        85,
+        33,
+        1021,
+        85
+      ],
+      "damage": "Faint, fragmentary marks appear before the underlined slogan and above a separate rule. Similar traces appear at the far right over the contents.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계 쁘롤레따리들은 단합하라!"
+    },
+    {
+      "bbox": [
+        0,
+        125,
+        1140,
+        414
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r02",
+      "kind": "masthead",
+      "marks": [],
+      "text": "레닌기치\nЛЕНИН КИЧИ"
+    },
+    {
+      "bbox": [
+        1162,
+        38,
+        355,
+        500
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "발행 제 15년\n№ 3(1955)\n1952년\n정월 4 일\n금 요 일"
+    },
+    {
+      "bbox": [
+        24,
+        555,
+        713,
+        168
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "카사흐쓰딴 공산당(볼) 크슬오\n르다 주위원회 및 시위원회, 로\n력자 대의원 주쏘베트 기관지"
+    },
+    {
+      "bbox": [
+        764,
+        556,
+        735,
+        170
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "Орган Кзыл-Ординского обкома,\nгоркома КП(б)К и облсовета депутатов\nтрудящихся"
+    },
+    {
+      "bbox": [
+        13,
+        725,
+        1486,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "15-й год издания\t4 января 1952 г. пятница\tцена 20 коп."
+    },
+    {
+      "bbox": [
+        2031,
+        85,
+        739,
+        116
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "headline",
+      "marks": [],
+      "text": "오 늘 호 에 는:"
+    },
+    {
+      "bbox": [
+        1580,
+        211,
+        796,
+        556
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "contents",
+      "marks": [],
+      "text": "기오도 통신사 주필 기이시 이\n와모도 씨 귀하; 고병호——„광동\n꼼무나“ 꼴호스의 께ㄴ드르 지단(제\n일면).\n김 알렉싼드르——심중한 주목\n이 요구되는 가축과동준비; 우. 비\n쎄ㅁ바예브——문명적 쏘베트 상업을\n위하여; 베끼세브——뜨락또르 수선\n속도를 지연시기는 까라께드께ㄴ 엠\n떼쓰(제이면)."
+    },
+    {
+      "bbox": [
+        2384,
+        216,
+        794,
+        555
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "contents",
+      "marks": [],
+      "text": "아까제미크 이.야꾸쓰낀, 농학사\n쁘. 체르노마스—— 꼴호스들에서의\n겨울 일들(제삼면).\n조선 인민군 병사들과 장교들\n에게 보낸 김일성의 신년축하문;\n중국 인민지원병들에게 보낸 팽데\n훼 장관의 신년축하문; 조선 인민\n군 총사령부 보도; 예기뻬트의 수\n상 나하쓰—빠사의 성명(제사면)."
+    },
+    {
+      "bbox": [
+        139,
+        826,
+        938,
+        241
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "headline",
+      "marks": [],
+      "text": "초급당단체의 역할을\n높 이 라"
+    },
+    {
+      "bbox": [
+        0,
+        1072,
+        638,
+        3458
+      ],
+      "damage": "Dark patches along the left edge affect several line starts, especially lines 17–19. Ink partly joins the strokes after 높 on line 37.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦이?⟧",
+          "offset": 521
+        }
+      ],
+      "text": "쏘베트 국가는 공산주의\n에루 향하여 꾸준히 나아간\n다. 공산주의 건설상 어떠한\n승리에서던지 레닌—쓰딸린당\n의 위대한 고취적, 동원적\n및 조직적 역할이 뚜렷하게\n표현된다. 볼세위크적 지도의\n력량과 막능당성은 대중과의\n긴밀한 련락에 있으며 로력\n자들의 기본적 리해를 표현\n하며 또는 쏘베트 제도의\n생명적 기초로 되는 공산당\n의 정책을 인민이 일치하게\n지지함에 있다.\n당은, 인민경제 및 문화\n건설상 지도의 전체 다방면\n적 활동에서, 당의 기본을 일\n우고 있는 초급 당단체들에\n의탁한다. 초급 당단체들은\n로동자, 농민 및 인쩰리겐\n치야 대중을 당의 지도기관\n들과 더브러 련결시긴다.\n초급 당단체의 과업은, 당\n의 결정을 실생활에 실천함\n에 있어 대중속에서 선동사\n업과 조직자적 역할을 행하며\n생산계획 실행을 위한 투쟁\n에 대중을 동원하며 로력규\n률을 공고히하며 사회주의\n경쟁을 전개함에 있는것\n이다.\n우리 주내 꼴호스 및 기\n업소내의 수다한 당단체들은\n자기앞에 제기된 과업을 실\n현하면서 생산계획 실행을\n위한 투쟁에서 자기의 역할\n을 높⟦이?⟧엇다. 이에 있어 몇\n몇 초급당단체들의 사업을\n실례로 말할수있다.\n카살리구역 엥겔쓰 꼴호\n스내 초급 당단체( 비서 오\n라슴베또브 동무)는 꼴호스\n생산에서 자기의 영향을 더\n욱 강화하엿다. 당단체는\n꼴호스의 경제생활을 깊이\n연구하며 생활상 적절한 문\n제들을 당회의에서 제때에\n토의한다. 당원들의 힘을 생\n산의 주요부문—농작업과 축\n산업에 정당히 배정하엿으며\n꼴호스원들 사이에서의 그들\n의 선봉적 역할을 높이엇\n다. 실무적 사업은 꼴호스로\n하여금 작년에 제때에 추수\n를 진행하며 국정 곡물납부\n계획을 실행하며 공유축산업\n발전 삼개년 계획과 축산품\n납부계획을 실행케 하엿다.\n야늬꾸르간구역 레닌 꼴\n호스내 당단체( 비서 오날\n바예브 동무) 의 사업을 또한\n례거할수 있다. 그는 꼴호스\n경리사업에 대한 당적 감시\n를 강화하며 생산에서 당원"
+    },
+    {
+      "bbox": [
+        639,
+        1072,
+        636,
+        3451
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "들의 역할을 상당히 제고시\n기엇다. 당단체에 소속된 공\n산당원 34명중에서 15명은\n농작업에서, 14명은 축산업에\n서 일하는바, 그들은 자체의\n실제 모범으로써 군중을 인\n솔한다. 결과에 꼴호스는 작\n년에 국정 곡물납부 계획을\n실행하엿으며 축산업 발전에\n서도 훌륭한 표시점을 달성하\n엿다. 당단체는 꼴호스 경리\n중앙 정비사업에도 최대 주\n목을 가한다. 마즈막 량년간\n에만 하여도 촌중에는 중학\n교, 꼴호스 사무실, 구락부,\n제분소들이 일어섯고 25좌의\n꼴호스원 주택이 신축되엇다.\n이와같은 량호한 사업은\n치일리구역 „선봉“, „카사흐\n쓰딴 30주년“ 꼴호스 및 기\n타 구역 여러 꼴호스와 생\n산기업소들에서도 볼수있다.\n그러나 유감이지만 주내\n허다한 꼴호스, 기업소내 당\n단체들의 사업은 아직 불만\n족한 상태에 있다.\n쓰딸린 동무는, 경리사업\n상 성과, 그의 견고성과 장\n구성은 전혀 당—조직사업과\n당—정치사업 성과에 달리엇\n다는것을 우리에게 항상 가\n르친다.\n초급 당단체들은 반드시\n대중속에서의 정치사업 수준\n을 백방으로 높이며 볼세위\n크적 비판과 자기비판을 힘있\n게 전개하며 로력과 공유에\n대한 공산주의적 관계의 정\n신으로 대중을 교양하여야\n할것이다. 각개 당단체는 열\n정이 끓어넘치는 그런 생활속\n에서 살어가야 할것이니, 대\n중과의 련락을 더욱더 튼튼히\n하며 각 생산우차쓰크, 각개\n로력자에게 자기의 영향을 주\n입하여야 할것이다. 더욱히\n당원들의 선봉적 역할을 높\n이면서 각개 기업소, 꼴호스\n의 생산계획 실행을 절대 보\n장할것이다.\n기업소 및 꼴호스내 초\n급 당단체의 사업수준을 제\n고함에는 시 및 구역당위원\n회측의 일상적 지도가 요구\n된다. 당위원회들은 각개 초\n급 당단체들의 사업상 특수\n조건들을 참작하여 그들의\n과업과 요구에 맞후어 구체\n적으로 지도하며 유효한 방\n조를 줌으로써 꼴호스, 기업\n소 생활에서의 초급 당단체\n의 역할을 가일층 제고함에\n중심적 주목을 돌릴것이다."
+    },
+    {
+      "bbox": [
+        1457,
+        832,
+        816,
+        107
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "dateline",
+      "marks": [],
+      "text": "모쓰크와, 십이월 31일. 동경"
+    },
+    {
+      "bbox": [
+        1423,
+        939,
+        1597,
+        105
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "기오도 통신사 주필 기이시 이와모도 씨 귀하"
+    },
+    {
+      "bbox": [
+        1300,
+        1055,
+        910,
+        994
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "존경하옵는 기이시 이와모도 씨여!\n나는, 일본인민에게 신년교서를 보내달\n라는 귀하의 요청을 받앗습니다.\n쏘베트 활동가들에게는, 외국 수상\n이 타국 인민에게 자기의 지망을 고\n하는 그런 전습이 없습니다. 그러하지\n만 외국의 점령으로 인하여 고란중에\n빠진 일본 인민에게 향한 쏘련 인민\n의 심각한 동정은 나로하여금 규정례\n외로서 귀하의 요청을 만족시기지 않\n을수 없게합니다.\n나는 일본 인민의 자유와 행복을\n지원하며 또 자기 조국의 독립을 위\n한 그의 강의한 투쟁에서 원만한 성과\n가 있기를 지원한다는것을 일본 인민에게\n전하여 주시기를 비나이다.\n쏘련 .인민들은 과거에 외국의 점\n령 즉 거기에 일본 제국주의자들도 참"
+    },
+    {
+      "bbox": [
+        2265,
+        1054,
+        917,
+        995
+      ],
+      "damage": "A broken opening parenthesis appears before 성과 on line 11 without a visible closing mark.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "가하엿던 그 점령의 무서운 재변을 자\n체로 체험하엿습니다. 그러므로 그들은\n일본 인민의 고란을 잘 리해하고 따\n라서 일본 인민에게 무한히 동정하며\n또한 그당시에 쏘련 인민들이 도득한\n것과 같이 일본 인민도 역시 자기 조국의\n갱생과 독립을 도득하리라고 믿습니다.\n일본 로동자들이 실업과 낮은 임\n금에서 해탈되며 일용품의 높은 가격\n을 숙청하며 또한 평화를 유지하기 위\n한 투쟁에서 (성과가 있기를 지원합\n니다.\n전체 일본 인민과 그의 인쩰리겐\n치야들에게, 일본 민주주의 력량들의 완\n전한 승리와 전국 경제생활의 발흥과\n민족적 문화, 과학, 예술의 번영에서와\n또는 평화를 유지하기 위한 투쟁에서의\n성과가 있기를 지원합니다."
+    },
+    {
+      "bbox": [
+        1953,
+        2060,
+        757,
+        189
+      ],
+      "damage": "A short diagonal crosses the date’s final point.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "byline",
+      "marks": [],
+      "text": "이. 쓰딸린 경구\n1951년 십이월 31일."
+    },
+    {
+      "bbox": [
+        1290,
+        2316,
+        597,
+        107
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "우수한 끼노 메하니크"
+    },
+    {
+      "bbox": [
+        1283,
+        2426,
+        621,
+        658
+      ],
+      "damage": "The vowel bar and lower strokes meet in the first syllable of the name on line 8.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦눌?⟧",
+          "offset": 112
+        }
+      ],
+      "text": "1951년도에 주내 방목장\n들의 축산업 일군들을 위하\n여 모도 영화 2400번을 상\n영하엿다. 1951년도에 강왈문\n동무는 까르막치구역 꼴호스\n들의 방목장 일군들을 위하\n여 영화 192번을 상영하엿고\n⟦눌?⟧라민 동무는 야늬꾸르간구\n역 방목장 일군들을 위하여\n전 일년간에 영화 200번을\n상영하엿다."
+    },
+    {
+      "bbox": [
+        1410,
+        3085,
+        479,
+        89
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "byline",
+      "marks": [],
+      "text": "—느. 쓰떼빠노브—"
+    },
+    {
+      "bbox": [
+        2081,
+        2312,
+        845,
+        218
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "headline",
+      "marks": [],
+      "text": "«광동꼼무나» 꼴호스의\n껜 드 르 지 단"
+    },
+    {
+      "bbox": [
+        1911,
+        2536,
+        628,
+        635
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "쩨렌—우샤크구역 „광동\n꼼무나“ 꼴호스는 1951년봄에\n처음으로 께ㄴ드르 묘종 14가\n와 생산농장 3,6가를 경작하\n엿다.\n께ㄴ드르 재배 브리가다\n는 농학기사 허가이 동무의\n실무적 방조하에서 양호한\n결과를 도득하엿다.\n생산농장 3,6가에 612천"
+    },
+    {
+      "bbox": [
+        2546,
+        2535,
+        637,
+        1910
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "대를 옴기엇는데 죄다 잘 자\n랏으며 묘종 14가의 매가에\n는 3,5밀리온대가 섯다.\n께ㄴ드르 묘종 줄기의 직\n경은 5밀리메뜨르며 뿌리 길\n이는 35—50싼찌메뜨르에 달\n한다.\n이와같은 양호한 결과를\n도득함에 있어서 브리가지르\n박용석 동무와 분조장—리\n꼰쓰딴찐, 황금덕, 리사순등\n동무들의 역할이 크엇다. 이\n동무들은 로력을 옳게 조직\n하엿으며 농학에 의하여 께ㄴ\n드르 성숙에 적당한 조건들\n을 보장하엿던것이다.\n꼴호스는 1952년도에 께ㄴ\n드르 생산농장 130가와 묘종\n13가를 경작할것을 경영한\n다. 벌서 께ㄴ드르 재배 브\n리가다 하나를 더 조직하엿\n는바 그에는 단원 62명을 배\n속하엿다.\n께ㄴ드르 파종준비에 있\n어 적지않은 일을 수행하엿\n다. 143가를 질적으로 추경\n하엿으며 2860똔의 지방비료\n를 준비하엿는바 그중에서\n1500똔은 밭에 운반하엿다.\n„광동꼼무나“ 꼴호스는\n께ㄴ드르 재배에 있어 큰 전\n망을 가지엇다."
+    },
+    {
+      "bbox": [
+        2797,
+        4447,
+        303,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "byline",
+      "marks": [],
+      "text": "—고병호—"
+    },
+    {
+      "bbox": [
+        1289,
+        4196,
+        1258,
+        327
+      ],
+      "damage": "The teacher’s first initial is broken and the first syllable of the credit has joined strokes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "caption",
+      "marks": [
+        {
+          "mark": "⟦그?⟧",
+          "offset": 57
+        },
+        {
+          "mark": "⟦따?⟧",
+          "offset": 107
+        }
+      ],
+      "text": "야로쓸라블리. 꼴호스 지도인재 양성학교에서는\n200명 이상이 공부한다.\n그림에는: 축산학 강실. 교원 ⟦그?⟧. 이. 로쎄브가 제이\n학년 학생들과 더브러 „소“에 대한 과정을 츠리는 광\n경.\t⟦따?⟧쓰쁘레쓰글리세."
+    }
+  ],
+  "sha256": "bd457d2787a4ac51f25ce0e929e37ed2cfbb4a352b6c791ae6073427841a6a1c",
+  "source": "lenin_kichi/1952/1952-01-04-01.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3198
+}

@@ -1,0 +1,1 @@
+The day number 4 has conspicuous white space on both sides, including before 일. Keep those spaces in the date box.

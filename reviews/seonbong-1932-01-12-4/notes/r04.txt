@@ -1,0 +1,1 @@
+The printed exclamation mark is separated from the percent sign by a short gap.

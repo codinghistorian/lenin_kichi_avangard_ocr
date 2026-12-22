@@ -1,0 +1,1 @@
+The type leaves a small gap before the exclamation mark.

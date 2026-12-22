@@ -1,0 +1,13 @@
+{
+  "damage": {
+    "r01": "A tear obscures the issue number and a crease touches the folio.",
+    "r06": "Faint ink affects a personal name on line 36.",
+    "r07": "Ink loss affects the amount, short words and a numeral in the lower half.",
+    "r21": "The first paragraph has faded numerals and uneven ink after the amount.",
+    "r22": "Punctuation and several numerals have partly vanished from lines 12–15.",
+    "r24": "Part of the receipt instructions in line 18 is nearly blank.",
+    "r37": "A diagonal split crosses line 5. Damage at the right edge removes the ends of lines 4–6.",
+    "r38": "The tear at the right edge reaches the punctuation of the boxed heading.",
+    "r46": "The left of the Russian imprint and a numeral on the second line are faint."
+  }
+}

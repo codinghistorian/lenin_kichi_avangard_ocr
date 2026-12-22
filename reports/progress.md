@@ -2,14 +2,14 @@
 
 329 tracked scans across 103 issue dates. 6 scans are in the pilot.
 
-329 source files have released images. 18 of 329 released frames have a current coverage check.
+329 source files have released images. 20 of 329 released frames have a current coverage check.
 
 ## Source coverage
 
 | Newspaper | Year | Files | OCR reviewed | Dates | Dates with page gaps |
 |---|---|---:|---:|---:|---:|
-| Seonbong | 1932 | 68 | 9 | 17 | 0 |
-| Lenin Kichi | 1952 | 235 | 8 | 71 | 30 |
+| Seonbong | 1932 | 68 | 10 | 17 | 0 |
+| Lenin Kichi | 1952 | 235 | 9 | 71 | 30 |
 | Lenin Kichi | 1953 | 26 | 1 | 15 | 13 |
 
 Gaps describe numbers absent from filenames between page 1 and the greater of 4 or the highest supplied page. Actual issue lengths are unverified.
@@ -25,7 +25,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | seonbong-1932-01-12-1 | reviewed | 18 | 18 | 18 | 18 | 14 / 18 | 60 | 3 | 8 |
 | seonbong-1932-01-12-2 | reviewed | 20 | 20 | 20 | 20 | 16 / 20 | 26 | 1 | 1 |
 | seonbong-1932-01-12-3 | reviewed | 22 | 22 | 22 | 22 | 17 / 22 | 22 | 0 | 5 |
-| seonbong-1932-01-12-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
+| seonbong-1932-01-12-4 | reviewed | 46 | 46 | 46 | 46 | 31 / 46 | 30 | 3 | 4 |
 | seonbong-1932-01-14-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | seonbong-1932-01-14-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | seonbong-1932-01-14-3 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
@@ -93,7 +93,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1952-01-03-2 | reviewed | 17 | 17 | 17 | 17 | 12 / 17 | 8 | 0 | 0 |
 | lenin_kichi-1952-01-03-3 | reviewed | 15 | 15 | 15 | 15 | 8 / 15 | 11 | 0 | 0 |
 | lenin_kichi-1952-01-03-4 | reviewed | 18 | 18 | 18 | 18 | 12 / 18 | 4 | 0 | 0 |
-| lenin_kichi-1952-01-04-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
+| lenin_kichi-1952-01-04-1 | reviewed | 25 | 25 | 25 | 25 | 16 / 25 | 4 | 0 | 0 |
 | lenin_kichi-1952-01-04-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-01-04-3 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-01-04-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
@@ -347,8 +347,8 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1953-07-19-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-09-23-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-11-07-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
-| Total | — | 360 | 360 | 360 | 360 | 275 / 360 | 307 | 16 | 33 |
+| Total | — | 431 | 431 | 431 | 431 | 322 / 431 | 341 | 19 | 37 |
 
-Readings differ on 76.4% of paired regions. This measures disagreement, not transcription accuracy.
+Readings differ on 74.7% of paired regions. This measures disagreement, not transcription accuracy.
 
 Page files include only reconciled passages. Issue and newspaper text includes only pages with a current coverage check. A changed check requires a new visual review.

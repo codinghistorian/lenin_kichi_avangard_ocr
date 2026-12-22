@@ -1,0 +1,1 @@
+The small gaps before the punctuation on lines 2, 6 and 8 are narrower than the word spaces. Kept the semicolons with the preceding words. Line 3 has a separate ㄴ after 께, line 7 has a separate square ㅁ after 쎄, and line 9 ends the place name with a separate ㄴ. The ㄱ in 지연시기는 is visible.
