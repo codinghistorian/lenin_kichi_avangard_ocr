@@ -1219,6 +1219,73 @@ Irregular paper edges, a top-center abrasion, and a broad shadow along the right
 - [r48 · line 1 · ⟦ч.?⟧](../viewer/index.html#seonbong-1932-01-18-4/r48/1) `г. Хабаровск, Дальполиграфтрест, ⟦ч.?⟧-лит. № 2, ул. Льва Толстого`
 - [r48 · line 2 · ⟦96?⟧](../viewer/index.html#seonbong-1932-01-18-4/r48/2) `№ 45. Заказ № 40⟦96?⟧. Дальлит № 1. Тираж 11.000`
 
+## Seonbong · 1932-01-20 · file page 1
+
+**r01** Ink merges around 자 and the following small block above the rule.
+
+- [r01 · line 1 · ⟦는?⟧](../viewer/index.html#seonbong-1932-01-20-1/r01/1) `세계무산자⟦는?⟧단결하라`
+**r02** The two leftmost blocks above the issue box have dark filled interiors.
+
+- [r02 · line 1 · ⟦발행?⟧](../viewer/index.html#seonbong-1932-01-20-1/r02/1) `⟦발행?⟧제구년`
+- [r05 · line 1 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-20-1/r05/1) `⟦1?⟧`
+**r09** The two currency sorts after 6 and 3 are heavily inked, especially on the right.
+
+- [r09 · line 2 · ⟦원?⟧](../viewer/index.html#seonbong-1932-01-20-1/r09/1) `일년 . . . . . 6⟦원?⟧`
+- [r09 · line 3 · ⟦원?⟧](../viewer/index.html#seonbong-1932-01-20-1/r09/2) `반년 . . . . . 3⟦원?⟧`
+**r14** A dark diagonal crease crosses the first numbered item. The shaded left edge obscures the start of line 23 and the type in 까 of 25일까지 is pale.
+
+- [r14 · line 17 · ⟦긔?⟧](../viewer/index.html#seonbong-1932-01-20-1/r14/1) `⟦긔?⟧자들은 다음과같은 근본문`
+- [r14 · line 21 · ⟦쏩?⟧](../viewer/index.html#seonbong-1932-01-20-1/r14/2) `없이 모든꼴호즈,⟦쏩?⟧호즈,개`
+- [r14 · line 23 · ⟦시?⟧](../viewer/index.html#seonbong-1932-01-20-1/r14/3) `⟦시?⟧하여야할것,`
+**r15** Light impressions in 궁 and in the line beginning 농업까 interrupt fine strokes.
+
+- [r15 · line 4 · ⟦궁?⟧](../viewer/index.html#seonbong-1932-01-20-1/r15/1) `과공급은 저축부분으로, ⟦궁?⟧벽`
+- [r15 · line 12 · ⟦다?⟧](../viewer/index.html#seonbong-1932-01-20-1/r15/2) `리가⟦다?⟧에까지 들여갈것이다。`
+- [r15 · line 14 · ⟦업까?⟧](../viewer/index.html#seonbong-1932-01-20-1/r15/3) `농⟦업까?⟧, 뜨락또르운전수,등록`
+**r17** The right flank of the first zero in 50.900 has a break.
+
+**r21** The left side of the block before 할 is mottled and partly filled.
+
+- [r21 · line 1 · ⟦늠?⟧](../viewer/index.html#seonbong-1932-01-20-1/r21/1) `이와⟦늠?⟧까구역 아누친나목`
+- [r21 · line 2 · ⟦판?⟧](../viewer/index.html#seonbong-1932-01-20-1/r21/2) `재산업경리기관의 ⟦판?⟧할인 니`
+- [r21 · line 5 · ⟦그?⟧](../viewer/index.html#seonbong-1932-01-20-1/r21/3) `기쉽다⟦그?⟧는 당국자들로붙어모`
+**r23** The first block of 계획 after 뜨르이다 on line 7 is faint.
+
+- [r26 · line 5 · ⟦무?⟧](../viewer/index.html#seonbong-1932-01-20-1/r26/1) `과 목재를⟦무?⟧질로동자로—329`
+**r28** The middle block of 통제가 and portions of the line beginning 문부 are faded.
+
+- [r28 · line 6 · ⟦제?⟧](../viewer/index.html#seonbong-1932-01-20-1/r28/1) `엿던까닭에 통⟦제?⟧가 불완전하`
+**r31** The vowel strokes in the second block of line 12 merge.
+
+- [r31 · line 12 · ⟦엇?⟧](../viewer/index.html#seonbong-1932-01-20-1/r31/1) `니⟦엇?⟧으며 또는 임금을받지않`
+**r33** Dark ink joins the lower strokes in the block before 어서 on line 9.
+
+- [r33 · line 2 · ⟦레?⟧](../viewer/index.html#seonbong-1932-01-20-1/r33/1) `는식료는 검은시⟦레?⟧가루로 매`
+- [r33 · line 9 · ⟦춥?⟧](../viewer/index.html#seonbong-1932-01-20-1/r33/2) `들마다 ⟦춥?⟧어서 일터으루나가`
+**r35** A pale abrasion near the right end of line 2 erases most of the block after 동 and part of the next one. Print is weak across 상부기관 and at the end of line 27.
+
+- [r35 · line 2 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-20-1/r35/1) `석한개만이있으나 그는동⟦?⟧⟦는?⟧`
+- [r35 · line 2 · ⟦는?⟧](../viewer/index.html#seonbong-1932-01-20-1/r35/2) `석한개만이있으나 그는동⟦?⟧⟦는?⟧`
+- [r35 · line 6 · ⟦숙?⟧](../viewer/index.html#seonbong-1932-01-20-1/r35/3) `고정치크루⟦숙?⟧크와 문맹퇴치학`
+- [r35 · line 22 · ⟦분?⟧](../viewer/index.html#seonbong-1932-01-20-1/r35/4) `되고있는사업부⟦분?⟧들을 새롭게`
+**r36** The lower strokes of the name just before the closing dash merge.
+
+- [r36 · line 2 · ⟦복?⟧](../viewer/index.html#seonbong-1932-01-20-1/r36/1) `사의특파원 —윤재⟦복?⟧—`
+**r41** The initial block of line 3 and several thin strokes in line 9 are unevenly inked.
+
+- [r41 · line 3 · ⟦엿?⟧](../viewer/index.html#seonbong-1932-01-20-1/r41/1) `⟦엿?⟧더니 정월에와서 10일동안에 14,5%가자란것이다`
+- [r41 · line 9 · ⟦지?⟧](../viewer/index.html#seonbong-1932-01-20-1/r41/2) `을⟦지?⟧급히실행시키어야된다。`
+**r42** A dark oblique mark lies to the right of 502 and 978. The last digit of 574 is faint.
+
+- [r42 · line 2 · ⟦써?⟧](../viewer/index.html#seonbong-1932-01-20-1/r42/1) `뽀⟦써?⟧예트    520    574    110,4    —`
+- [r42 · line 6 · ⟦깝?⟧](../viewer/index.html#seonbong-1932-01-20-1/r42/2) `그로제⟦깝?⟧으    6964    5185    74,5    168`
+**r43** A gray curved stain reaches the last column near 134. The leading digit of 39210 is faint.
+
+- [r43 · line 8 · ⟦엡?⟧](../viewer/index.html#seonbong-1932-01-20-1/r43/1) `야꼴⟦엡?⟧까    3396    1269    37,3    —`
+**r44** A slanting stroke fades into dark edge grain to the left of the oval.
+
+- [r44 · line 1 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-20-1/r44/1) `⟦1?⟧0`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.

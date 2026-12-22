@@ -1,0 +1,21 @@
+{
+  "damage": {
+    "r01": "Ink merges around \uc790 and the following small block above the rule.",
+    "r02": "The two leftmost blocks above the issue box have dark filled interiors.",
+    "r09": "The two currency sorts after 6 and 3 are heavily inked, especially on the right.",
+    "r14": "A dark diagonal crease crosses the first numbered item. The shaded left edge obscures the start of line 23 and the type in \uae4c of 25\uc77c\uae4c\uc9c0 is pale.",
+    "r15": "Light impressions in \uad81 and in the line beginning \ub18d\uc5c5\uae4c interrupt fine strokes.",
+    "r17": "The right flank of the first zero in 50.900 has a break.",
+    "r21": "The left side of the block before \ud560 is mottled and partly filled.",
+    "r23": "The first block of \uacc4\ud68d after \ub728\ub974\uc774\ub2e4 on line 7 is faint.",
+    "r28": "The middle block of \ud1b5\uc81c\uac00 and portions of the line beginning \ubb38\ubd80 are faded.",
+    "r31": "The vowel strokes in the second block of line 12 merge.",
+    "r33": "Dark ink joins the lower strokes in the block before \uc5b4\uc11c on line 9.",
+    "r35": "A pale abrasion near the right end of line 2 erases most of the block after \ub3d9 and part of the next one. Print is weak across \uc0c1\ubd80\uae30\uad00 and at the end of line 27.",
+    "r36": "The lower strokes of the name just before the closing dash merge.",
+    "r41": "The initial block of line 3 and several thin strokes in line 9 are unevenly inked.",
+    "r42": "A dark oblique mark lies to the right of 502 and 978. The last digit of 574 is faint.",
+    "r43": "A gray curved stain reaches the last column near 134. The leading digit of 39210 is faint.",
+    "r44": "A slanting stroke fades into dark edge grain to the left of the oval."
+  }
+}
