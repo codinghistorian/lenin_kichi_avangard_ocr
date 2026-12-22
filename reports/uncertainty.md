@@ -1376,6 +1376,56 @@ Irregular losses along the upper edge and pale angular patches above the running
 
 - [r25 · line 12 · ⟦원?⟧](../viewer/index.html#seonbong-1932-01-20-3/r25/1) `에게차려지는 자연품을⟦원?⟧만이`
 
+## Seonbong · 1932-01-20 · file page 4
+
+Irregular upper edge with tears above the running head. Dark outer right edge, with small holes beside the right column and imprint.
+
+**r02** Ink fills much of the second masthead character above the bottom loop.
+
+- [r02 · line 1 · ⟦봉?⟧](../viewer/index.html#seonbong-1932-01-20-4/r02/1) `선     ⟦봉?⟧`
+**r03** The horizontal mark before 월 survives as a few dark fragments.
+
+- [r03 · line 1 · ⟦一?⟧](../viewer/index.html#seonbong-1932-01-20-4/r03/1) `一九三二년 ⟦一?⟧월二十일`
+**r07** Between 특 and 히 on line 12 the left half of a type impression is nearly blank.
+
+- [r07 · line 12 · ⟦별?⟧](../viewer/index.html#seonbong-1932-01-20-4/r07/1) `꼴호즈로동력을 특⟦별?⟧히배치하`
+**r08** A diagonal scratch crosses the gap after 련쇄하여 in line 5.
+
+**r12** A broad dark streak crosses the middle of lines 9–13 and the first part of 사환군 is pale.
+
+**r17** The second block of the name beginning 니 on line 17 is blackened.
+
+- [r17 · line 17 · ⟦꼴?⟧](../viewer/index.html#seonbong-1932-01-20-4/r17/1) `니⟦꼴?⟧라이,대원들에 박`
+**r26** Pale print in the third block of line 5 and after 쓸료 on line 12.
+
+- [r26 · line 5 · ⟦번?⟧](../viewer/index.html#seonbong-1932-01-20-4/r26/1) `로긔⟦번?⟧주의적으로 생기는악경`
+- [r26 · line 12 · ⟦트?⟧](../viewer/index.html#seonbong-1932-01-20-4/r26/2) `쓸료⟦트?⟧가 몽이엿다。 안반긔자`
+- [r26 · line 13 · ⟦듭?⟧](../viewer/index.html#seonbong-1932-01-20-4/r26/3) `대표로야⟦듭?⟧동무가 오왓스며다`
+**r30** A diagonal break from line 14 meets a large dark patch erasing the ends of lines 15–18. Uneven impressions extend below it through the parenthesis and line 20.
+
+- [r30 · line 15 · ⟦정?⟧](../viewer/index.html#seonbong-1932-01-20-4/r30/1) `하여 10여조건의구체적결⟦정?⟧⟦…⟧`
+- [r30 · line 15 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-20-4/r30/2) `하여 10여조건의구체적결⟦정?⟧⟦…⟧`
+- [r30 · line 16 · ⟦하?⟧](../viewer/index.html#seonbong-1932-01-20-4/r30/3) `접수하는동시에 그를실행⟦하?⟧⟦…⟧`
+- [r30 · line 16 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-20-4/r30/4) `접수하는동시에 그를실행⟦하?⟧⟦…⟧`
+- [r30 · line 17 · ⟦청?⟧](../viewer/index.html#seonbong-1932-01-20-4/r30/5) `위하여 박와실리, 안⟦청?⟧⟦…⟧`
+- [r30 · line 17 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-20-4/r30/6) `위하여 박와실리, 안⟦청?⟧⟦…⟧`
+- [r30 · line 18 · ⟦이?⟧](../viewer/index.html#seonbong-1932-01-20-4/r30/7) `안청룡등세동무로써 레⟦이?⟧⟦…⟧`
+- [r30 · line 18 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-20-4/r30/8) `안청룡등세동무로써 레⟦이?⟧⟦…⟧`
+- [r30 · line 20 · ⟦새?⟧](../viewer/index.html#seonbong-1932-01-20-4/r30/9) `채,비행긔건조, 풍리⟦새?⟧고⟦몬?⟧을`
+- [r30 · line 20 · ⟦몬?⟧](../viewer/index.html#seonbong-1932-01-20-4/r30/10) `채,비행긔건조, 풍리⟦새?⟧고⟦몬?⟧을`
+**r34** Small broken strokes in the last group of place names on line 10.
+
+- [r34 · line 10 · ⟦따?⟧](../viewer/index.html#seonbong-1932-01-20-4/r34/1) `씬고, 초저수이, ⟦따?⟧⟦혜?⟧둥네군`
+- [r34 · line 10 · ⟦혜?⟧](../viewer/index.html#seonbong-1932-01-20-4/r34/2) `씬고, 초저수이, ⟦따?⟧⟦혜?⟧둥네군`
+**r43** Blank and mottled area at the beginning of the Cyrillic address before абаровск.
+
+- [r43 · line 2 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-20-4/r43/1) `⟦…⟧абаровск Шевченко 24`
+**r44** Thin and interrupted ink at the start of Ким.
+
+**r45** Heavy overlapping ink in the first and fourth blocks.
+
+- [r45 · line 1 · ⟦임?⟧](../viewer/index.html#seonbong-1932-01-20-4/r45/1) `⟦임?⟧ 시 책 임 주 필 김 진`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
