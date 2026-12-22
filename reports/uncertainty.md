@@ -2257,6 +2257,28 @@ Scattered speckles are densest along the upper left margin. Several horizontal b
 
 - [r26 · line 18 · ⟦략?⟧](../viewer/index.html#lenin_kichi-1952-01-11-2/r26/1) `들은 결코 자기의 침⟦략?⟧목적`
 
+## Lenin Kichi · 1952-01-11 · file page 3
+
+Speckles and a dark angular mark below the left end of the header rule are clear of the title.
+
+**r07** A dark diagonal blot crosses 때 and runs into 가 on the next line. A horizontal streak crosses the beginning of 있 near the bottom.
+
+**r08** A fine diagonal mark crosses the end of 첫번. A heavier black streak runs from 는 in 그는 down towards 조 in the telephone assembly passage.
+
+- [r08 · line 38 · ⟦깡?⟧](../viewer/index.html#lenin_kichi-1952-01-11-3/r08/1) `⟦깡?⟧패하게 생긴 청년 하나와`
+- [r09 · line 34 · ⟦밖?⟧](../viewer/index.html#lenin_kichi-1952-01-11-3/r09/1) `힌것을 알앗다. ⟦밖?⟧새는 일기`
+**r10** The high closing quote after 들엇네! is reduced to a small single mark. The quote near the end of line 39 is faint.
+
+- [r10 · line 23 · ⟦흥?⟧](../viewer/index.html#lenin_kichi-1952-01-11-3/r10/1) `⟦흥?⟧분된 히로시는 계속하여`
+- [r11 · line 27 · ⟦세?⟧](../viewer/index.html#lenin_kichi-1952-01-11-3/r11/1) `고 친구들은 리주⟦세?⟧이의 신`
+- [r11 · line 29 · ⟦세?⟧](../viewer/index.html#lenin_kichi-1952-01-11-3/r11/2) `보건대 리주⟦세?⟧이에게는 일본`
+- [r12 · line 24 · ⟦건?⟧](../viewer/index.html#lenin_kichi-1952-01-11-3/r12/1) `로동자들이 ⟦건?⟧운 재정으로`
+- [r15 · line 8 · ⟦쫓?⟧](../viewer/index.html#lenin_kichi-1952-01-11-3/r15/1) `거리에 ⟦쫓?⟧겨날가고 겁이나는`
+**r16** Heavy ink fills part of 명 in 명심 and the block after 날 on line 13. Several internal strokes run together.
+
+- [r16 · line 9 · ⟦꿀?⟧](../viewer/index.html#lenin_kichi-1952-01-11-3/r16/1) `구리고 ⟦꿀?⟧어앉는다. 그들은`
+- [r16 · line 13 · ⟦염?⟧](../viewer/index.html#lenin_kichi-1952-01-11-3/r16/2) `에는 년로한 날⟦염?⟧ 로동자,`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
