@@ -1,0 +1,1 @@
+회 and 의 are separated by over a full glyph width beneath the striped headline.

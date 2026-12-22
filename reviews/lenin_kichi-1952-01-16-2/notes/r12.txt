@@ -1,0 +1,1 @@
+Each character in 작 성 하 라 is separated by roughly another character width.

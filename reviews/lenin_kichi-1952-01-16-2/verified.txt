@@ -1,0 +1,8 @@
+sha256 3d96686f462b8d73d7fddaae4774f4245ddfc027514367bb0e27a54bc5be9461
+I inspected the 3210 by 4542 page in overview and checked the actual uncovered mask at 1800 pixels. I checked all 23 layout regions against full-resolution crops, with overlapping sections down the long columns. I found no unassigned type or text requiring a box change.
+
+Above the double rule I checked the page number, newspaper name, issue and parenthetical serial, and January date. At left the parenthetical continuation belongs above the first column. The joins 지금부 / 터, 사초 / 를 and 춘기전원 / 작업에 continue across columns. I checked the two dash-framed signatures and the two-line agricultural credit. The cartoon frame contains no legible lettering. The title, dialogue and artist and press credit are separate from the drawing.
+
+I checked the outer edges including the low left 사초 line, the blank area below the center signature and the final stop at lower right. The mask exposes column rules, the wavy divider above the cartoon, horizontal scan streaks, scattered dots and a short diagonal mark above the lower left headline. I found no marginal words, seal or imprint there.
+
+I checked the wide headline spacing, narrow V forms, low opening quotes, standalone ㄴ and ㄹ, and single final ㅅ against doubled ㅆ in 있다. Interference runs across multiple lines. Tentative marks remain in r07 line 3, r13 line 15 and the repeated name in r18 lines 3 and 9. The 22 textual files contain 333 lines in all, with corresponding English notes. Only r21 is nontext.

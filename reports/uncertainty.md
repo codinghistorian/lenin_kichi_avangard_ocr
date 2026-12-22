@@ -3372,6 +3372,31 @@ Scattered small ink spots, intermittent breaks in column rules and irregular dar
 **r21** The first digit of 15일 on line 39 is broken across the stem, with its upper and lower sections still aligned.
 
 
+## Lenin Kichi · 1952-01-16 · file page 2
+
+**r06** Several parallel dark lines cross the parenthesis and the upper half of 제일면의 계속.
+
+**r07** Bands intersect 수서장 on line 3 and the first strokes of the closing three lines.
+
+- [r07 · line 3 · ⟦서?⟧](../viewer/index.html#lenin_kichi-1952-01-16-2/r07/1) `하여 수⟦서?⟧장들을 시설하여야`
+**r08** A broad streak crosses the first row and thinner lines cross the final appeal, including 넓여.
+
+**r10** Horizontal lines run through the two canal names, the 1150 and 423 figures and the second occurrence of the chairman’s name.
+
+**r13** Repeated horizontal streaks obscure parts of the 위로 / 실로브 join and the start of 카살리. The second type block on line 15 is misshapen.
+
+- [r13 · line 15 · ⟦국?⟧](../viewer/index.html#lenin_kichi-1952-01-16-2/r13/1) `무⟦국?⟧ 전문가들의 검열에서`
+**r14** Closely spaced stripes cut through 농작물의 수확고 and 구역농업부와 near the foot.
+
+**r16** The upper headline is crossed by a mottled strip and a thin line passes through 회 의.
+
+**r17** A wide noisy band crosses 보고중에서 and another crosses the upper strokes of the second mention of 자꾸뽀브 above it.
+
+**r18** Interference crosses the repeated place name on line 9 and much of the names and titles on lines 11–12.
+
+- [r18 · line 3 · ⟦도?⟧](../viewer/index.html#lenin_kichi-1952-01-16-2/r18/1) `역농업부와 쏘ㄹ⟦도?⟧쮸베 및`
+- [r18 · line 9 · ⟦도?⟧](../viewer/index.html#lenin_kichi-1952-01-16-2/r18/2) `토론하엿다. 쏘ㄹ⟦도?⟧쮸베 엠떼`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
