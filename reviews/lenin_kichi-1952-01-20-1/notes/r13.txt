@@ -1,0 +1,1 @@
+Both page references have broad white spaces just inside each parenthesis. The semicolon after 회의 has a similar half-character gap before it.

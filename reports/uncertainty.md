@@ -4126,6 +4126,16 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r08 · line 47 · ⟦틀?⟧](../viewer/index.html#lenin_kichi-1952-01-19-3/r08/1) `맞다나, „제동기(制動機)를 ⟦틀?⟧`
 
+## Lenin Kichi · 1952-01-20 · file page 1
+
+**r15** Heavy ink fills the lower loop of ㅎ in 선진농학 on line 31 and joins nearby strokes of 진. The first syllable of 꾼딕스바예브 on line 47 has small white breaks across the top.
+
+**r25** Patchy ink along the right ends of lines 2–4 leaves thin broken strokes in 선, 에 and 애. The comma after 구역 on line 12 is faint below the dot.
+
+**r30** On line 7 the initial after 유르 has an irregular diagonal left side joined to a box-like right side. The vowel remains distinct.
+
+- [r30 · line 7 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-20-1/r30/1) `목장 붉은 유르⟦따?⟧들에는 레`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
