@@ -1,0 +1,1 @@
+L4 About 25 pixels separate 다 and the colon, matching the offset in r09. L22 The initial after 파 has a short interior horizontal above the lower edge and a longer upper stroke. Read 탄 over 단.

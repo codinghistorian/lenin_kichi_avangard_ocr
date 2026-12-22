@@ -1364,6 +1364,35 @@ Faint reversed type and rules show through in the upper band, especially around 
 
 - [r12 · line 47 · ⟦레?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r12/1) `아. 안드⟦레?⟧예브 교수는 최고`
 
+## Lenin Kichi · 1952-01-06 · file page 4
+
+**r03** Ink fills much of the upper loop of 9 in the parenthesized number.
+
+**r06** Faint broken impressions flank the large display type and show through the gap after 고.
+
+**r11** A dark patch thickens the first block of 관한 in line 9.
+
+**r18** The closing parenthesis on line 2 is reduced to a short fragment. Ink fills the left side of the block before 하여 on line 8.
+
+- [r18 · line 6 · ⟦리?⟧](../viewer/index.html#lenin_kichi-1952-01-06-4/r18/1) `„알리—미쓰⟦리?⟧“지는 쓰기⟦.?⟧`
+- [r18 · line 6 · ⟦.?⟧](../viewer/index.html#lenin_kichi-1952-01-06-4/r18/2) `„알리—미쓰⟦리?⟧“지는 쓰기⟦.?⟧`
+- [r18 · line 8 · ⟦한?⟧](../viewer/index.html#lenin_kichi-1952-01-06-4/r18/3) `게 ⟦한?⟧하여 금지구역으로 제`
+**r19** A dark hooked streak immediately follows the last vertical of 시 on the first line.
+
+**r22** Dark diagonal streaks cross the right ends of lines 10–11 and 26–27. Several other line endings are faint along the same edge.
+
+**r24** The right side of 따 in the dateline and 린 on line 5 is thin and fragmented.
+
+**r26** A streak runs through the foot of 은 in 신문은 toward the right edge. The final vertical of 린 on line 5 is faint.
+
+**r28** A forked black mark meets the double rule at the lower right, well to the right of the short final line.
+
+- [r28 · line 3 · ⟦러?⟧](../viewer/index.html#lenin_kichi-1952-01-06-4/r28/1) `⟦러?⟧뷰ㄴ“지의 석간호에는 일`
+- [r29 · line 1 · ⟦룡?⟧](../viewer/index.html#lenin_kichi-1952-01-06-4/r29/1) `주 필 남 해 ⟦룡?⟧`
+**r33** The right arm of У is patchy and the interior of the first oval after П has uneven broken ink.
+
+- [r33 · line 1 · ⟦Ө?⟧](../viewer/index.html#lenin_kichi-1952-01-06-4/r33/1) `УП⟦Ө?⟧1405`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
