@@ -2398,6 +2398,28 @@ Speckles and a dark angular mark below the left end of the header rule are clear
 
 - [r37 · line 1 · ⟦1?⟧](../viewer/index.html#lenin_kichi-1952-01-11-4/r37/1) `Заказ № ⟦1?⟧0`
 
+## Lenin Kichi · 1952-01-12 · file page 1
+
+**r10** The second б in суббота has a patchy bowl and faint top stroke.
+
+**r19** Ink fills much of the block after 보이 on line 39 and the upper circle after 수 on line 44.
+
+- [r19 · line 26 · ⟦짛?⟧](../viewer/index.html#lenin_kichi-1952-01-12-1/r19/1) `상시킬 조건을 ⟦짛?⟧어주엇다.`
+- [r19 · line 36 · ⟦늬?⟧](../viewer/index.html#lenin_kichi-1952-01-12-1/r19/2) `야⟦늬?⟧꾸르간 및 까르막치`
+- [r19 · line 39 · ⟦엿?⟧](../viewer/index.html#lenin_kichi-1952-01-12-1/r19/3) `점을 보이⟦엿?⟧다.`
+- [r19 · line 44 · ⟦용?⟧](../viewer/index.html#lenin_kichi-1952-01-12-1/r19/4) `의 수⟦용?⟧을 자못 개선하엿다.`
+**r20** A square mass of fragmented strokes between 도 and 다 on line 52 obscures one block. A smaller dark streak follows 써 on line 57 and a raised blot follows 맞게 on line 61.
+
+- [r20 · line 3 · ⟦례?⟧](../viewer/index.html#lenin_kichi-1952-01-12-1/r20/1) `⟦례?⟧거하면 얼마전에 주무`
+- [r20 · line 52 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-12-1/r20/2) `판매원들까지도⟦?⟧다 정직하게`
+**r23** The dash after 까 on line 2 is broken and the left of 아 in 아주 on line 17 is faint.
+
+**r30** On line 5 the strokes after 및 run together, with a short rightward extension. A small isolated dot touches the space after 무.
+
+- [r30 · line 5 · ⟦셔?⟧](../viewer/index.html#lenin_kichi-1952-01-12-1/r30/1) `및 ⟦셔?⟧쓰무룬 대돌 시설공사`
+**r33** The right stem of the first name block has small gaps and ink protrusions.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

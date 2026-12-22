@@ -1,0 +1,1 @@
+The blank after г. extends about 120 pixels before суббота, several times the normal date spacing. Kept the five spaces.

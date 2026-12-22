@@ -1,0 +1,1 @@
+L2 has about 40 pixels of white after 12, similar to the gap before it. L3 has two equal broad spaces between the three weekday blocks.
