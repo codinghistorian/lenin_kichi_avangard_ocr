@@ -509,6 +509,73 @@ The introduction mentions 19 districts. Only 18 data rows are visible below the 
 - [r23 · line 7 · ⟦라?⟧](../viewer/index.html#seonbong-1932-01-14-1/r23/2) `체결함으로써 노⟦라?⟧리군들을퇴`
 - [r23 · line 8 · ⟦홍?⟧](../viewer/index.html#seonbong-1932-01-14-1/r23/3) `치하여야된다。 ⟦홍?⟧리성에서`
 
+## Seonbong · 1932-01-14 · file page 2
+
+**r04** Right dash is reduced to a few short traces.
+
+**r09** Dark vertical smear crosses the lower lines about local industry. The third digit in the year on line 66 is nearly absent.
+
+- [r09 · line 5 · ⟦타굵?⟧](../viewer/index.html#seonbong-1932-01-14-2/r09/1) `쓰크와원동변강의커⟦타굵?⟧은 도`
+- [r09 · line 9 · ⟦몫?⟧](../viewer/index.html#seonbong-1932-01-14-2/r09/2) `대하여 얼마의⟦몫?⟧을 가지엇으`
+- [r09 · line 24 · ⟦것?⟧](../viewer/index.html#seonbong-1932-01-14-2/r09/3) `쫌이 정체⟦것?⟧이 에네르기야를`
+- [r09 · line 28 · ⟦새?⟧](../viewer/index.html#seonbong-1932-01-14-2/r09/4) `련⟦새?⟧됩니다。`
+- [r09 · line 35 · ⟦지?⟧](../viewer/index.html#seonbong-1932-01-14-2/r09/5) `산업적도시의 점⟦지?⟧적한구`
+- [r09 · line 44 · ⟦낫?⟧](../viewer/index.html#seonbong-1932-01-14-2/r09/6) `하엿나니 이들은 이때까지⟦낫?⟧`
+- [r09 · line 47 · ⟦슳?⟧](../viewer/index.html#seonbong-1932-01-14-2/r09/7) `개조를하기⟦슳?⟧여하엿으며,막으`
+- [r09 · line 48 · ⟦시긔?⟧](../viewer/index.html#seonbong-1932-01-14-2/r09/8) `막⟦시긔?⟧에 발전되지아니엿읍니`
+- [r09 · line 56 · ⟦다?⟧](../viewer/index.html#seonbong-1932-01-14-2/r09/9) `이 좀소생되겟되엿읍니⟦다?⟧。 여`
+- [r09 · line 58 · ⟦낯?⟧](../viewer/index.html#seonbong-1932-01-14-2/r09/10) `갑은시긔에 자기의⟦낯?⟧을바꾸며`
+- [r09 · line 64 · ⟦져져?⟧](../viewer/index.html#seonbong-1932-01-14-2/r09/11) `⟦져져?⟧있기때문에 나는여기에서`
+- [r09 · line 66 · ⟦3?⟧](../viewer/index.html#seonbong-1932-01-14-2/r09/12) `농촌경리 우리는 19⟦3?⟧1년`
+- [r09 · line 77 · ⟦설?⟧](../viewer/index.html#seonbong-1932-01-14-2/r09/13) `또르지정소들의발⟦설?⟧,농촌경리`
+**r10** Faint impressions at the start of line 26 and near the right ends of lines 52 and 57.
+
+- [r10 · line 52 · ⟦문?⟧](../viewer/index.html#seonbong-1932-01-14-2/r10/1) `확장시킬문제는 근본적부⟦문?⟧으`
+- [r10 · line 57 · ⟦붙?⟧](../viewer/index.html#seonbong-1932-01-14-2/r10/2) `호는일을 폐지하고 지금⟦붙?⟧어`
+**r11** Weak ink after 에딸아 on line 44 and in the figures on lines 65 and 72.
+
+- [r11 · line 4 · ⟦놉?⟧](../viewer/index.html#seonbong-1932-01-14-2/r11/1) `뻬뜨로빠울⟦놉?⟧까 항구와 나가`
+- [r11 · line 16 · ⟦놉?⟧](../viewer/index.html#seonbong-1932-01-14-2/r11/2) `⟦놉?⟧쓰크에도 이러합니다。 우리`
+- [r11 · line 44 · ⟦서?⟧](../viewer/index.html#seonbong-1932-01-14-2/r11/3) `에딸아⟦서?⟧ 접수되엿읍니다。`
+- [r11 · line 45 · ⟦붙?⟧](../viewer/index.html#seonbong-1932-01-14-2/r11/4) `외국으로⟦붙?⟧어 무엇을사들`
+- [r11 · line 65 · ⟦5?⟧](../viewer/index.html#seonbong-1932-01-14-2/r11/5) `액은 1931년에7,⟦5?⟧밀리온루블`
+- [r11 · line 66 · ⟦덴?⟧](../viewer/index.html#seonbong-1932-01-14-2/r11/6) `리⟦덴?⟧것이 1932년도에는10,9밀`
+- [r11 · line 72 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-14-2/r11/7) `쓰크바루갓읍니다 1⟦6?⟧밀리온루`
+**r12** Near the foot of the column one character space between 니 and the circle on line 69 has almost no ink.
+
+- [r12 · line 19 · ⟦상?⟧](../viewer/index.html#seonbong-1932-01-14-2/r12/1) `니다。 그를환⟦상?⟧하는 원천에대`
+- [r12 · line 20 · ⟦색?⟧](../viewer/index.html#seonbong-1932-01-14-2/r12/2) `하여는 „자긔로⟦색?⟧각하여보라“`
+- [r12 · line 37 · ⟦아?⟧](../viewer/index.html#seonbong-1932-01-14-2/r12/3) `들이 오⟦아?⟧서말듯이 자긔의집`
+- [r12 · line 50 · ⟦함?⟧](../viewer/index.html#seonbong-1932-01-14-2/r12/4) `이러⟦함?⟧에있어서 다만자긔의원`
+- [r12 · line 55 · ⟦회?⟧](../viewer/index.html#seonbong-1932-01-14-2/r12/5) `을실현할수있읍니다。 ⟦회?⟧장과`
+- [r12 · line 69 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-14-2/r12/6) `것을 알게하엿읍니⟦?⟧。 이렇기`
+**r13** A pale irregular loss from the right edge cuts into lines 27–34. A diagonal crease crosses the figures on line 31 and several line endings disappear.
+
+- [r13 · line 7 · ⟦재?⟧](../viewer/index.html#seonbong-1932-01-14-2/r13/1) `우리는 도시와농촌에서7년⟦재?⟧`
+- [r13 · line 24 · ⟦학?⟧](../viewer/index.html#seonbong-1932-01-14-2/r13/2) `이열닐것입니다。 긔술대⟦학?⟧은`
+- [r13 · line 27 · ⟦동?⟧](../viewer/index.html#seonbong-1932-01-14-2/r13/3) `우리가모쓰크바루 가는⟦동?⟧`
+- [r13 · line 28 · ⟦맏?⟧](../viewer/index.html#seonbong-1932-01-14-2/r13/4) `무들에게⟦맏?⟧기여보낸 각⟦부?⟧⟦…⟧`
+- [r13 · line 28 · ⟦부?⟧](../viewer/index.html#seonbong-1932-01-14-2/r13/5) `무들에게⟦맏?⟧기여보낸 각⟦부?⟧⟦…⟧`
+- [r13 · line 28 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-2/r13/6) `무들에게⟦맏?⟧기여보낸 각⟦부?⟧⟦…⟧`
+- [r13 · line 29 · ⟦적?⟧](../viewer/index.html#seonbong-1932-01-14-2/r13/7) `대한강령과 자본⟦적?⟧지불에⟦…⟧`
+- [r13 · line 29 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-2/r13/8) `대한강령과 자본⟦적?⟧지불에⟦…⟧`
+- [r13 · line 30 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-2/r13/9) `것은 지금어떻게승인되⟦…⟧`
+- [r13 · line 31 · ⟦,2밀?⟧](../viewer/index.html#seonbong-1932-01-14-2/r13/10) `가: 이모든것은 다5⟦,2밀?⟧⟦…⟧`
+- [r13 · line 31 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-2/r13/11) `가: 이모든것은 다5⟦,2밀?⟧⟦…⟧`
+- [r13 · line 32 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-2/r13/12) `루블리에서 표현되는것이⟦…⟧`
+- [r13 · line 33 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-14-2/r13/13) `중에는 아직쟁론중에있으며⟦…⟧`
+**r16** Patchy ink in the school designation on line 1 and after 시장 on line 8.
+
+- [r16 · line 1 · ⟦흥?⟧](../viewer/index.html#seonbong-1932-01-14-2/r16/1) `스꼬똠으구역 신⟦흥?⟧중⟦농?⟧일`
+- [r16 · line 1 · ⟦농?⟧](../viewer/index.html#seonbong-1932-01-14-2/r16/2) `스꼬똠으구역 신⟦흥?⟧중⟦농?⟧일`
+- [r16 · line 5 · ⟦겻?⟧](../viewer/index.html#seonbong-1932-01-14-2/r16/3) `사를 ⟦겻?⟧힘없이하고있는것이니`
+- [r16 · line 8 · ⟦에?⟧](../viewer/index.html#seonbong-1932-01-14-2/r16/4) `개인시장⟦에?⟧산매하엿으며; 토`
+- [r16 · line 11 · ⟦긔?⟧](../viewer/index.html#seonbong-1932-01-14-2/r16/5) `면서 그에게 학교사무실을⟦긔?⟧`
+**r17** The two central name blocks are heavily inked and the first block is worn.
+
+- [r17 · line 1 · ⟦긔?⟧](../viewer/index.html#seonbong-1932-01-14-2/r17/1) `⟦긔?⟧자—활⟦색?⟧—`
+- [r17 · line 1 · ⟦색?⟧](../viewer/index.html#seonbong-1932-01-14-2/r17/2) `⟦긔?⟧자—활⟦색?⟧—`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
