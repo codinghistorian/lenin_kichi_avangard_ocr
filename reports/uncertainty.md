@@ -624,6 +624,24 @@ Horizontal scan artifacts cross several columns. The wall behind each portrait h
 
 - [r23 · line 1 · ⟦레?⟧](../viewer/index.html#lenin_kichi-1952-01-04-2/r23/1) `이. 꿀⟦레?⟧예브`
 
+## Lenin Kichi · 1952-01-04 · file page 3
+
+**r03** Heavy speckling and horizontal smears enter from the left margin, especially at the first block of line 3 and before 흑토지대. A black wedge beside 로 near the foot stays outside the letters.
+
+- [r03 · line 3 · ⟦이?⟧](../viewer/index.html#lenin_kichi-1952-01-04-3/r03/1) `⟦이?⟧어주엇다. 당과 정부의 막`
+- [r03 · line 38 · ⟦비?⟧](../viewer/index.html#lenin_kichi-1952-01-04-3/r03/2) `⟦비?⟧흑토지대 구역들에 한하여`
+**r04** The lower strokes of the block following 현 on the penultimate line are incomplete.
+
+- [r04 · line 55 · ⟦현념?⟧](../viewer/index.html#lenin_kichi-1952-01-04-3/r04/1) `데 대하여 ⟦현념?⟧하여야 할것`
+**r07** Dark ink fills parts of the last blocks on the lines ending 둘재칸 and 파. The lower signature initial is nearly solid above its baseline.
+
+- [r07 · line 73 · ⟦쁘?⟧](../viewer/index.html#lenin_kichi-1952-01-04-3/r07/1) `⟦쁘?⟧. 쳬르노마스`
+- [r08 · line 1 · ⟦…⟧](../viewer/index.html#lenin_kichi-1952-01-04-3/r08/1) `⟦…⟧`
+**r09** Ink bridges strokes after 류 in the rightmost column. In the short left credit column the middle of the block between 쓰 and 클 is blank with only broken sides surviving.
+
+- [r09 · line 1 · ⟦베?⟧](../viewer/index.html#lenin_kichi-1952-01-04-3/r09/1) `모쓰크와주. 「류⟦베?⟧레츠 관개지」`
+- [r09 · line 10 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-04-3/r09/2) `ᄯᅡ쓰쁘레쓰⟦?⟧클리세.`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

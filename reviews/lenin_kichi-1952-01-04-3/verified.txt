@@ -1,0 +1,8 @@
+sha256 61f23cd59078d9edce61eb85362281d68769275285c7fa2e09e92e58e5595ab7
+I inspected the full 3204 by 4626 scan in overview, the actual uncovered mask at 1800, overlapping original-resolution article strips and enlarged details. The double rule slopes down beneath the date, paper name, issue number and page number. The marks between the paper name and № are faint irregular traces without a readable type line. All ten headline blocks are inside r02.
+
+I followed the five columns including the joins from 초여 to 름에, 저축하여줄 to 뿐만 and 다 to 년생. The horizontal rules in r05 enclose the heading and separate the decimal-comma figures. The first and last columns continue beside the lower photograph and caption. Both qualifications and both signatures are inside r07. Below the wavy rule I inspected the photograph including the indistinct wall chart, which has no independently legible lettering in the halftone. I read the ten vertical caption columns from right to left including the short damaged credit at far left.
+
+The uncovered strips contain ruling, dots, left-edge staining and a dark triangular mark beside the lower part of r03. The latter ends before 로. I checked the bottom edge under the photograph, caption and signatures and found no further imprint, marginal type or seal. No text gap or additional region was evident.
+
+I distinguished the isolated ㄴ after 써, the older ㅅ plus ㄷ and ㅅ plus ㅈ initials, the single final in 엇 and 엿 and the paired final in 있. Damaged readings remain marked in the text. All eight textual regions have matching draft and final line counts. The ninth region r08 contains an unreadable wall poster. I checked it against the enlarged photograph and retained the span from both drafts.

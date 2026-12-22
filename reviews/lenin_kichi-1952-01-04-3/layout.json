@@ -1,0 +1,101 @@
+[
+  {
+    "bbox": [
+      95,
+      45,
+      3020,
+      110
+    ],
+    "direction": "horizontal-tb",
+    "id": "r01",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      420,
+      175,
+      2400,
+      170
+    ],
+    "direction": "horizontal-tb",
+    "id": "r02",
+    "kind": "headline"
+  },
+  {
+    "bbox": [
+      12,
+      360,
+      630,
+      4195
+    ],
+    "direction": "horizontal-tb",
+    "id": "r03",
+    "kind": "article"
+  },
+  {
+    "bbox": [
+      662,
+      374,
+      638,
+      3138
+    ],
+    "direction": "horizontal-tb",
+    "id": "r04",
+    "kind": "article"
+  },
+  {
+    "bbox": [
+      1305,
+      380,
+      625,
+      3135
+    ],
+    "direction": "horizontal-tb",
+    "id": "r05",
+    "kind": "article"
+  },
+  {
+    "bbox": [
+      1935,
+      388,
+      613,
+      3130
+    ],
+    "direction": "horizontal-tb",
+    "id": "r06",
+    "kind": "article"
+  },
+  {
+    "bbox": [
+      2550,
+      395,
+      645,
+      4200
+    ],
+    "direction": "horizontal-tb",
+    "id": "r07",
+    "kind": "article"
+  },
+  {
+    "bbox": [
+      693,
+      3650,
+      1170,
+      900
+    ],
+    "direction": "horizontal-tb",
+    "id": "r08",
+    "kind": "photo"
+  },
+  {
+    "bbox": [
+      1880,
+      3660,
+      595,
+      930
+    ],
+    "direction": "vertical-rl",
+    "id": "r09",
+    "kind": "caption"
+  }
+]
