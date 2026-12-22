@@ -1334,6 +1334,48 @@ Irregular paper edges, a top-center abrasion, and a broad shadow along the right
 
 - [r54 · line 1 · ⟦권?⟧](../viewer/index.html#seonbong-1932-01-20-2/r54/1) `박진⟦권?⟧`
 
+## Seonbong · 1932-01-20 · file page 3
+
+Irregular losses along the upper edge and pale angular patches above the running head. No lettering visible in those areas.
+
+**r08** A black triangular spot touches the first 이 of line 3. The right half of the date range on line 7 is pale.
+
+- [r08 · line 17 · ⟦딱?⟧](../viewer/index.html#seonbong-1932-01-20-3/r08/1) `중에서 ⟦딱?⟧40밀리온루블리가량`
+**r09** Patchy impression on the first consonant after 산물을 and on the first block of line 12.
+
+- [r09 · line 5 · ⟦성?⟧](../viewer/index.html#seonbong-1932-01-20-3/r09/1) `산물을⟦성?⟧제하는일도 적지`
+- [r09 · line 12 · ⟦개?⟧](../viewer/index.html#seonbong-1932-01-20-3/r09/2) `⟦개?⟧획실현과 고기잡이를확`
+**r11** A broad dark patch from the left margin masks the beginnings of lines 7–12. The figures and type just above are faded. A fine diagonal streak crosses 내려갓, 것 and the date 1930 below.
+
+- [r11 · line 3 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-20-3/r11/1) `⟦1?⟧.700천쩬트네르로붙어 3.144`
+- [r11 · line 4 · ⟦천?⟧](../viewer/index.html#seonbong-1932-01-20-3/r11/2) `⟦천?⟧쩬트네르를달성하엿으며 31`
+- [r11 · line 7 · ⟦적?⟧](../viewer/index.html#seonbong-1932-01-20-3/r11/3) `⟦적?⟧⟦…⟧⟦않?⟧게 밑으루내려갓음을특`
+- [r11 · line 7 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-20-3/r11/4) `⟦적?⟧⟦…⟧⟦않?⟧게 밑으루내려갓음을특`
+- [r11 · line 7 · ⟦않?⟧](../viewer/index.html#seonbong-1932-01-20-3/r11/5) `⟦적?⟧⟦…⟧⟦않?⟧게 밑으루내려갓음을특`
+- [r11 · line 8 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-20-3/r11/6) `⟦…⟧하여야 할것입니다。 이`
+- [r11 · line 9 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-20-3/r11/7) `⟦…⟧리가 1930년의진지를튼`
+- [r11 · line 10 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-20-3/r11/8) `⟦…⟧지못하엿으며 우리산업`
+- [r11 · line 11 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-20-3/r11/9) `⟦…⟧초되는것을 알지못하`
+- [r11 · line 12 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-20-3/r11/10) `⟦…⟧, 이렇기때문에 31년에`
+- [r11 · line 13 · ⟦많?⟧](../viewer/index.html#seonbong-1932-01-20-3/r11/11) `⟦많?⟧은손실을 당하엿음을 의미`
+- [r11 · line 45 · ⟦다?⟧](../viewer/index.html#seonbong-1932-01-20-3/r11/12) `는⟦다?⟧만9밀리온밖게 주지못하`
+**r14** The second block of 온흘 on line 20 is very pale compared with the surrounding type.
+
+- [r14 · line 11 · ⟦아?⟧](../viewer/index.html#seonbong-1932-01-20-3/r14/1) `이없읍니다。 32년도초에오⟦아?⟧`
+- [r14 · line 13 · ⟦져?⟧](../viewer/index.html#seonbong-1932-01-20-3/r14/2) `대조표만 가⟦져?⟧엇읍니다。 딸아`
+**r16** The final block on line 4 and the question mark after 냐 on line 18 are faint. Broken impression in the cluster before 게 on line 11.
+
+- [r16 · line 11 · ⟦잃?⟧](../viewer/index.html#seonbong-1932-01-20-3/r16/1) `달은 맛음⟦잃?⟧게됩니다。`
+**r17** The question mark on line 12 and 나 following 거이 on line 21 are weak.
+
+**r21** Thin diagonal marking crosses the area around 직에 on the first line.
+
+**r24** A fine diagonal line passes through the first 꼴호즈 on line 5. The block before 후어 on line 23 is faded.
+
+**r25** The block immediately after 자연품을 on line 12 has a broken upper outline.
+
+- [r25 · line 12 · ⟦원?⟧](../viewer/index.html#seonbong-1932-01-20-3/r25/1) `에게차려지는 자연품을⟦원?⟧만이`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
