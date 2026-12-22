@@ -4318,6 +4318,30 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r09 · line 69 · ⟦폐?⟧](../viewer/index.html#lenin_kichi-1952-01-20-3/r09/1) `시킴을 엄⟦폐?⟧하는 말공부의`
 
+## Lenin Kichi · 1952-01-20 · file page 4
+
+**r08** Patchy ink breaks up 략 in 침략정책을 on line 23.
+
+**r18** The outer edge of the right column fades into white, especially the right strokes of 에 on line 1 and 리 on line 7.
+
+**r21** A diagonal black streak from below 문 crosses the top of the last syllable on line 3. The lower ㄴ remains. Ink also thins at the right of 되 on line 13.
+
+- [r21 · line 3 · ⟦진?⟧](../viewer/index.html#lenin_kichi-1952-01-20-4/r21/1) `예작품의 공동적 랑독이 ⟦진?⟧`
+**r24** A black edge mark arcs above 갓갑은. The right strokes of 것 and 책 are speckled and faint.
+
+**r27** Rightmost strokes of 미, 계 and especially 치 in 끼치 break into dots along the outer margin.
+
+**r30** Ink drops out on the outer side of 면 in 보면 and 지 in 해결되지.
+
+**r33** A branching dark mark cuts across 고 in 주엇다고 at the right end of line 3.
+
+**r36** The strokes in АДРЕС are broken, particularly the curve of С.
+
+**r38** The small type at the start of Гостипография has white breaks through the round letters.
+
+**r42** There are gaps across the opening У and the thin stems of the digits in the lower left code.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

@@ -1,0 +1,633 @@
+{
+  "counts": {
+    "a": 42,
+    "b": 42,
+    "disputed": 19,
+    "final": 42,
+    "nontext": 0,
+    "paired": 42,
+    "tentative": 1,
+    "text": 42
+  },
+  "date": "1952-01-20",
+  "frame": 1,
+  "git_blob": "9ced0f8a5be51a9c03fdebbf8be4355d8af351f3",
+  "height": 4572,
+  "id": "lenin_kichi-1952-01-20-4",
+  "image": "reviewed/lenin_kichi-1952-01-20-4.png",
+  "image_sha256": "a4ea4f8dfd30bc7206b6df7df50641947d68804d1eba2a5c4b119a62cc2c0986",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        124,
+        67,
+        170,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1214,
+        67,
+        234,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        1984,
+        67,
+        261,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 15(1967)"
+    },
+    {
+      "bbox": [
+        2710,
+        67,
+        389,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 20일"
+    },
+    {
+      "bbox": [
+        349,
+        181,
+        1257,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "조 선 에 관 한 새 서 적 들"
+    },
+    {
+      "bbox": [
+        145,
+        311,
+        362,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "subheading",
+      "marks": [],
+      "text": "( 제삼면의 계속 )"
+    },
+    {
+      "bbox": [
+        30,
+        390,
+        620,
+        1581
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "하엿다. 토지개혁 실시, 공업\n과 운수업의 국유화――이 모\n든 정책들은 나라의 면모를\n근본적으로 변환시키엇다. 이\n성과들은 쏘련의 성의있는 방\n조와 지지때문에 가능하엿던\n것이다. 조선 인민은 이.\n위. 쓰딸린 동무에게 봉정한\n자기의 편지에 쓰기를 : „북\n조선은 암흑과 빈궁의 나라\n로부터 광명과 행복의 나라\n로 변하엿다“고 하엿다. 전\n체 조선 인민의 의지로 1948\n년에 창립된 조선 민주주의\n인민공화국은 나라의 민족적\n부흥과 유일과 민주주의적\n발전을 위한 투쟁에서 전조\n선 인민의 민주주의적 력량\n을 단결시킨 위력으로 되엿\n다. 전 조선인민은 상기 과\n업실행을 위한 투쟁에서 로\n동당과 김일성 장군의 주위\n에 든든히 결속되엿다.\n미제국주의자들이 리승만\n군대를 앞에 세우고 1950년\n륙월 25일에 조선 민주주의\n인민공화국을 침범하엿다.\n벌서 륙월 27일에 뜨루멘\n의 명령에 의하여 놈들"
+    },
+    {
+      "bbox": [
+        662,
+        311,
+        622,
+        1658
+      ],
+      "damage": "Patchy ink breaks up 략 in 침략정책을 on line 23.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "은 북조선의 평화적 도시와\n농촌들에 폭탄을 던지기 시\n작하엿다. 미국 군대는 국제\n공법을 유린하여 가면서 조\n선인민을 살해하고 있다. 림\n시로 강점된 지대에서의 이\n미 들어못본 떼로르, 야만적\n폭격, 수용소와 감옥들에서\n평민 살해와 고문 및 탈취―\n이 모든것은 국제련합기구의\n담청색 기빨밑에 숨기어 싸\n호는 미국 침략주의 병사들\n의 면모를 잘 보여준다. 저\n작자는 자기의 작품에 미국\n파시쓰트놈들의 야수적 폭행\n을 보이어주는 수다한 실증\n을 렬거하엿다. 저작자는,\n미국놈들이 국제련합기구를\n자기들의 범죄적 목적에 리\n용함에 대하여 상세하게 론\n파하엿다. 이. 크랍쪼브는 조\n선인민의 리익옹호와 미국의\n침략정책을 반대함에 정향\n된, 조선문제에 관한 쏘련과\n중국의 옳바른 정책에 대하\n여 많은 주의를 돌리엇다.\n저작자는 작품의 마즈막\n장에 조선에서 미제국주의\n야도의 실패를 보여주엇다.\n작품에는 조선 인민의 열렬\n한 애국주의, 중국 지원병들"
+    },
+    {
+      "bbox": [
+        1298,
+        311,
+        622,
+        1594
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "의 용감성, 쏘련, 민주주의\n인민국가 인민들과 전세계의\n정직한 사람들의 동정과 지\n지는, 새 전쟁과 아시야 근\n거지 쟁취를 위한 놈들의 모\n험적 야도를 타파할 위력으\n로 된다는것이 강조되엿다.\n이. 크랍쪼브의 저서는\n풍부한 재료의 기초우에서\n미제국주의의 피묻은 면모,\n또는 그가 류혈적 전쟁으로\n써 세계패권의 길을 닦으려\n고 시도함을 폭로하며 자기\n의 자유와 독립을 끝끝내 고\n수하려는 조선인민의 결심을\n보여주며 평화와 민주주의\n및 사회주의의 막능당한 진\n영을 령도하는 위대한 쏘련\n의 평화 정책을 보여준다.\n„만일 영미국이 중화 인\n민정부의 평화적 제의를 결\n정적으로 물리친다면 조선에\n서 전쟁은 오로지 무력간섭\n자들의 패전으로써 끝날것이\n다“란 쓰딸린 동무의 말씀\n과 같이, 이. 크랍쪼브의 작\n품은, 조선과 아시야의 기타\n나라들에 대한 미국 침략가\n들의 계획은 실패에 이를것\n이란것을 독자들로 하여금\n확신케한다."
+    },
+    {
+      "bbox": [
+        1468,
+        1908,
+        393,
+        66
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "byline",
+      "marks": [],
+      "text": "우 블라지미르"
+    },
+    {
+      "bbox": [
+        226,
+        1997,
+        1484,
+        113
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "직업동맹 단체들의 결산―개선회의"
+    },
+    {
+      "bbox": [
+        24,
+        2117,
+        626,
+        2326
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "지난해 십일월―십이월\n간에 진행된 공장, 제조소,\n기업소 및 기관직업동맹 지\n방위원회들의 결산―개선회\n의는 향상되여가는 로력대\n중의 정치적 열성과 직업동\n맹단체들의 전체 사업에 대\n한 그들의 혈연적 관계를 나\n타내엇다.\n주내 구역, 시, 공장, 제\n조소 및 직업동맹 지방위원\n회들은 결산―개선회의 준비\n및 진행기간에 조직―군중사\n업을 자못 개선함으로써 수\n백명의 로동자들을 직업동\n맹에 인입시키엇다. 체신일\n꾼, 정치―계몽기관, 지방산\n업, 철도운수 직업동맹들에\n서의 결산―개선회의가 높은\n사상―정치적 수준에서 진행\n되엿다. 이 직업동맹 단체들\n은 사회주의 경쟁지도를 현\n저히 개선하엿으며 로동자와\n사무원들의 문화풍습상 개선\n을 위한 제방책을 취하엿다.\n직업동맹원들의 토론, 비\n판, 제의와 요구는 자기 꼴\n렉찌브의 금후 사업개선, 로\n동생산능률제고, 로력자들의\n물질―풍습상태 개선에 정향\n되엿다.\n노위까살리 데뽀 로동자\n들은 결산―개선회의에서,\n기술리용과 철도종업원들의\n물질―풍습상 수응에 신중한\n주목을 돌리지않엇고 조직―\n군중사업을 나쁘게 설정한\n경리 및 직업동맹 지도자들\n을 무자비하게 비판하엿다.\n시내 정미공장 직업동맹\n위원회 결산―개선회의에서\n직업동맹원들은 공장위원회"
+    },
+    {
+      "bbox": [
+        661,
+        2117,
+        622,
+        2302
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "사업에 대하여 정당히 비판\n하엿다.\n직업동맹원 쓰크로보트\n동무는, 정미공장에서 군중―\n문화사업이 잘 진행되지못\n하며 구락부를 완전히 설비\n치않엇으며 연예부를 조직하\n지않엇으며 공업혁신자들의\n선진 경험 보급사업이 불만족\n하게 진행됨을 비판하엿다.\n하급 직업동맹 단체들을\n개선한 결과에 직업동맹 지\n도사업에 새 일꾼들이 많어\n들어갓다. 이들중에는 쓰따\n하놉츠, 우수한 인쩰리겐찌야\n들의 대표, 열성있는 사회사\n업자들이 있다.\n이러므로 주, 구역, 시직\n업동맹 위원회와 주직업동맹\n쏘베트 앞에는 새로 피선된\n직업동맹 열성자들을 교양할\n중대한 과업이 나섯다. 이\n것을 실행할 목적으로 직업동\n맹 주쏘베트는, 실지 사업방\n책들을 작성하엿는데, 그에는\n금년도 제1사분기에 직업동\n맹 열성자들의 분구 쎄미\n나르를 진행할것이 예견되\n엿다.\n로력자들을 사회사업에\n열성적으로 참가시키며 기업\n소와 기관사업에 열성자들과\n전체 꼴렉찌브를 참가시키\n는것은 직업동맹단체들의 생\n활상 중대한 자리를 차지하\n엿다. 그러므로 직업동맹단\n체들의 결산―개선회의에서\n채택한 결정을 절대 실행하\n기 위한 제 방침을 반드시\n취하여야 할것이다. 위선 결\n산―개선회의 총화를 깊이\n연구하며 채택한 결정실행에"
+    },
+    {
+      "bbox": [
+        1296,
+        2117,
+        622,
+        2182
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "대한 구체적 설계안을 작성\n하여야할것이다.\n생산계획을 실행하며 초\n과실행, 사회주의 경쟁조직\n과 지도를 개선하는 문제가\n결산―개선회의에서의 중심\n적 문제로 나섯다. 직업동맹\n단체 지도자들은 이 문제들\n을 실생활에 실현하기 위한\n제반 방침을 취하여야 할것\n이다.\n주지하는바, 우리 국가가\n사회주의로부터 공산주의에\n루 점차적으로 과도하는 현\n시기에 있어 로력자들을 공\n산주의적으로 교양하는것이\n특히 중대한 의의를 가지\n엇다.\n각종 형식을 가진 군중\n―정치사업과 문화―계몽사\n업은, 로력자들의 사상―정치\n적 수준을 거익 높이며 사\n회주의적 조국과 레닌―쓰딸\n린당의 위업에 대한 무한한\n헌신성의 정신으로 교양시킬\n거기에 정향되여야할것이다.\n우리 직업동맹은 볼쉐위\n크당 정책실시의 진실한 전\n도자이며 공산주의의 승리를\n위한 투쟁에서 로동자, 사무\n원, 인쩰리겐찌야들의 열성적\n조직자로된다.\n주내 직업동맹단체들은,\n카사흐쓰딴 볼쉐위크 공산\n당 제V차 대회가 직업동맹\n앞에 제기한 과업을 실행하\n면서 1952년도 인민경제 계\n획의 성과적 실행을 위한\n사회주의 경쟁을, 넓어 전개\n하며 공산주의적 학교로되는\n자기의 역할을 가일층 높이\n여야할것이다."
+    },
+    {
+      "bbox": [
+        1474,
+        4306,
+        437,
+        112
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "byline",
+      "marks": [],
+      "text": "주직업동맹 쏘베트\n회장 사기예브"
+    },
+    {
+      "bbox": [
+        2048,
+        184,
+        1029,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "중국 출판물은 레닌사망 28주년에 제하여"
+    },
+    {
+      "bbox": [
+        1937,
+        283,
+        623,
+        542
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "( 상해, 정월 18일발 따\n쓰통신). „공인“ 잡지 제2호\n에는 „레닌은 우리의 맘속에\n서 영원히 살아있을것이다“라\n는 론문이 게재되엿다.\n론문에 서술하기를 : 1924\n년 정월 21일에, 혁명의 위\n업에 자기의 전체힘과 일생\n을 다 받힌 위대한 수령이\n서거하엿다. 우리는 반드시"
+    },
+    {
+      "bbox": [
+        2571,
+        283,
+        626,
+        542
+      ],
+      "damage": "The outer edge of the right column fades into white, especially the right strokes of 에 on line 1 and 리 on line 7.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "레닌에게서, 원쑤와의 투쟁에\n서의 강인성과 혁명의 위업\n과 로동계급의 리익에 대한\n그의 충직성을 배호아야할것\n이다. 레닌은 돌아갓으나 그\n의 위업은 살엇으며 레닌의\n혁명적 사상은 전세계 루밀리\n온의 로력자들의 맘속에 영\n원히 살아있을것이다."
+    },
+    {
+      "bbox": [
+        2095,
+        905,
+        929,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "headline",
+      "marks": [],
+      "text": "루미니야에서의 레닌 사망일 전야에"
+    },
+    {
+      "bbox": [
+        1937,
+        996,
+        619,
+        760
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "( 부하레쓰트, 정월 18일\n발 따쓰통신). 루미니야의 기\n업소, 기관, 문화회관, 엠떼\n쓰 및 국영농업경리와 단합경\n리들에서는 로력자들의 회의\n가 진행되는바 그에서는 브.\n이. 레닌의 생애와 활동에\n대한, 인류의 영재 브. 이.\n레닌과 이. 위. 쓰딸린의 위\n대한 우의에 대한 강연과\n보고를 진행한다.\n루미니야―쏘련 친선협회\n의 부하레쓰트 회관과 또는\n문화회관들에서 조직한 문예"
+    },
+    {
+      "bbox": [
+        2567,
+        996,
+        630,
+        760
+      ],
+      "damage": "A diagonal black streak from below 문 crosses the top of the last syllable on line 3. The lower ㄴ remains. Ink also thins at the right of 되 on line 13.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦진?⟧",
+          "offset": 46
+        }
+      ],
+      "text": "야회에서는 브. 이. 레닌과\n이. 위. 쓰딸린에게 대한 문\n예작품의 공동적 랑독이 ⟦진?⟧\n행된다. 정월 20일 및 21일\n에 국내 영화관들에서는 쁘\n롤레따리아트의 위대한 스승\n브. 이. 레닌의 생애와 활동\n에 대한 예술필림을 상영할\n것이다.\n부하레쓰트와 루미니야\n기타 도시 수다한 기업소들\n에서는 브. 이. 레닌사망일\n에 제한 추도회가 진행되\n엿다."
+    },
+    {
+      "bbox": [
+        2215,
+        1865,
+        704,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "뽈사에서 레닌의 서적출판"
+    },
+    {
+      "bbox": [
+        1928,
+        1964,
+        626,
+        415
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "(와르사와, 정월 18일발\n따쓰통신). 최근 륙년반간에\n뽈사에서는 브.이. 레닌의 저\n서 근 50여종을 출판하엿는데\n총부수가 7,5밀리온에 달한다\n레닌전집 제1, 제2,제5,\n제14, 제20, 제21, 제22, 제"
+    },
+    {
+      "bbox": [
+        2565,
+        1964,
+        632,
+        415
+      ],
+      "damage": "A black edge mark arcs above 갓갑은. The right strokes of 것 and 책 are speckled and faint.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "23권이 출판되엿으며 갓갑은\n시일내에 제25권이 출판될것\n이다.\n„책과 지식“출판부는 금\n년도에 브. 이. 레닌의 저서\n7권과 „레닌과 쓰딸린은 당건\n설에 대하여“란 두권짜리 책\n을 더 출판하기로 한다."
+    },
+    {
+      "bbox": [
+        1990,
+        2482,
+        1110,
+        103
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군 총사령부 보도"
+    },
+    {
+      "bbox": [
+        1928,
+        2608,
+        625,
+        330
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 정월 18일발 따쓰\n통신). 조선 민주주의 인민공\n화국 인민군 총사령부는 오\n늘 보도하기를 조선 인민군\n련합부대들은 중국인민 지원\n병 부대들과의 긴밀한 협동"
+    },
+    {
+      "bbox": [
+        2564,
+        2608,
+        633,
+        330
+      ],
+      "damage": "Rightmost strokes of 미, 계 and especially 치 in 끼치 break into dots along the outer margin.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "동작하에서 각 전선에서 미\n영 무력간섭자들과 리승만\n군대를 대치하여 방어전을 계\n속 행하면서 그들의 인명\n과 전투기재에 손실을 끼치\n엇다고 하엿다."
+    },
+    {
+      "bbox": [
+        2206,
+        3067,
+        655,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "headline",
+      "marks": [],
+      "text": "불 란 서 정 부 의 위 기"
+    },
+    {
+      "bbox": [
+        1928,
+        3168,
+        624,
+        703
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "( 빠리스, 정월 18일발\n따쓰통신). 국민회의는 다수\n가결로 급진당수 에드가르\n포르에게 새 정부형성을 위\n임하엿다. 공산당원들과 그들\n과 합동하는 진보적 공화당\n원들만이 반대하여 투표하\n엿다.\n„유마니떼“지는 투표결\n과를 주해하면서 서술하기\n를, 대의원―사회주의자들은\n쁠레웬 강령의 가장 나쁜\n와리안트를 섭취한 포르를"
+    },
+    {
+      "bbox": [
+        2563,
+        3168,
+        634,
+        703
+      ],
+      "damage": "Ink drops out on the outer side of 면 in 보면 and 지 in 해결되지.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "지지함으로써 또다시 더욱\n중요한 책임을 가지엇다. „유\n마니떼“지는 지적하기를: 쁠\n레웬 내각의 몰락을 초래한\n원인을 퇴치하지 못한것만큼\n에드가르포르는 정부를 형성\n할때에 더욱 큰 란관을 당\n할것이다라고 하엿다.\n„꼼바“지는 쓰기를, 포르\n는 아조 „의심스러운“ 위임을\n받엇으며 또한 실제로 보면\n„위기“가 아직까지 해결되지\n않엇다고하엿다."
+    },
+    {
+      "bbox": [
+        2173,
+        3978,
+        717,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "headline",
+      "marks": [],
+      "text": "까이르에서의 계엄령 광포"
+    },
+    {
+      "bbox": [
+        1928,
+        4070,
+        624,
+        249
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "(까이르, 정월 18일발 따\n쓰통신). „알리 아흐람“ 지는\n보도하기를 오늘 아츰 7시\n에 시내에서 계엄령을 나리\n엇다."
+    },
+    {
+      "bbox": [
+        2563,
+        4070,
+        634,
+        249
+      ],
+      "damage": "A branching dark mark cuts across 고 in 주엇다고 at the right end of line 3.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "신문은 역시 보도하기를\n내무상은 수도내 사회안전보\n호에 대한 지시를 주엇다고\n하엿다."
+    },
+    {
+      "bbox": [
+        2068,
+        4360,
+        348,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "byline",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        2692,
+        4359,
+        424,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "byline",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        494,
+        4440,
+        896,
+        55
+      ],
+      "damage": "The strokes in АДРЕС are broken, particularly the curve of С.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства: г. Кзыл-Орда,"
+    },
+    {
+      "bbox": [
+        1390,
+        4436,
+        1400,
+        48
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "imprint",
+      "marks": [],
+      "text": "ул. Дзержинского, 8. Телефоны: ответредактор—0-84; издательства—0-89."
+    },
+    {
+      "bbox": [
+        500,
+        4490,
+        830,
+        55
+      ],
+      "damage": "The small type at the start of Гостипография has white breaks through the round letters.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10. Казполиграфиздата при"
+    },
+    {
+      "bbox": [
+        1330,
+        4485,
+        504,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        1989,
+        4482,
+        308,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 158"
+    },
+    {
+      "bbox": [
+        2559,
+        4482,
+        285,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 4650"
+    },
+    {
+      "bbox": [
+        112,
+        4503,
+        198,
+        58
+      ],
+      "damage": "There are gaps across the opening У and the thin stems of the digits in the lower left code.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r42",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01415"
+    }
+  ],
+  "sha256": "a4e993a677928b5e0843a0138139405675818460f58fe2ceddd803f861d53f35",
+  "source": "lenin_kichi/1952/1952-01-20-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3210
+}
