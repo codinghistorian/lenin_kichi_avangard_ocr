@@ -2893,6 +2893,56 @@ Irregular black voids along both margins and a broad uneven shadow on the upper 
 - [r48 · line 1 · ⟦5?⟧](../viewer/index.html#seonbong-1932-04-08-4/r48/1) `Г. Хабаровск, тип.-лит. Дальполиграфтреста, № 2, ул. Льва Толстого № 45. Заказ № 4957. Далькрайлит 568 Тираж 10. ⟦5?⟧⟦0?⟧0`
 - [r48 · line 1 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-08-4/r48/2) `Г. Хабаровск, тип.-лит. Дальполиграфтреста, № 2, ул. Льва Толстого № 45. Заказ № 4957. Далькрайлит 568 Тираж 10. ⟦5?⟧⟦0?⟧0`
 
+## Seonbong · 1932-04-10 · file page 1
+
+Irregular black losses at the top and outer right edge stay outside the main type. Faint show-through is visible around the masthead.
+
+**r05** Ink drops out before 734 and the small last year digit and month marker are weak.
+
+- [r05 · line 1 · ⟦(?⟧](../viewer/index.html#seonbong-1932-04-10-1/r05/1) `№49 ⟦(?⟧734)`
+**r08** Ink pools in the first block of the bottom imprint row and in the third block above it.
+
+- [r08 · line 2 · ⟦볠?⟧](../viewer/index.html#seonbong-1932-04-10-1/r08/1) `전쏘 ⟦볠?⟧공산당원동변강위원회`
+- [r08 · line 3 · ⟦와?⟧](../viewer/index.html#seonbong-1932-04-10-1/r08/2) `⟦와?⟧직 업동맹원동변강쏘베트`
+**r11** A diagonal crease crosses the passage below 17차. A broad mottled patch wipes out parts of lines 14 and 15 between the left edge and 개조 and before 한가장.
+
+- [r11 · line 14 · ⟦업을?⟧](../viewer/index.html#seonbong-1932-04-10-1/r11/1) `긔사⟦업을?⟧ 개조하면서 생산력`
+- [r11 · line 15 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-10-1/r11/2) `발전⟦…⟧한가장높은속도를달`
+**r12** Vertical dark streak through the first block at the column foot.
+
+- [r12 · line 1 · ⟦새?⟧](../viewer/index.html#seonbong-1932-04-10-1/r12/1) `⟦새?⟧ 의의를가지엇읍니다。`
+**r13** Horizontal crease through the 2월4일 line and light ink in the percentage above.
+
+**r15** Uneven ink in the underlined lines, especially after 이 and just before 소 in the 1932 line.
+
+- [r15 · line 29 · ⟦렇?⟧](../viewer/index.html#seonbong-1932-04-10-1/r15/1) `이⟦렇?⟧게 변강집행위원회쁠`
+- [r15 · line 33 · ⟦채?⟧](../viewer/index.html#seonbong-1932-04-10-1/r15/2) `1932년도에⟦채?⟧소에 대한결`
+**r22** Middle digit of the right total below the rule is nearly white.
+
+**r27** First day digit after 3월 is missing its lower strokes.
+
+- [r27 · line 8 · ⟦2?⟧](../viewer/index.html#seonbong-1932-04-10-1/r27/1) `네르를 제한외에는 3월⟦2?⟧2일`
+**r30** Local fading after 매 before 구 and at the numeral before 월8일.
+
+- [r30 · line 2 · ⟦밭?⟧](../viewer/index.html#seonbong-1932-04-10-1/r30/1) `«붉은⟦밭?⟧»꼴호즈는 춘긔파종을`
+- [r30 · line 12 · ⟦인?⟧](../viewer/index.html#seonbong-1932-04-10-1/r30/2) `망라된 매⟦인?⟧구의게분배되는식`
+**r33** Filled initial type at upper left and faint day-size numeral before 월계획.
+
+- [r33 · line 1 · ⟦뽀?⟧](../viewer/index.html#seonbong-1932-04-10-1/r33/1) `⟦뽀?⟧씨예트제일호 어업꼴호`
+- [r33 · line 16 · ⟦3?⟧](../viewer/index.html#seonbong-1932-04-10-1/r33/2) `한결과에 발서⟦3?⟧월계획26,51%`
+**r34** Abrasion through the type after 날뇨트를 and a black square with a white interior blot after 길로.
+
+- [r34 · line 2 · ⟦뭇?⟧](../viewer/index.html#seonbong-1932-04-10-1/r34/1) `반영시키며 ⟦뭇?⟧날에한번식 덤`
+- [r34 · line 3 · ⟦설?⟧](../viewer/index.html#seonbong-1932-04-10-1/r34/2) `장마다 날뇨트를⟦설?⟧시하며 조`
+- [r34 · line 4 · ⟦딱?⟧](../viewer/index.html#seonbong-1932-04-10-1/r34/3) `직된로농긔자데이⟦딱?⟧들은 사업`
+- [r34 · line 9 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-10-1/r34/4) `이는 „레닌의 길로⟦?⟧ 편즙`
+- [r34 · line 11 · ⟦젼?⟧](../viewer/index.html#seonbong-1932-04-10-1/r34/5) `동과 하급출판물사업에서 ⟦젼?⟧`
+**r37** Blank paper above the short horizontal after 다.
+
+**r38** Weak opening corner mark before 삼 and light ink in the last zero of 100.
+
+- [r38 · line 7 · ⟦진?⟧](../viewer/index.html#seonbong-1932-04-10-1/r38/1) `⟦진?⟧결과에 100원을 수입하엿으`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`

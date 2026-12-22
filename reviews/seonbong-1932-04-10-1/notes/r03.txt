@@ -1,0 +1,1 @@
+Low opening and high closing double marks flank Cyrillic capitals between 先 and 鋒.

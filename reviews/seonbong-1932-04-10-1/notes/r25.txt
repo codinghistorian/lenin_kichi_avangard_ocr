@@ -1,0 +1,1 @@
+Broad gaps between fields across the heading and first row align 28 under 수선계획 and 16 under 실현수자.

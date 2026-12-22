@@ -1,0 +1,691 @@
+{
+  "counts": {
+    "a": 40,
+    "b": 40,
+    "disputed": 19,
+    "final": 40,
+    "nontext": 0,
+    "paired": 40,
+    "spans": 1,
+    "tentative": 17,
+    "text": 40,
+    "unreadable": 1
+  },
+  "date": "1932-04-10",
+  "frame": 1,
+  "git_blob": "b78443166da70dd70462002fa56291cbfd8dd9e8",
+  "height": 4773,
+  "id": "seonbong-1932-04-10-1",
+  "image": "reviewed/seonbong-1932-04-10-1.png",
+  "image_sha256": "31a079b0ec2588ef5193a8255adf5795fd2d987edc8d3e7fd7cf19d40ea87201",
+  "page": 1,
+  "page_note": "Irregular black losses at the top and outer right edge stay outside the main type. Faint show-through is visible around the masthead.",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        175,
+        220,
+        538,
+        63
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계무산자는단합하라!"
+    },
+    {
+      "bbox": [
+        1144,
+        222,
+        239,
+        63
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "발행제십년"
+    },
+    {
+      "bbox": [
+        173,
+        289,
+        815,
+        112
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "先 „АВАНГАРД“ 鋒"
+    },
+    {
+      "bbox": [
+        181,
+        428,
+        745,
+        359
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "선봉"
+    },
+    {
+      "bbox": [
+        1028,
+        314,
+        334,
+        111
+      ],
+      "damage": "Ink drops out before 734 and the small last year digit and month marker are weak.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦(?⟧",
+          "offset": 4
+        }
+      ],
+      "text": "№49 ⟦(?⟧734)\n1932년 4월 10일"
+    },
+    {
+      "bbox": [
+        1060,
+        436,
+        276,
+        131
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "10 Апреля\n1932 г."
+    },
+    {
+      "bbox": [
+        1041,
+        585,
+        331,
+        194
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "table",
+      "marks": [],
+      "text": "신 문 대 금\n일년........6원\n반년.........3원\n한달.........50전"
+    },
+    {
+      "bbox": [
+        166,
+        808,
+        627,
+        151
+      ],
+      "damage": "Ink pools in the first block of the bottom imprint row and in the third block above it.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "imprint",
+      "marks": [
+        {
+          "mark": "⟦볠?⟧",
+          "offset": 11
+        },
+        {
+          "mark": "⟦와?⟧",
+          "offset": 26
+        }
+      ],
+      "text": "발 행 기 관\n전쏘 ⟦볠?⟧공산당원동변강위원회\n⟦와?⟧직 업동맹원동변강쏘베트"
+    },
+    {
+      "bbox": [
+        816,
+        808,
+        575,
+        153
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Корейская газета\nДАЛЬКРАЙКОМА ВКП(б)\nи ДАЛЬКРАЙСОВПРОФА"
+    },
+    {
+      "bbox": [
+        381,
+        986,
+        915,
+        214
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "headline",
+      "marks": [],
+      "text": "변강을쎄쎄쎄르내\n첫진세에올려세웁시다"
+    },
+    {
+      "bbox": [
+        159,
+        1198,
+        637,
+        3285
+      ],
+      "damage": "A diagonal crease crosses the passage below 17차. A broad mottled patch wipes out parts of lines 14 and 15 between the left edge and 개조 and before 한가장.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦업을?⟧",
+          "offset": 195
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 213
+        }
+      ],
+      "text": "당과정부는 금년에 원동\n변강앞에 복잡하고중대한과업\n들을 내세우엇읍니다 정치밋\n경제적환경은 특별히 원동변\n강에 락후된변강으로 머므러\n있지말고 앞선변강으로되며쏘\n베트동맹에서 첫자리중하나로\n나오아야할것을 요구합니다。\n제이차 전로중앙집행위원\n회와 17차당꼰페렌찌야결정에\n긔초하여 변강에있는쏘베트들\n은 반듯이 쏘딸린동무의 여섯\n가지력사적훈시에 맞후어 자\n긔사⟦업을?⟧ 개조하면서 생산력\n발전⟦…⟧한가장높은속도를달\n성하며 원동변강을 위하여정\n부에서 지불한투자액을 진정\n하게 소유하는일을 달성하여\n야하겟읍니다。 금년에원동변\n강은 600밀리온이상의투자액\n을 반듯이 소유하여야하겟읍\n니다。\n쏘베트—사회주의 건설의\n참모부들은 1932년도—오년\n계획을 완성하는해의 경제계\n획을 실현 또는 넘치어실현하\n기 위하여 반듯이 변강내모\n든 로동자들, 꼴호즈회원들,\n긔사—긔술일군들, 과학일군\n들의힘을 동원하여야 하겟읍\n니다。\n원동변강에있는 쏘베트들\n은 특별한주의를석탄, 목재,\n어업등결정적 우차쓰드까에돌\n릴책임을가지엇읍니다。 금년\n도목재준비에대한강령이 자긔\n들을위한 목재준비까지넣어8\n밀리온입방메뜨르가 됩니다。\n모든력량, 모든재료를 목재준\n비에 보내엿던결과에 첫크와\n르따르강령이 대체적으로 실\n현되엿읍니다 변강은 채벌밋\n운반하는 일에서 큰성과들을\n달성하면서 물모리와 목재들\n을 건져어내는일을 제때에또\n는 원만히하기위하여 모든힘\n을 긴장시킬책임을 가지엇읍\n니다。\n건축에대한 큰강령을 제\n때에 실현하기위하여 반듯이\n목재외에 다른 건축재료에도\n주의를 돌릴것이니 부분적으\n로 250밀리온개의 벽돌을만들\n어야할것이며 뚜프(회종류)\n흙으로 만든베똔등새건축재료\n생산을 힘있게 하여야 하겟\n읍니다。\n원동변강내 쏘베트들의앞\n에 나서는 다른 중요한 경제\n밋정치적과업은 세번채볼셰비\n끼적파종을 진행할것입니다。\n금년도에 이깜빠니야가특별히"
+    },
+    {
+      "bbox": [
+        180,
+        4469,
+        528,
+        63
+      ],
+      "damage": "Vertical dark streak through the first block at the column foot.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦새?⟧",
+          "offset": 0
+        }
+      ],
+      "text": "⟦새?⟧ 의의를가지엇읍니다。"
+    },
+    {
+      "bbox": [
+        801,
+        1202,
+        630,
+        3291
+      ],
+      "damage": "Horizontal crease through the 2월4일 line and light ink in the percentage above.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "대하여 수자들이 웅변으로\n말하여줍니다。 전쎄쎄쎄르를\n통하야 금년도에 파종면적이\n5%가 장성되는이때에 원동\n변강에서는 파종면적을 32%\n를 반듯이 확장시키어야 하겟\n읍니다。 파종면적을 확장하는\n일과함께변강은, 반듯이 수확\n고를 향상시킴에 특별한주의\n를 돌리어야하겟읍니다。\n파종깜빠니야에서 제일\n중요한것은—종곡을 준비하며\n뜨락또르와 긔타농촌경리긔구\n들을 수선하는것입니다。 이일\n변질되여 나아가지못합니다。\n전변강을 통하야 종곡준비가\n원만이 되어가지못합니다。 삼\n월 25일에 오아서 꼴호즈들\n이 종곡준비에대한 계획을다\n만 67,5%를 실행하엿으며 개\n인경리들이—18%를 실현하엿\n읍니다。 이것은 중앙간부와인\n민위원쏘베트의 2월4일결정에\n대한의의를 우리변강내 구역\n쏘베트, 농촌쏘베트,밋꼴호즈\n들이 다알지못하엿으며 이관\n게에 필요한 볼셰비끼적견고\n성을 나타내지아니한다는것을\n보이어줍니다。 갓갑은시긔에\n파종준비를 필하며 확실한공\n격적속도로 진행하기위하여모\n든수의, 모도력량을 반듯이\n집중합시다。\n당과로동계급은 원동변강\n에 로동자들, 꼴호즈회원들,\n밋모든 로력대중이 꼭실현하\n여야할 여러가지 요구를 내\n놓앗읍니다。 이것을 깨달으며\n알어야하겟읍니다。 그리고팔\n을 거두고 새롭게 일하기를\n시작합시다。\n쏘베트들은 반듯이 사업\n을 새롭게개조하는일에 전격\n대가 되어야할것이며 자긔의\n주위에 꼴호즈밋로동자들을결\n속시키며 이들을 사회주의건\n설에대한 계획실현을 위한투\n쟁에,인도하여야하겟읍니다。\n원동변강내 쏘베트들의앞\n에는 지금 둘재오년계획과 련\n쇄된 여러과업들이 서고있읍\n니다。 일이많습니다。 원수되\n는분자들은 우리의수레바퀴에\n장대를 바치어놓으려고 시험\n합니다。 긔변주의자들, 우경\n밋 «좌경» 들로불어 당의총방\n향을악화하려고 한번만시험하\n지않을것입니다。 원동변강의\n형편에서 우리는 반듯이 각"
+    },
+    {
+      "bbox": [
+        728,
+        4479,
+        892,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "이에성하여야할것이며 특별히 살위하여!"
+    },
+    {
+      "bbox": [
+        1435,
+        2458,
+        632,
+        2024
+      ],
+      "damage": "Uneven ink in the underlined lines, especially after 이 and just before 소 in the 1932 line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦렇?⟧",
+          "offset": 415
+        },
+        {
+          "mark": "⟦채?⟧",
+          "offset": 483
+        }
+      ],
+      "text": "피어야하겟읍니다。 계급적원\n수들은 아직도 채죽지않엇읍\n니다。 때문에 우리는 반듯이\n그저침묵하는일과 자만성과의\n엄격한투쟁을 계속하여야할것\n이며 우경밋 «좌경» 긔변주의\n자들, 이들과 융화하는자들을\n엄격히 타격하며또는 사회주\n의건설에 방해주는자들을 타\n격합시다。\n원동변강내쏘베트들은 산\n업재정계획과 쁘롤레따르국가\n의국방력을위한투쟁에서 쏘베\n트동맹의 영예스러운첫진세를\n차지할책임을 가지엇읍니다。\n우리에게는 다른변강보다 경\n제밋문화건설과 쏘베트련방의\n능력을 든々히함에대한더큰책\n임이있읍니다。 원동변강내 쏘\n베트들은 자긔의주위에로동자\n들과 꼴호즈회원들을동원하는\n일에 긔초하여 영예스러운공\n산당의 지도아래에서 의심없\n이 사회주의건설전선에서 투\n사들의 첫대렬에 들어서며우\n리의앞에서고있는과업들을 실\n현하는것이니 이것은 당과로\n동계급이 요구하는것입니다。\n이⟦렇?⟧게 변강집행위원회쁠\n네눔에서 모든주의를 어업,\n쏩호즈, 꼴호즈 밋개인경리의\n파종계획을실현함에 돌립니다\n1932년도에⟦채?⟧소에 대한결\n핍을 없이할작정으로 채소작\n물을 경작함에주의를돌립시다\n돈원천을 힘있게동원하기"
+    },
+    {
+      "bbox": [
+        2069,
+        4022,
+        622,
+        459
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "하긔목재준비와 모든물모\n리의 성과있는 진행을위하여\n투쟁합시다。\n첫크와르따르에 자긔계획\n을 실현한앞선구역, 촌, 꼴호\n즈, 제조소, 공장들은 락후된\n부분의복씨르를 가집시다。"
+    },
+    {
+      "bbox": [
+        2196,
+        4494,
+        386,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "byline",
+      "marks": [],
+      "text": "아. 이. 부쎈꼬"
+    },
+    {
+      "bbox": [
+        1442,
+        206,
+        1900,
+        184
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "파종준비가 아직도약한부분에 남녀로력대의 열성과 용긔를\n더높이므로써 란관을극복하고 성과를전취하라"
+    },
+    {
+      "bbox": [
+        1440,
+        391,
+        1897,
+        134
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "headline",
+      "marks": [],
+      "text": "파종전선에루출전할대오를정돈하라"
+    },
+    {
+      "bbox": [
+        1535,
+        563,
+        1056,
+        221
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "파 종 의 향 응 계 획 과\n준 비 사 업 의 성 과"
+    },
+    {
+      "bbox": [
+        1442,
+        789,
+        622,
+        490
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "수청구역 신영동«별»꼴호\n즈는 32년도파종지면445겍따\n르를구역긔관으로불어 받으면\n서 일반회원들의자발적열성으\n로 57겍따르의 향응계획을내\n여놓앗으니 총502겍따르를 파\n종하기로하엿다 이에그계획의\n부문을 각종으로 통계하여보\n면:"
+    },
+    {
+      "bbox": [
+        1442,
+        1280,
+        624,
+        761
+      ],
+      "damage": "Middle digit of the right total below the rule is nearly white.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "table",
+      "marks": [],
+      "text": "종곡    검정수자    향응계획\n조이        25겍        40겍\n채밀        65          100\n벼          120         120\n옥수수      10          10\n콩          90          80\n귀밀        60          60\n들깨        5           5\n모밀        —           20\n참깨        5           2\n원두        4           4\n감자        20          20\n채마        41          41\n합계        445겍       502겍"
+    },
+    {
+      "bbox": [
+        1445,
+        2042,
+        623,
+        220
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "이상의파종준비를 진행하는과\n정에서 (3월23일에) 그를통계\n하여보면: 그가 성과있게진행\n되는것이니:"
+    },
+    {
+      "bbox": [
+        1646,
+        2263,
+        217,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "긔계수선:"
+    },
+    {
+      "bbox": [
+        1444,
+        2317,
+        618,
+        106
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "table",
+      "marks": [],
+      "text": "긔계    수선계획    실현수자\n양가닥      28          16"
+    },
+    {
+      "bbox": [
+        2077,
+        788,
+        564,
+        394
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "table",
+      "marks": [],
+      "text": "걸긔        31          31\n파종긔      2           2\n마차        41          16\n우차        20          16\n소장        45          45\n주대        56          56\n뜨락똘      2           2"
+    },
+    {
+      "bbox": [
+        2078,
+        1196,
+        628,
+        1162
+      ],
+      "damage": "First day digit after 3월 is missing its lower strokes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦2?⟧",
+          "offset": 118
+        }
+      ],
+      "text": "이상의통계에서 양가닥,\n마차,우차등이아직도수선못된\n것이있으나 이미수선된것으로\n도 파종에 부족함이없이 사\n용할것이며 또는종곡선택은뜨\n락또르지정소로불어 아직도운\n반되지못한 벼100, 콩60쩬트\n네르를 제한외에는 3월⟦2?⟧2일\n까지100%로 준비선택되엿으\n며 운반못된 벼, 콩도신속한\n긔간으로 운반될것이며 거화\n목준비도 이미예정한4월15일\n전으로 원만히 준비될것이다\n57겍따르의 향응계획을내여놓\n고 파종준비에 이와같이열성\n있는 회원들을 찬양하지아닐\n수없다。 그러나 구역검정수자\n에서 긔술적작물인 콩—10,\n참깨 3겍따르를주린것은 다\n소의결점이라고 아니지적할수\n없는것이다"
+    },
+    {
+      "bbox": [
+        2305,
+        2361,
+        384,
+        62
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "byline",
+      "marks": [],
+      "text": "(선봉특파원—박)"
+    },
+    {
+      "bbox": [
+        2719,
+        572,
+        599,
+        292
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "headline",
+      "marks": [],
+      "text": "부족되는종곡\n은자발적열성\n으로보충된다"
+    },
+    {
+      "bbox": [
+        2714,
+        865,
+        634,
+        1499
+      ],
+      "damage": "Local fading after 매 before 구 and at the numeral before 월8일.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦밭?⟧",
+          "offset": 16
+        },
+        {
+          "mark": "⟦인?⟧",
+          "offset": 175
+        }
+      ],
+      "text": "우쑤리푼구역 제이대전자\n«붉은⟦밭?⟧»꼴호즈는 춘긔파종을\n준비하는과정에서 콩종자가없\n엇으며 또내부원천으로수집할\n만한 가능까지도없이되엿다그\n리하여콩에대한파종계획이 파\n탄될위험성이있엇으나 일반회\n원들과 지방꼴호즈청년학교,\n일급학교교원들, 쏘베트책임자\n들의 자발적열성으로모집된보\n조금—1155원과 또는꼴호즈에\n망라된 매⟦인?⟧구의게분배되는식\n료를2킬로그람식절약하면서수\n집된 채밀12쩬트네르로 부족\n되는종곡을 원만히보충하게되\n엿으며 부족되는채종은 녀자\n대표들이3월8일을 긔회하여부\n리가다를조직하여가지고 수집\n하엿으며 긔타부족되는종곡은\n공청회, 꼴호즈청년학교학생\n삐오네르들의 부리가다들이밤\n낮을계속하여 공격적으로수집\n중이니 파종준비에서 무엇보\n담도 란관이되던 종곡부족을\n자발적열성으로 극복하게된다\n각개농촌, 꼴호즈들은제이대\n전자를모범하고 파종을제때에\n준비하라"
+    },
+    {
+      "bbox": [
+        2764,
+        2365,
+        583,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "byline",
+      "marks": [],
+      "text": "(변강당간부특파원—김호섭"
+    },
+    {
+      "bbox": [
+        2188,
+        2463,
+        1082,
+        218
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "headline",
+      "marks": [],
+      "text": "„레닌의길로“의공격적부리\n가다의모범적고기잡이"
+    },
+    {
+      "bbox": [
+        2073,
+        2685,
+        631,
+        1300
+      ],
+      "damage": "Filled initial type at upper left and faint day-size numeral before 월계획.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦뽀?⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦3?⟧",
+          "offset": 227
+        }
+      ],
+      "text": "⟦뽀?⟧씨예트제일호 어업꼴호\n즈내 „레닌의길로 부리가다\n는봄청어, 정어리잡이에서 큰\n성과를 전취하엿으며 앞으로\n전취할것이다。\n봄청어잡이의준비로덤장7\n개와통발세개 물덤장한개를벌\n서준비하여가지고 일을하는데\n매일에 덤장을다섯번식추던것\n을 일곱번식추고도낮이면 낙\n씨로써까지고기잡이를하며 만\n일덤장에서 고기가나지아니하\n면 어름우에서 고기떼를 쫏아\n단니면서 고기잡이를한다。 이\n렇게 모범적또는창발적으로일\n한결과에 발서⟦3?⟧월계획26,51%\n를 실행하엿다。\n이투사들의지도자는 김막\n심, 조인순,송씨야등세동무들\n인데본대 27명의공격대원이던\n것이지금은 54명이전부공격대\n원으로 나섯다。\n벽신문은 매월여섯번식새\n방식부리가다제로써 발행하며\n부리가다마다 체결한사회주의\n비기를 5일에한번식 검렬하여"
+    },
+    {
+      "bbox": [
+        2714,
+        2691,
+        630,
+        768
+      ],
+      "damage": "Abrasion through the type after 날뇨트를 and a black square with a white interior blot after 길로.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦뭇?⟧",
+          "offset": 21
+        },
+        {
+          "mark": "⟦설?⟧",
+          "offset": 41
+        },
+        {
+          "mark": "⟦딱?⟧",
+          "offset": 59
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 128
+        },
+        {
+          "mark": "⟦젼?⟧",
+          "offset": 163
+        }
+      ],
+      "text": "벽신문과 붉은,검은게시판에\n반영시키며 ⟦뭇?⟧날에한번식 덤\n장마다 날뇨트를⟦설?⟧시하며 조\n직된로농긔자데이⟦딱?⟧들은 사업\n의 진행여하를 항상검렬하며\n군중회의에서 보고하며 떠러\n진부문에 사회적북씨르를 가\n진다。\n이는 „레닌의 길로⟦?⟧ 편즙\n부의지도아래에서 로농긔자운\n동과 하급출판물사업에서 ⟦젼?⟧\n원동의모범적 부리가다이다。\n전원동의로농긔자들과 하급출\n판물들은 이모범을 본받어야"
+    },
+    {
+      "bbox": [
+        2715,
+        3458,
+        236,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "할것이다。"
+    },
+    {
+      "bbox": [
+        2958,
+        3458,
+        335,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "byline",
+      "marks": [],
+      "text": "—남알넥산들—"
+    },
+    {
+      "bbox": [
+        2780,
+        3567,
+        495,
+        173
+      ],
+      "damage": "Blank paper above the short horizontal after 다.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "headline",
+      "marks": [],
+      "text": "삼월팔일브리가\n다ㅡㅣ열상"
+    },
+    {
+      "bbox": [
+        2701,
+        3745,
+        634,
+        764
+      ],
+      "damage": "Weak opening corner mark before 삼 and light ink in the last zero of 100.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r38",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦진?⟧",
+          "offset": 90
+        }
+      ],
+      "text": "그로제꼽으구역 라쑵까촌\n«파리꼼무나»조합 녀자대표원\n들은 『삼월팔일』 명의로써브\n리가다를조직하여 파종준비에\n열성적으로참가하여 탁아소를\n후원하기위하여 로따레이를놀\n⟦진?⟧결과에 100원을 수입하엿으\n며 이미불어열성있던녀자로력\n대원에게 상금을주엇는데그중\n에송안녀동무는 자긔가받을상\n금 5원50전을 탁아소에긔부하\n엿다。 이녀자대표회에서는 변\n강오년계획행진에 빨리들어서\n기를 부탁한다。"
+    },
+    {
+      "bbox": [
+        2875,
+        4510,
+        301,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—남두현"
+    },
+    {
+      "bbox": [
+        3437,
+        4099,
+        65,
+        78
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "marginal",
+      "marks": [],
+      "text": "ㅏ"
+    }
+  ],
+  "sha256": "5b4f1acb775ac7bb4270b7a22109217f4c9dd178d39b49dee974baa190c7ca00",
+  "source": "seonbong/1932.04.10-1.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3510
+}
