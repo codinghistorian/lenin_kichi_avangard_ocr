@@ -2943,6 +2943,54 @@ Irregular black losses at the top and outer right edge stay outside the main typ
 
 - [r38 · line 7 · ⟦진?⟧](../viewer/index.html#seonbong-1932-04-10-1/r38/1) `⟦진?⟧결과에 100원을 수입하엿으`
 
+## Seonbong · 1932-04-10 · file page 2
+
+**r01** Ink spread partially closes the counters in the number and the type immediately after the opening parenthesis.
+
+**r03** The upper strokes of 년 run together below the top margin.
+
+**r07** A faint broken rectangular stain abuts 생 on the left of the second line.
+
+**r08** Several light impressions, particularly the middle of 식료품 on line 40 and the block after 다 on line 52. The lower left edge has dark flecks outside the type.
+
+- [r08 · line 40 · ⟦료?⟧](../viewer/index.html#seonbong-1932-04-10-2/r08/1) `서는 경공업과 식⟦료?⟧품을2—3`
+- [r08 · line 52 · ⟦불?⟧](../viewer/index.html#seonbong-1932-04-10-2/r08/2) `쇼탑대원들까지 다⟦불?⟧넛으며`
+**r09** Thin or missing strokes in the middle of line 19 and above the baseline just before 라 on the last line.
+
+- [r09 · line 19 · ⟦적?⟧](../viewer/index.html#seonbong-1932-04-10-2/r09/1) `연생⟦적?⟧성에 밀리우는 경향들`
+- [r09 · line 27 · ⟦로?⟧](../viewer/index.html#seonbong-1932-04-10-2/r09/2) `명적뜨⟦로?⟧츠끼주의잔재와 대로`
+- [r09 · line 34 · ⟦쏘?⟧](../viewer/index.html#seonbong-1932-04-10-2/r09/3) `시에서네쁘만을 ⟦쏘?⟧라내이며비`
+**r11** A light horizontal band crosses the final row, thinning the strokes around 명록 and the line below near the rule.
+
+**r14** The first 있 and parts of the following answer are pale. A narrow vertical scratch crosses 난 on line 23.
+
+**r15** A pale strip nearly erases the second character on lines 5 and 6. A second patch breaks up 레이다 and parts of the answer on lines 11 to 15.
+
+- [r15 · line 5 · ⟦높?⟧](../viewer/index.html#seonbong-1932-04-10-2/r15/1) `을 ⟦높?⟧이며 글을쓰도록 권고`
+- [r15 · line 6 · ⟦며?⟧](../viewer/index.html#seonbong-1932-04-10-2/r15/2) `하⟦며?⟧, 구체적으로 가르쳐주어`
+- [r15 · line 12 · ⟦맞?⟧](../viewer/index.html#seonbong-1932-04-10-2/r15/3) `긔들 맡은사업을 끝⟦맞?⟧워야하`
+- [r15 · line 14 · ⟦서?⟧](../viewer/index.html#seonbong-1932-04-10-2/r15/4) `우외에는 그양두어⟦서?⟧됩니다。`
+**r19** At the bottom right the final block is filled with ink, obscuring its lower internal strokes.
+
+- [r19 · line 32 · ⟦흠?⟧](../viewer/index.html#seonbong-1932-04-10-2/r19/1) `는 마사진것을 이리저리에⟦흠?⟧`
+**r20** A diagonal break from the right edge crosses the end of line 22 and the lower column. A scuffed patch around x3160–3300, y1850–1950 removes spans on lines 25 and 26. Darkening continues down the right edge.
+
+- [r20 · line 25 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-10-2/r20/1) `리우며 꼴호즈동맹⟦…⟧조`
+- [r20 · line 26 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-10-2/r20/2) `합집행부를 재판에⟦…⟧법`
+- [r20 · line 32 · ⟦치?⟧](../viewer/index.html#seonbong-1932-04-10-2/r20/3) `고 시급히재판에 넘기여처⟦치?⟧`
+**r21** Uneven gray shading weakens 여 and the final 다 beside the open stop.
+
+**r22** Dark background behind the left half of the credit.
+
+**r23** Bright horizontal streak across the left of the display line, with darker grain across 반성.
+
+**r24** Patchy impression at the right of the upper paragraphs, especially after 꼼프 on line 11. Parts of the numerals in the ration figures are pale.
+
+- [r24 · line 11 · ⟦락?⟧](../viewer/index.html#seonbong-1932-04-10-2/r24/1) `이옳지못하니 그는 꼼프⟦락?⟧찌야`
+**r25** Creases and a change in background density cross the upper numbered items. The last block of line 15 is mottled and the first block of line 17 is faint.
+
+- [r25 · line 15 · ⟦데?⟧](../viewer/index.html#seonbong-1932-04-10-2/r25/1) `체이까결정에의하여 회원들⟦데?⟧`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
