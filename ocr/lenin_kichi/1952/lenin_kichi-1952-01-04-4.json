@@ -1,0 +1,652 @@
+{
+  "counts": {
+    "a": 43,
+    "b": 43,
+    "disputed": 22,
+    "final": 43,
+    "nontext": 0,
+    "paired": 43,
+    "tentative": 2,
+    "text": 43
+  },
+  "date": "1952-01-04",
+  "frame": 1,
+  "git_blob": "5fd3c9a18a3856491d1d0a8ad8905604ad1ed491",
+  "height": 4554,
+  "id": "lenin_kichi-1952-01-04-4",
+  "image": "reviewed/lenin_kichi-1952-01-04-4.png",
+  "image_sha256": "ffca8fa85bf10d1c94aad27c55be3fd62b441fc66d0e0fe3a4f7a6191bc7b214",
+  "page": 4,
+  "page_note": "The rules rise toward the right. Speckling is strongest along the left edge and some vertical rules break intermittently.",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        94,
+        85,
+        166,
+        55
+      ],
+      "damage": "Heavy stippled ink fills parts of the page label on each side of 4.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1184,
+        75,
+        233,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        1981,
+        55,
+        235,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 3(1955)"
+    },
+    {
+      "bbox": [
+        2695,
+        26,
+        393,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 4일"
+    },
+    {
+      "bbox": [
+        170,
+        190,
+        981,
+        147
+      ],
+      "damage": "Streaks descend below 군, 과 and 게 into the space between the headline lines.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군 병사들과 장교들에게 보낸\n김일성의 신년 축하문"
+    },
+    {
+      "bbox": [
+        13,
+        350,
+        618,
+        724
+      ],
+      "damage": "Small dark flecks sit between 그들은 and 수치스럽은 on line 10.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 정월 1일발 따쓰\n통신). 조선 인민군 총사령관\n김일성은 조선 인민군 병사\n들과 장교들에게 신년축하문\n을 보내엿다.\n만일 미제국주의 침략가\n들이 조선을 대처함에 정향\n된 자기의 야도에서 물러서\n지않고 침략전쟁을 계속한다\n면 그들은 수치스럽은 패배\n만이 기대할것이다… 축하문\n결론에 서술하기를, 우리 장\n교들과 병사들은 반드시 우\n리가 이미 달성한 거대한 전"
+    },
+    {
+      "bbox": [
+        648,
+        346,
+        615,
+        724
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "공을 확보하여야 할것이며\n앞으로 더욱 큰 성과를 전취\n하기 위하여 우리 군대의 영\n웅들과 모범있는 군인대렬을\n증가하며 자기의 전투술을\n성취하며 전투기재를 더 잘\n소유하며 자기의 사상—정치\n적 수준을 제고하며 전투경\n험을 일상적으로 교환하며\n인민들과의 련락을 더욱더 공\n고히하며 우리의 전투력을\n강화하여야 할것이다라고 하\n엿다."
+    },
+    {
+      "bbox": [
+        185,
+        1116,
+        924,
+        145
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "headline",
+      "marks": [],
+      "text": "중국 인민지원병들에게 보낸 팽데훼\n장관의 신년축하문"
+    },
+    {
+      "bbox": [
+        15,
+        1273,
+        631,
+        1288
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "(북경, 정월 1일발 따\n쓰통신). 신화사 기자가 조\n선전선에서 다음과 같이 전하\n엿다 :\n오늘, 중국 인민지원병\n사령관 팽데훼 장관은 그의\n지휘하에 있는 장교와 병사\n들에게 신년축하문을 보내엿\n는데, 그에는 부분적으로 다\n음과 같이 서술되엿다 :\n1950년 륙월에 미제국주\n의자들이 개시한 침략전쟁은\n우리 조국의 안전과 원동평\n화에 심중한 위험성을 조성\n하엿다. 동시에 미침략가들은\n대만을 점령하고 중국 인민\n들과 전세계 인민들의 경계\n를 불구하고 조선인민을 무\n자비하게 살해하엿으며 동북\n중국 상공에 침습하엿다. 그\n들은 조선을 점령하고 자기\n의 침략을 중국 대륙에 부식\n하려고 시도하면서 전쟁의\n불길을 압록강변까지 전파하"
+    },
+    {
+      "bbox": [
+        655,
+        1271,
+        632,
+        1283
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "엿던것이다.\n자기의 전패와 조선문제\n의 평화적 해결에 관한 전세\n계 인민들의 강압의 결과에\n미침략가들은 1951년 칠월에\n휴전협상 개시에 대하여 부\n득히 동의하게 되엿던것이\n다. 그러나 벌서 오개월동안\n이나 계속되는 단판 행정에\n서 그들은 단판을 파탄할 목\n적으로 옳지못한 흉책을 항\n상 채용하고 있다. 그들은,\n그들이 전쟁방도로써 실시하\n지못한 목적—침략전쟁을 앞\n으로 계속하려고 자기의 침\n략진지를 보전하기 위하여\n조선 인민공화국 내정에 간\n섭하려는 그 침략목적을 단\n판탁자앞에서 해결코저 무효\n하게 시도하엿다. 우리는 앞\n으로도 원쑤의 정치적 및\n전투적 계도를 파탄하기 위\n하여 경각성을 반드시 높이\n여야 할것이다."
+    },
+    {
+      "bbox": [
+        222,
+        2601,
+        906,
+        147
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 직업총련맹은 일본에 거주하는\n조선인들을 박해함을 반대하여 항의"
+    },
+    {
+      "bbox": [
+        33,
+        2755,
+        617,
+        229
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 정월 2일발 따쓰\n통신). 조선 신문들은, 일본\n에 거주하는 600천명의 조선\n인들을 소위 „한국“ 국민으로"
+    },
+    {
+      "bbox": [
+        668,
+        2748,
+        615,
+        227
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "입적하라고 강박하는 일본정\n부의 행위를 반대하여 항의\n하는 조선 직업총련맹의 성\n명서를 게재하엿다."
+    },
+    {
+      "bbox": [
+        300,
+        3022,
+        722,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "자본국가들에서 물가 등귀"
+    },
+    {
+      "bbox": [
+        36,
+        3107,
+        620,
+        626
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "새해 첫날들은 허다한\n자본국가들에서 일용 필수품\n가격이 인상되는것으로서 지\n적되엿다.\n노르웨기야 가격성은 식\n염과 어물 (노르웨기야 로력\n자들의 기본 식료품) 가격을\n해당하게 7%, 5,5%로 인상\n시킨다고 공식적으로 광포하\n엿다. 정월 1일부터 핀란지\n야에서는 소젖, 씩르, 밀가\n루 제품 가격이 10—20%가"
+    },
+    {
+      "bbox": [
+        672,
+        3100,
+        620,
+        621
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "높아젓다. 이스라일에서는 백\n미, 어물 및 사탕가격이 25—\n30%가 높아젓다.\n멕씨까에서 전하는 보도\n에 의하면 가격문제에 관한\n정부 통제국은 광포하기를 지\n금 멕씨까 화페의 구매력은\n1939년의것에 비하여 23%밖\n에 되지못한다고 하엿다. 이\n기간에 식료품 가격은 4,5배\n가 높아젓다."
+    },
+    {
+      "bbox": [
+        268,
+        3765,
+        838,
+        157
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "하이제라바드(빠끼쓰딴) 시에서의\n식료품의 곤란한 형편"
+    },
+    {
+      "bbox": [
+        43,
+        3932,
+        622,
+        485
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "(까라치, 정월 2일발 따\n쓰통신). „정그“ 지는 쓰기를\n하이제라바드 (씬드 도) 시에\n서의 식료품 형편은 날로 악\n화되어간다고 하엿다. 신문\n은 지적하기를 „만일 씬드\n정부가 곡물과 사탕의 극심\n한 부족을 퇴치할 긴급대책\n을 취하지않는다면 450천명"
+    },
+    {
+      "bbox": [
+        682,
+        3923,
+        619,
+        466
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "의 주민이 거주하는 도시에\n기아가 전파될 위험이 있\n다“ 고 하엿다. 신문은, 식\n료품 가격이 폭등되엿으며\n곡물과 사탕을 전혀 판매하\n지않는바 이것을 다만 밀매\n시장에서야만 구할수있다고\n지적하엿다."
+    },
+    {
+      "bbox": [
+        1338,
+        180,
+        495,
+        219
+      ],
+      "damage": "A patch of scattered ink occupies the gap before 민주주의.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 민주주의\n인민공화국 인민군\n총사령부의 보도"
+    },
+    {
+      "bbox": [
+        1287,
+        409,
+        614,
+        599
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 정월 2일발 따\n쓰통신).\n조선 인민군 총사령부는\n보도하기를 인민군 련합부대\n들은 중국 지원병 부대와 긴\n밀한 협동동작하에서 적군\n의 인명과 기재에 손실을\n끼치면서 방어전을 계속하\n엿다.\n중앙전선과 서부전선에\n서는 특별한 변동이 없엇다."
+    },
+    {
+      "bbox": [
+        1341,
+        1069,
+        504,
+        133
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "현존한 국제협약을\n위반하여"
+    },
+    {
+      "bbox": [
+        1380,
+        1224,
+        437,
+        170
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "서부독일 잡지 „데르\n스삐겔리“ 는 „구라파\n군대“ 에 대하여"
+    },
+    {
+      "bbox": [
+        1294,
+        1402,
+        622,
+        1137
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "(베를린, 정월 2일발 따\n쓰통신). 금일 서부독일 화\n보 „데르 스삐겔리“는 파리에\n서 불란서, 벨기야, 이딸리\n야, 룩셈부르그 및 독일 장\n교들간에 진행된 비밀 협약\n의 결과에 앞으로 조직할 소\n위 „구라파 군대“에 대한 협\n약이 체결되엿다는것을 확증\n하는 보도를 발표하엿다.\n„파리로부터 아주 확실\n한 재료를 받엇는바, 그 재\n료에 의하면 43개의 사단으\n로 편성된 구라파 군대내에\n는 딴크 300대식 가진 6개의\n사단, 딴크 200대식 더 가\n질 6개의 기계화사단, 1800대\n의 레약찌브 전투비행기, 정\n찰비행기 및 추격—폭격 비\n행기들을 가진 독일 군대가\n들어갓다“고 보도하엿다."
+    },
+    {
+      "bbox": [
+        1411,
+        2593,
+        374,
+        99
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "headline",
+      "marks": [],
+      "text": "단 편 시 사"
+    },
+    {
+      "bbox": [
+        1306,
+        2697,
+        616,
+        444
+      ],
+      "damage": "The first block on line 3 is heavily filled in at the left.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "○ 뽈사 수도 와르샤와에\n서 새로 열린 국영상점과 꼬\n뻬라치야 상점수효가 일년동\n안에 두배나 장성되엿는바\n그중에서 식료품 판매 상점망\n은 거의 세배가 장성되엿다.\n총합 700개소의 상점을 새로\n열엇다."
+    },
+    {
+      "bbox": [
+        1310,
+        3146,
+        614,
+        440
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "○ 현금 까나다의 재봉공\n업에서는 30년경 공황이래로\n생산이 가장 축소된다. 이 부\n문의 로동자 20%만이 완주\n일간 로동하며 다수 로동자\n들은 매주일에 2일밖에 로\n동하지 못한다. 무직업자 수\n효는 수천명에 달한다."
+    },
+    {
+      "bbox": [
+        1315,
+        3594,
+        614,
+        334
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "○ 불란서 신문 „유마니\n떼“ 는 보도하기를 정월 1일\n에 미국 구축함 „존우 우이\n크“ 호와 „우일라르드 끼드“\n호가 보르도 (불란서) 항에\n도착하엿다고 하엿다."
+    },
+    {
+      "bbox": [
+        1316,
+        3937,
+        622,
+        443
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "○ „유마니떼“지는 보도\n하기를, 프란처야 식민주권당\n국의 명령에 의하여 공산당\n단체 비서 까싸블란크 압달\n란 아찌리, 공산당원 마로꼬\n하쑨 및 직업련맹 비서 마\n라꼬 마문 알라우이를 검거\n하엿다 한다."
+    },
+    {
+      "bbox": [
+        2124,
+        145,
+        834,
+        90
+      ],
+      "damage": "Ink trails below 과 and 뻬트, with a lighter vertical smear through 관계.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "headline",
+      "marks": [],
+      "text": "영국과 에기뻬트의 관계에 대하여"
+    },
+    {
+      "bbox": [
+        1916,
+        243,
+        621,
+        368
+      ],
+      "damage": "Dark transfer over 정 and between 발 and 따 in the dateline.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [],
+      "text": "(까이르, 정월 2일발 따\n쓰통신). „알—두순후르—알\n리—미쓰리“ 지가 보도한바,\n„무쓸만 청년들“ 단체의 회장\n쌀레흐 하르브—빠샤는 이 신\n문 기자에게, 영미국 인들과"
+    },
+    {
+      "bbox": [
+        2556,
+        231,
+        626,
+        363
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "의 온갖 동맹은 에기뻬트에\n있어서 사멸과 같은것이니,\n어떠한 진정한 애국자던지,\n제국주의자들의 리익에 봉사\n하는 그런 동맹 체결을 반대\n하여 반드시 투쟁하여야 한\n다는것을 말하엿다."
+    },
+    {
+      "bbox": [
+        2109,
+        636,
+        857,
+        94
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "headline",
+      "marks": [],
+      "text": "영국은 에기뻬트를 위협"
+    },
+    {
+      "bbox": [
+        2268,
+        731,
+        530,
+        63
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "로베르드쏜 장관의 성명"
+    },
+    {
+      "bbox": [
+        1922,
+        806,
+        623,
+        927
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "(빠리스, 정월 2일발 따\n쓰통신). 프란쓰 쁘레쓰 통\n신사의 보도에서 알리는바,\n십이월 31일에 중동에 있는\n영국 륙군대 총사령관 로베르\n드쏜 장관은 영국에서 돌아\n와서 파이데 비행장에서, 쑤\n에쯔 운하 지대에서 어찌하\n던지 자기의 진지를 보전하\n려는 영국의 계도를 확증하\n는 성명서를 발표하엿다.\n로베르드쏜은 이 문제에\n관하여 의미있게 말하엿다 :\n„우리는 충분한 힘을 가지엇\n으며 또 다른 나라들의 지\n지를 받는다“.\n로베르드쏜 성명의 결론"
+    },
+    {
+      "bbox": [
+        2559,
+        789,
+        630,
+        930
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "body",
+      "marks": [],
+      "text": "에는 : „누구던지, 시기가 지\n나감에 따라서나 혹은 류혈\n적 돌발사건때문에 우리가\n자기의 정책을 변화하리라고\n생각하지말며 오해하지 말어\n야 할것이다“ 라고 론술되\n엿다.\n로베르드쏜은, 영국은 소\n위 „중동 사령부“ 가 조직되\n기전까지는 자기의 „진지를\n쑤에쯔 운하 지대“ 에서 보전\n할것이라고 또 지적하엿다.\n로베르드쏜이 지적한바,\n자기는 영국 총리대신 체르\n칠리의 위임에 의하여 성명\n하노라고 하엿다."
+    },
+    {
+      "bbox": [
+        2066,
+        1791,
+        1018,
+        189
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "headline",
+      "marks": [],
+      "text": "예기뻬트의 수상 나하쓰—빠샤의\n성 명"
+    },
+    {
+      "bbox": [
+        1934,
+        2015,
+        632,
+        2265
+      ],
+      "damage": "The block before 하여 on line 23 has joined strokes at the lower right.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r38",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦딴?⟧",
+          "offset": 326
+        }
+      ],
+      "text": "(까이르, 정월 2일발 따\n쓰통신). 전체 주요 신문들\n은 제일면에, 십이월 31일에\n중동에 있는 영국 륙군대 총\n사령관인 로베르드쏜 장관이\n파이데에서 론술한 성명에\n대답하여 정월 1일에 진술\n한 에기뻬트 수상 나하쓰\n—빠샤의 성명서를 게재하\n엿다.\n나하쓰—빠샤는 지적하기\n를, „에기뻬트 정부는 사개\n강국 (미국, 영국, 불란서 및\n뚜르치야)의 제의를 공식적\n으로 거부하엿으며 그는 영\n국인들이 철병할 그때까지\n는 이와 류사한 어떠한 제\n의던지 심의하기를 거절한\n다는것을 다수 경우에서 해\n설하엿다. 이 문제에 있어\n에기뻬트의 견지가 변하지\n않엇으며 또 우리가 벌서\n거부한 그것에 ⟦딴?⟧하여 우리\n를 억압할 권리는 영국인들\n에게 없다. 영국군대가 쑤에\n쯔 운하지대에 와있는것은\n에기뻬트의 자주권을 반대하\n는 로골적 침략이며 또 그\n들이 국제항로의 자유 항행\n권을 옹호한다는 구실하에서\n그것을 변명할수없다. 에기\n뻬트가 쑤에쯔 운하를 점유\n하엿으며 또 그렇기때문에\n그가 독단적으로 이 운하 항\n행 자유를 옹호할 권리를\n가지엿다. „영국인들은 강압\n에 대답한다“는데 대한 로베\n르드쏜의 확인은 사실을 공\n연히 악변하는것이니, 웨그\n러냐하면 영국인들은 침략\n가들이요 우리는 그들의 강\n압에 대답하여 그들에게 반"
+    },
+    {
+      "bbox": [
+        2573,
+        2011,
+        633,
+        2260
+      ],
+      "damage": "Uneven printing along the right ends of lines and a fine diagonal mark beside 주해하면서. The middle block of the first word on line 21 is congested.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r39",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦롷?⟧",
+          "offset": 294
+        }
+      ],
+      "text": "항하기 때문이다“라고 하엿\n다. 다음으로 : 나하쓰—빠샤\n는, „이것은 우리 나라이지\n영국인들의 나라는 아니다.\n또 그들은 이 나라 옹호를\n위하여 력량을 리용할 필\n요가 없다. 그러하기때문에\n영국인들은, 그들의 떼로르\n적 동작의 결과에 우리가\n우리의 정책을 변하리라는\n희망으로써 자기를 기만하\n지 말어야할것이다. 에기뻬\n트는 자기 정책의 방향을\n정하엿으며 또 에기뻬트의\n요구가 완전히 실천될때까\n지는 이 정책을 계속 실시\n할것이다“라고 성명하엿다.\n외상의 직무를 리행하는\n파라드스—빠샤는 로베르드쏜\n장관의 성명을 주해하면서\n여⟦롷?⟧게 말하엿다 : „로베르드\n쏜 장관의 성명에 내포된,\n전쟁과 전투동작의 위협으로\n우리는 놀래지못한다. 우리\n는 이 위협을 강경한 신념\n으로써 어떻게 물리칠것을\n안다“.\n파라드스—빠샤는 결론에\n말하기를 : „로베르드쏜 장관\n이 사개 강국의 의견을 회상\n시키는것은, 이 의견들은 에\n기뻬트의 점령을 계속하며\n영국의 이 점령을 국제적\n점령으로 변환시킴에 정향되\n엿다는데 대한 에기뻬트 정\n부의 확인을 견고케한다.\n에기뻬트와 아라비야 국가들\n은 동의한다던지 동의치않는\n다던지 불관하고 이 의견을\n압부하리라는데 대한 로베르\n드쏜의 확인은 무엇보담도\n루추하다."
+    },
+    {
+      "bbox": [
+        2121,
+        4311,
+        346,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "byline",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        2713,
+        4299,
+        423,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "byline",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        137,
+        4471,
+        197,
+        63
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r42",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01403"
+    },
+    {
+      "bbox": [
+        391,
+        4386,
+        2480,
+        127
+      ],
+      "damage": "Small Cyrillic letters vary in density, especially in the street and printer names.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r43",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства: г. Кзыл-Орда, ул. Дзержинского, 8. Телефоны: ответредактор—0-84; издательства—0-89.\nГостипография № 10. Казполиграфиздата при Совета Министров Каз.ССР.    Заказ № 23    Тираж 4600"
+    }
+  ],
+  "sha256": "12d2d0d4d901e271dcc8ba7338cc94e8a486a486fbf9ffd7baa93e1ad812c978",
+  "source": "lenin_kichi/1952/1952-01-04-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3210
+}

@@ -796,6 +796,33 @@ Horizontal scan artifacts cross several columns. The wall behind each portrait h
 - [r09 · line 1 · ⟦베?⟧](../viewer/index.html#lenin_kichi-1952-01-04-3/r09/1) `모쓰크와주. 「류⟦베?⟧레츠 관개지」`
 - [r09 · line 10 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-04-3/r09/2) `ᄯᅡ쓰쁘레쓰⟦?⟧클리세.`
 
+## Lenin Kichi · 1952-01-04 · file page 4
+
+The rules rise toward the right. Speckling is strongest along the left edge and some vertical rules break intermittently.
+
+**r01** Heavy stippled ink fills parts of the page label on each side of 4.
+
+**r05** Streaks descend below 군, 과 and 게 into the space between the headline lines.
+
+**r06** Small dark flecks sit between 그들은 and 수치스럽은 on line 10.
+
+**r20** A patch of scattered ink occupies the gap before 민주주의.
+
+**r26** The first block on line 3 is heavily filled in at the left.
+
+**r30** Ink trails below 과 and 뻬트, with a lighter vertical smear through 관계.
+
+**r31** Dark transfer over 정 and between 발 and 따 in the dateline.
+
+**r38** The block before 하여 on line 23 has joined strokes at the lower right.
+
+- [r38 · line 23 · ⟦딴?⟧](../viewer/index.html#lenin_kichi-1952-01-04-4/r38/1) `거부한 그것에 ⟦딴?⟧하여 우리`
+**r39** Uneven printing along the right ends of lines and a fine diagonal mark beside 주해하면서. The middle block of the first word on line 21 is congested.
+
+- [r39 · line 21 · ⟦롷?⟧](../viewer/index.html#lenin_kichi-1952-01-04-4/r39/1) `여⟦롷?⟧게 말하엿다 : „로베르드`
+**r43** Small Cyrillic letters vary in density, especially in the street and printer names.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
