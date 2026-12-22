@@ -3184,6 +3184,28 @@ Several horizontal defects continue across gutters and through the upper right h
 **r29** Horizontal streaks touch the bottom of the line ending 기관 및 just above 직업동맹단체들은.
 
 
+## Lenin Kichi · 1952-01-15 · file page 3
+
+**r07** Line 9 begins with a short detached wedge beside a nearly solid upright. Fine strokes on the left are missing.
+
+- [r07 · line 9 · ⟦게?⟧](../viewer/index.html#lenin_kichi-1952-01-15-3/r07/1) `⟦게?⟧ 께여들어갓다.`
+**r08** A dark streak from the left margin and scattered ink cross the first block of 회의 on line 10. The doubled initials in the name on line 3 are filled in.
+
+**r09** A thin irregular line curves up from the left edge into 식 on line 11.
+
+**r10** The horizontal and vertical strokes of the last block of 웨르늬 run together.
+
+- [r10 · line 1 · ⟦늬?⟧](../viewer/index.html#lenin_kichi-1952-01-15-3/r10/1) `여름에 그는 웨르⟦늬?⟧ 시(현재`
+**r11** A broken horizontal smear extends from the column rule below 작용에 and above 발견 on lines 7–8.
+
+**r12** The closing parenthesis following 천산 has a break in its middle.
+
+**r24** The first vowel of the aircraft term after 미국 on line 14 is joined to the middle of the initial consonant by heavy ink.
+
+- [r24 · line 14 · ⟦레?⟧](../viewer/index.html#lenin_kichi-1952-01-15-3/r24/1) `다. 미국 ⟦레?⟧약찌브 비행기들`
+**r28** Dense ink fills the middle of 늘 after the dash on line 17.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
