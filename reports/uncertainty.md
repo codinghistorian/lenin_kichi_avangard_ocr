@@ -2601,6 +2601,62 @@ Irregular upper edge with a broad scuffed patch above the masthead and small hol
 - [r32 · line 13 · ⟦온홀?⟧](../viewer/index.html#seonbong-1932-02-12-3/r32/2) `가말하엿읍니까? ⟦온홀?⟧붙어당,`
 - [r32 · line 15 · ⟦3?⟧](../viewer/index.html#seonbong-1932-02-12-3/r32/3) `부의지도아래에서 19⟦3?⟧2년강령`
 
+## Seonbong · 1932-02-12 · file page 4
+
+A pale torn patch interrupts the top margin. The right edge has several dark holes and a long crease reaching the admissions notice.
+
+**r07** Thin and broken strokes in the middle of line 17, especially the capped block after 온.
+
+- [r07 · line 17 · ⟦온흘나주?⟧](../viewer/index.html#seonbong-1932-02-12-4/r07/1) `은 ⟦온흘나주?⟧국제야회의본의인`
+**r09** Pale lower strokes immediately before 수한 on the opening line. A fine diagonal line crosses the paragraph below the underline.
+
+- [r09 · line 1 · ⟦실?⟧](../viewer/index.html#seonbong-1932-02-12-4/r09/1) `그가첨부한말중에 ⟦실?⟧수한`
+**r12** The question mark after 인가 on line 7 is faint. Several strokes in the middle of line 32 have dropped out.
+
+- [r12 · line 1 · ⟦관료?⟧](../viewer/index.html#seonbong-1932-02-12-4/r12/1) `고만두어라!“ „이는⟦관료?⟧주`
+- [r12 · line 41 · ⟦볼?⟧](../viewer/index.html#seonbong-1932-02-12-4/r12/2) `⟦볼?⟧수아적견지보다 더달은것이`
+**r15** Only a raised speck remains after 일하자. Ink fades toward the right of the last line.
+
+- [r15 · line 11 · ⟦‘?⟧](../viewer/index.html#seonbong-1932-02-12-4/r15/1) `은공격으로일하자⟦‘?⟧`
+**r16** A pale streak runs through 참가하자 and the meeting details beneath it. Dark smearing crosses the later percentage.
+
+- [r16 · line 7 · ⟦100?⟧](../viewer/index.html#seonbong-1932-02-12-4/r16/1) `동방로동자—우리는⟦100?⟧%로참`
+**r19** The upright in 실 is interrupted above the stacked lower strokes.
+
+- [r23 · line 2 · ⟦토?⟧](../viewer/index.html#seonbong-1932-02-12-4/r23/1) `《⟦토?⟧호의자식들은 가면을쓰고》`
+- [r26 · line 1 · ⟦베?⟧](../viewer/index.html#seonbong-1932-02-12-4/r26/1) `체르니곱까구역 ⟦베?⟧안꼬—`
+- [r27 · line 1 · ⟦베?⟧](../viewer/index.html#seonbong-1932-02-12-4/r27/1) `⟦베?⟧안꼬공청회야체이까에서`
+**r39** The narrow block before 격대원 is pale at the left. Ink merges in the last name on line 17.
+
+- [r39 · line 4 · ⟦환?⟧](../viewer/index.html#seonbong-1932-02-12-4/r39/1) `공리사에대한 박진⟦환?⟧동무의기`
+- [r39 · line 15 · ⟦선?⟧](../viewer/index.html#seonbong-1932-02-12-4/r39/2) `가쓴 ﹄목재를 위한 ⟦선?⟧격대원﹃`
+- [r39 · line 17 · ⟦룡?⟧](../viewer/index.html#seonbong-1932-02-12-4/r39/3) `는 한송제동무의기사, 김표⟦룡?⟧`
+**r40** Diagonal dark streak crosses the last character of the first line and a blot overlaps the parenthetical place name.
+
+- [r40 · line 5 · ⟦떼떠?⟧](../viewer/index.html#seonbong-1932-02-12-4/r40/1) `까로이동무(뿌로⟦떼떠?⟧리야촌)`
+**r45** Light impression around 원 and the count on the underlined first line.
+
+- [r46 · line 2 · ⟦담?⟧](../viewer/index.html#seonbong-1932-02-12-4/r46/1) `상당한정도로 ⟦담?⟧의학과시험에 입격된자를 받는다:`
+**r47** A diagonal crease cuts through the right half of the first three lines, especially the particle after 강습.
+
+**r48** A horizontal fold crosses the opening line. A dark patch obscures part of 알앗다는 in the fifth list item.
+
+- [r48 · line 1 · ⟦담?⟧](../viewer/index.html#seonbong-1932-02-12-4/r48/1) `청원서류 입학청원을 제출할때에 ⟦담?⟧의서류`
+**r49** Staining crosses the right half of both long lines near 구역 and 려비도.
+
+**r52** The syllable after 뽑 has a very light impression.
+
+- [r52 · line 1 · ⟦아?⟧](../viewer/index.html#seonbong-1932-02-12-4/r52/1) `(원동공산대학입학규정에서 뽑⟦아?⟧낸것)`
+**r54** Dark fill merges the strokes in the third spaced block above the address.
+
+- [r54 · line 1 · ⟦번?⟧](../viewer/index.html#seonbong-1932-02-12-4/r54/1) `본 사 ⟦번?⟧ 지`
+**r57** Heavy ink fills the last syllable to the right of 김.
+
+- [r57 · line 1 · ⟦진?⟧](../viewer/index.html#seonbong-1932-02-12-4/r57/1) `임시 책임주필 김 ⟦진?⟧`
+**r58** Tiny tightly packed type is filled in around the hyphenated abbreviation before № 2.
+
+- [r58 · line 1 · ⟦лит?⟧](../viewer/index.html#seonbong-1932-02-12-4/r58/1) `г. Хабаровск, Дальполиграфтрест, г-⟦лит?⟧. № 2, ул. Льва Толстого`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
