@@ -3326,6 +3326,18 @@ Scattered small ink spots, intermittent breaks in column rules and irregular dar
 **r33** The outer strokes at the ends of lines 2, 6 and 7 are thin and broken near the page edge.
 
 
+## Lenin Kichi · 1952-01-16 · file page 1
+
+**r16** Line 44 has joined ink in the quoted name after 시내, especially around the doubled consonant before 크.
+
+- [r16 · line 44 · ⟦찌?⟧](../viewer/index.html#lenin_kichi-1952-01-16-1/r16/1) `하엿다. 시내 „레신⟦찌?⟧크“ 산`
+**r20** Line 47 has a nearly erased middle digit between 1 and 7. Only disconnected vertical flecks remain. On line 49 the first block before 끼바예브 has joined horizontal strokes.
+
+- [r20 · line 47 · ⟦1?⟧](../viewer/index.html#lenin_kichi-1952-01-16-1/r20/1) `양 1⟦1?⟧7수를 받엇으며 동구역`
+- [r20 · line 49 · ⟦싸?⟧](../viewer/index.html#lenin_kichi-1952-01-16-1/r20/2) `반들—알드바이 ⟦싸?⟧끼바예브`
+**r21** The first digit of 15일 on line 39 is broken across the stem, with its upper and lower sections still aligned.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

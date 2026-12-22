@@ -1,0 +1,1 @@
+L2 and L5 both have prominent white space inside the opening parenthesis before 제 and a smaller clearance after 면. Kept the spaced references.
