@@ -658,6 +658,133 @@ The introduction mentions 19 districts. Only 18 data rows are visible below the 
 
 - [r22 · line 1 · ⟦놈?⟧](../viewer/index.html#seonbong-1932-01-14-3/r22/1) `어리발⟦놈?⟧`
 
+## Seonbong · 1932-01-14 · file page 4
+
+**r03** Ink fills the year sign above the double rule.
+
+**r07** The day after 10월 is reduced to a faint bottom stroke.
+
+- [r07 · line 6 · ⟦2?⟧](../viewer/index.html#seonbong-1932-01-14-4/r07/1) `결산한바 1931년10월⟦2?⟧일로붙`
+**r08** Weak middle digit in the 국어 row and broken upper strokes in the label beside 22.
+
+- [r08 · line 7 · ⟦훈?⟧](../viewer/index.html#seonbong-1932-01-14-4/r08/1) `저 ⟦훈?⟧ 지 리 22`
+- [r08 · line 10 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-14-4/r08/2) `국 어 1⟦1?⟧2`
+**r10** Left arc alone remains prominent in the second rank count.
+
+- [r10 · line 3 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-14-4/r10/1) `이등―⟦6?⟧인은······27,3%`
+- [r12 · line 25 · ⟦키?⟧](../viewer/index.html#seonbong-1932-01-14-4/r12/1) `판과 자기비판을넓히전개시⟦키?⟧`
+**r15** Uneven pale bands cross the village names, dates, enrollment counts and the first characters of the numbered list.
+
+- [r15 · line 4 · ⟦지?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/1) `이며 또는 ⟦지?⟧방실제사업에 그`
+- [r15 · line 9 · ⟦꺼?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/2) `곳(크라쓰노뿔리, 원풍리, ⟦꺼?⟧`
+- [r15 · line 11 · ⟦2?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/3) `시작하여 1⟦2?⟧월15일에그강령을`
+- [r15 · line 15 · ⟦7?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/4) `후보10명, 공청회원2⟦7?⟧명, 로동`
+- [r15 · line 19 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/5) `녀자12, 당원, 후보⟦6?⟧, 공청회원`
+- [r15 · line 20 · ⟦5?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/6) `2⟦5?⟧명이며 후보당원으로수속한`
+- [r15 · line 21 · ⟦서?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/7) `⟦서?⟧5명, 공청회에입회⟦한자?⟧⟦4?⟧명이`
+- [r15 · line 21 · ⟦한자?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/8) `⟦서?⟧5명, 공청회에입회⟦한자?⟧⟦4?⟧명이`
+- [r15 · line 21 · ⟦4?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/9) `⟦서?⟧5명, 공청회에입회⟦한자?⟧⟦4?⟧명이`
+- [r15 · line 23 · ⟦제호된?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/10) `중에는 ⟦제호된?⟧자4명과 유고흠`
+- [r15 · line 26 · ⟦8?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/11) `명, 이등에⟦8?⟧명, 삼등에21명, 사`
+- [r15 · line 27 · ⟦2?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/12) `등에⟦2?⟧0명이다。 그들의출석은`
+- [r15 · line 28 · ⟦5?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/13) `평균⟦5?⟧2%가되고 모든성적이원`
+- [r15 · line 30 · ⟦결함?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/14) `그⟦결함?⟧을말하면.`
+- [r15 · line 32 · ⟦동일치?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/15) `도가 ⟦동일치?⟧않게되엿으며`
+- [r15 · line 33 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/16) `2. 강습긔한은 ⟦?⟧개월로예`
+- [r15 · line 35 · ⟦곳모두?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/17) `⟦곳모두?⟧들어단⟦니?⟧기때문에 실세`
+- [r15 · line 35 · ⟦니?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/18) `⟦곳모두?⟧들어단⟦니?⟧기때문에 실세`
+- [r15 · line 36 · ⟦달?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/19) `공부는한⟦달?⟧동안밖에는 더못하`
+- [r15 · line 40 · ⟦4?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/20) `⟦4?⟧. 추수와타곡이밥쁜까닭에`
+- [r15 · line 42 · ⟦지?⟧](../viewer/index.html#seonbong-1932-01-14-4/r15/21) `5. ⟦지?⟧방의모든사업을일시있`
+**r16** Patchy loss of upper strokes in the line before 신 and in the next two line openings.
+
+- [r16 · line 5 · ⟦한?⟧](../viewer/index.html#seonbong-1932-01-14-4/r16/1) `에있어 기술을소유⟦한?⟧문⟦세?⟧가거`
+- [r16 · line 5 · ⟦세?⟧](../viewer/index.html#seonbong-1932-01-14-4/r16/2) `에있어 기술을소유⟦한?⟧문⟦세?⟧가거`
+- [r16 · line 7 · ⟦금후로열니는?⟧](../viewer/index.html#seonbong-1932-01-14-4/r16/3) `정하는동시에 ⟦금후로열니는?⟧장`
+- [r16 · line 8 · ⟦리?⟧](../viewer/index.html#seonbong-1932-01-14-4/r16/4) `신⟦리?⟧, 취영동순회당학교에는원`
+- [r16 · line 9 · ⟦한?⟧](../viewer/index.html#seonbong-1932-01-14-4/r16/5) `만⟦한?⟧성과를⟦얻?⟧으며 기술에대한`
+- [r16 · line 9 · ⟦얻?⟧](../viewer/index.html#seonbong-1932-01-14-4/r16/6) `만⟦한?⟧성과를⟦얻?⟧으며 기술에대한`
+- [r16 · line 10 · ⟦세?⟧](../viewer/index.html#seonbong-1932-01-14-4/r16/7) `문⟦세?⟧를 넓히연구하여야된다。`
+**r17** A pale patch interrupts the word before 육매수.
+
+- [r17 · line 6 · ⟦크?⟧](../viewer/index.html#seonbong-1932-01-14-4/r17/1) `한연구크루소⟦크?⟧를 계속하면서`
+- [r17 · line 7 · ⟦지?⟧](../viewer/index.html#seonbong-1932-01-14-4/r17/2) `학리와실⟦지?⟧를 련계시키여야된`
+- [r17 · line 11 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-14-4/r17/3) `곡물, ⟦?⟧육매수, 재정모집등사`
+- [r18 · line 1 · ⟦익?⟧](../viewer/index.html#seonbong-1932-01-14-4/r18/1) `항⟦익?⟧천`
+**r19** Thin upper strokes all but disappear after 의.
+
+- [r19 · line 1 · ⟦꼰?⟧](../viewer/index.html#seonbong-1932-01-14-4/r19/1) `전동맹하급출판물의⟦꼰?⟧꾸르쓰`
+**r21** Weak ink between 커 and 대.
+
+- [r21 · line 1 · ⟦우?⟧](../viewer/index.html#seonbong-1932-01-14-4/r21/1) `북데기에서얼은벼여슷커⟦우?⟧대로써붉은곡물수레`
+**r22** A dark blotch crosses the brigade paragraph and the short quoted string below 보고를 has largely lost its upper strokes.
+
+- [r22 · line 1 · ⟦추?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/1) `1931년12월27일 연⟦추?⟧령에`
+- [r22 · line 2 · ⟦련?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/2) `있는 공청회⟦련?⟧급청년로농통신`
+- [r22 · line 5 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/3) `듣고„―⟦?⟧⟦으?⟧⟦?⟧“ 의서로내도―`
+- [r22 · line 5 · ⟦으?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/4) `듣고„―⟦?⟧⟦으?⟧⟦?⟧“ 의서로내도―`
+- [r22 · line 5 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/5) `듣고„―⟦?⟧⟦으?⟧⟦?⟧“ 의서로내도―`
+- [r22 · line 7 · ⟦무?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/6) `꼼⟦무?⟧나, 엠떼쓰, ⟦?⟧쩨더―„시`
+- [r22 · line 7 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/7) `꼼⟦무?⟧나, 엠떼쓰, ⟦?⟧쩨더―„시`
+- [r22 · line 8 · ⟦꼬?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/8) `드자⟦꼬?⟧더, ⟦?⟧⟦떼?⟧스, 공⟦리?⟧사, 학`
+- [r22 · line 8 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/9) `드자⟦꼬?⟧더, ⟦?⟧⟦떼?⟧스, 공⟦리?⟧사, 학`
+- [r22 · line 8 · ⟦떼?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/10) `드자⟦꼬?⟧더, ⟦?⟧⟦떼?⟧스, 공⟦리?⟧사, 학`
+- [r22 · line 8 · ⟦리?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/11) `드자⟦꼬?⟧더, ⟦?⟧⟦떼?⟧스, 공⟦리?⟧사, 학`
+- [r22 · line 10 · ⟦중?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/12) `로농통신긔자⟦중?⟧ 우⟦니?⟧⟦뜨?⟧니크로`
+- [r22 · line 10 · ⟦니?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/13) `로농통신긔자⟦중?⟧ 우⟦니?⟧⟦뜨?⟧니크로`
+- [r22 · line 10 · ⟦뜨?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/14) `로농통신긔자⟦중?⟧ 우⟦니?⟧⟦뜨?⟧니크로`
+- [r22 · line 13 · ⟦후?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/15) `⟦후?⟧원브리가다를 조직하엿다。`
+- [r22 · line 16 · ⟦새?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/16) `매수, ⟦새?⟧매수, 재정모집과타생`
+- [r22 · line 19 · ⟦엡?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/17) `⟦엡?⟧떼⟦소?⟧의소⟦긔?⟧파 그의경리⟦를?⟧돕`
+- [r22 · line 19 · ⟦소?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/18) `⟦엡?⟧떼⟦소?⟧의소⟦긔?⟧파 그의경리⟦를?⟧돕`
+- [r22 · line 19 · ⟦긔?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/19) `⟦엡?⟧떼⟦소?⟧의소⟦긔?⟧파 그의경리⟦를?⟧돕`
+- [r22 · line 19 · ⟦를?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/20) `⟦엡?⟧떼⟦소?⟧의소⟦긔?⟧파 그의경리⟦를?⟧돕`
+- [r22 · line 20 · ⟦아시끼이여?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/21) `는이⟦아시끼이여?⟧와 32년도의생`
+- [r22 · line 24 · ⟦꼴?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/22) `⟦꼴?⟧⟦호?⟧스„지로자브리“의로`
+- [r22 · line 24 · ⟦호?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/23) `⟦꼴?⟧⟦호?⟧스„지로자브리“의로`
+- [r22 · line 25 · ⟦데?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/24) `농통신긔자들은 벼북⟦데?⟧기에벼`
+- [r22 · line 26 · ⟦낟?⟧](../viewer/index.html#seonbong-1932-01-14-4/r22/25) `⟦낟?⟧이있는것을보고 로농통신긔`
+**r25** Faint impression after 커우 and between 져 and 으 in the deposit line.
+
+- [r25 · line 1 · ⟦로?⟧](../viewer/index.html#seonbong-1932-01-14-4/r25/1) `김유⟦로?⟧비, 심마리아, 최`
+- [r25 · line 2 · ⟦넥?⟧](../viewer/index.html#seonbong-1932-01-14-4/r25/2) `원섭, 박길안, 리알⟦넥?⟧세`
+- [r25 · line 5 · ⟦대?⟧](../viewer/index.html#seonbong-1932-01-14-4/r25/3) `결과에 벼여슷커우⟦대?⟧를 얻어`
+- [r25 · line 6 · ⟦세?⟧](../viewer/index.html#seonbong-1932-01-14-4/r25/4) `(북데기를바람에다시⟦세?⟧여) 그`
+- [r25 · line 8 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-14-4/r25/5) `하여 곡물저장소에 받져⟦?⟧으`
+- [r25 · line 9 · ⟦의?⟧](../viewer/index.html#seonbong-1932-01-14-4/r25/6) `며 재정모집브리가다⟦의?⟧ ⟦백?⟧가이`
+- [r25 · line 9 · ⟦백?⟧](../viewer/index.html#seonbong-1932-01-14-4/r25/7) `며 재정모집브리가다⟦의?⟧ ⟦백?⟧가이`
+- [r25 · line 16 · ⟦를?⟧](../viewer/index.html#seonbong-1932-01-14-4/r25/8) `⟦를?⟧사회주의적비긔에 ⟦불넛?⟧으며`
+- [r25 · line 16 · ⟦불넛?⟧](../viewer/index.html#seonbong-1932-01-14-4/r25/9) `⟦를?⟧사회주의적비긔에 ⟦불넛?⟧으며`
+- [r31 · line 2 · ⟦팔?⟧](../viewer/index.html#seonbong-1932-01-14-4/r31/1) `폭탄을 던지엿다。폭⟦팔?⟧은 되`
+- [r42 · line 1 · ⟦낌?⟧](../viewer/index.html#seonbong-1932-01-14-4/r42/1) `와신그똔。 정부비서⟦낌?⟧쓴`
+**r43** A dark diagonal crease reaches a ragged light patch cutting the end of the penultimate line.
+
+- [r43 · line 7 · ⟦본과?⟧](../viewer/index.html#seonbong-1932-01-14-4/r43/1) `하지 아니한다는것을 일⟦본과?⟧`
+**r44** The right edge of 를 and 까 meets the light patch. A diagonal crack runs down through the headline.
+
+- [r45 · line 2 · ⟦낌?⟧](../viewer/index.html#seonbong-1932-01-14-4/r45/1) `된 ⟦낌?⟧쓴의 통첩을 일본에있는`
+**r46** The irregular edge clips the first three line endings beside the date and 반복.
+
+- [r46 · line 1 · ⟦에?⟧](../viewer/index.html#seonbong-1932-01-14-4/r46/1) `는다“라고 1915년5월13일⟦에?⟧`
+- [r46 · line 3 · ⟦복?⟧](../viewer/index.html#seonbong-1932-01-14-4/r46/2) `한 구두통첩을 거반이나 반⟦복?⟧`
+**r52** Pale type between 니 and 에 and before the final 에 in the second condition.
+
+- [r52 · line 4 · ⟦는때?⟧](../viewer/index.html#seonbong-1932-01-14-4/r52/1) `오지안니⟦는때?⟧에。`
+- [r52 · line 5 · ⟦가?⟧](../viewer/index.html#seonbong-1932-01-14-4/r52/2) `2. 껠노⟦가?⟧의 비전조약에`
+- [r52 · line 6 · ⟦’?⟧](../viewer/index.html#seonbong-1932-01-14-4/r52/3) `전쟁을 예방하는방법⟦’?⟧을 위`
+- [r52 · line 8 · ⟦때?⟧](../viewer/index.html#seonbong-1932-01-14-4/r52/4) `체결하지 아니는⟦때?⟧에`
+**r54** The digit before 89 is largely rubbed out.
+
+- [r54 · line 1 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-14-4/r54/1) `본보 ⟦6?⟧89호제3에, 게재된`
+**r55** The space between the phone numbers has a very weak trace of a bar.
+
+- [r55 · line 4 · ⟦―?⟧](../viewer/index.html#seonbong-1932-01-14-4/r55/1) `тел 11⟦―?⟧3`
+**r56** A fine diagonal line crosses the small Cyrillic type near Отв.
+
+**r57** Heavy ink obscures the last Korean name block.
+
+- [r57 · line 1 · ⟦진?⟧](../viewer/index.html#seonbong-1932-01-14-4/r57/1) `임 시 책 임 주 필 김 ⟦진?⟧`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
