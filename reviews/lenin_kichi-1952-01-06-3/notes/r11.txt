@@ -1,0 +1,7 @@
+2 The closing parenthesis is closer to 게 than the opening one is to 차.
+5 Two separate aligned bars follow 은 immediately. 54 A single bar of the same width links 호 to 적.
+30 The tick extends to the left of the paired stems in 제.
+44 The last block has a right turn down from the top and a separate middle step, giving 라 before 는 on the next line.
+60 An upper box above ㄴ gives 만 before 든다.
+65 One cross stroke on the vowel of 어, followed by the double final of 있.
+75 A visible gap separates ) from 을, wider than the spacing inside 전형들.

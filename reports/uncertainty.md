@@ -1265,6 +1265,43 @@ Faint discontinuous marks above the masthead rule on both sides of the slogan an
 
 - [r14 · line 30 · ⟦새?⟧](../viewer/index.html#lenin_kichi-1952-01-06-2/r14/1) `성⟦새?⟧으로 변환시키겟다“.`
 
+## Lenin Kichi · 1952-01-06 · file page 3
+
+Faint reversed type and rules show through in the upper band, especially around the underlined section title.
+
+**r01** Heavy overlapping ink fills the early year digits and crosses the month before 월.
+
+- [r01 · line 1 · ⟦정?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r01/1) `1952년 ⟦정?⟧월 6일`
+**r05** A narrow horizontal trail enters a dense wedge before A. The following tall strokes and oval break up into disconnected patches.
+
+- [r05 · line 1 · ⟦…⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r05/1) `⟦…⟧A⟦(?⟧⟦O?⟧⟦)?⟧⟦?⟧`
+- [r05 · line 1 · ⟦(?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r05/2) `⟦…⟧A⟦(?⟧⟦O?⟧⟦)?⟧⟦?⟧`
+- [r05 · line 1 · ⟦O?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r05/3) `⟦…⟧A⟦(?⟧⟦O?⟧⟦)?⟧⟦?⟧`
+- [r05 · line 1 · ⟦)?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r05/4) `⟦…⟧A⟦(?⟧⟦O?⟧⟦)?⟧⟦?⟧`
+- [r05 · line 1 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r05/5) `⟦…⟧A⟦(?⟧⟦O?⟧⟦)?⟧⟦?⟧`
+**r07** Thin horizontal voids cross the large first word and 무, with speckling around the initial syllable.
+
+**r08** A slanting band of ink and white dropout runs down the first few syllables at left. Large dark patches obscure lines 15–18 and 29–31, with another projecting streak at 50.
+
+- [r08 · line 6 · ⟦엿?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r08/1) `⟦엿?⟧은지 일년이 더 지나갓`
+- [r08 · line 13 · ⟦함?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r08/2) `거⟦함?⟧에 과학―탐구사업을 개`
+- [r08 · line 17 · ⟦학?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r08/3) `과⟦학?⟧ 쏘베트 학자들은 신체`
+- [r08 · line 29 · ⟦금년?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r08/4) `⟦금년?⟧에 랴산에서 진행된, 혈`
+- [r08 · line 30 · ⟦액순?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r08/5) `⟦액순?⟧환 및 호흡의 신경조절`
+- [r08 · line 31 · ⟦문제?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r08/6) `⟦문제?⟧를 토의하는 협의회에서`
+- [r08 · line 47 · ⟦제?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r08/7) `⟦제?⟧지의 두 기본적 신경작용`
+- [r08 · line 72 · ⟦실?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r08/8) `⟦실?⟧험은 내부 기관들의 정상`
+**r09** The rightmost syllable after 침 on line 29 is fragmented. The pair before 하게 on 36 has merged lower strokes.
+
+- [r09 · line 29 · ⟦착?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r09/1) `력을 잃어버린것에서, 침⟦착?⟧`
+- [r09 · line 36 · ⟦불근?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r09/2) `버리고 ⟦불근?⟧하게되어 먹지도`
+**r10** The left outline of the syllable after 맥관 on line 53 is incomplete.
+
+- [r10 · line 53 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r10/1) `게하면서 맥관⟦에?⟧ 산포된 신`
+**r12** Dark fill joins the vowel and consonant strokes in the surname on line 47. The first rule after 시상 on 48 is faint and short.
+
+- [r12 · line 47 · ⟦레?⟧](../viewer/index.html#lenin_kichi-1952-01-06-3/r12/1) `아. 안드⟦레?⟧예브 교수는 최고`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

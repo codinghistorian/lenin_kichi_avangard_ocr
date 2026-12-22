@@ -1,0 +1,10 @@
+2 Two projections on the vowel of 랴, with no final ㄱ underneath.
+6 and 17 The small upper leftward tick and lower crossbar favor 엿 with one final ㅅ after 기 in both lines.
+10 The range has one uninterrupted digit-height centered bar between 120 and 130.
+34 There is a distinct gap after the closing parenthesis before 의. 39 The opening parenthesis sits tight against 액. 42 The gap before 라 is wider than between 라 and 는.
+41 A single left crossbar on 어 follows 이.
+47 The line-end stroke is about twice the width of the range bar with white space after 질.
+51 The horizontal vowel above the lower circle reads 증.
+53 Two verticals are clear but the left outline is broken open and angular, with no secure top bar for ㅊ. Tentative 에.
+59 The block following 부 has a closed upper box above ㅡ and ㄴ as in 문 on 55.
+62 The line beneath the twin hooks is flat, giving 끄.
