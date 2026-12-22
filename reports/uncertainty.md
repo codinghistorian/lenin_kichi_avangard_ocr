@@ -1899,6 +1899,43 @@ Long horizontal streaks continue across gutters at several heights. Short irregu
 **r30** A pale broken band crosses 시며 near the start of the penultimate line.
 
 
+## Lenin Kichi · 1952-01-09 · file page 2
+
+**r06** Several horizontal lines cross the skating story. The one through 까노와 crosses the tops of the name blocks. Ink joins the initials and vowels before 야나 lower down.
+
+- [r06 · line 25 · ⟦써쪄?⟧](../viewer/index.html#lenin_kichi-1952-01-09-2/r06/1) `리끼),⟦써쪄?⟧야나 까렐리나 (쓰`
+- [r06 · line 29 · ⟦짜?⟧](../viewer/index.html#lenin_kichi-1952-01-09-2/r06/2) `가리⟦짜?⟧ 노르끼나, 니나 아우`
+**r07** A double line runs across the lower parts of the distance sentence beginning 거리에. A further line crosses the top of 를 넘어갓다.
+
+**r10** The first block after 지난해에 has a dark broken outline and a white central patch at the horizontal line. The lower part is fragmented. Ink also spreads below the end of 충실하다.
+
+- [r10 · line 9 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-09-2/r10/1) `지난해에 ⟦?⟧그에게 암소`
+**r11** A horizontal line cuts through the tops of 사료를 준다 and the following words.
+
+**r14** Broken and scattered ink around 성과 in the third line and above the lower division headed 제2호.
+
+**r15** Thin and disconnected strokes in the last block after 축산업 close to the right rule.
+
+- [r15 · line 14 · ⟦세?⟧](../viewer/index.html#lenin_kichi-1952-01-09-2/r15/1) `도에 농작업에서와 축산업⟦세?⟧`
+**r18** Parallel fine lines cross 최근 삼년간을 and the line beginning 이 년도들간에. Patchy ink extends across 수력발전소.
+
+**r19** Two horizontal strokes cut through the first component of the word after 면적에 on line 2. Similar interference crosses 평방낄로메뜨르.
+
+- [r19 · line 2 · ⟦물?⟧](../viewer/index.html#lenin_kichi-1952-01-09-2/r19/1) `하는 면적에 ⟦물?⟧러막는 작업과`
+**r20** An oblique stroke from the right margin touches 근 in 돈 부근. Another grazes 장 in 연장. A horizontal line passes through the place name before 꾸바.
+
+**r21** Heavy ink fills the middle of the penultimate block in the name.
+
+- [r21 · line 2 · ⟦떼?⟧](../viewer/index.html#lenin_kichi-1952-01-09-2/r21/1) `아. 뿌쏘⟦떼?⟧진`
+**r27** The upper left of 에 after 아르쩰리 is faint and partly missing.
+
+**r28** Two diagonals are joined to the vowel in the block between 쓰 and 로.
+
+- [r28 · line 1 · ⟦싸?⟧](../viewer/index.html#lenin_kichi-1952-01-09-2/r28/1) `마부 이. 쁘. 쓰⟦싸?⟧로쓰쩬꼬가 꼴호스에`
+**r29** The second block between the quotation marks has a distorted loop that touches the vowel.
+
+- [r29 · line 1 · ⟦얀?⟧](../viewer/index.html#lenin_kichi-1952-01-09-2/r29/1) `서 자래운 말 《네⟦얀?⟧》을 손님들에게 보`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

@@ -1,0 +1,503 @@
+{
+  "counts": {
+    "a": 30,
+    "b": 30,
+    "disputed": 16,
+    "final": 30,
+    "nontext": 1,
+    "paired": 30,
+    "tentative": 7,
+    "text": 30,
+    "unreadable": 1
+  },
+  "date": "1952-01-09",
+  "frame": 1,
+  "git_blob": "0ff83c72d5523ea6c05b9bdeec6b7b9321f0f3e7",
+  "height": 4542,
+  "id": "lenin_kichi-1952-01-09-2",
+  "image": "reviewed/lenin_kichi-1952-01-09-2.png",
+  "image_sha256": "4d67d0e8a02eee2cecfe2d30d5c2fe24c89e243ad463a81ab4e7ebbcf47c8f87",
+  "page": 2,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        126,
+        15,
+        165,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 2 면"
+    },
+    {
+      "bbox": [
+        1138,
+        26,
+        227,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2017,
+        14,
+        234,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 7(1959)"
+    },
+    {
+      "bbox": [
+        2728,
+        7,
+        384,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 9일"
+    },
+    {
+      "bbox": [
+        239,
+        132,
+        862,
+        208
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "카스공화국 대신의회\n시상을 앞에 두고"
+    },
+    {
+      "bbox": [
+        36,
+        354,
+        621,
+        1927
+      ],
+      "damage": "Several horizontal lines cross the skating story. The one through 까노와 crosses the tops of the name blocks. Ink joins the initials and vowels before 야나 lower down.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦써쪄?⟧",
+          "offset": 375
+        },
+        {
+          "mark": "⟦짜?⟧",
+          "offset": 442
+        }
+      ],
+      "text": "정월 6일에 알마아따 근\n처 산지 빙극장에서, 카스\n공화국 대신의회의 시상쟁\n취를 위한 전국의 우수한 빙\n극수들의 전련맹적 경쟁이 시\n작되엿다. 작년에 설비한,메\n데오 지방 빙극장은 저명한\n운동객들이 30종이상의 전련\n맹적 및 세계적 레꼬르드를\n개정한 곳으로써 국내 빙극\n운동 력사에 기입된다. 금년\n에 빙극장을 설비함에 있어\n여러가지 일들을 실시하엿\n다. 산위루 아쓰팔트 도로\n를 시설하엿으며 연단을 만\n들엇으며 경쟁참가자들을 위\n한 원정을 시설하엿다. 경쟁\n에는 유공 운동선수들인 마\n리야 이싸꼬와, 마리야 아니\n까노와, 꼰쓰딴찐 후드랴브쩨\n브, 블라지미르 쁘로신 (모쓰\n크와), 리지야 쎌리호와, 올\n리가 아끼피예와 (레닌그라\n드), 마리안나 윌로보와 (고\n리끼),⟦써쪄?⟧야나 까렐리나 (쓰\n웨르들롭쓰크) ; 운동선수들\n——유리 쎄르겐예브, 니꼴라\n이 마모브 (모쓰크와), 마르\n가리⟦짜?⟧ 노르끼나, 니나 아우\n도니나 (고리끼), 유리 골룹\n첸꼬 (옴쓰크), 왈렌찐 차이\n낀 (끼로브),예우게니 크라씰\n리니꼬브 (레닌그라드), 카사\n흐쓰딴 수도의 우수한 경주\n빙극수들인 운동선수——림마\n수꼬와, 엘리사웨따 마께옌꼬\n및 기타 쏘련의 저명한 경"
+    },
+    {
+      "bbox": [
+        678,
+        354,
+        612,
+        1873
+      ],
+      "damage": "A double line runs across the lower parts of the distance sentence beginning 거리에. A further line crosses the top of 를 넘어갓다.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "주빙극수들이 참가하엿다.\n빙극경쟁 참가자들의 시\n위행렬이 있은후 경쟁 첫날에\n35명 남자들의 우수한 경\n주 빙극수들간의 경기가 긴\n장하여졋다.\n500메뜨르 거리의 경주\n에서는 모쓰크와 „지나모“ 단\n원인 유리 쎄르게예브가 훌\n륭한 결과를 도득하엿다. 그\n는 이 거리를 41,7초동안에\n달아갓는바 1938년도에 노르\n웨기야인—간쓰 엔그네쓰딴겐\n이 도득한 세계적 레꼬르드\n를 넘어갓다.\n레닌그라드 사람 보리쓰\n베레신 ( „이쓰크라“ ) 은 1분\n27,3초 동안에 1000메뜨르의\n거리에 달앗는바 이 거리에\n서 핀란지야 경주빙극수 굴\n라쑤 뚠베르그가 이미 도득한\n세계적 레꼬르드를 넘어갓다.\n그러나 베레신의 레꼬르드는\n전부 3분동안 계속되엿다. 모\n쓰크와 사람 예우게니 그리\n신 (ВВС)이 그를 이기엿다.\n그의 결과는 1분 26,4초이다.\n고리끼 사람 겐나지 삐\n쓰꾸노브는 5천 메뜨르의 거\n리에서 전련맹적 레꼬르드를\n넘치엿는바, 이 거리를 8분\n21,8초동안에 달앗다.\n카스공화국 대신의회 시\n상쟁취를 위한 경기는 4일\n동안 계속될것이다."
+    },
+    {
+      "bbox": [
+        910,
+        2228,
+        259,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "byline",
+      "marks": [],
+      "text": "(카스따그)"
+    },
+    {
+      "bbox": [
+        340,
+        2326,
+        579,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "headline",
+      "marks": [],
+      "text": "우수한 도야르까"
+    },
+    {
+      "bbox": [
+        36,
+        2409,
+        621,
+        965
+      ],
+      "damage": "The first block after 지난해에 has a dark broken outline and a white central patch at the horizontal line. The lower part is fragmented. Ink also spreads below the end of 충실하다.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 116
+        }
+      ],
+      "text": "쩨렌무사크구역 까가노위\n츠 꼴호스의 우유상품 페르\n마의 도야르까 주마듸로와 동\n무는 1943년부터 줄곳 도야\n르까로 일하는바 그동안에 그\n는 꼴호스 페르마의 가축두\n수 수십머리를 더 풍산시키\n엿다.\n지난해에 ⟦?⟧그에게 암소\n14머리를 배속시키엿던바 그\n는 암소 14머리에게서 소아\n지 14머리를 받어서 한머리도\n실수없이 다 사양하엿다. 그\n가 사양하는 소아지들은 아주\n충실하다.\n주마듸로와 동무는 소아\n지들만 실수없이 자래운것이\n아니라 암소의 착유량을 제\n고시킴에 있어서도 현저한"
+    },
+    {
+      "bbox": [
+        678,
+        2409,
+        612,
+        906
+      ],
+      "damage": "A horizontal line cuts through the tops of 사료를 준다 and the following words.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "성과를 달성하엿다. 그는 젖\n소 매머리에게서 우유 890리\n뜨르식 짜내엿다.\n이것은 위선 가축사양을\n양호하게 조직한 결과이다.\n그는 소가 방목장에서 들어\n오면 이미 잘 청결한 축사에\n드려다 매여놓고 그들에게\n사료를 준다. 이렇게 가축간\n호와 사양제 주목함으로써 그\n에게 배속시킨 암소들의 생\n산성은 다른 소들보다 퍽 높\n아지엿다.\n금년도에 주마듸로와 동\n무는, 자기에게 배속된 암소\n15머리에게서 소아지 15머리\n를 받으며 착유량을 현저히\n제고시킬 의무를 자담하엿다."
+    },
+    {
+      "bbox": [
+        959,
+        3316,
+        241,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "byline",
+      "marks": [],
+      "text": "—꼬쓰찐—"
+    },
+    {
+      "bbox": [
+        255,
+        3434,
+        882,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "우수한 표시점을 달성한 선진자들"
+    },
+    {
+      "bbox": [
+        34,
+        3513,
+        620,
+        975
+      ],
+      "damage": "Broken and scattered ink around 성과 in the third line and above the lower division headed 제2호.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "구리예브주 젠기스구역\n„타소“ 꼴호스는 지난 경리년\n도간에 적지않은 성과를 달\n성하엿다.\n제일호 브리가다내 분조\n장 송 흐리쓰또포르 동무가\n지난해에 채소재배업에서 특\n수한 성과를 도득하엿다. 그\n는 각종 채소수확고 계획을\n현저히 초과 실행하엿는데 꼴\n호스에 수십천 루블리의 수\n입을 주엇으며 또한 꼴호스\n원들에게 채소를 풍부하게\n보장하엿다.\n제2호 브리가다내 분조\n장 공산당원 리성룡 동무도\n또한 훌륭한 표시점을 달\n성하엿다. 그는 벼 18가의"
+    },
+    {
+      "bbox": [
+        674,
+        3510,
+        614,
+        916
+      ],
+      "damage": "Thin and disconnected strokes in the last block after 축산업 close to the right rule.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦세?⟧",
+          "offset": 188
+        }
+      ],
+      "text": "매가에서 평균 50쎈뜨네르식\n수확하엿다.\n꼴호스는 지난해에 꼴호\n스 경리중앙 안전시설에 주\n목을 돌리엿다. 건축 브리가\n다 브리가지르 박래환 동무\n의 지도하에서 브리가다 대\n원들은 위대한 십월혁명 기\n념일전에 구락부 건축공사를\n준공하엿는바 꼴호스원들은\n새 구락부에서 기념례식을\n거행하엿다.\n지금 꼴호스원들은 금년\n도에 농작업에서와 축산업⟦세?⟧\n서 보담 더 빛난 성과를 달\n성할 의무를 자담하고 과감\n하게 투쟁하고 있다."
+    },
+    {
+      "bbox": [
+        894,
+        4427,
+        307,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "byline",
+      "marks": [],
+      "text": "—김 뜨로핌—"
+    },
+    {
+      "bbox": [
+        1705,
+        123,
+        1015,
+        121
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "쓰딸린그라드 초원 개조"
+    },
+    {
+      "bbox": [
+        1308,
+        282,
+        620,
+        3229
+      ],
+      "damage": "Parallel fine lines cross 최근 삼년간을 and the line beginning 이 년도들간에. Patchy ink extends across 수력발전소.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "쓰딸린그라드주내 로력자\n들은 자연개조에 대한 쓰딸\n린적 계획을 성과있게 실행\n한다. 최근 삼년간을 걸쳐\n주내 꼴호스들과 엠떼쓰들은\n913개소의 소택을 복구 건축\n하엿다. 이것은 이 앞서 삼십\n년동안에 창설한 소택의 총\n수와 상등하다.\n수행한 사업은 2,5밀리온\n가의 토지에 물을 보장하게\n하엿다. 새 저수지들은 관개\n의 목적에만 아니라 고기와\n물새들을 자래움에 역시 리\n용될것이다.\n이 년도들간에 꼴호스원\n들은 10.000가의 면적에다가\n관개망을 시설하엿고 회복시\n키엿다. 6200가에는 범람수를\n리용하여 관개하엿다.\n최근 몇해간에 주내 로\n력자들은 국내 동남부의 간\n조한 반(半)사막지대의 자연\n개조 사업에 반드시 새로운\n대공헌을 드릴것이다. 주지하\n는바 8개의 국영 삼림대중\n에서 6개는 전부 혹은 부분적\n으로 쓰딸린그라드주의 지역\n을 통과한다. 여기에는 125천\n가 면적에 공업용 참나무가\n들어선 수림이 생겨날것이다.\n공산주의 대건물들의 토\n대우에서 시설될 거대한 관\n개체계와 수원보장 체계는 한\n재와의 투쟁에서 막대한 역\n할을 행할것이다.\n월가강에 굉대한 쓰딸린그\n라드 수력발전소를 건축함과\n관련하여 세계에서 가장 큰\n인조적 저수지 „쓰딸린그라드\n바다“ 가 창설된다. 이 저수\n지의 물은 부분적으로 월가\n좌안 중류 및 하류구역 한\n재지대의 토지관개에 리용될\n것이다. 주내 지역에는 삼개\n저수지를 망라한 월가—돈 항\n행운하와 „찌믈랸쓰크 바다“\n의 현저한 부분이 놓여있다.\n그것들은 주내 남부구역 150\n천가의 한재지대 토지관개에\n물을 줄것이오 한밀리온가의\n방목장에 물을 보장할것이\n다. 저수지와 자류(自流 운하\n의 토대우에서 주내 월가 중\n류 및 하류구역 좌안 초원의\n477천가의 면적에 새 관개망\n을 시설하며 한밀리온가의\n방목장과 새판에 물을 보장하\n려고 예산한다. 그외에도 쓰\n딸린그라드 부근 월가 - 아흐"
+    },
+    {
+      "bbox": [
+        1945,
+        272,
+        620,
+        3254
+      ],
+      "damage": "Two horizontal strokes cut through the first component of the word after 면적에 on line 2. Similar interference crosses 평방낄로메뜨르.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦물?⟧",
+          "offset": 24
+        }
+      ],
+      "text": "뚜바 침수지에는 50천가에 달\n하는 면적에 ⟦물?⟧러막는 작업과\n또는 관개를 실시할것이다.\n쓰딸린그라드 남쪽에 놓인 싸\n르뻰쓰크 저지구역에는 싸르\n뻰쓰크 대들을 건축함으로\n써 500천가의 면적에 물을\n보장할 작정이다.\n주내 동부 및 남부구역\n에는 총합 677천가의 면적에\n관개하며 2,5밀리온가의 방목\n장에 물을 보장하기로 예정\n한다. 가장 한재피해구역인\n주내 동남지대에 놓인 20개\n소의 행정구역내에는 100천\n평방낄로메뜨르나 되는 광대\n한 지역에 쓰딸린그라드 저\n수지와 월가—돈운하의 물을\n받어드릴 관개체계와 수원보\n장 체계를 시설하여야 할것\n이다.\n관개 및 수원보장 운하,\n식림, 공업용 참나무밭, 거대\n한 쓰딸린그라드 및 찌믈랸\n쓰크 저수지들과 또 그리고\n수다한 소소한 저수지와 소택\n들은 돈 부근 및 월가 중류\n와 하류지방 반사막 초원의\n면목을 알아보지못하게 변형\n시킬것이다. 그들은 이 지대\n의 기후를 유화케하고 또 낫\n게 만들것이며 까쓰삐로부\n터 부러오는 열풍을 막아\n줄것이다.\n주내 남부구역의 150천\n가 토지의 관개와 한밀리온\n가 토지의 수원보장을 위한\n관개체계 시설은 1952-1955\n년도간에 반드시 실현될것이\n다. 관개에 관한 첫 차례의\n작업을 1952년도에 진행하기\n위하여 „유스기쁘로워드호스“\n연구원 탐구대는 67천가 되\n는 토지를 선택하엿다. 33-\n천가 면적에서도 역시 정\n밀한 탐구사업이 진행된다.\n이 모든것은 건축계절 시작\n초에 가서 필요한 기술적 문\n건들이 충분히 있게하는것\n이다.\n첫 차례의 관개지면에는\n삼개의 대 관개체계가 시설\n될것인바, 게네랄롭쓰크(12,7\n천가),노위—악싸이쓰크 10,5\n천가) 및 와르와롭쓰크(5,6천\n가) 체계가 즉 그것이다.\n게네랄롭쓰크 및 노위—\n악싸이쓰크 체계는 찌믈랸쓰\n크 저수지로부터 직접 물을"
+    },
+    {
+      "bbox": [
+        2585,
+        272,
+        615,
+        3140
+      ],
+      "damage": "An oblique stroke from the right margin touches 근 in 돈 부근. Another grazes 장 in 연장. A horizontal line passes through the place name before 꾸바.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "받게될것이오 와르와롭쓰크\n관개체계는 월가—돈 운하에\n속한 와르와롭쓰크 저수지로\n부터 물을 받게될것이다.\n1953년도에는 총 면적 16450\n가 되는 고로디쎈쓰크, 빼\n쓰꼬와드쓰크, 랴삐쳅쓰크 및\n깔라쳅쓰크 관개체계들을 시\n설하기로 예정한다. 월가—돈\n수로 지대에 총합 32개소의\n대규모적 관개체계를 시설\n하기로 계획한다.\n쏘련 농업성에서 조직하\n는 „쓰딸린그라드워드쓰뜨로\n이“ 건축국은 1952년도 봄\n에 쓰딸린그라드주 돈 부근\n초원 개량사업을 시작한다.\n찌믈랸쓰크 저수지 좌안을\n통하여서 고압전선이 가설될\n것이다. 그는 꼴호스와 쏩호\n스에서의 농업생산의 기본행\n정을 전기화하도록하며 또 관\n개망에서의 나쏘쓰—발동기들\n의 작업을 보장할것이다.\n주내 남부구역 관개지에\n서는 목화, 다년초 파종, 원\n예업 및 포도재배업이 크게\n발전될것이다.\n„렌기쁘로워드호스“ 연구\n원 탐구대는 지금 관개지 령\n유도안을 작성하며 주요한\n수원보장 운하와 관개운하들\n의 예정선을 획정한다. 연장\n240낄로메뜨르되는 노위—우\n센쓰크 운하, 장 60낄로메뜨\n르되는 말로 - 우센쓰크 운하\n와 150낄로메뜨르되는 비꼽\n쓰크 운하의 예정선은 벌서\n획정되엿다. 쏘ㄹ로나야 꾸바\n강에 시설하는 예루슬란쓰크\n저수지 건축에 관한 준비사\n업이 진행되고 있다. 쓰딸린\n그라드 및 싸라또브주 저지의\n광대한 토지는 이 저수지로\n말미아마 자연수로써 관개하\n게될것이다.\n월가 중류 및 하류구역\n쓰딸린그라드 지방 관개지에\n는 춘파채밀,사탕무우,목화,\n포도가 주요작물로 될것이며\n또 그리고 270천가의 관개 새\n판과 방목장을 역시 얻게된다.\n월가—아흐뚜바 하반구역\n관개농업이 크게 발전될것이\n다. 공업도시 쓰딸린그라드의\n농산물에 대한 요구를 원만\n히 보장할 큰 도시부근 농\n업경리가 여기에서 생겨난다."
+    },
+    {
+      "bbox": [
+        2670,
+        3413,
+        529,
+        113
+      ],
+      "damage": "Heavy ink fills the middle of the penultimate block in the name.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦떼?⟧",
+          "offset": 18
+        }
+      ],
+      "text": "쓰딸린그라드주 수리국장\n아. 뿌쏘⟦떼?⟧진"
+    },
+    {
+      "bbox": [
+        3061,
+        3753,
+        67,
+        765
+      ],
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r23",
+      "kind": "caption",
+      "marks": [],
+      "text": "쓰몰렌쓰크주. 루드냐ㄴ쓰크구역"
+    },
+    {
+      "bbox": [
+        3008,
+        3640,
+        53,
+        881
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r24",
+      "kind": "caption",
+      "marks": [],
+      "text": "레닌 꼴호스는 자기의 선진 사업경험을"
+    },
+    {
+      "bbox": [
+        2957,
+        3640,
+        51,
+        689
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r25",
+      "kind": "caption",
+      "marks": [],
+      "text": "다른 아르쩰리들에 전하여준다."
+    },
+    {
+      "bbox": [
+        2902,
+        3731,
+        55,
+        789
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r26",
+      "kind": "caption",
+      "marks": [],
+      "text": "사진에는—구역내 꼴호스 회장들이"
+    },
+    {
+      "bbox": [
+        2846,
+        3640,
+        56,
+        856
+      ],
+      "damage": "The upper left of 에 after 아르쩰리 is faint and partly missing.",
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r27",
+      "kind": "caption",
+      "marks": [],
+      "text": "레닌 아르쩰리에서 수학려행하는 광경."
+    },
+    {
+      "bbox": [
+        2791,
+        3640,
+        55,
+        881
+      ],
+      "damage": "Two diagonals are joined to the vowel in the block between 쓰 and 로.",
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r28",
+      "kind": "caption",
+      "marks": [
+        {
+          "mark": "⟦싸?⟧",
+          "offset": 10
+        }
+      ],
+      "text": "마부 이. 쁘. 쓰⟦싸?⟧로쓰쩬꼬가 꼴호스에"
+    },
+    {
+      "bbox": [
+        2737,
+        3640,
+        54,
+        879
+      ],
+      "damage": "The second block between the quotation marks has a distorted loop that touches the vowel.",
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r29",
+      "kind": "caption",
+      "marks": [
+        {
+          "mark": "⟦얀?⟧",
+          "offset": 10
+        }
+      ],
+      "text": "서 자래운 말 《네⟦얀?⟧》을 손님들에게 보"
+    },
+    {
+      "bbox": [
+        2684,
+        3640,
+        53,
+        232
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r30",
+      "kind": "caption",
+      "marks": [],
+      "text": "이어 준다."
+    },
+    {
+      "bbox": [
+        2620,
+        4007,
+        63,
+        423
+      ],
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r31",
+      "kind": "byline",
+      "marks": [],
+      "text": "따쓰 쁘레쓰클리세"
+    }
+  ],
+  "sha256": "97505b943e676503602efee1ffec7e240a932acc7a30391fa59805be5f63e704",
+  "source": "lenin_kichi/1952/1952-01-09-02.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3210
+}
