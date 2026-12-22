@@ -1,0 +1,542 @@
+{
+  "counts": {
+    "a": 35,
+    "b": 35,
+    "disputed": 16,
+    "final": 35,
+    "nontext": 0,
+    "paired": 35,
+    "tentative": 3,
+    "text": 35
+  },
+  "date": "1952-01-16",
+  "frame": 1,
+  "git_blob": "089546f152b191f46ef2838a9612a27ed0c7023d",
+  "height": 4500,
+  "id": "lenin_kichi-1952-01-16-4",
+  "image": "reviewed/lenin_kichi-1952-01-16-4.png",
+  "image_sha256": "dbfa0506744c9e16b6952774d3e5cf04f8711f21bb7e8e4a56b73f0b3a1dcc8e",
+  "page": 4,
+  "page_note": "Scattered pinpoints and small breaks in column rules. The lower imprint rises slightly toward the right.",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        132,
+        25,
+        173,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1223,
+        22,
+        237,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        1996,
+        16,
+        267,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 12(196 4)"
+    },
+    {
+      "bbox": [
+        2722,
+        12,
+        393,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 16일"
+    },
+    {
+      "bbox": [
+        107,
+        136,
+        1116,
+        105
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군 총사령부 보도"
+    },
+    {
+      "bbox": [
+        44,
+        249,
+        625,
+        703
+      ],
+      "damage": "Heavy ink closes much of the upper part of 늘 at the left of line 4.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 정월 14일발 따쓰\n통신). 조선 민주주의 인민공\n화국 인민군 총사령부는 오\n늘 보도하기를 조선 인민군\n련합부대들은 중국 인민지원\n병 부대들과의 긴밀한 협동\n작전하에서 미영 무력간섭자\n들과 리승만 군대와 더브러\n방어전을 계속하면서 그들의\n인명과 기재에 손실을 끼치\n엇다.\n정월 13일에 동부전선\n일부 우차쓰크들에서는 지방"
+    },
+    {
+      "bbox": [
+        684,
+        249,
+        618,
+        703
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "적 의의를 가진 전투가 계\n속되엿다. 양구 북쪽에서 미\n군부대들은 인민군 부대들의\n진지를 치열하게 공격하엿으\n나 큰 손실을 당하면서 퇴각\n하엿다.\n서부 및 중부전선에서는\n지방적 의의를 가진 전투가\n진행되엿다.\n인민군 부대들은 서해안\n구역에 침입하여 평민거주지\n들을 포격한 적의 구축함\n2척을 파손시키엿다."
+    },
+    {
+      "bbox": [
+        173,
+        993,
+        1027,
+        150
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국 항공대의 몰렴치한 쁘로워까치야적\n동 북 중 국 래 습"
+    },
+    {
+      "bbox": [
+        44,
+        1149,
+        624,
+        547
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "(북경, 정월 14일발 따쓰\n통신). 신화사 기자는 봉천\n에서 다음과 같이 보도하\n엿다 :\n정월 13일 12시 27분에\n미국 비행기 16대가 중국공\n간에 침습하여 봉천시 부근\n상공에서 날아갓다.\n이 비행기들은 료동성\n벤씨, 푸순, 찐 유안, 씬뻰시"
+    },
+    {
+      "bbox": [
+        682,
+        1149,
+        620,
+        547
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "들의 상공을 걸쳐 역시 날\n아갓다.\n이 먼저 미국 비행기 네\n그루빠 즉 그중 한 그루빠에\n는 비행기 4대, 기타 세 그\n루빠는 각각 비행기 16대로\n편성된것이 련니어 12시 07분\n—12시 16분간에 료동성 후\n안츠센, 쯔시안, 뚠후아, 꾸\n안쟈ㄴ시 상공으로 날아갓다."
+    },
+    {
+      "bbox": [
+        298,
+        1744,
+        765,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "볼가리야내의 인민적 건축사업"
+    },
+    {
+      "bbox": [
+        44,
+        1826,
+        624,
+        548
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "(쏘피야, 정월 14일발 따\n쓰통신). 볼가리야에서는 인\n민적 건축방식으로의 운동장\n시설이 광범히 전개되엿다.\n이 애국주의적 운동의 발기\n자로 지미뜨로브시 광부들이\n나서서 지금 자기 도시내에\n운동 꼼비나트를 시설한다.\n쁠로브지브에서도 10천명\n을 용납할수있는 대운동장을"
+    },
+    {
+      "bbox": [
+        683,
+        1826,
+        621,
+        548
+      ],
+      "damage": "Fused strokes in the first block of the name after 진행된다. make the vowel hard to separate.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦뻴?⟧",
+          "offset": 71
+        }
+      ],
+      "text": "인민적 건축방식으로 시설\n한다.\n운동장 시설사업은 루\n쏘, 지미뜨로브그라드 및 기\n타 도시와 큰 농촌에서도 광\n범히 진행된다. ⟦뻴?⟧랴쓸라찐\n쓰크구역 띄르노브촌 근로농\n민들은 금년 오월 1일전에\n운동장 시설을 완필하기로\n자담하고 나섯다."
+    },
+    {
+      "bbox": [
+        276,
+        2417,
+        800,
+        143
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "론돈에서의 공산주의의 위대한\n건물에 제한 미찡그"
+    },
+    {
+      "bbox": [
+        48,
+        2568,
+        638,
+        1808
+      ],
+      "damage": "The upper strokes of the magazine title immediately after the opening quote on line 31 run together.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦꼰?⟧",
+          "offset": 434
+        }
+      ],
+      "text": "(론돈, 정월 14일발 따쓰\n통신). 정월 13일에 영—쏘\n문화협회의 발기에 의하여\n바떼르씨 시청 (서남 론돈)\n에서 쏘련에서의 공산주의의\n위대한 건물에 제한 대중적\n미찡그가 진행되엿다. 미찡그\n에는 근 천여명이 참가하엿\n다. 연사들은 환등판을 보이\n면서 위대한 건물에 대하여\n자서히 이야기하엿다. 회의실\n내에는 쓰딸린적 건물에 대한\n사진게시판을 붙이엿다. 미\n찡그가 끝난후에 영화잡보\n를 상영하엿다.\n영—쏘 친선협회, 영—쏘\n문화협회 및 소틀란지야—쏘\n련 평화협회의 련합대표단\n단원으로서 1951년도에 쏘련\n을 방문한 론돈 종합대학 동\n물학 교수 씨드니 멘똔 녀\n사는 공산주의의 위대한 건\n물의 일반적 진상을 묘사하\n엿으며 쏘련의 평화적 경제\n발전에서의 그의 의의에 대\n하여 말하엿다.\n그는 력사상에서 지금까\n지 보지못한 그러한 작업의\n기계화 범위에 대하여 지적\n하엿다.\n„⟦꼰?⟧뜨리 쓰딴달트“ 잡지\n주필 드세크 단멘은 성명하\n기를 위대한 건물을 준공한"
+    },
+    {
+      "bbox": [
+        688,
+        2565,
+        629,
+        1791
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "후 개간할 새 토지만하더래\n도 전체 영국 인민에게 일\n년간에 요구되는 채밀수량만\n한것을 줄것이라고 하엿다.\n영—쏘 문화협회 위원 브라\n이안 삐르쓰는 공업에 있어\n서의 위대한 건물의 의의를\n말하엿다.\n삐르쓰는 말하기를 광대\n한 새 발전소 건축범위는\n지금까지 전세계에서 보지못\n하엿으며 또한 미국에서 창\n설한 모든것을 다 초과한다\n고 하엿다.\n버금으로 교수 드손 베\n르나르가 언권을 가지엿는데\n그는 강조하기를, 쏘베트 학\n자들과 로동자들간의 밀접한\n합작은 이 광대한 사업실시\n를 보장하는 건실한 요소중\n하나이라고 하엿다.\n결론에 영—쏘 문화협회\n집행위원회 위원 고르돈 쎈\n지쏜은 지적하기를 세계 인\n민이 쏘련의 위대한 건물에\n대하여 더 많이 알사록 쏘\n련이 전쟁을 원하지않으며 원\n할수없다는것이 더욱 현명하\n게 알려질것이다. 때문에 이\n위대한 건물에 대한 재료를\n전파하는것이 평화를 위한\n투쟁의 일부분으로 되는것이\n라고 하엿다."
+    },
+    {
+      "bbox": [
+        1348,
+        126,
+        551,
+        161
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국은 일본의 항공기\n공업을 복구시킨다"
+    },
+    {
+      "bbox": [
+        1322,
+        298,
+        618,
+        918
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "(씨드네이, 정월 14일발\n따쓰통신). 브리쓰벤에서 발\n간되는 „꾸리에르 메일“지는\n리차르드 히유스가 동경에\n서 보낸 보도를 게재하엿는\n데, 그에 서술되기를 오래지\n아니하여 일본에는 미국을\n위한 비행기 제조가 시작될것\n이라고 하엿다. 매월에 두개\n모또르짜리 비행기 75대와 네\n개 모또르짜리 비행기 25대식\n제조할것이다. 이전에 군용\n비행기를 생산하던 다섯개의\n큰 일본회사들사이에 비행기\n제조인허를 받기 위한 투쟁\n이 첨예하게 일어난다."
+    },
+    {
+      "bbox": [
+        1427,
+        1322,
+        400,
+        155
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "headline",
+      "marks": [],
+      "text": "노르웨기야에서\n군비 증가"
+    },
+    {
+      "bbox": [
+        1321,
+        1491,
+        629,
+        1650
+      ],
+      "damage": "The base of the last zero in 900 on line 12 is missing. The upper arc and sides remain.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "(오쓸로, 정월 14일발 따\n쓰통신). 오늘 재정상 브라\n뗄리는 정부에서 승인된 1952\n—1953년 노르웨기야 예산안\n을 국회의 심의에 제출하엿다\n새 예산안은 3밀리야르\n드 735밀리온 크론 즉 1951\n—1952년 옛산안보다 500밀\n리온 크론을 더지나간다.\n군사상 요구에,현 예산년\n도의 소비액 768밀리온 크론\n에 반하여 900밀리온 크론을\n소비하기로 예정한다.\n브라뗄리는 새 예산안에\n대한 자기의 보고에, 군사상\n요구에의 지불액은 오직 대\n체적 지불액일뿐이오 이월에\n릿싸본에서 소집될 북대서양\n동맹 리사회에서 노르웨기야\n의 새 „국방“ 강령이 승인된\n후에 종결적으로 승인될것이\n란것을 조건달어 말하엿다.\n브라뗄리는, „국방강령과\n련쇄하여 국가경제에 아조 큰\n요구를 내여세우게 되며“ 또\n는 „대 국방강령이 노르웨기\n야의 대외 경제형편에도 영\n향을 줄수있을것이다“라고 역\n시 성명하엿다."
+    },
+    {
+      "bbox": [
+        1352,
+        3243,
+        571,
+        239
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국은 서부 예브로빠\n국가들의 군비확장을\n요 구"
+    },
+    {
+      "bbox": [
+        1334,
+        3507,
+        627,
+        844
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "(뉴욕, 정월 13일발 따쓰\n통신). „뉴욕 게랄드 뜨리\n뷰ㄴ“지 기자가 빠리스에서\n보도하기를 가리완 위원회\n(북대서양 동맹 참가국의 12\n명 대신들의 림시위원회의\n집행기관—편자)는 최근 삼\n년간에 서부 국가들의 군비\n로 224밀리야르드 돌라르를\n지출할것을 제의하엿다. 이\n금액중에서 미국 및 까나구\n에 150밀리야르드 돌라르가\n차례지고 남아지 74밀리야르\n드 돌라르는 기타 서부국들\n에 차례질것이다."
+    },
+    {
+      "bbox": [
+        1970,
+        112,
+        1247,
+        318
+      ],
+      "damage": "A hooked dark streak extends up from 낸 at the right end of the first headline line.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "서부독일 국회 의장에게 보낸\n독일 민주주의 공화국\n인민의원 의장 지크만의 서한"
+    },
+    {
+      "bbox": [
+        1955,
+        464,
+        624,
+        1956
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "(베를린, 정월 10일발\n따쓰통신). 아데엔 통신사가\n전하는바에 의하면 독일 민\n주주의 공화국 인민의원 의장\n지크만은 정월 10일에 서부\n독일 국회의장 엘레르쓰 박\n사에게 서한을 보내엿다. 그\n서한에는 다음과 같이 서술\n되엿다 :\n„나는 독일 민주주의 공\n화국 인민의원의 명의로와\n또는 그의 위임에 의하여\n이 서한과 함께 독일 민주주\n의 공화국 정부가 인민의원\n심의에 제출하엿고 또한 인\n민의원 제16차 쎄씨야에서\n일치가결로 승인된, 전 독일\n적 국민의원의 선거진행에\n대한 법안을 당신에게 송정\n하는바 이것은 전 독일을\n위한 선거법령 준비에 공헌\n하는 독일 민주주의 공화국\n의 공헌인것입니다.\n동시에 이 법안에 대하\n여 자유적 및 공개적 의견\n교환을 진행하기 위하여 독\n일 인민의 토의에 이 법안\n을 제출합니다. 인민 의원은\n그 결정에, 전독일 인민\n은 이 법안에 대한 자기의\n관계를 판정하며 전 독일적\n선거의 시급준비를 지지하\n라고 독일 인민을 호소하엿\n읍니다“.\n다음으로 서한에는 지적\n하기를 인민의원은 „전 독"
+    },
+    {
+      "bbox": [
+        2594,
+        463,
+        627,
+        1947
+      ],
+      "damage": "A sloping dark line crosses 독일 beneath 볼츠 박. Another crosses 인민 at the end of line 29. Several rightmost vertical strokes are thin and broken.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "일을 통하여 실제적으로 될\n선거법령을 토의하기 위하\n여 동부독일과 서부독일 대\n표 각각 5명식 들어갈 꼬미\n씨야에 다음과 같은 자기 대\n표들을 보내기로 결정하엿\n습니다 :\n1. 게르만 마떼른—인민의원\n상임위원회 부의장 ; 2. 오또\n누스께—독일 민주주의 공화\n국 부수상 겸 기독-민주동\n맹 의장 ; 3. 로따르 볼츠 박\n사—내각 부수상 겸 독일\n민족—민주당 의장 ; 4. 간쓰\n로호 박사—내각 부수상 겸\n독일 자유—민주당 중앙위\n원회 의장 ; 박사 레오 쭉께\n르만 교수—인민의원 헌법\n꼬미씨야위원.\n인민의원의 결정에 의하\n여 꼬미씨야는 반드시 독일\n민주주의 공화국 인민의원\n의 법안과 다른편의 법안을\n토의하여야할것입니다.\n나는, 독일 련방 공화국\n련방국회 심의에 인민의원\n의 법안과 또는 전 독일적\n국민회의 선거진행에 대한\n독일 민주주의 공화국 인민\n의원의 법안과 따라서 련방\n수상 아제나우에르 박사의\n14조항에 근거한 독일 련방\n공화국의 초안을 토의하기\n위한 혼성 꼬미씨야에 5명\n의 대표를 임명함에 대한\n당신의 제의를 제출하기를\n믿습니다“."
+    },
+    {
+      "bbox": [
+        2168,
+        2507,
+        828,
+        85
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "전 독일 광부들의 꼰페렌치야"
+    },
+    {
+      "bbox": [
+        1961,
+        2624,
+        635,
+        1625
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "(베를린, 정월 14일발\n따쓰통신) 어제 에쎈에서 전\n독일 광부들의 꼰페렌치야\n가 소집되엿다. 꼰페렌치야에\n는 독일 양반부에서 대표들\n과 빈객 천명이상이 참가\n하엿다. 대표들은 서게르\n마니야내 광부 500천명과 독\n일 민주주의 공화국내 광부\n250천명을 대표하엿다. 빈객\n중에는 프란치야 광부 대\n표들도 참가하엿다.\n전독일 광부 꼰페렌치야\n집행위원회 의장 데멜리가\n독일 광부들의 형편에 대하\n여 보고하엿다.\n프란치야 전국 광부동맹\n총비서 쎈은 „수만계획“을 반\n대한 프란치야 광부들의 투\n쟁에 대하여 말하엿다. 연사\n는 꼰페렌치야 참가자들의\n요란한 박수속에서 독일 및\n프란치야 광부들간의 전투\n적 동맹을 더욱 공고히하라\n고 독일 광부들을 호소하\n엿다.\n독일 민주주의 공화국\n광부직업동맹 중앙지도국 제\n일 회장 까를 호니스가 요\n란한 박수속에서 출연하엿"
+    },
+    {
+      "bbox": [
+        2601,
+        2621,
+        629,
+        1624
+      ],
+      "damage": "A diagonal scar runs down from 동 and cuts across 유감의 뜻 on line 8. Several line ends have pale edges. A branching black mark follows the last full stop and extends toward the rule.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦의?⟧",
+          "offset": 115
+        }
+      ],
+      "text": "다. 그는 서부독일 직업련맹\n회장 아브구쓰트 스미트가,\n재군국화를 반대한 투쟁에\n대하여와 전독일 광부들의\n직업련맹을 조직하기 위하여\n공동협의회를 소집하자는 발\n기 위원회의 제의에 동의하\n지않는데 대하여 유감⟦의?⟧ 뜻\n을 표현하엿다. 연사는 어느\n때보다 지금와서 직업련맹\n의 유일성을 확립하여야할\n필요가 긴절하게 나선다고\n하엿다. 그는 계속하기를 „전\n쟁이냐 혹은 평화이냐“에 대\n한 문제는 당—정치적 원측\n에 대한 문제인것이 아니라\n독일의 생명에 대한, 녀자\n들과 아이들의 생명에 대한\n문제인것이다라고 하엿다.\n꼰페렌치야 종말에 50명\n을 성원으로한 „평화 및 통\n일을 위한 투쟁의 전 독일\n광부 중앙위원회“를 선거하\n엿다.\n꼰페렌치야 참가자들은\n새 전쟁 위협을 반대하고\n독일의 평화적 통일을 위한\n투쟁에서의 독일 광부들의\n당면과업을 지적한 결정서를\n일치가결로 통과하엿다."
+    },
+    {
+      "bbox": [
+        2118,
+        4285,
+        351,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "byline",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        2745,
+        4282,
+        425,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "byline",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        414,
+        4363,
+        2257,
+        62
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства: г. Кзыл-Орда, ул. Дзержинского, 8. Телефоны: ответредактор—0-84; издательства—0-89."
+    },
+    {
+      "bbox": [
+        163,
+        4428,
+        196,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01412"
+    },
+    {
+      "bbox": [
+        537,
+        4414,
+        1347,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10. Казполиграфиздата при Совета Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        2042,
+        4409,
+        298,
+        46
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 121"
+    },
+    {
+      "bbox": [
+        2611,
+        4405,
+        281,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 4650"
+    }
+  ],
+  "sha256": "39cf1c2d6a96e496a3dd18ee7f388ebc3c727b21d22b99148b27ee78e1802782",
+  "source": "lenin_kichi/1952/1952-01-16-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3246
+}

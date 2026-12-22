@@ -3519,6 +3519,28 @@ A dark wedge below the top rule at left and faint background impressions flank t
 
 - [r13 · line 21 · ⟦쎄?⟧](../viewer/index.html#lenin_kichi-1952-01-16-3/r13/1) `를 ⟦쎄?⟧서저서“ 이란 내정에`
 
+## Lenin Kichi · 1952-01-16 · file page 4
+
+Scattered pinpoints and small breaks in column rules. The lower imprint rises slightly toward the right.
+
+**r06** Heavy ink closes much of the upper part of 늘 at the left of line 4.
+
+**r13** Fused strokes in the first block of the name after 진행된다. make the vowel hard to separate.
+
+- [r13 · line 6 · ⟦뻴?⟧](../viewer/index.html#lenin_kichi-1952-01-16-4/r13/1) `범히 진행된다. ⟦뻴?⟧랴쓸라찐`
+**r15** The upper strokes of the magazine title immediately after the opening quote on line 31 run together.
+
+- [r15 · line 31 · ⟦꼰?⟧](../viewer/index.html#lenin_kichi-1952-01-16-4/r15/1) `„⟦꼰?⟧뜨리 쓰딴달트“ 잡지`
+**r20** The base of the last zero in 900 on line 12 is missing. The upper arc and sides remain.
+
+**r23** A hooked dark streak extends up from 낸 at the right end of the first headline line.
+
+**r25** A sloping dark line crosses 독일 beneath 볼츠 박. Another crosses 인민 at the end of line 29. Several rightmost vertical strokes are thin and broken.
+
+**r28** A diagonal scar runs down from 동 and cuts across 유감의 뜻 on line 8. Several line ends have pale edges. A branching black mark follows the last full stop and extends toward the rule.
+
+- [r28 · line 8 · ⟦의?⟧](../viewer/index.html#lenin_kichi-1952-01-16-4/r28/1) `지않는데 대하여 유감⟦의?⟧ 뜻`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
