@@ -3252,6 +3252,28 @@ Several horizontal defects continue across gutters and through the upper right h
 **r28** Dense ink fills the middle of 늘 after the dash on line 17.
 
 
+## Lenin Kichi · 1952-01-15 · file page 4
+
+Scattered small ink spots, intermittent breaks in column rules and irregular dark traces along the right edge. The halftone is pale in its upper center.
+
+**r07** Thin uneven ink and stray pinpoints at the right end of the line ending 련습하엿댓다 make terminal punctuation difficult to distinguish.
+
+**r08** The lower strokes in the block after 그의 run close together. Ink thickens around the vowel and final in the aircraft term after 미국.
+
+- [r08 · line 9 · ⟦낫?⟧](../viewer/index.html#lenin_kichi-1952-01-15-4/r08/1) `다. 그의 ⟦낫?⟧에 있는 허물은`
+- [r08 · line 50 · ⟦레약찌브?⟧](../viewer/index.html#lenin_kichi-1952-01-15-4/r08/2) `벌서 한울에는 미국 ⟦레약찌브?⟧`
+**r15** The small vowel strokes immediately following 경 in the eighth line are uneven and partly thickened.
+
+- [r15 · line 8 · ⟦게?⟧](../viewer/index.html#lenin_kichi-1952-01-15-4/r15/1) `더브러 이전 경⟦게?⟧에서 방어`
+**r24** A thin diagonal mark from the right edge meets the end of 보도 in line 9. The right side of 쇠 in line 7 is stippled.
+
+**r27** The outer stem of 베 at the right end of the fourth line is patchy.
+
+**r30** Patchy ink along the right ends of several lines, including 리 in line 1 and 쟁 in line 3. A diagonal trace extends into the margin from 쟁.
+
+**r33** The outer strokes at the ends of lines 2, 6 and 7 are thin and broken near the page edge.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
