@@ -2535,6 +2535,35 @@ The black upper left corner, several small right-edge holes and lower margin spe
 - [r27 · line 6 · ⟦경?⟧](../viewer/index.html#seonbong-1932-02-12-1/r27/2) `다더군다나 국제환⟦경?⟧이 새전`
 - [r27 · line 30 · ⟦행?⟧](../viewer/index.html#seonbong-1932-02-12-1/r27/3) `하는일을시급히 실⟦행?⟧함으로써`
 
+## Seonbong · 1932-02-12 · file page 2
+
+Irregular upper edge with a broad scuffed patch above the masthead and small holes along the outer right margin.
+
+**r09** The percentage on line 11 loses the lower part of the digit after the comma. Speckling interrupts the last block beside the bottom rule.
+
+- [r09 · line 2 · ⟦추?⟧](../viewer/index.html#seonbong-1932-02-12-2/r09/1) `년은 끝막⟦추?⟧엇읍니다—라고오`
+- [r09 · line 11 · ⟦?⟧](../viewer/index.html#seonbong-1932-02-12-2/r09/2) `데 장성이 12,⟦?⟧%이며 목재생`
+- [r09 · line 19 · ⟦“?⟧](../viewer/index.html#seonbong-1932-02-12-2/r09/3) `이 221%이며 쓰딸린모쓰트⟦“?⟧`
+- [r09 · line 66 · ⟦린?⟧](../viewer/index.html#seonbong-1932-02-12-2/r09/4) `이 건설되엿으니—⟦린?⟧을제`
+**r10** On line 12 the block between 맹렬히 and 여 is nearly blank except for fine upright strokes.
+
+- [r10 · line 12 · ⟦세?⟧](../viewer/index.html#seonbong-1932-02-12-2/r10/1) `우리의앞에 맹렬히 ⟦세?⟧여놓앗읍`
+**r11** The first of two narrow rank digits on line 42 is thin. The third digit of the year on line 52 survives only near the baseline and along a diagonal.
+
+- [r11 · line 18 · ⟦렵?⟧](../viewer/index.html#seonbong-1932-02-12-2/r11/1) `고 한⟦렵?⟧의회에서 화학박사유`
+- [r11 · line 52 · ⟦2?⟧](../viewer/index.html#seonbong-1932-02-12-2/r11/2) `됩니다。 우리는19⟦2?⟧9년에175밀`
+**r12** A gray patch crosses the production figures on lines 22–27. The digit before ,5 and the digit after 1, have broken outlines.
+
+- [r12 · line 25 · ⟦9?⟧](../viewer/index.html#seonbong-1932-02-12-2/r12/1) `2,5밀리온똔,1931년에⟦9?⟧,5밀리`
+- [r12 · line 26 · ⟦6?⟧](../viewer/index.html#seonbong-1932-02-12-2/r12/2) `온똔,주철: 25년에 1,⟦6?⟧밀리온`
+- [r12 · line 54 · ⟦렇?⟧](../viewer/index.html#seonbong-1932-02-12-2/r12/3) `⟦렇?⟧게만들엇으며,계획실현에임`
+**r13** The third digit in the second price is faint. The first syllable on line 10 is almost erased. A diagonal crease through lines 25–36 weakens letters across the column.
+
+- [r13 · line 7 · ⟦2?⟧](../viewer/index.html#seonbong-1932-02-12-2/r13/1) `12월에오아서는 33⟦2?⟧8루불리가`
+- [r13 · line 10 · ⟦엿?⟧](../viewer/index.html#seonbong-1932-02-12-2/r13/2) `⟦엿?⟧읍니다。 목재,흑색금속, ⟦해?⟧`
+- [r13 · line 10 · ⟦해?⟧](../viewer/index.html#seonbong-1932-02-12-2/r13/3) `⟦엿?⟧읍니다。 목재,흑색금속, ⟦해?⟧`
+- [r13 · line 30 · ⟦낢?⟧](../viewer/index.html#seonbong-1932-02-12-2/r13/4) `준에 그양⟦낢?⟧어있엇읍니다。 여`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`

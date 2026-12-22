@@ -1,0 +1,1 @@
+One full type width of horizontal ink on each side of the smaller 2, both at mid height. Used em dashes consistently for these bars.
