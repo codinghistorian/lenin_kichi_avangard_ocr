@@ -3011,6 +3011,18 @@ Speckles and a dark angular mark below the left end of the header rule are clear
 **r34** A hooked dark edge mark extends into the white area beside the short last line, clear of 이다.
 
 
+## Lenin Kichi · 1952-01-15 · file page 1
+
+**r13** Broken strokes in 제 at the right end of the first line.
+
+**r15** Dark edge marks brush 고 and 수 on lines 17–18, 자 on line 37 and 꼴 on line 59.
+
+**r26** Thin broken strokes beside the right upright and a blurred loop in the last block of line 4.
+
+- [r26 · line 4 · ⟦쥥?⟧](../viewer/index.html#lenin_kichi-1952-01-15-1/r26/1) `작업들을 실행할 가능을 ⟦쥥?⟧`
+**r29** The vertical in the first syllable is interrupted near its middle.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
