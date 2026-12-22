@@ -1,0 +1,604 @@
+{
+  "counts": {
+    "a": 39,
+    "b": 39,
+    "disputed": 17,
+    "final": 39,
+    "nontext": 3,
+    "paired": 39,
+    "tentative": 3,
+    "text": 39,
+    "unreadable": 1
+  },
+  "date": "1952-01-08",
+  "frame": 1,
+  "git_blob": "09dd35bc126d003c0a9e5dfc25a7ea99c2219800",
+  "height": 4584,
+  "id": "lenin_kichi-1952-01-08-1",
+  "image": "reviewed/lenin_kichi-1952-01-08-1.png",
+  "image_sha256": "bf972c7022f0309704b91b98815bd4281829fefec92907430144c9201a529a98",
+  "page": 1,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        315,
+        72,
+        775,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계 쁘롤레따리들은 단합하라!"
+    },
+    {
+      "bbox": [
+        0,
+        143,
+        1106,
+        320
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌기치"
+    },
+    {
+      "bbox": [
+        248,
+        472,
+        682,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "ЛЕНИН КИЧИ"
+    },
+    {
+      "bbox": [
+        1205,
+        69,
+        263,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "발행 제 15년"
+    },
+    {
+      "bbox": [
+        1210,
+        165,
+        265,
+        381
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 6(1958)\n1952년\n정월 8 일\n화 요 일"
+    },
+    {
+      "bbox": [
+        48,
+        569,
+        662,
+        171
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "카사흐쓰딴 공산당(볼) 크슬오\n르다 주위원회 및 시위원회, 로\n력자 대의원 주쏘베트 기관지"
+    },
+    {
+      "bbox": [
+        777,
+        573,
+        709,
+        165
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "header",
+      "marks": [],
+      "text": "Орган Кзыл-Ординского обкома,\nгоркома КП(б)К и облсовета депутатов\nтрудящихся"
+    },
+    {
+      "bbox": [
+        39,
+        742,
+        1445,
+        50
+      ],
+      "damage": "The type immediately following 15- is filled with ink. Only the upper accent and parts of the outline remain distinct.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦й?⟧",
+          "offset": 3
+        }
+      ],
+      "text": "15-⟦й?⟧ год издания  8 января 1952 г.  вторник  цена 20 коп."
+    },
+    {
+      "bbox": [
+        2040,
+        168,
+        644,
+        97
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "headline",
+      "marks": [],
+      "text": "오 늘 호 에 는:"
+    },
+    {
+      "bbox": [
+        1603,
+        308,
+        765,
+        333
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "쏘련 대신의회 의장 이오씨프 위싸\n리오노위츠 쓰딸린 동무전(제일면).\n이. 리쓰베꼬브——꼴호스들에서\n검사부의 역할을 높이라 (제이면).\n쓰. 게라씨모브—— 중국인민의\n예술; 불란서 사회계는 쏘련 및 인"
+    },
+    {
+      "bbox": [
+        2390,
+        296,
+        772,
+        346
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "민민주국들과의 상업확장을 요구\n(제삼면).\n조선 인민군 총사령부의 보도;\n조선내 무력간섭자 군대속에서의 반\n전쟁 기분; 쏘베트 대표단은 남 이\n딸리야에 체류 (제사면)."
+    },
+    {
+      "bbox": [
+        165,
+        856,
+        960,
+        202
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "headline",
+      "marks": [],
+      "text": "당대회 결정을 실생활에\n실 천 하 라"
+    },
+    {
+      "bbox": [
+        0,
+        1070,
+        635,
+        815
+      ],
+      "damage": "A dark streak enters from the left through 공 at the beginning of line 3 and touches the lower edge of 엿 above it.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "지난해 십이월에 소집되\n엿던 카사흐쓰딴 볼쉐위크\n공산당 제V차 대회는 공화\n국의 생활상 가장 중요한\n문제들을 채결하엿다. 그러므\n로 제V차 당대회의 결정은\n공화국내 전체 당단체, 쏘베\n트 및 농업기관들의 행동강\n령으로 된다.\n전련맹 볼쉐위크 공산당\n중앙위원회, 친히 쓰딸린\n동무의 지도와 위대한 로씨\n야 인민의 방조하에서 카사\n흐쓰딴 로력자들은 헌신적\n로력으로써 새 승리를 거듭\n달성하엿다."
+    },
+    {
+      "bbox": [
+        0,
+        1886,
+        644,
+        521
+      ],
+      "damage": "A blot and broken horizontal streaks obscure the initial blocks of 되엿고 and the next line before 후.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦전?⟧",
+          "offset": 42
+        }
+      ],
+      "text": "최근 몇해어간에 공화국\n내에는 새 기업소들이 창설\n되엿고 수다한 기업소들이\n⟦전?⟧후 오년계획을 초과실행\n하엿으며 공업인재들이 자라\n낫다. 농업에서 파종지면이\n확대되엿고 수확고가 제고되\n엿으며 가축의 두수가 증식\n되엿고 농촌의 전기화, 농업\n의 기계화가 발전되엿다."
+    },
+    {
+      "bbox": [
+        0,
+        2408,
+        661,
+        1028
+      ],
+      "damage": "A slanting mark crosses 기 and heavy ink fills part of 한 in the line beginning 기한전에.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "인민경제의 장성과 함께\n카사흐쓰딴의 과학, 문화 및\n예술이 거익 발전되엿다.\n공화국내 당단체들은 공\n산당원들의 맑쓰—레닌주의\n학업을 개선하엿다. 당교육\n망에서와 독학방식으로 맑쓰\n레닌주의를 연구하는 공산당\n원들의 수효가 현저히 증가\n되엿으며 당 정치군중사업\n을 자못 개선되엿다.\n제V차 당대회는, 공업\n및 농업발전의 국정계획을\n기한전에 절대 실행 및 초\n과실행하며 근로자들의 물질\n상 복리와 문화상 수준을\n거익 향상하는 사업에 전체\n근로대중을 중모함이 공화국\n내 전체 당단체들의 급선무\n의 과업이라고 인정하엿다."
+    },
+    {
+      "bbox": [
+        0,
+        3437,
+        685,
+        1101
+      ],
+      "damage": "The block immediately before 공청동맹 has a fragmented left side. A separate dark spur in the outer margin points toward 트 several lines below.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦련?⟧",
+          "offset": 128
+        }
+      ],
+      "text": "대회는, 이 성과가, 까드\n르 양성의 볼쉐위크적 방법\n의 기초로되는, 쏘베트 사회\n발전의 원동력으로되는 볼쉐\n위크적 비판과 자기 비판을\n광범히 전개하는 기초우에\n서만 달성될수있다는것을 전\n체 당단체,쏘베트,경리기관,\n직업동맹 및 ⟦련?⟧공청동맹 단체\n지도자들과 전체 공산당원들\n에게 주의시기엿다.\n대회는, 그 전개된 결정\n서에 농업일꾼들앞에 구체적\n과업들을 내세우엇다. 장후\n축산업을 거익 발전시기는\n과업은 전체 당단체, 쏘베\n트 및 농업기관들의 중심적\n과업중 하나으로 된다. 모축\n을 증식하며 유산과 불임증\n을 퇴치하며 유축을 실수없\n이 보유하며 확고한 사료바"
+    },
+    {
+      "bbox": [
+        648,
+        1072,
+        628,
+        1331
+      ],
+      "damage": "Fine horizontal breaks and stray ink run across the line starting 시할것등 near the foot of the column.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "사를 창설하며 축산페르마\n를 신용있고 경험있는 축산\n업 인재들로 보충하는 방도\n로써 공고케하며 축산업자\n들 특히 방목장 축산업자들의\n물질—풍습상 및 문화상 수\n응을 개선함이 축산업 발전\n의 결정적 조건이다.\n농산업의 기본과업은,\n수확고를 결정적으로 향상시\n기며 곡물 총생산량을 증산\n시기며 각개 꼴호스들에서\n곡물납부 국정계획을 실행할\n그것이다.\n대회는, 춘기파종을 모범\n적으로 준비진행하며 농학상\n규정세 의하여 륜작제를 실\n시하며 호전림을 확장하며\n과수업과 채포업을 발전시\n기며 꼴호스 인재 (꼴호스\n회장, 전문가, 축산페르마 주\n임)를 양성하며 선진 경험\n을 넓히 전파하며 농업의 기\n계화와 농촌의 전기화를 실\n시할것등 제 과업을 지적하\n엿다."
+    },
+    {
+      "bbox": [
+        665,
+        2404,
+        628,
+        860
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "카사흐쓰딴에서 력사과\n학과 예술사업 상태는 카사\n흐 인민 력사와 그의 예술\n에서의 맑쓰주의적 견해에\n상합하지 못하엿다.\n전련맹 볼쉐위크 공산당\n중앙위원회와 „쁘라우다“지는\n사상사업에서 용납한 오류\n들을 폭로하며 력사학, 문\n예, 예술에서의 민족주의적\n곡해를 발로하도록 공화국\n당단체들을 방조하엿다.\n인민경제의 거익 향상,\n문화, 과학 및 예술발전 과\n업은 전체 당단체들에서 당\n조직사업을 근본적으로 개선\n할것을 요구한다."
+    },
+    {
+      "bbox": [
+        686,
+        3265,
+        633,
+        1261
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "공청동맹 사업을 개선시\n기는것이 전체 당단체들의\n중요 과업인것이다. 그러므로\n공청동맹에 대한 당적 지도\n수준을 제고하며 공청동맹\n단체를 조직공고케할 방책을\n취하며 청년들의 교양사업을\n개선하며 경제과업 해결에서\n공청동맹단체들의 역할을 높\n일것이다.\n주내 당단체들은 제V차\n당대회 결정을 실행하는 첫\n계단에 들어섯다. 대회결정\n을 전체 구역 당열성자 회\n의에서와 초급 당단체들에서\n토의한다. 본주 당단체들은\n경제사업 및 사상사업 방면\n에서 용납한 제 결점들을 모\n조리 폭로하며 그 퇴치책을\n지적하며 인민경제 과업실\n행과 사상사업 제고를 위한\n투쟁에 당원 전체를 중모하는\n방도로써 제오차 당대회 결정\n을 어김없이 실행할것이다."
+    },
+    {
+      "bbox": [
+        1555,
+        840,
+        1327,
+        235
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "쏘련 대신의회 의장 이오씨프\n위싸리오노위츠 쓰딸린 동무전"
+    },
+    {
+      "bbox": [
+        1288,
+        1103,
+        612,
+        546
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "존귀한 쓰딸린 동무,\n1951년에 꼴호스 및 쏩호스\n들은 추수를 더 우수하게 또\n는 더 단축한 기간에 행하고\n기한전에 국정곡물매수 계획\n을 실행하엿음에 대하여 당\n신에게 보고합니다. 십이월 25\n일에 이르러 곡물매수계획을\n꼴호스들은 100%, 쏩호스들\n은 106,9%로 실행하엿습니"
+    },
+    {
+      "bbox": [
+        1920,
+        1090,
+        619,
+        550
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "다. 꼴호스들에는 엠떼쓰 작\n업쪼의 현물세 납부도 역시\n100%로 실행하엿습니다.\n1951년 수확에서 식량곡\n물 책밀과 유밀은 1950년도에\n비하여 159밀리온 뿌드를 더\n많이 매수하엿습니다.\n이 성과들은 꼴호스원\n들, 엠떼쓰 및 쏩호스 일꾼\n들, 농업전문가들의 성과적"
+    },
+    {
+      "bbox": [
+        2558,
+        1078,
+        610,
+        551
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "로력의 결과이며 정부와 당,\n친히 당신, 쓰딸린 동무가\n엠떼쓰, 꼴호스 및 쏩호스들\n을 뜨락또르, 꼼바인 및 기\n타 농기들로써 거익 장비시\n김에 있어 농업에 준 거대한\n방조와 또는 꼴호스 공동경\n리의 금후 발전과 엠떼쓰의\n사업을 개선시김에 방조한\n결과입니다."
+    },
+    {
+      "bbox": [
+        2130,
+        1642,
+        840,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "byline",
+      "marks": [],
+      "text": "쏘련 매수상 쁘. 뽀노마렌꼬"
+    },
+    {
+      "bbox": [
+        1906,
+        1768,
+        662,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "headline",
+      "marks": [],
+      "text": "카사흐쓰ᄯᅡᆫ 소식"
+    },
+    {
+      "bbox": [
+        1397,
+        1933,
+        402,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "파종용 종곡준비"
+    },
+    {
+      "bbox": [
+        1296,
+        2006,
+        623,
+        879
+      ],
+      "damage": "A narrow vertical patch between 쏩호스 and 뜨레쓰트 on line 2 contains disconnected upper and lower remnants.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 23
+        }
+      ],
+      "text": "카스공화국 쏩호스성의 직\n속 5개의 쏩호스⟦?⟧뜨레쓰트—\n까라간다,꾸쓰따나이, 빠울로\n다르,침껜트,악쭈빈쓰크 쏩호\n스들은 립곡작물 종곡세정을\n완수하엿다. 기타 쏩호스들에\n서도 종곡준비를 거이 필\n한다.\n금년도에는 수확고 향상\n을 위한 선진 방식을 넓이\n적용할것인바 34천가를 싹을\n낸 종곡으로써 파종할것이\n다. 북카사흐쓰딴 쏩호스들\n은 약 35천똔의 채밀종곡\n을 바람을 쏘이는 방법으로써\n온기를 주엇다."
+    },
+    {
+      "bbox": [
+        1415,
+        2887,
+        409,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "headline",
+      "marks": [],
+      "text": "싹 싸 울 파 종"
+    },
+    {
+      "bbox": [
+        1314,
+        2966,
+        617,
+        280
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "크슬오르다주 림업자들은\n싹싸울 파종을 필하엿다.\n1400여가의 지단에 나무를\n심엇다. 아랄해 근방 까라꿈\n사막지대의 100겍따르에 싹싸"
+    },
+    {
+      "bbox": [
+        1933,
+        1919,
+        613,
+        272
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "울 씨를 심엇다. 주내 림업부\n들은 23똔의 싹싸울 씨를 수\n집하엿는데, 이것으로 4000가\n의 사막지대에 넉넉히 심을\n수 있다."
+    },
+    {
+      "bbox": [
+        2044,
+        2192,
+        399,
+        64
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "headline",
+      "marks": [],
+      "text": "한구역 주문자들"
+    },
+    {
+      "bbox": [
+        1937,
+        2258,
+        624,
+        978
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "북카사흐쓰딴주 옥쨔브리\n구역 농촌들과 아울들에 우\n편물이 당도하엿는바, 이것\n은 아츰에 비행기에 구역\n중심지로 실어온것이엇다.\n농촌 배달부들은 가득찬\n주머니들을 메고 나섯다. 차\n빠예브 농업아르쩰리에서는\n배달이 가가호호로 돌아다니\n게된다. 꼴호스원 전체가 신\n문을 주문하엿다.\n새해세 와서 „쁘라우다“지,\n„문예신문“, „사회주의적 농\n업“, „쏩호스 신문“ 및 „쓰\n딸린 솔르“잡지 주문자 수효\n가 증가되엿다. 구역 근로자\n들은 200여종의 잡지와 신\n문들을 구람하엿다."
+    },
+    {
+      "bbox": [
+        2604,
+        1913,
+        555,
+        69
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "headline",
+      "marks": [],
+      "text": "근로자들의 저금 향상"
+    },
+    {
+      "bbox": [
+        2573,
+        1996,
+        625,
+        1161
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "아치싸이 광산관리국은\n야금공업에서 다년간 근\n로한자들에게 내여주는 일시\n보조금 지불을 필하엿다. 로\n동자들과 전문가들에게 2밀\n리온 루블리 이상을 내여주\n엇다. 광산 꼼쁠렉쓰 브리가\n다의 브리가지르 베이쎄ㅁ\n바이 시날리예브, 싸우란베크\n사가ᄯᅡ예브, 마울렌꿀 아네또\n브 및 기타 수십명의 사람들\n이 약 7천 루블리식 받엇\n다. 보조금을 받은 광산업자\n들은 저금소에 이미 저금한\n금액외에 700천루블리를 더\n저금하엿다.\n다년간 근로 보조금을\n받은 카사흐쓰딴내 다른 공\n업구역 기술로동자들도 저금\n소에 24밀리온 루블리 이상의\n금액을 저금하엿다."
+    },
+    {
+      "bbox": [
+        2771,
+        3162,
+        333,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "byline",
+      "marks": [],
+      "text": "(카스ᄯᅡ그에서)"
+    },
+    {
+      "bbox": [
+        1477,
+        3240,
+        1565,
+        94
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "headline",
+      "marks": [],
+      "text": "„각국 인민간 평화공고화를 위하여“란 국제 쓰딸린상 수령자들"
+    },
+    {
+      "bbox": [
+        1407,
+        4391,
+        546,
+        125
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "caption",
+      "marks": [],
+      "text": "고 모—소\n중국 과학아까제미야 총재"
+    },
+    {
+      "bbox": [
+        2079,
+        4375,
+        392,
+        129
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r40",
+      "kind": "caption",
+      "marks": [],
+      "text": "안나 세게르쓰\n문사 (독일)"
+    },
+    {
+      "bbox": [
+        2646,
+        4356,
+        513,
+        135
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r42",
+      "kind": "caption",
+      "marks": [],
+      "text": "이꾸오 오야마\n교수,국회대의원 (일본)"
+    }
+  ],
+  "sha256": "184cdeb19261ee68a932ff64d5ecdfcf411c8a418b000b5347abd2fc16321eb8",
+  "source": "lenin_kichi/1952/1952-01-08-01.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3198
+}

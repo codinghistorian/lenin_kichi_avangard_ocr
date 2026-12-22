@@ -1482,6 +1482,27 @@ Faint reversed type and rules show through in the upper band, especially around 
 
 - [r33 · line 1 · ⟦Ө?⟧](../viewer/index.html#lenin_kichi-1952-01-06-4/r33/1) `УП⟦Ө?⟧1405`
 
+## Lenin Kichi · 1952-01-08 · file page 1
+
+**r08** The type immediately following 15- is filled with ink. Only the upper accent and parts of the outline remain distinct.
+
+- [r08 · line 1 · ⟦й?⟧](../viewer/index.html#lenin_kichi-1952-01-08-1/r08/1) `15-⟦й?⟧ год издания  8 января 1952 г.  вторник  цена 20 коп.`
+**r13** A dark streak enters from the left through 공 at the beginning of line 3 and touches the lower edge of 엿 above it.
+
+**r14** A blot and broken horizontal streaks obscure the initial blocks of 되엿고 and the next line before 후.
+
+- [r14 · line 4 · ⟦전?⟧](../viewer/index.html#lenin_kichi-1952-01-08-1/r14/1) `⟦전?⟧후 오년계획을 초과실행`
+**r15** A slanting mark crosses 기 and heavy ink fills part of 한 in the line beginning 기한전에.
+
+**r16** The block immediately before 공청동맹 has a fragmented left side. A separate dark spur in the outer margin points toward 트 several lines below.
+
+- [r16 · line 9 · ⟦련?⟧](../viewer/index.html#lenin_kichi-1952-01-08-1/r16/1) `직업동맹 및 ⟦련?⟧공청동맹 단체`
+**r17** Fine horizontal breaks and stray ink run across the line starting 시할것등 near the foot of the column.
+
+**r27** A narrow vertical patch between 쏩호스 and 뜨레쓰트 on line 2 contains disconnected upper and lower remnants.
+
+- [r27 · line 2 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-08-1/r27/1) `속 5개의 쏩호스⟦?⟧뜨레쓰트—`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
