@@ -1,0 +1,20 @@
+[
+  {"id":"r01","bbox":[152,177,857,560],"kind":"masthead","direction":"horizontal-tb"},
+  {"id":"r02","bbox":[1013,182,424,556],"kind":"issue","direction":"horizontal-tb"},
+  {"id":"r03","bbox":[191,744,636,170],"kind":"imprint","direction":"horizontal-tb"},
+  {"id":"r04","bbox":[830,744,587,171],"kind":"imprint","direction":"horizontal-tb"},
+  {"id":"r05","bbox":[280,924,1092,88],"kind":"headline","direction":"horizontal-tb"},
+  {"id":"r06","bbox":[94,1015,714,3437],"kind":"body","direction":"horizontal-tb"},
+  {"id":"r07","bbox":[779,1015,671,3437],"kind":"body","direction":"horizontal-tb"},
+  {"id":"r08","bbox":[1615,149,1627,356],"kind":"headline","direction":"horizontal-tb"},
+  {"id":"r09","bbox":[1444,506,646,1900],"kind":"body","direction":"horizontal-tb"},
+  {"id":"r10","bbox":[2066,504,672,2533],"kind":"body","direction":"horizontal-tb"},
+  {"id":"r11","bbox":[2700,504,638,2480],"kind":"body","direction":"horizontal-tb"},
+  {"id":"r12","bbox":[2902,2985,342,52],"kind":"continuation","direction":"horizontal-tb"},
+  {"id":"r13","bbox":[1471,2421,580,163],"kind":"headline","direction":"horizontal-tb"},
+  {"id":"r14","bbox":[1414,2585,656,1803],"kind":"body","direction":"horizontal-tb"},
+  {"id":"r15","bbox":[1543,4388,397,72],"kind":"byline","direction":"horizontal-tb"},
+  {"id":"r16","bbox":[2171,3063,963,91],"kind":"headline","direction":"horizontal-tb"},
+  {"id":"r17","bbox":[2112,3154,1148,270],"kind":"body","direction":"horizontal-tb"},
+  {"id":"r18","bbox":[2112,3424,1153,1035],"kind":"table","direction":"horizontal-tb"}
+]

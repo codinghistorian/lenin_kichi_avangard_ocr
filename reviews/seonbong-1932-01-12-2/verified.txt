@@ -1,0 +1,2 @@
+sha256 9d1d97d7bd6184e412392ff821f67a80813febb79baa3e11c69a9aa68362b0c3
+Checked the full scan and the uncovered margins, rules and gutters. The upper middle text runs from r09 into r13 above the two-column heading r10. Its lower columns continue across the split 대하 / 여 from r12 to r14. Checked the two report headings, separate continuation notices, repeated historical forms and line ends at the right tear. No other exposed print found.

@@ -1,0 +1,1 @@
+In the second line the character after 맞 has the upper loop of ㅎ and a short vertical under the long horizontal of ㅜ. The print reads 맞훈.

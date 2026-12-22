@@ -185,6 +185,185 @@ The right margin is torn through the report below the China dispatches. The addr
 - [r42 · line 1 · ⟦2?⟧](../viewer/index.html#seonbong-1932-01-10-4/r42/2) `г. Хабаровск, Дальполиграфтрест, ⟦т.-лия?⟧ № ⟦2?⟧, ул. Льва Толстого`
 - [r42 · line 2 · ⟦8?⟧](../viewer/index.html#seonbong-1932-01-10-4/r42/3) `№ 45. Заказ № 49⟦8?⟧0. Дальлит № 1. Тираж 11 000`
 
+## Seonbong · 1932-01-12 · file page 1
+
+The introduction mentions 19 districts. Only 18 data rows are visible below the table header. Some printed counts and percentages disagree.
+
+**r01** Thin ink in the slogan and the left character of the masthead.
+
+- [r01 · line 1 · ⟦세계무산자?⟧](../viewer/index.html#seonbong-1932-01-12-1/r01/1) `⟦세계무산자?⟧는단결하라`
+- [r01 · line 2 · ⟦先?⟧](../viewer/index.html#seonbong-1932-01-12-1/r01/2) `⟦先?⟧ „АВАНГАРД“ 鋒`
+**r02** A vertical crease cuts through the subscription prices.
+
+- [r02 · line 1 · ⟦구?⟧](../viewer/index.html#seonbong-1932-01-12-1/r02/1) `발행제⟦구?⟧년`
+- [r02 · line 4 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-12-1/r02/2) `⟦1?⟧2 Января`
+- [r02 · line 6 · ⟦신?⟧](../viewer/index.html#seonbong-1932-01-12-1/r02/3) `⟦신?⟧문대금`
+- [r02 · line 7 · ⟦일년?⟧](../viewer/index.html#seonbong-1932-01-12-1/r02/4) `⟦일년?⟧······⟦…⟧`
+- [r02 · line 7 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-1/r02/5) `⟦일년?⟧······⟦…⟧`
+- [r02 · line 8 · ⟦반년?⟧](../viewer/index.html#seonbong-1932-01-12-1/r02/6) `⟦반년?⟧·····3⟦원?⟧`
+- [r02 · line 8 · ⟦원?⟧](../viewer/index.html#seonbong-1932-01-12-1/r02/7) `⟦반년?⟧·····3⟦원?⟧`
+- [r02 · line 9 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-1/r02/8) `⟦…⟧····50전`
+**r06** The torn left margin removes the starts of several lines in the middle of the column.
+
+- [r06 · line 4 · ⟦삯?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/1) `하여도 옳은떼⟦삯?⟧제의로력에긔`
+- [r06 · line 21 · ⟦고있?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/2) `거이소극적 형식으로되⟦고있?⟧엇`
+- [r06 · line 25 · ⟦회주?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/3) `⟦회주?⟧의건설이없다』 또아⟦깝?⟧`
+- [r06 · line 25 · ⟦깝?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/4) `⟦회주?⟧의건설이없다』 또아⟦깝?⟧`
+- [r06 · line 26 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/5) `⟦…⟧동무는 이⟦렇게?⟧말하엿다。`
+- [r06 · line 26 · ⟦렇게?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/6) `⟦…⟧동무는 이⟦렇게?⟧말하엿다。`
+- [r06 · line 27 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/7) `⟦…⟧삯제의⟦로?⟧력조직을 실현못`
+- [r06 · line 27 · ⟦로?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/8) `⟦…⟧삯제의⟦로?⟧력조직을 실현못`
+- [r06 · line 28 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/9) `⟦…⟧꼴호즈의존재가 불능하`
+- [r06 · line 29 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/10) `⟦…⟧이는수확분배에긔초적`
+- [r06 · line 30 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/11) `⟦…⟧⟦본?⟧적의의를말한것이다。`
+- [r06 · line 30 · ⟦본?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/12) `⟦…⟧⟦본?⟧적의의를말한것이다。`
+- [r06 · line 32 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/13) `⟦…⟧경으⟦로?⟧ 전환시기⟦는?⟧동시에지`
+- [r06 · line 32 · ⟦로?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/14) `⟦…⟧경으⟦로?⟧ 전환시기⟦는?⟧동시에지`
+- [r06 · line 32 · ⟦는?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/15) `⟦…⟧경으⟦로?⟧ 전환시기⟦는?⟧동시에지`
+- [r06 · line 33 · ⟦나?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/16) `⟦나?⟧간실책을 한번회고하면서새`
+- [r06 · line 34 · ⟦경?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/17) `⟦경?⟧험을내놓을필요가있다。 다`
+- [r06 · line 51 · ⟦낙열?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/18) `구역⟦낙열?⟧포„블류헤르“ 조합에`
+- [r06 · line 53 · ⟦찾?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/19) `명확지못하여 갈래를⟦찾?⟧을수없`
+- [r06 · line 55 · ⟦이?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/20) `리론⟦이?⟧분주하며 레닌구역 울`
+- [r06 · line 56 · ⟦리야놉까?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/21) `⟦리야놉까?⟧„새살림“ 조합에서는`
+- [r06 · line 63 · ⟦월?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/22) `정⟦월?⟧10일전으로도 필하기어렵`
+- [r06 · line 64 · ⟦운?⟧](../viewer/index.html#seonbong-1932-01-12-1/r06/23) `⟦운?⟧니 수확분배는 언제나하게`
+- [r07 · line 1 · ⟦는?⟧](../viewer/index.html#seonbong-1932-01-12-1/r07/1) `방긔사에서)이⟦는?⟧곡물매수를필`
+- [r07 · line 18 · ⟦간?⟧](../viewer/index.html#seonbong-1932-01-12-1/r07/2) `변강⟦간?⟧부의결정은 31년12월`
+- [r07 · line 25 · ⟦츠?⟧](../viewer/index.html#seonbong-1932-01-12-1/r07/3) `„씬두힌에⟦츠?⟧“ 꼴호즈의수확분`
+- [r07 · line 26 · ⟦2?⟧](../viewer/index.html#seonbong-1932-01-12-1/r07/4) `배는 31년1⟦2?⟧월에진행되엿다。`
+- [r07 · line 27 · ⟦3?⟧](../viewer/index.html#seonbong-1932-01-12-1/r07/5) `그수지잔액은6⟦3?⟧540원33전인데`
+- [r07 · line 29 · ⟦쯤?⟧](../viewer/index.html#seonbong-1932-01-12-1/r07/6) `일에1원7전식⟦쯤?⟧당되고 식료⟦는?⟧`
+- [r07 · line 29 · ⟦는?⟧](../viewer/index.html#seonbong-1932-01-12-1/r07/7) `일에1원7전식⟦쯤?⟧당되고 식료⟦는?⟧`
+- [r07 · line 30 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-12-1/r07/8) `쌀1029쩬트네르, 가루 32⟦6?⟧쩬`
+- [r07 · line 57 · ⟦보?⟧](../viewer/index.html#seonbong-1932-01-12-1/r07/9) `를자서히알아⟦보?⟧며 그성과와결`
+- [r09 · line 1 · ⟦로?⟧](../viewer/index.html#seonbong-1932-01-12-1/r09/1) `동무들! 전⟦로?⟧집행위원회`
+- [r09 · line 2 · ⟦삼?⟧](../viewer/index.html#seonbong-1932-01-12-1/r09/2) `맞으막쎄씨야는 ⟦삼?⟧년동안의사`
+- [r09 · line 10 · ⟦9?⟧](../viewer/index.html#seonbong-1932-01-12-1/r09/3) `쎄씨야는 1⟦9?⟧32년도인민경`
+- [r09 · line 28 · ⟦8?⟧](../viewer/index.html#seonbong-1932-01-12-1/r09/4) `은 변강총파종면적의⟦8?⟧0%를차`
+- [r10 · line 15 · ⟦베?⟧](../viewer/index.html#seonbong-1932-01-12-1/r10/1) `그러나 만일쏘⟦베?⟧트 계통`
+- [r10 · line 18 · ⟦엇?⟧](../viewer/index.html#seonbong-1932-01-12-1/r10/2) `더많이있⟦엇?⟧을것이며 더명오하`
+- [r10 · line 27 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-12-1/r10/3) `내세울 때193⟦1?⟧년도에 재정을`
+- [r10 · line 39 · ⟦체?⟧](../viewer/index.html#seonbong-1932-01-12-1/r10/4) `많이⟦체?⟧실현치못하게 하엿다는`
+- [r10 · line 40 · ⟦저러?⟧](../viewer/index.html#seonbong-1932-01-12-1/r10/5) `것을⟦저러?⟧로말합니다。`
+- [r10 · line 45 · ⟦식?⟧](../viewer/index.html#seonbong-1932-01-12-1/r10/6) `우리는 더욱변강에⟦식?⟧민시`
+- [r10 · line 49 · ⟦3?⟧](../viewer/index.html#seonbong-1932-01-12-1/r10/7) `⟦3?⟧0%가실현되엿으며 또는산업`
+- [r11 · line 4 · ⟦정정?⟧](../viewer/index.html#seonbong-1932-01-12-1/r11/1) `치를 ⟦정정?⟧하게 검렬하여보면`
+- [r11 · line 5 · ⟦이?⟧](../viewer/index.html#seonbong-1932-01-12-1/r11/2) `여러변강 및경제긔관들이 ⟦이?⟧`
+- [r11 · line 32 · ⟦3?⟧](../viewer/index.html#seonbong-1932-01-12-1/r11/3) `19⟦3?⟧2년도 검정수자는 무엇보`
+- [r14 · line 13 · ⟦밭?⟧](../viewer/index.html#seonbong-1932-01-12-1/r14/1) `까지초곡대로 ⟦밭?⟧에두엇던까닭`
+- [r14 · line 16 · ⟦놀?⟧](../viewer/index.html#seonbong-1932-01-12-1/r14/2) `„아츰⟦놀?⟧“꼴호즈당국들아!`
+- [r14 · line 21 · ⟦방?⟧](../viewer/index.html#seonbong-1932-01-12-1/r14/3) `계획을지연에⟦방?⟧일한것이며 먼`
+- [r14 · line 24 · ⟦랭?⟧](../viewer/index.html#seonbong-1932-01-12-1/r14/4) `에는⟦랭?⟧정하고 자긔들의식료분`
+- [r14 · line 27 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-12-1/r14/5) `급히청결⟦?⟧여야되며 로력군중`
+**r18** Some digits are barely visible. Figures have not been inferred from percentages.
+
+- [r18 · line 8 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-12-1/r18/1) `한까이	13570	11⟦6?⟧76	86,0`
+- [r18 · line 9 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-12-1/r18/2) `쓰꼬똡으	3201	22⟦?⟧0	69,7`
+- [r18 · line 10 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-12-1/r18/3) `수청	2⟦?⟧66	1958	68,3`
+- [r18 · line 11 · ⟦놉?⟧](../viewer/index.html#seonbong-1932-01-12-1/r18/4) `이와⟦놉?⟧까	5807	2424	41,8`
+- [r18 · line 13 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-12-1/r18/5) `스빠쓰크	71⟦6?⟧1	6894	92,5`
+- [r18 · line 15 · ⟦3?⟧](../viewer/index.html#seonbong-1932-01-12-1/r18/6) `야꼽렙쓰까	⟦3?⟧396	1167	34,4`
+- [r18 · line 17 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-12-1/r18/7) `레닌쓰까	17⟦1?⟧2	1739	101,6`
+- [r18 · line 19 · ⟦로?⟧](../viewer/index.html#seonbong-1932-01-12-1/r18/8) `비⟦로?⟧비⟦르?⟧산쓰크	3414	2⟦6?⟧93	78,2`
+- [r18 · line 19 · ⟦르?⟧](../viewer/index.html#seonbong-1932-01-12-1/r18/9) `비⟦로?⟧비⟦르?⟧산쓰크	3414	2⟦6?⟧93	78,2`
+- [r18 · line 19 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-12-1/r18/10) `비⟦로?⟧비⟦르?⟧산쓰크	3414	2⟦6?⟧93	78,2`
+
+## Seonbong · 1932-01-12 · file page 2
+
+**r06** The bottom of the first column is rubbed, especially the type before 국생산.
+
+- [r06 · line 21 · ⟦저?⟧](../viewer/index.html#seonbong-1932-01-12-2/r06/1) `며이⟦저?⟧정소들에우리가만든 뜨`
+- [r06 · line 27 · ⟦디?⟧](../viewer/index.html#seonbong-1932-01-12-2/r06/2) `계획을 승인할때에 ⟦디?⟧국생산을`
+**r09** Faint and partly broken type near the investment figures.
+
+- [r09 · line 2 · ⟦담?⟧](../viewer/index.html#seonbong-1932-01-12-2/r09/1) `한⟦담?⟧에 어업, 목재준비들이들`
+- [r09 · line 18 · ⟦맛?⟧](../viewer/index.html#seonbong-1932-01-12-2/r09/2) `민위원쏘베트의 ⟦맛?⟧으막결정은`
+- [r09 · line 21 · ⟦남?⟧](../viewer/index.html#seonbong-1932-01-12-2/r09/3) `다。 그리고 ⟦남?⟧아저의 40밀리`
+- [r13 · line 29 · ⟦맛?⟧](../viewer/index.html#seonbong-1932-01-12-2/r13/1) `⟦맛?⟧으막해에 보다더조직적으로`
+**r11** Irregular loss of ink in the lower rows, including the sum before 밀리온.
+
+- [r11 · line 20 · ⟦7?⟧](../viewer/index.html#seonbong-1932-01-12-2/r11/1) `리및주택건설은 ⟦7?⟧밀리온루블`
+- [r11 · line 29 · ⟦까?⟧](../viewer/index.html#seonbong-1932-01-12-2/r11/2) `리에⟦까?⟧지 장성됩니다。 이와같`
+**r12** A faded band crosses the lower left of the column.
+
+- [r12 · line 15 · ⟦하?⟧](../viewer/index.html#seonbong-1932-01-12-2/r12/1) `순한가옥을 준비⟦하?⟧는 공장을`
+- [r12 · line 28 · ⟦세?⟧](../viewer/index.html#seonbong-1932-01-12-2/r12/2) `여긔⟦세?⟧서 서로상디하는점은정`
+- [r12 · line 30 · ⟦판?⟧](../viewer/index.html#seonbong-1932-01-12-2/r12/3) `그는변강의 ⟦판?⟧찰점에섯으며,`
+**r14** A narrow split intersects the top of the column. Several digits farther down are faint.
+
+- [r14 · line 8 · ⟦결?⟧](../viewer/index.html#seonbong-1932-01-12-2/r14/1) `여긔에서 튼튼히하고 ⟦결?⟧함의`
+- [r14 · line 19 · ⟦0?⟧](../viewer/index.html#seonbong-1932-01-12-2/r14/2) `온20⟦0?⟧천똔의 강령이접수되엿`
+- [r15 · line 24 · ⟦적?⟧](../viewer/index.html#seonbong-1932-01-12-2/r15/1) `되여야하며,자긔의사업에서⟦적?⟧`
+**r17** A diagonal crease and tear cross the right end of the headline.
+
+**r19** Several worn impressions near the bottom of the column, including a nearly lost block before 을.
+
+- [r19 · line 12 · ⟦있?⟧](../viewer/index.html#seonbong-1932-01-12-2/r19/1) `반이⟦있?⟧엇으며 한종류의 물품`
+- [r19 · line 22 · ⟦삼?⟧](../viewer/index.html#seonbong-1932-01-12-2/r19/2) `우수리 철로는반듯이해⟦삼?⟧,`
+- [r19 · line 26 · ⟦통?⟧](../viewer/index.html#seonbong-1932-01-12-2/r19/3) `긔관⟦통?⟧을 내여보내기위하여궤`
+- [r19 · line 32 · ⟦있?⟧](../viewer/index.html#seonbong-1932-01-12-2/r19/4) `함께 힘⟦있?⟧는 끌⟦으?⟧는힘, 긔계`
+- [r19 · line 32 · ⟦으?⟧](../viewer/index.html#seonbong-1932-01-12-2/r19/5) `함께 힘⟦있?⟧는 끌⟦으?⟧는힘, 긔계`
+- [r19 · line 35 · ⟦조?⟧](../viewer/index.html#seonbong-1932-01-12-2/r19/6) `⟦조?⟧절긔⟦?⟧을 쓰지못한것이다`
+- [r19 · line 35 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-12-2/r19/7) `⟦조?⟧절긔⟦?⟧을 쓰지못한것이다`
+- [r19 · line 36 · ⟦보?⟧](../viewer/index.html#seonbong-1932-01-12-2/r19/8) `쏘꼬⟦보?⟧로진노—하바롭쓰크 철`
+**r20** The torn right edge cuts into the first lines of the column. The first digit of the upper percentage limit near the foot is partly lost.
+
+- [r20 · line 1 · ⟦이?⟧](../viewer/index.html#seonbong-1932-01-12-2/r20/1) `우는사업이다。 긔관차들⟦이?⟧⟦…⟧`
+- [r20 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-2/r20/2) `우는사업이다。 긔관차들⟦이?⟧⟦…⟧`
+- [r20 · line 2 · ⟦있?⟧](../viewer/index.html#seonbong-1932-01-12-2/r20/3) `탄고겻에 3—4시간을 서고⟦있?⟧`
+- [r20 · line 4 · ⟦안?⟧](../viewer/index.html#seonbong-1932-01-12-2/r20/4) `부원도 약하게리용하엿다。⟦안?⟧`
+- [r20 · line 30 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-12-2/r20/5) `긔관수의 로력이모든50—⟦6?⟧0%`
+- [r20 · line 34 · ⟦통?⟧](../viewer/index.html#seonbong-1932-01-12-2/r20/6) `긔관⟦통?⟧에 물끓이는가마일군22`
+
+## Seonbong · 1932-01-12 · file page 3
+
+**r01** The issue number is faint near the upper edge.
+
+**r05** A diagonal crease and a tear at the left remove text on lines 31–36. A figure in line 27 is faint.
+
+- [r05 · line 27 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-12-3/r05/1) `메트르로붙어⟦6?⟧천만꾸보메트르`
+- [r05 · line 31 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-3/r05/2) `⟦…⟧생산은 새로 조직되엿다`
+- [r05 · line 32 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-3/r05/3) `⟦…⟧전까지 약한 ⟦형?⟧편에있던석`
+- [r05 · line 32 · ⟦형?⟧](../viewer/index.html#seonbong-1932-01-12-3/r05/4) `⟦…⟧전까지 약한 ⟦형?⟧편에있던석`
+- [r05 · line 33 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-3/r05/5) `⟦…⟧채굴 (⟦1?⟧916년에100천 똔`
+- [r05 · line 33 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-12-3/r05/6) `⟦…⟧채굴 (⟦1?⟧916년에100천 똔`
+- [r05 · line 34 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-3/r05/7) `⟦…⟧⟦불과하?⟧엿어) 은 1931년에`
+- [r05 · line 34 · ⟦불과하?⟧](../viewer/index.html#seonbong-1932-01-12-3/r05/8) `⟦…⟧⟦불과하?⟧엿어) 은 1931년에`
+- [r05 · line 35 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-12-3/r05/9) `⟦…⟧⟦천?⟧똔에까지 니르럿다。 앞`
+- [r05 · line 35 · ⟦천?⟧](../viewer/index.html#seonbong-1932-01-12-3/r05/10) `⟦…⟧⟦천?⟧똔에까지 니르럿다。 앞`
+- [r05 · line 36 · ⟦으?⟧](../viewer/index.html#seonbong-1932-01-12-3/r05/11) `⟦으?⟧로 크게 발전할만한 장내가`
+- [r05 · line 37 · ⟦있?⟧](../viewer/index.html#seonbong-1932-01-12-3/r05/12) `⟦있?⟧는 원유산업은 새로 조직되`
+**r06** A vertical crease crosses the first two lines.
+
+- [r06 · line 1 · ⟦될?⟧](../viewer/index.html#seonbong-1932-01-12-3/r06/1) `지 장성⟦될?⟧과함께산업 쁘로레`
+- [r06 · line 2 · ⟦원?⟧](../viewer/index.html#seonbong-1932-01-12-3/r06/2) `따리야의인⟦원?⟧들도 64%에까지`
+**r07** Ink loss affects a percentage and a syllable before 는동.
+
+- [r07 · line 8 · ⟦1?⟧](../viewer/index.html#seonbong-1932-01-12-3/r07/1) `민족들사이에는—4⟦1?⟧%나된다。`
+- [r07 · line 36 · ⟦있?⟧](../viewer/index.html#seonbong-1932-01-12-3/r07/2) `건설에 거대한 달성이⟦있?⟧는동`
+**r09** A spot darkens a syllable near the end of line 3.
+
+- [r09 · line 3 · ⟦더?⟧](../viewer/index.html#seonbong-1932-01-12-3/r09/1) `재 부원의 채용을 ⟦더?⟧계획있`
+**r10** Smudging affects a place name and the cross-shaped mark on line 66.
+
+- [r10 · line 42 · ⟦똠?⟧](../viewer/index.html#seonbong-1932-01-12-3/r10/1) `한 탄광 (수청, 사할린,알⟦똠?⟧,`
+- [r10 · line 66 · ⟦†?⟧](../viewer/index.html#seonbong-1932-01-12-3/r10/2) `끼뻬⟦†?⟧르생산배맨드는일)과목`
+**r12** Ink loss affects the short dash and small type in the agricultural measures.
+
+- [r12 · line 8 · ⟦렇?⟧](../viewer/index.html#seonbong-1932-01-12-3/r12/1) `높이는것과 그⟦렇?⟧게 알곡, 긔`
+- [r12 · line 26 · ⟦는?⟧](../viewer/index.html#seonbong-1932-01-12-3/r12/2) `슴치⟦는?⟧경리의전개를 힘있게할`
+**r14** Partial impressions in the opening lines leave two syllables uncertain.
+
+- [r14 · line 2 · ⟦는?⟧](../viewer/index.html#seonbong-1932-01-12-3/r14/1) `회⟦는?⟧현재의 철도운수의 리용`
+- [r14 · line 6 · ⟦는?⟧](../viewer/index.html#seonbong-1932-01-12-3/r14/2) `제의하⟦는?⟧것이다。`
+**r21** The outer margin is rubbed and one syllable on line 11 has almost no ink.
+
+- [r21 · line 1 · ⟦반?⟧](../viewer/index.html#seonbong-1932-01-12-3/r21/1) `⟦반?⟧이나 늘엇으니 거긔에는 로`
+- [r21 · line 5 · ⟦9?⟧](../viewer/index.html#seonbong-1932-01-12-3/r21/2) `⟦9?⟧3전에 니르럿다。 일군들의로`
+- [r21 · line 6 · ⟦등?⟧](../viewer/index.html#seonbong-1932-01-12-3/r21/3) `력의 수량님금제와 상급제⟦등?⟧`
+- [r21 · line 11 · ⟦스?⟧](../viewer/index.html#seonbong-1932-01-12-3/r21/4) `지어진 수치⟦스?⟧러운 실례에의`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
@@ -291,6 +470,60 @@ The lower photograph has a caption set vertically from right to left. The figure
 - [r07 · line 1 · ⟦뜬?⟧](../viewer/index.html#lenin_kichi-1952-01-03-1/r07/1) `⟦뜬?⟧베꼬브 동무는 학과를 정`
 - [r07 · line 59 · ⟦호?⟧](../viewer/index.html#lenin_kichi-1952-01-03-1/r07/2) `습을 실⟦호?⟧있게 진행하며 학`
 - [r13 · line 26 · ⟦짛?⟧](../viewer/index.html#lenin_kichi-1952-01-03-1/r13/1) `시민들이 ⟦짛?⟧은 집들은 한울`
+
+## Lenin Kichi · 1952-01-03 · file page 2
+
+**r03** Horizontal streaks run through several lines of the first column, particularly line 4.
+
+- [r03 · line 4 · ⟦금년?⟧](../viewer/index.html#lenin_kichi-1952-01-03-2/r03/1) `을 위한 ⟦금년?⟧ 투쟁에서의`
+**r04** A streak crosses the lower halves of the last characters on line 2.
+
+- [r04 · line 2 · ⟦정?⟧](../viewer/index.html#lenin_kichi-1952-01-03-2/r04/1) `다. 주내에는 이러한 표사⟦정?⟧`
+**r07** Patchy ink leaves part of the initial after 경쟁 on line 30 missing.
+
+- [r07 · line 30 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-01-03-2/r07/1) `회주의 경쟁⟦에?⟧서의 류동자본`
+**r08** A dark band crosses the beginning of the phrase ending 대한 의의를 on line 6.
+
+- [r08 · line 6 · ⟦막?⟧](../viewer/index.html#lenin_kichi-1952-01-03-2/r08/1) `제에서 ⟦막?⟧대한 의의를 가지`
+- [r10 · line 2 · ⟦쩬?⟧](../viewer/index.html#lenin_kichi-1952-01-03-2/r10/1) `지국장 쁘. 우쓰⟦쩬?⟧꼬`
+- [r15 · line 22 · ⟦쪄?⟧](../viewer/index.html#lenin_kichi-1952-01-03-2/r15/1) `엿다. 씨르다리야, 쓰⟦쪄?⟧로치`
+- [r16 · line 4 · ⟦,?⟧](../viewer/index.html#lenin_kichi-1952-01-03-2/r16/1) `131좌의 양사, 80좌의 오양⟦,?⟧`
+- [r16 · line 22 · ⟦셔?⟧](../viewer/index.html#lenin_kichi-1952-01-03-2/r16/2) `자,10명의 ⟦셔?⟧분시크 및 기타`
+
+## Lenin Kichi · 1952-01-03 · file page 3
+
+**r01** Heavy speckling touches the year and month at the left.
+
+**r03** Scattered marks run through the first letter of the place name.
+
+- [r03 · line 1 · ⟦잘?⟧](../viewer/index.html#lenin_kichi-1952-01-03-3/r03/1) `불 결 한 ⟦잘?⟧ 라 가 스`
+**r04** Dense black speckling along the left edge merges strokes at the starts of many lines.
+
+- [r04 · line 13 · ⟦재?⟧](../viewer/index.html#lenin_kichi-1952-01-03-3/r04/1) `⟦재?⟧무성 전권위원부, 국가보험`
+- [r04 · line 16 · ⟦던?⟧](../viewer/index.html#lenin_kichi-1952-01-03-3/r04/2) `⟦던?⟧ 젊은 녀자는 대답하기를:`
+- [r04 · line 30 · ⟦서?⟧](../viewer/index.html#lenin_kichi-1952-01-03-3/r04/3) `⟦서?⟧ 눈만 깜짝이고 있으니`
+- [r04 · line 31 · ⟦나?⟧](../viewer/index.html#lenin_kichi-1952-01-03-3/r04/4) `⟦나?⟧ 많은 녀자가 „왜 서고있`
+- [r04 · line 33 · ⟦은?⟧](../viewer/index.html#lenin_kichi-1952-01-03-3/r04/5) `⟦은?⟧바 얼마던지 찾을수있습니`
+- [r04 · line 41 · ⟦볏?⟧](../viewer/index.html#lenin_kichi-1952-01-03-3/r04/6) `리는 ⟦볏?⟧⟦메?⟧ 도망하는 배암이`
+- [r04 · line 41 · ⟦메?⟧](../viewer/index.html#lenin_kichi-1952-01-03-3/r04/7) `리는 ⟦볏?⟧⟦메?⟧ 도망하는 배암이`
+- [r04 · line 49 · ⟦준?⟧](../viewer/index.html#lenin_kichi-1952-01-03-3/r04/8) `가되여 어찌 ⟦준?⟧지 걸어가기`
+- [r05 · line 45 · ⟦굿?⟧](../viewer/index.html#lenin_kichi-1952-01-03-3/r05/1) `래에는 두엄, 재, 쓰레기, ⟦굿?⟧`
+**r08** The dark edge obscures part of the name in the lower paragraph.
+
+- [r08 · line 9 · ⟦황?⟧](../viewer/index.html#lenin_kichi-1952-01-03-3/r08/1) `⟦황?⟧용길 동무의 적십자 협회의`
+
+## Lenin Kichi · 1952-01-03 · file page 4
+
+**r05** A faint dash-like fragment appears between 서양 and 협약국 on line 20.
+
+- [r05 · line 20 · ⟦-?⟧](../viewer/index.html#lenin_kichi-1952-01-03-4/r05/1) `서양⟦-?⟧ 협약국 리사회 회의에`
+- [r06 · line 32 · ⟦낳젊?⟧](../viewer/index.html#lenin_kichi-1952-01-03-4/r06/1) `⟦낳젊?⟧은, 그러나 힘있는 인민`
+**r13** Ink touches across several strokes in the first syllable after 멍에를 on line 42.
+
+- [r13 · line 24 · ⟦슬?⟧](../viewer/index.html#lenin_kichi-1952-01-03-4/r13/1) `투자액은 25밀리아르드 ⟦슬?⟧로`
+- [r13 · line 42 · ⟦빼?⟧](../viewer/index.html#lenin_kichi-1952-01-03-4/r13/2) `자본주의 멍에를 ⟦빼?⟧서던`
+**r14** Some right-edge characters are lightly speckled, most notably in the last paragraph.
+
 
 ## Lenin Kichi · 1952-03-05 · file page 3
 

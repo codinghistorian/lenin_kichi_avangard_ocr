@@ -1,0 +1,1 @@
+The folio, masthead, issue and date are separate blocks on the same line. Tabs preserve their separation.

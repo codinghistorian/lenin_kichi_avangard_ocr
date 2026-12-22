@@ -1,0 +1,1 @@
+The first question shows 어떻게 and the line before 215 has 투자액. The endings show 됩니다 with a short projecting ㅂ and 되엿 with single ㅅ. The patch below 40 crosses the next entry, read 교환. The faint 7 and 까 are marked. Kept 쎄씨야 and the printed splits in the ruble figures.

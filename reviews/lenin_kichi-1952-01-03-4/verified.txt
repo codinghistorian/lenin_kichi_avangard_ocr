@@ -1,0 +1,2 @@
+sha256 d8a25d06c5dd617db4ab72921589040ada651806494335e3dbd8ed07f240af45
+Reviewed the full scan and uncovered margins. Only dividing rules, the edge of the photograph and speckles remain outside the regions. Confirmed caption and continuation across the left pair, two central notices and two articles at right. Checked the break above the three-line byline and both complete lines of the Russian imprint. Compared single ㅅ endings with 있, and checked 시기 and the ordinal suffix 재.

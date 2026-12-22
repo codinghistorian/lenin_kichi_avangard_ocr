@@ -1,0 +1,1 @@
+The Korean characters are individually spaced. The vertical rule separates 주 필 남 해 룡 from the editorial credit in Cyrillic, represented by a tab.

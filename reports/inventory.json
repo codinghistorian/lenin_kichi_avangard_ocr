@@ -3046,8 +3046,16 @@
     },
     {
       "counts": {
+        "a": 18,
+        "b": 18,
+        "disputed": 14,
+        "final": 18,
         "nontext": 0,
-        "text": 0
+        "paired": 18,
+        "spans": 8,
+        "tentative": 60,
+        "text": 18,
+        "unreadable": 3
       },
       "frame": 1,
       "id": "seonbong-1932-01-12-1",
@@ -3055,12 +3063,20 @@
       "sha256": "cba1443204e37a7db40a196b34b3812d92786da83cf4b95e7197752045d59c25",
       "source": "seonbong/1932.01.12-1.jpg",
       "stale": false,
-      "status": "prepared"
+      "status": "reviewed"
     },
     {
       "counts": {
+        "a": 20,
+        "b": 20,
+        "disputed": 16,
+        "final": 20,
         "nontext": 0,
-        "text": 0
+        "paired": 20,
+        "spans": 1,
+        "tentative": 26,
+        "text": 20,
+        "unreadable": 1
       },
       "frame": 1,
       "id": "seonbong-1932-01-12-2",
@@ -3068,12 +3084,19 @@
       "sha256": "28f1eb8b231abd82d0b91c4fefc2e9995cdf2262ff2cf12d6a2664b23aecdd37",
       "source": "seonbong/1932.01.12-2.jpg",
       "stale": false,
-      "status": "prepared"
+      "status": "reviewed"
     },
     {
       "counts": {
+        "a": 22,
+        "b": 22,
+        "disputed": 17,
+        "final": 22,
         "nontext": 0,
-        "text": 0
+        "paired": 22,
+        "spans": 5,
+        "tentative": 22,
+        "text": 22
       },
       "frame": 1,
       "id": "seonbong-1932-01-12-3",
@@ -3081,7 +3104,7 @@
       "sha256": "6af2fe15532af38fc2a32a9042587fc20bbefa58e52b80cbeeb82a26e1c131d9",
       "source": "seonbong/1932.01.12-3.jpg",
       "stale": false,
-      "status": "prepared"
+      "status": "reviewed"
     },
     {
       "counts": {
@@ -3969,8 +3992,14 @@
     },
     {
       "counts": {
+        "a": 17,
+        "b": 17,
+        "disputed": 12,
+        "final": 17,
         "nontext": 0,
-        "text": 0
+        "paired": 17,
+        "tentative": 8,
+        "text": 17
       },
       "frame": 1,
       "id": "lenin_kichi-1952-01-03-2",
@@ -3978,12 +4007,18 @@
       "sha256": "9ff87dc47cfaefda6d04e65576d3ed8b9b184baba0a1749005132b7ba6f3778a",
       "source": "lenin_kichi/1952/1952-01-03-02.tif",
       "stale": false,
-      "status": "prepared"
+      "status": "reviewed"
     },
     {
       "counts": {
+        "a": 15,
+        "b": 15,
+        "disputed": 8,
+        "final": 15,
         "nontext": 0,
-        "text": 0
+        "paired": 15,
+        "tentative": 11,
+        "text": 15
       },
       "frame": 1,
       "id": "lenin_kichi-1952-01-03-3",
@@ -3991,12 +4026,18 @@
       "sha256": "c172b69105bbc1dbd6f52b97a3b581ee2f53b811096f3874bd545bc37b0494e3",
       "source": "lenin_kichi/1952/1952-01-03-03.tif",
       "stale": false,
-      "status": "prepared"
+      "status": "reviewed"
     },
     {
       "counts": {
-        "nontext": 0,
-        "text": 0
+        "a": 18,
+        "b": 18,
+        "disputed": 12,
+        "final": 18,
+        "nontext": 1,
+        "paired": 18,
+        "tentative": 4,
+        "text": 18
       },
       "frame": 1,
       "id": "lenin_kichi-1952-01-03-4",
@@ -4004,7 +4045,7 @@
       "sha256": "efd1ef9e4200367f96557d4d53d44f8fe98e457733e1df3c733a596ecc0ae95c",
       "source": "lenin_kichi/1952/1952-01-03-04.tif",
       "stale": false,
-      "status": "prepared"
+      "status": "reviewed"
     },
     {
       "counts": {
@@ -7322,24 +7363,31 @@
     }
   ],
   "generated": {
-    "ocr/lenin_kichi/1952/1952-01-01.txt": "64a40fa45df5fdaa88fe9b6c66aeb5482006bded3c00d5e15cb9f368667fd132",
-    "ocr/lenin_kichi/1952/1952-01-03.txt": "db599fcf59965082ee4465b9765010e197c6d12b8ed0fd2a39e448dae28287cd",
+    "ocr/lenin_kichi/1952/1952-01-01.txt": "94d9ec3b561dc2da6ba71e6e1dbdefa545ed87b808633eeb9063de30e55a4aac",
+    "ocr/lenin_kichi/1952/1952-01-03.txt": "5ea477a37557a221c931eab47e68bd7f14cbd8b319a45e6d889f5b39b5dd664f",
     "ocr/lenin_kichi/1952/1952-03-05.txt": "3c04aa7e76be5b30344928e86c9006c409a4c0d21d1bd2f99605bfe8739583d2",
     "ocr/lenin_kichi/1952/lenin_kichi-1952-01-01-1.json": "ac1f0390f2b1b34befbea71c5a04e1f19c1189938617db82fe57495a19416572",
     "ocr/lenin_kichi/1952/lenin_kichi-1952-01-01-1.txt": "c2651b4778e31f8b2fb2f0102e39a2c1fedc0ff6ff81377032b800e4cb5267b9",
-    "ocr/lenin_kichi/1952/lenin_kichi-1952-01-01-3.json": "1ee7399f816c1ab195930960477e34f867eebd753520c4c69d432f0c20a4c106",
-    "ocr/lenin_kichi/1952/lenin_kichi-1952-01-01-3.txt": "90581bc28059ccf9f92e6aab1dd8e611bd78ca1069ef570e4dc3d6065dae2c29",
+    "ocr/lenin_kichi/1952/lenin_kichi-1952-01-01-3.json": "0cdb685540bafe274ac9e1350cef46a246f6eda7553559f73b005a697c66f888",
+    "ocr/lenin_kichi/1952/lenin_kichi-1952-01-01-3.txt": "84953eece7d738633ec6fb76a6388eed8dbe924e2b819b7c7aa0a6b9fdc49bc9",
     "ocr/lenin_kichi/1952/lenin_kichi-1952-01-01-4.json": "694c9bce7b4cf3ffa7998a2981fd77583799d3e87f7679e35ce845a22ff444ba",
     "ocr/lenin_kichi/1952/lenin_kichi-1952-01-01-4.txt": "5cadd5c9f1d36d6da79c6ad64ba66325627054427744a49f506837f84af5efa3",
     "ocr/lenin_kichi/1952/lenin_kichi-1952-01-03-1.json": "74b8ba327f85d3b3d8cbe406ab1d1cdf0ad15c9955d3dd52dcc0d8a5c8d38f99",
     "ocr/lenin_kichi/1952/lenin_kichi-1952-01-03-1.txt": "db599fcf59965082ee4465b9765010e197c6d12b8ed0fd2a39e448dae28287cd",
+    "ocr/lenin_kichi/1952/lenin_kichi-1952-01-03-2.json": "94a60d892607d522506ff834dabd9fd4342f52cdc378a75d6c089ddac933e99c",
+    "ocr/lenin_kichi/1952/lenin_kichi-1952-01-03-2.txt": "92f229d5f0bf3deefdd38527c110922cbb0a0c0d6458b0c30163f93a5df69b2a",
+    "ocr/lenin_kichi/1952/lenin_kichi-1952-01-03-3.json": "07c88757743deaa99b589e2a9002f5fd1f9ccf5c1579c72f88ab130f25f68f20",
+    "ocr/lenin_kichi/1952/lenin_kichi-1952-01-03-3.txt": "feb19c5e2f98560658bb401ac437089cbf36747d626f6044abc70b077253a4db",
+    "ocr/lenin_kichi/1952/lenin_kichi-1952-01-03-4.json": "5ee9e7d17a15df8519a65bbd3635ef0c472d1369738241a483fdf69a1c0d6c01",
+    "ocr/lenin_kichi/1952/lenin_kichi-1952-01-03-4.txt": "297b307e0eaf3f8964579319700ddb314456d0e77086c124255041d71cc171e9",
     "ocr/lenin_kichi/1952/lenin_kichi-1952-03-05-3.json": "8643334b9ed18610c3e8f218488b01400c70360343b1a6a4b1b3bd7c667c8c1f",
     "ocr/lenin_kichi/1952/lenin_kichi-1952-03-05-3.txt": "3c04aa7e76be5b30344928e86c9006c409a4c0d21d1bd2f99605bfe8739583d2",
     "ocr/lenin_kichi/1953/1953-03-06.txt": "7ba28b38322ab0cc0ae309ae73c29c65e3d5fde1191346bc78878ed9e50584d5",
     "ocr/lenin_kichi/1953/lenin_kichi-1953-03-06-5.json": "f74abcd6ee9b7a68425e76682c86594f43b1ec07449b836c61496008de7bfa56",
     "ocr/lenin_kichi/1953/lenin_kichi-1953-03-06-5.txt": "7ba28b38322ab0cc0ae309ae73c29c65e3d5fde1191346bc78878ed9e50584d5",
-    "ocr/lenin_kichi/lenin_kichi.txt": "a876b06dc6194b1c48b63a6611d91ba67ac68556e632de06c52a64f8f4c0b0e5",
+    "ocr/lenin_kichi/lenin_kichi.txt": "5898c2163579329a6ddcf91e73047c18716aec386724d11e49dbce177062fef0",
     "ocr/seonbong/1932/1932-01-10.txt": "547d08c1e11c90574519756dcef749feb0111e7f6da9cbf788082789fb9e8aae",
+    "ocr/seonbong/1932/1932-01-12.txt": "ef59673e9d823c4d845bb24e0b37b565cfa383532686ef625f9f777f95ee50e1",
     "ocr/seonbong/1932/1932-02-08.txt": "189da2f448779c022bfb351abc27915175d98d9b592fcb43373ab461fb18e891",
     "ocr/seonbong/1932/1932-04-18.txt": "1e92d3f6c76b9c0a83d3f2b19ad644b83797156583cca50e20798b66bea6fea2",
     "ocr/seonbong/1932/seonbong-1932-01-10-1.json": "0ddbebcb59751b287554ebd460986a60554540cdc73d7fccfcad0058f7d2fc5c",
@@ -7350,11 +7398,17 @@
     "ocr/seonbong/1932/seonbong-1932-01-10-3.txt": "788a56b71bf11bec9d2afea0a96e7c4627217a407fbd9071f2d7bc9e13ad3e0d",
     "ocr/seonbong/1932/seonbong-1932-01-10-4.json": "4d9062a2782c6be8f7137e7103bdb516983b2c0f4b0411eb48fb777013f4e088",
     "ocr/seonbong/1932/seonbong-1932-01-10-4.txt": "a7594e80d0312f6c7bab2065c68733f46417e0f92cd753d01a880a7199302395",
+    "ocr/seonbong/1932/seonbong-1932-01-12-1.json": "93085fed6e90c093e39391581649bf1a8a26577164152a41e3b8f7db1633d580",
+    "ocr/seonbong/1932/seonbong-1932-01-12-1.txt": "85ad86d603295942527653ef6e5f69230af9d10bc139de6d00ea4196963fc325",
+    "ocr/seonbong/1932/seonbong-1932-01-12-2.json": "0ca68916b6cf563967353d3407385142f63501776885eb60a3d747aa3aca24b9",
+    "ocr/seonbong/1932/seonbong-1932-01-12-2.txt": "84b4086e29b1355adc3d0a570d9df9970e06ebabb0bc588fb57602503cb516d1",
+    "ocr/seonbong/1932/seonbong-1932-01-12-3.json": "722e4df5278c19c5320aa78552607b2ffd6d9ad2568908f084fab891cb004d7c",
+    "ocr/seonbong/1932/seonbong-1932-01-12-3.txt": "80bb42077ea8e1f61a8d7fd473f23bd50228da893493432087aac77199d31ff8",
     "ocr/seonbong/1932/seonbong-1932-02-08-2.json": "d34e936f2623580e7cc40decf28f619b09ea2ec44dcf0729e7abc97776ba3d41",
     "ocr/seonbong/1932/seonbong-1932-02-08-2.txt": "189da2f448779c022bfb351abc27915175d98d9b592fcb43373ab461fb18e891",
     "ocr/seonbong/1932/seonbong-1932-04-18-4.json": "8013c25a56ad1fc163a68acd12bca908d51269eac622ebc250668c89aba0d668",
     "ocr/seonbong/1932/seonbong-1932-04-18-4.txt": "1e92d3f6c76b9c0a83d3f2b19ad644b83797156583cca50e20798b66bea6fea2",
-    "ocr/seonbong/seonbong.txt": "0c1482266154bec05e2652058b260a3fc0663a05e0d9c3cd32e44c11ed464c32"
+    "ocr/seonbong/seonbong.txt": "df56b433a55caa1929dd99fd066e6fa804e78a3f0ad221e9b9a64ee88e9edb61"
   },
   "issues": [
     {
