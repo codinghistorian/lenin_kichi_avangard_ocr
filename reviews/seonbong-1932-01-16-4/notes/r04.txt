@@ -1,0 +1,1 @@
+Short centered strokes flank 4, encoded as em dashes.

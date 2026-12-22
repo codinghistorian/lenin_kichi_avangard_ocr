@@ -1,0 +1,1118 @@
+{
+  "counts": {
+    "a": 68,
+    "b": 68,
+    "disputed": 40,
+    "final": 68,
+    "nontext": 0,
+    "paired": 68,
+    "spans": 1,
+    "tentative": 23,
+    "text": 68,
+    "unreadable": 1
+  },
+  "date": "1932-01-16",
+  "frame": 1,
+  "git_blob": "9ef0fb2dbfaf4f2c9c5ca2548673f8c794bea397",
+  "height": 4764,
+  "id": "seonbong-1932-01-16-4",
+  "image": "reviewed/seonbong-1932-01-16-4.png",
+  "image_sha256": "3ef298a27036ff9a5fd4fe8e29e5e766fb384ddf43fbb07fb4db29c690bfcbd0",
+  "page": 4,
+  "page_note": "",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        360,
+        224,
+        285,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "8 (제六九三)"
+    },
+    {
+      "bbox": [
+        1609,
+        220,
+        267,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "선 봉"
+    },
+    {
+      "bbox": [
+        2169,
+        215,
+        462,
+        57
+      ],
+      "damage": "Filled ink in the date suffixes, particularly after 六.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "一九三二년一월一六일"
+    },
+    {
+      "bbox": [
+        3100,
+        214,
+        164,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "— 4 —"
+    },
+    {
+      "bbox": [
+        1134,
+        312,
+        827,
+        80
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "전동맹하급출판물꼰꾸르쓰"
+    },
+    {
+      "bbox": [
+        317,
+        414,
+        1086,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "공격대로선언한로농긔자들"
+    },
+    {
+      "bbox": [
+        226,
+        523,
+        614,
+        455
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "하바롭쓰크시내 „붉은암\n무르“바느질알쩨리내 로농긔\n자(고려녀자들)총회에서는 하\n급출판물전동맹 꼰꾸르쓰에대\n한보고를 듣고 이번꼰꾸르쓰\n에 원만히 참가하며 승리하\n기위하여 접수한결정의 중요\n부분을 다음과같이 실행할것\n이다。"
+    },
+    {
+      "bbox": [
+        373,
+        985,
+        303,
+        62
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "headline",
+      "marks": [],
+      "text": "레이드조직"
+    },
+    {
+      "bbox": [
+        223,
+        1048,
+        613,
+        333
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "이사업에 로력군중을 동\n원하며 벽신문편즙부사업을\n돕으며, 비판, 검렬하기위하여\n박안나, 한이린나, 강\n리라 등세동무로써 레이드\n를조직하엿으며"
+    },
+    {
+      "bbox": [
+        277,
+        1389,
+        480,
+        69
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "headline",
+      "marks": [],
+      "text": "재정모집부리가다"
+    },
+    {
+      "bbox": [
+        219,
+        1469,
+        615,
+        162
+      ],
+      "damage": "Very light impression before 감 near the right side of the second line.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦유?⟧",
+          "offset": 24
+        }
+      ],
+      "text": "우리알쩨리의 재정동원이\n약하게 진행되엿음을 ⟦유?⟧감으\n로생각하는동시에 재정모집계"
+    },
+    {
+      "bbox": [
+        857,
+        522,
+        610,
+        251
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "획의100%를실행하기 위하여\n김유라, 강영예, 한엘\n렌나 등동무들로써 재정모\n집부리가다를 조직하엿으며;"
+    },
+    {
+      "bbox": [
+        857,
+        781,
+        603,
+        134
+      ],
+      "damage": "The second syllable of the lower heading has almost disappeared.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [
+        {
+          "mark": "⟦하?⟧",
+          "offset": 13
+        }
+      ],
+      "text": "쓰딸린동무의훈시를 검\n렬⟦하?⟧는레이드조직"
+    },
+    {
+      "bbox": [
+        850,
+        922,
+        615,
+        656
+      ],
+      "damage": "Patch of weak ink between 한 and 린 in the lower name list.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦이?⟧",
+          "offset": 133
+        }
+      ],
+      "text": "경제건설의 새환경에서내\n여세운 쓰딸린동무의여슷가지\n훈시를 원만히실시하기위하여\n김유라, 리경자, 김숙정\n등동무로써 검렬부리가다를조\n직하는동시에 생산에서 로력\n군중을 끄어주기위하여 리경\n자, 김숙정, 한엘넨나,\n강영예, 김유라, 박안\n나, 한⟦이?⟧린나 등일곱동무\n는 로농통신긔자공격대원으로"
+    },
+    {
+      "bbox": [
+        846,
+        1578,
+        257,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "선언하엿다。"
+    },
+    {
+      "bbox": [
+        1128,
+        1578,
+        248,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "byline",
+      "marks": [],
+      "text": "—일긔자—"
+    },
+    {
+      "bbox": [
+        342,
+        1652,
+        1011,
+        101
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "좋은성과를가저올것이다"
+    },
+    {
+      "bbox": [
+        206,
+        1759,
+        623,
+        1314
+      ],
+      "damage": "Uneven impression at the village name and in the count after 두.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦저?⟧",
+          "offset": 102
+        },
+        {
+          "mark": "⟦도?⟧",
+          "offset": 309
+        }
+      ],
+      "text": "꼴싸꼽브쓰크촌에는 전동\n맹하급출판물경쟁을 진행하기\n위하여 농촌당간부의 지도아\n래에서일곱동무로 꼬미씨야를\n조직하엿다。 이꼬미씨야에지\n정된동무들은: 김원택동무\n를 회장으로하고 박승철,\n리⟦저?⟧, 리의정, 석경오,\n조승학, 양철웅등동무들이\n다。 꼬미씨야를 조직하는회의\n에서 앞으로할사업을 토의하\n고아래와같이 결정하엿다。꼬\n미씨야의 각브리가다들은 각\n지방에루나아가서 로농긔자협\n의회를소집하고 하급출판물경\n쟁에대한의의를 군중적으로넓\n히해석하며 레이드조직을이달\n10일전으로 필할것이며 벽신\n문은장신문으로하되 각벽신문\n편즙부는 이달23일전으로 적\n어도 벽신문을 두⟦도?⟧식내기로\n하며,경쟁의총화를 결산하는\n회의를 구역적으로하되 이달\n25일에 륙성에장소로정하고각\n신문의비판과 경쟁의성과를결"
+    },
+    {
+      "bbox": [
+        839,
+        1759,
+        620,
+        1210
+      ],
+      "damage": "Broken ink in the short block following 이사업.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦이?⟧",
+          "offset": 112
+        }
+      ],
+      "text": "산할것이며,이경쟁을진행하는\n과정에서 각지방벽신문들은사\n회주의경쟁을 체결하기로하면\n서 그에줄 상금폰드30원을모\n집하기로하엿다。이금액은 허\n거우10원,륙성10원,황거우5원\n재피거우5원을내기로한것이다\n이사업⟦이?⟧진행, 검렬, 비판,\n결산함에 „쁘라브다“의지도대\n로꼴호즈를조직하며 그의경리\n를튼々히하며생산계획을100%\n로실행하며 넘치여실행하기위\n하여 쓰딸린동무의여슷가지훈\n시를 중심하면서그를항상 „선\n봉“ 에 반영시킬것이다。\n이경쟁을성과있게 또는결\n정적으로실행하기위하여 농촌\n당간부는 꼬미씨야사업보고를\n자조받으며 그를상시적으로지\n도하여야할것이며 농촌당야체\n이까는 벽신문편즙부와 레이\n드사업을 실지적으로지도하며\n그사업들을돕아주며 각경제긔\n관들에 슬로드를 조직하여야"
+    },
+    {
+      "bbox": [
+        842,
+        2969,
+        211,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "할것이다。"
+    },
+    {
+      "bbox": [
+        1060,
+        2969,
+        389,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "byline",
+      "marks": [],
+      "text": "출판물꼰꾸르쓰 변"
+    },
+    {
+      "bbox": [
+        899,
+        3022,
+        512,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "byline",
+      "marks": [],
+      "text": "강꼬미씨야브리가다 양"
+    },
+    {
+      "bbox": [
+        1504,
+        451,
+        556,
+        182
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "하급출판물구역경\n쟁꼬미씨야조직"
+    },
+    {
+      "bbox": [
+        1465,
+        647,
+        630,
+        2349
+      ],
+      "damage": "Light and clogged type alternate in the place list. The first 보 in the activity list and the last digit of 1931 are especially pale.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦보?⟧",
+          "offset": 125
+        },
+        {
+          "mark": "⟦놓?⟧",
+          "offset": 263
+        },
+        {
+          "mark": "⟦떠?⟧",
+          "offset": 284
+        },
+        {
+          "mark": "⟦도룡봉?⟧",
+          "offset": 381
+        }
+      ],
+      "text": "전동맹 하급출판물 경쟁\n지도하기위하여 소왕령에구역\n꼬미씨야가 조직되엿다。 이꼬\n미씨야의사업범위는 소왕령구\n역당간부와 구역신문사의 지\n도아래에서 소왕령구역에있는\n11개의농촌과 시내각문화긔관\n과생산긔관들의 하급출판물들\n을지도, ⟦보?⟧조, 검렬, 비판, 결산\n할것이다。\n이꼬미씨야는 박윤실,\n리상수, 김동욱, 강표돌\n최성화 동무들로 조직되\n엿다。 이꼬미씨야는 이경\n쟁을 원만히 지도하며 사\n업에서 좋은성과를 가저오\n기위하여 8개의 브리가다를\n조직하고각브리가다마다 몇개\n지방식⟦놓?⟧아막긴것이다。 한유\n명동무에게홍⟦떠?⟧우, 청수평, 러\n영섭동무에게쌍금평, 신흥촌,\n한경수동무에게—차거우송전,\n차거우방천,천원의동무에게—\n동령, 수선공장, 추마까, 허병욱\n동무에게—농림촌,김도필동무\n에게—⟦도룡봉?⟧ 황평방천, 리진\n동무에게—사범학교,칠년제학\n교 김동욱동무에게—색기공장\n이다。\n이와같이꼬미씨야는 벌서\n실지사업에 착수하엿으며물론\n앞으로좋은성과를 가저올것\n이다。\n1931년12월이 다지나가도\n록당간부나구역신문사는 경쟁\n에대하여 아모사업도 하지않\n인까닭에 겨우한달도채남아있\n지않인시긔에있어서 꼬미씨야\n와 브리가다들은 모든사업을\n볼세비끼적으로 또는결정적으\n로실행하여야 될것이다。"
+    },
+    {
+      "bbox": [
+        1598,
+        3015,
+        359,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "byline",
+      "marks": [],
+      "text": "신문사특파원 양"
+    },
+    {
+      "bbox": [
+        2241,
+        306,
+        990,
+        191
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "긔술무식퇴치는공청회의\n투쟁적과업"
+    },
+    {
+      "bbox": [
+        2100,
+        497,
+        628,
+        1777
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦이?⟧",
+          "offset": 245
+        }
+      ],
+      "text": "농촌에서의 레닌공청회는\n농촌경리를 사회주의적으로개\n조하는데있어 거대한 성과를\n얻엇다。 그는 조합살림을 조\n직—경제적으로 견고케 하는\n일과 추경, 곡물매수 전선에\n서의 당의 방조자의 책임을\n실현하엿다。\n그러나 농촌공청회단체는\n넓은로력청년의 열성을 아직\n도 죄다 발휘시키지못하는데\n서 조직자의역할을 좀약하게\n감당하엿다고 말한다。 그리\n고 공청회원들의 문명—정치\n수준을 높이는일과 농촌경리\n적긔술을소유하는일이 약하게\n진행된다。\n여긔로붙어 근본적⟦이?⟧ 결단\n적으로 공청회원들의 정치교\n양사업을 개량시키며 농업긔\n술의 문맹퇴치를 극히요구하\n나니 이실행은 동긔간공청회\n단체의 투쟁적과업이다。『긔\n술은 개조긔에있어 모든것을\n결정한다』(쓰딸린)。 『지금\n우리는 반듯이 꼴호즈생산을\n튼튼히하는과업을 해결하는데\n루, 꼴호즈에서 농업적과학을\n넓이리용하는데루, 수확을 높\n이는 과업에루 주목할것이다\n(야꼽을렙으) 그리하여 농촌\n공청회원들은 넓은 비회원로\n력청년을 솔선하고 농업긔술\n의 문맹을퇴치하는데 힘쓸것\n이니 그를 이에소개하는바와"
+    },
+    {
+      "bbox": [
+        2730,
+        492,
+        625,
+        1733
+      ],
+      "damage": "Paper loss cuts off line 33 after 견고 and a partial block. Above it several line ends are grey and abraded.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦럼?⟧",
+          "offset": 205
+        },
+        {
+          "mark": "⟦방?⟧",
+          "offset": 457
+        },
+        {
+          "mark": "⟦케?⟧",
+          "offset": 505
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 509
+        }
+      ],
+      "text": "같이 토지경작, 목축업발전,\n농업긔계에대한 긔술들이엿다\n우리의 단합살림들은 이\n전에보지못하던 속력으로써생\n산능률을 높이며 발전시키기\n위하여는 전취한 농업긔술의\n토대우에서 경작지면을 확장\n하며 그수확고를 높이는과업\n이 중대한것이니: ㄱ) 토량\n에대한우량한 준비; ㄴ) 륜작\n방법(수확을높이며, 토질을량\n호케만들며, 잡초와의 투쟁등\n을위하여);ㄷ) 비료사용법(농\n촌에흔한⟦럼?⟧으로붙어 린산석회\n긔타화학적재료를 쓰는것);\nㄹ) 량호한파종법과 추경에대\n한의의; ㅁ) 작물의 개량종보\n급과 종자선택 및소독, 긔술\n적작물의 재배등이다。\n지금우리의 쏩호즈와 꼴\n호즈에는소치기, 도야지치기,\n닭치기등 굵은목축페르마가\n많이시설되엿고 그의 상품률\n을 높일것이다。 이상에지적한\n농촌긔술을 실지와밀접히 련\n쇄시킬것이며 부분적으로 새\n과학과 농업긔술연구를 과소\n평가하는 괴변주의적 경향에\n대하여 힘있게 타격할것이다\n동시에 우리는 미개한농업⟦방?⟧\n식을 버리고 문명적긔술토대\n우에서 쏩호즈, 꼴호즈살림을\n조직, 경제적으로 견고⟦케?⟧⟦…⟧\n그를 발전시켜야된다。"
+    },
+    {
+      "bbox": [
+        2861,
+        2225,
+        293,
+        53
+      ],
+      "damage": "Dark diagonal crease crosses the name after 황.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦천?⟧",
+          "offset": 4
+        }
+      ],
+      "text": "긔자—황⟦천?⟧일"
+    },
+    {
+      "bbox": [
+        322,
+        3118,
+        305,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "header",
+      "marks": [],
+      "text": "(三면에서)"
+    },
+    {
+      "bbox": [
+        199,
+        3197,
+        622,
+        1286
+      ],
+      "damage": "Dark blot under 하며 and patchy impression in the middle and lower lines.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦랑?⟧",
+          "offset": 79
+        },
+        {
+          "mark": "⟦장?⟧",
+          "offset": 167
+        }
+      ],
+      "text": "ㄴ예산표의규률을튼튼히\n하며, 예산표에있는재정들을쓸\n때에엄밀한 경제절약을진행할\n것이며;\nㄷ농촌예산표를 튼튼히하\n며이에 100%의농촌쏘베트들\n이망⟦랑?⟧되여야할것이다。\n오년계획을완성하는 네번\n째해에나서는 공격적과업들에\n대한실현은 쏘베트들이 사회\n주의적 로력의최고형식—사회\n주의적내기와공격운동에 긔초\n하여⟦장?⟧성되는생산적열성과 로\n력대중의열광심을 나타내여야\n할것을요구한다。\n1932년도계획을 양적또는\n질적으로실현하는일과함께 경\n제자립,모든경제긔관들에대한\n루블리로하는엄밀한검렬,모든\n내부원천의동원을위하여 투쟁\n하면서 쏘베트들은 공산당의\n긔빨아래에서,레닌적중앙간부\n의튼튼하고 꾸준한지도아래에\n서우리국가에 사회주의를 건"
+    },
+    {
+      "bbox": [
+        830,
+        3939,
+        616,
+        169
+      ],
+      "damage": "Ink nearly absent after 일 in the last line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦을?⟧",
+          "offset": 31
+        }
+      ],
+      "text": "설하는일에서 결정적의의를가\n진 오년계획을사년에실현하는\n일⟦을?⟧ 보장한다。"
+    },
+    {
+      "bbox": [
+        911,
+        4110,
+        513,
+        124
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "byline",
+      "marks": [],
+      "text": "전로중앙집행위원회회장\n므. 깔리닌"
+    },
+    {
+      "bbox": [
+        913,
+        4234,
+        506,
+        130
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "byline",
+      "marks": [],
+      "text": "전로중앙집행위원회서긔\n아. 끼쎌레브"
+    },
+    {
+      "bbox": [
+        868,
+        4365,
+        421,
+        112
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "imprint",
+      "marks": [],
+      "text": "모쓰크바크레믈리\n1931년12월18일"
+    },
+    {
+      "bbox": [
+        923,
+        3127,
+        1076,
+        235
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "headline",
+      "marks": [],
+      "text": "건설의\n투사들을—레닌주의적학리로\n무 장 시 키 자!"
+    },
+    {
+      "bbox": [
+        871,
+        3387,
+        560,
+        81
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "headline",
+      "marks": [],
+      "text": "정치강좌열리엇다"
+    },
+    {
+      "bbox": [
+        834,
+        3469,
+        616,
+        378
+      ],
+      "damage": "Faded round stroke between 에 and 차.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r38",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦이?⟧",
+          "offset": 83
+        }
+      ],
+      "text": "우스수이푼구역 당확령후\n보당구룹빠의주최로 12월3일\n붙어정치강좌를열엇는데 학생\n총수는13명이며 학과는레닌주\n의초보와 당16차대회의결정서\n들인데 5일에⟦이?⟧차식강좌를열\n고 토의하니장래의좋은성적을"
+    },
+    {
+      "bbox": [
+        833,
+        3847,
+        244,
+        60
+      ],
+      "damage": "Smudged middle of the short line before the credit.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r39",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦것?⟧",
+          "offset": 2
+        }
+      ],
+      "text": "얻을⟦것?⟧이다"
+    },
+    {
+      "bbox": [
+        1146,
+        3847,
+        152,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "byline",
+      "marks": [],
+      "text": "김재룡"
+    },
+    {
+      "bbox": [
+        1524,
+        3388,
+        469,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "headline",
+      "marks": [],
+      "text": "비긔에나오라!"
+    },
+    {
+      "bbox": [
+        1464,
+        3470,
+        619,
+        394
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r42",
+      "kind": "body",
+      "marks": [],
+      "text": "소왕령시 쏘베트이급당학\n교내 공청회꼴렉찝으는 32년\n도—학과생산설계의실행, 군\n중문화사업, 군사화에대한 사\n회주의적비긔 (1932년1월일일\n로붙어 5월30일까지) 에소왕\n령교육전문학교,수농전문학교\n내 공청회야체이까들을불럿다"
+    },
+    {
+      "bbox": [
+        1502,
+        3864,
+        512,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r43",
+      "kind": "byline",
+      "marks": [],
+      "text": "사회주의비긔참모부에서"
+    },
+    {
+      "bbox": [
+        1495,
+        3958,
+        563,
+        157
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r44",
+      "kind": "headline",
+      "marks": [],
+      "text": "반대재료가있으면\n주시오"
+    },
+    {
+      "bbox": [
+        1455,
+        4115,
+        622,
+        315
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r45",
+      "kind": "body",
+      "marks": [],
+      "text": "스빠쓰크구역 „쩸“ 사보\n드에서 일하는박봉용, 박동규\n동무들이 공청회에입회청원을\n제출하엿는바 그들에게반대재\n료가있으면 „선봉“ 을 통하여\n긔재하여주시오"
+    },
+    {
+      "bbox": [
+        1492,
+        4430,
+        561,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r46",
+      "kind": "byline",
+      "marks": [],
+      "text": "고려연공청회야체이까에서"
+    },
+    {
+      "bbox": [
+        2904,
+        2304,
+        309,
+        79
+      ],
+      "damage": "Diagonal damage runs through the last characters and right border of the small box.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r47",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦식?⟧",
+          "offset": 3
+        }
+      ],
+      "text": "외국소⟦식?⟧"
+    },
+    {
+      "bbox": [
+        2264,
+        2401,
+        946,
+        154
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r48",
+      "kind": "headline",
+      "marks": [],
+      "text": "관동군대참모부는— „자립“ 적\n만주관리의중앙"
+    },
+    {
+      "bbox": [
+        2099,
+        2550,
+        618,
+        270
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r49",
+      "kind": "body",
+      "marks": [],
+      "text": "동경。 동경에 도착한 므\n나미(이전일본군부대신) 는만\n주에있는 모든일본긔관을 유\n일지도아에 련합시키는필요에\n대하여 의견을말하엿다。 미래"
+    },
+    {
+      "bbox": [
+        2726,
+        2555,
+        629,
+        265
+      ],
+      "damage": "Torn right edge crosses the syllable immediately following 일본 in line one.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r50",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 14
+        }
+      ],
+      "text": "„자립적“ 만주정부는 일본⟦?⟧\n향하여 자긔의질서옹호를„요\n구“ 할것이며 일본은 반듯이\n모든만주군대를 개조하여야할\n것이다。"
+    },
+    {
+      "bbox": [
+        2234,
+        2838,
+        974,
+        87
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r51",
+      "kind": "headline",
+      "marks": [],
+      "text": "뽀르따뚜르는—정령의해상토대"
+    },
+    {
+      "bbox": [
+        2097,
+        2928,
+        621,
+        167
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r52",
+      "kind": "body",
+      "marks": [],
+      "text": "동경。 일본해상(海上) 당\n국자들은 뽀르따뚜르에 해상\n토대를 새롭게하기로 결정하"
+    },
+    {
+      "bbox": [
+        2726,
+        2929,
+        622,
+        117
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r53",
+      "kind": "body",
+      "marks": [],
+      "text": "엿다。 새토대의 조직은 만주\n형편에 맞추어된다。"
+    },
+    {
+      "bbox": [
+        2235,
+        3114,
+        968,
+        145
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r54",
+      "kind": "headline",
+      "marks": [],
+      "text": "련대장이따가끼는만주에한하여\n주둔병3사단을요구한다"
+    },
+    {
+      "bbox": [
+        2097,
+        3250,
+        620,
+        197
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r55",
+      "kind": "body",
+      "marks": [],
+      "text": "동경。 만주형편에 관련된\n문제에의하여 관동군대의 의\n사를 알기위하여 특별히동경\n으로 불너간 일본련대장 이"
+    },
+    {
+      "bbox": [
+        2727,
+        3261,
+        620,
+        188
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r56",
+      "kind": "body",
+      "marks": [],
+      "text": "따가끼는 만주에 일본수비대\n주둔을 3사단까지 확장하자\n는것을 주장하엿다。"
+    },
+    {
+      "bbox": [
+        2296,
+        3467,
+        775,
+        150
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r57",
+      "kind": "headline",
+      "marks": [],
+      "text": "리브크넥트를학살한자가\n게르마니야루돌아오앗다"
+    },
+    {
+      "bbox": [
+        2094,
+        3611,
+        622,
+        230
+      ],
+      "damage": "Clogged and broken small type after 이 in the fourth line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r58",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦듬룸?⟧",
+          "offset": 57
+        }
+      ],
+      "text": "베르린。 „로쩨판“의 통\n신에의하면 사회.—민주당선전\n원(파시쓰트)으로 임명되여리\n브크넥트를 학살한 이⟦듬룸?⟧가\n르뜬그는 리브크넥트를 학살"
+    },
+    {
+      "bbox": [
+        2725,
+        3616,
+        620,
+        233
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r59",
+      "kind": "body",
+      "marks": [],
+      "text": "한후 게르마니야 로동자들을\n겁내여 스베차리야루 갓던데\n지금그는 다시 게르마니야의\n자긔사업에 돌아오앗다。"
+    },
+    {
+      "bbox": [
+        2544,
+        3869,
+        417,
+        88
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r60",
+      "kind": "headline",
+      "marks": [],
+      "text": "정 오"
+    },
+    {
+      "bbox": [
+        2092,
+        3940,
+        621,
+        196
+      ],
+      "damage": "First digit inside parentheses reduced to faint oblique traces.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r61",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦6?⟧",
+          "offset": 3
+        }
+      ],
+      "text": "제4(⟦6?⟧89)호즉정월8일호사설\n의 두번재단 아홉재줄«동시에\n32년도»란 글줄다음에«목재,\n석탄, 금광, 운수, 재정모집등"
+    },
+    {
+      "bbox": [
+        2725,
+        3954,
+        620,
+        130
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r62",
+      "kind": "body",
+      "marks": [],
+      "text": "과»라는글줄이빠지엿으니 이\n를첨부하여보시오。"
+    },
+    {
+      "bbox": [
+        2900,
+        4085,
+        245,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r63",
+      "kind": "byline",
+      "marks": [],
+      "text": "편즙부에서"
+    },
+    {
+      "bbox": [
+        2270,
+        4164,
+        261,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r64",
+      "kind": "header",
+      "marks": [],
+      "text": "본 사 번 지"
+    },
+    {
+      "bbox": [
+        2086,
+        4221,
+        616,
+        140
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r65",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Г. Хабаровск Шевченко 24\nРед. „АВАНГАРД“\nтел. 11—63"
+    },
+    {
+      "bbox": [
+        2721,
+        4208,
+        624,
+        64
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r66",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Врид.Отв.редактора Ким Дин"
+    },
+    {
+      "bbox": [
+        2722,
+        4284,
+        558,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r67",
+      "kind": "imprint",
+      "marks": [],
+      "text": "임 시 책 임 주 필 김 진"
+    },
+    {
+      "bbox": [
+        2123,
+        4404,
+        1198,
+        92
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r68",
+      "kind": "imprint",
+      "marks": [],
+      "text": "г. Хабаровск, Дальполиграфтрест, т.-лит. № 2, ул. Льва Толстого\n№ 45. Заказ № 4006. Дальлит № 1. Тираж 11.000"
+    }
+  ],
+  "sha256": "df5e51e38d9d1256efe94581c3cb4b4ec5e4719010d68cdf8abdeefb54af603d",
+  "source": "seonbong/1932.01.16-4.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3503
+}

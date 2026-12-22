@@ -909,6 +909,68 @@ A notch at the top edge and small edge fractures at the right lie outside the ty
 
 - [r19 · line 70 · ⟦방?⟧](../viewer/index.html#seonbong-1932-01-16-3/r19/1) `백⟦방?⟧으로동원하며;`
 
+## Seonbong · 1932-01-16 · file page 4
+
+**r03** Filled ink in the date suffixes, particularly after 六.
+
+**r11** Very light impression before 감 near the right side of the second line.
+
+- [r11 · line 2 · ⟦유?⟧](../viewer/index.html#seonbong-1932-01-16-4/r11/1) `약하게 진행되엿음을 ⟦유?⟧감으`
+**r13** The second syllable of the lower heading has almost disappeared.
+
+- [r13 · line 2 · ⟦하?⟧](../viewer/index.html#seonbong-1932-01-16-4/r13/1) `렬⟦하?⟧는레이드조직`
+**r14** Patch of weak ink between 한 and 린 in the lower name list.
+
+- [r14 · line 10 · ⟦이?⟧](../viewer/index.html#seonbong-1932-01-16-4/r14/1) `나, 한⟦이?⟧린나 등일곱동무`
+**r18** Uneven impression at the village name and in the count after 두.
+
+- [r18 · line 8 · ⟦저?⟧](../viewer/index.html#seonbong-1932-01-16-4/r18/1) `리⟦저?⟧, 리의정, 석경오,`
+- [r18 · line 21 · ⟦도?⟧](../viewer/index.html#seonbong-1932-01-16-4/r18/2) `어도 벽신문을 두⟦도?⟧식내기로`
+**r19** Broken ink in the short block following 이사업.
+
+- [r19 · line 8 · ⟦이?⟧](../viewer/index.html#seonbong-1932-01-16-4/r19/1) `이사업⟦이?⟧진행, 검렬, 비판,`
+**r24** Light and clogged type alternate in the place list. The first 보 in the activity list and the last digit of 1931 are especially pale.
+
+- [r24 · line 9 · ⟦보?⟧](../viewer/index.html#seonbong-1932-01-16-4/r24/1) `을지도, ⟦보?⟧조, 검렬, 비판, 결산`
+- [r24 · line 19 · ⟦놓?⟧](../viewer/index.html#seonbong-1932-01-16-4/r24/2) `지방식⟦놓?⟧아막긴것이다。 한유`
+- [r24 · line 20 · ⟦떠?⟧](../viewer/index.html#seonbong-1932-01-16-4/r24/3) `명동무에게홍⟦떠?⟧우, 청수평, 러`
+- [r24 · line 26 · ⟦도룡봉?⟧](../viewer/index.html#seonbong-1932-01-16-4/r24/4) `에게—⟦도룡봉?⟧ 황평방천, 리진`
+- [r27 · line 18 · ⟦이?⟧](../viewer/index.html#seonbong-1932-01-16-4/r27/1) `여긔로붙어 근본적⟦이?⟧ 결단`
+**r28** Paper loss cuts off line 33 after 견고 and a partial block. Above it several line ends are grey and abraded.
+
+- [r28 · line 14 · ⟦럼?⟧](../viewer/index.html#seonbong-1932-01-16-4/r28/1) `촌에흔한⟦럼?⟧으로붙어 린산석회`
+- [r28 · line 30 · ⟦방?⟧](../viewer/index.html#seonbong-1932-01-16-4/r28/2) `동시에 우리는 미개한농업⟦방?⟧`
+- [r28 · line 33 · ⟦케?⟧](../viewer/index.html#seonbong-1932-01-16-4/r28/3) `조직, 경제적으로 견고⟦케?⟧⟦…⟧`
+- [r28 · line 33 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-4/r28/4) `조직, 경제적으로 견고⟦케?⟧⟦…⟧`
+**r29** Dark diagonal crease crosses the name after 황.
+
+- [r29 · line 1 · ⟦천?⟧](../viewer/index.html#seonbong-1932-01-16-4/r29/1) `긔자—황⟦천?⟧일`
+**r31** Dark blot under 하며 and patchy impression in the middle and lower lines.
+
+- [r31 · line 7 · ⟦랑?⟧](../viewer/index.html#seonbong-1932-01-16-4/r31/1) `이망⟦랑?⟧되여야할것이다。`
+- [r31 · line 13 · ⟦장?⟧](../viewer/index.html#seonbong-1932-01-16-4/r31/2) `하여⟦장?⟧성되는생산적열성과 로`
+**r32** Ink nearly absent after 일 in the last line.
+
+- [r32 · line 3 · ⟦을?⟧](../viewer/index.html#seonbong-1932-01-16-4/r32/1) `일⟦을?⟧ 보장한다。`
+**r38** Faded round stroke between 에 and 차.
+
+- [r38 · line 6 · ⟦이?⟧](../viewer/index.html#seonbong-1932-01-16-4/r38/1) `들인데 5일에⟦이?⟧차식강좌를열`
+**r39** Smudged middle of the short line before the credit.
+
+- [r39 · line 1 · ⟦것?⟧](../viewer/index.html#seonbong-1932-01-16-4/r39/1) `얻을⟦것?⟧이다`
+**r47** Diagonal damage runs through the last characters and right border of the small box.
+
+- [r47 · line 1 · ⟦식?⟧](../viewer/index.html#seonbong-1932-01-16-4/r47/1) `외국소⟦식?⟧`
+**r50** Torn right edge crosses the syllable immediately following 일본 in line one.
+
+- [r50 · line 1 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-16-4/r50/1) `„자립적“ 만주정부는 일본⟦?⟧`
+**r58** Clogged and broken small type after 이 in the fourth line.
+
+- [r58 · line 4 · ⟦듬룸?⟧](../viewer/index.html#seonbong-1932-01-16-4/r58/1) `브크넥트를 학살한 이⟦듬룸?⟧가`
+**r61** First digit inside parentheses reduced to faint oblique traces.
+
+- [r61 · line 1 · ⟦6?⟧](../viewer/index.html#seonbong-1932-01-16-4/r61/1) `제4(⟦6?⟧89)호즉정월8일호사설`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.

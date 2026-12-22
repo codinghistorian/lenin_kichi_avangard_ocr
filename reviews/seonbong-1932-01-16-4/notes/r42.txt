@@ -1,0 +1,1 @@
+Short horizontal after 도 encoded as em dash. 수 follows directly after the low comma.
