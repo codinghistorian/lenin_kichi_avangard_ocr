@@ -2187,6 +2187,37 @@ Long horizontal streaks continue across gutters at several heights. Short irregu
 **r39** The inner vertical in 셉 breaks above the final box in the first line.
 
 
+## Lenin Kichi · 1952-01-11 · file page 2
+
+Scattered speckles are densest along the upper left margin. Several horizontal bands continue across column dividers.
+
+**r06** Bands cross the opening list of risks and the lower example. The initial above ㅜ in the continuation of „꾸게르 is largely blacked out.
+
+- [r06 · line 53 · ⟦투?⟧](../viewer/index.html#lenin_kichi-1952-01-11-2/r06/1) `⟦투?⟧“ 꼴호스에서 병들어 죽은`
+**r07** Thin doubled lines pass through the regulations near the top and across the inspection and economic duties below.
+
+**r14** Stripes intersect the first two lines, the criticism paragraph and several closing lines including 자담하엿다.
+
+**r15** A horizontal band grazes the top of 들의 파종준비.
+
+**r16** A narrow double stripe runs through 남녀 꼴호스원들은 금년.
+
+**r19** Two bands cross 사령부는 and the following short 하엿다 line.
+
+**r20** The same upper bands intersect the assault and counterattack lines.
+
+**r22** The vowel strokes in 세허성 are locally crowded with ink.
+
+**r23** Patchy ink breaks the strokes in 비행 and 현명하게.
+
+**r24** A fine horizontal line bisects all three characters of 대 하 여.
+
+**r25** Horizontal interference crosses the dateline, the 주민 line with two occurrences of 몇, and 환기하엿다.
+
+**r26** Bands across the opening, 하엿다 and 인민은 lines. Severe local dropout after 침 before 목적 on line 18.
+
+- [r26 · line 18 · ⟦략?⟧](../viewer/index.html#lenin_kichi-1952-01-11-2/r26/1) `들은 결코 자기의 침⟦략?⟧목적`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
