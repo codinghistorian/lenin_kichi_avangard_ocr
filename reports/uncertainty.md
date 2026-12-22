@@ -2540,6 +2540,27 @@ Speckles and a dark angular mark below the left end of the header rule are clear
 **r29** A thin horizontal line passes through the bottom credit including 김창세.
 
 
+## Lenin Kichi · 1952-01-12 · file page 3
+
+**r06** An ink streak crosses the opening of line 15. Most of the upper strokes of two sorts before 이 on line 35 are missing. A dark horizontal scar crosses the left side near 요하다.
+
+- [r06 · line 11 · ⟦통?⟧](../viewer/index.html#lenin_kichi-1952-01-12-3/r06/1) `한 다량의 젖을 받는다. ⟦통?⟧`
+- [r06 · line 26 · ⟦징?⟧](../viewer/index.html#lenin_kichi-1952-01-12-3/r06/2) `리를 ⟦징?⟧어놓기 위하여서는 젖`
+- [r06 · line 29 · ⟦숭?⟧](../viewer/index.html#lenin_kichi-1952-01-12-3/r06/3) `선조들에게서 난 ⟦숭?⟧소들을 그`
+- [r06 · line 35 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-12-3/r06/4) `성질가진 그 어떠한 ⟦?⟧⟦?⟧이`
+- [r06 · line 35 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-12-3/r06/5) `성질가진 그 어떠한 ⟦?⟧⟦?⟧이`
+- [r06 · line 46 · ⟦냐?⟧](../viewer/index.html#lenin_kichi-1952-01-12-3/r06/6) `⟦냐?⟧하면 젖은 사료로써 만들`
+**r07** The lower strokes under 바 on line 22 merge into a bar with two descending hooks.
+
+- [r07 · line 22 · ⟦밖?⟧](../viewer/index.html#lenin_kichi-1952-01-12-3/r07/1) `으로던지 ⟦밖?⟧을수없다. 이것은`
+- [r07 · line 33 · ⟦저?⟧](../viewer/index.html#lenin_kichi-1952-01-12-3/r07/2) `초를 끊⟦저?⟧지않고 먹이도록하`
+**r13** Fine strokes in 략 of 대략 on line 13 are broken and pale.
+
+**r14** The last syllable 중 on line 14 has gaps across its middle. The first sort before 뜻 on line 33 has broken upper strokes.
+
+- [r14 · line 27 · ⟦싸?⟧](../viewer/index.html#lenin_kichi-1952-01-12-3/r14/1) `에게 위⟦싸?⟧민 사초와 물만을 준`
+- [r14 · line 33 · ⟦싸?⟧](../viewer/index.html#lenin_kichi-1952-01-12-3/r14/2) `⟦싸?⟧뜻한 물에 (7—8리뜨르)`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

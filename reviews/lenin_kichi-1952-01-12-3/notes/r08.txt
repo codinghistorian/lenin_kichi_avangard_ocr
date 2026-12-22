@@ -1,0 +1,1 @@
+The header and all eight rows have four separated columns with broad gutters. Preserved alignment through the last row, where the third field has two ones and two zeros, 1100.
