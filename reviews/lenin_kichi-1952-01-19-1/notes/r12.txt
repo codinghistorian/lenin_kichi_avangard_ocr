@@ -1,0 +1,1 @@
+On lines 3 and 4 each semicolon sits midway across a gap about a character wide after 라. Both gaps are retained.

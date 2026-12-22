@@ -3894,6 +3894,21 @@ Scattered pinpoints and small breaks in column rules. The lower imprint rises sl
 
 - [r35 · line 2 · ⟦-?⟧](../viewer/index.html#lenin_kichi-1952-01-18-4/r35/1) `Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР. Заказ № 150 Тираж ⟦-?⟧4650`
 
+## Lenin Kichi · 1952-01-19 · file page 1
+
+**r15** Heavy ink closes most of the interior of the final in 설 on the last line.
+
+**r16** Ink fills the lower left of 선 in 선전원들 and the lower part of 부 in 부로회의.
+
+**r17** The narrow upright immediately after the standalone ㅁ in the secretary’s name is uneven and interrupted.
+
+- [r17 · line 10 · ⟦빈?⟧](../viewer/index.html#lenin_kichi-1952-01-19-1/r17/1) `이쎄ㅁ⟦빈?⟧ 동무, 선동 선전부`
+**r20** The strokes of the middle block in the last place name on line 40 run together.
+
+- [r20 · line 40 · ⟦써?⟧](../viewer/index.html#lenin_kichi-1952-01-19-1/r20/1) `이셉쓰크, 까라간다, 쓰⟦써?⟧브`
+**r30** A thin stray line trails right from 하 in 지도하엿다 toward the numeral column.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
