@@ -1,0 +1,1 @@
+Raised small circle on № before 10. Final 수 continues across the column break.

@@ -2820,6 +2820,79 @@ Irregular black voids along both margins and a broad uneven shadow on the upper 
 - [r34 · line 15 · ⟦경향?⟧](../viewer/index.html#seonbong-1932-04-08-3/r34/2) `아직까지는 그⟦경향?⟧들이 영영`
 - [r34 · line 17 · ⟦입분?⟧](../viewer/index.html#seonbong-1932-04-08-3/r34/3) `방로동자의 ⟦입분?⟧문제를 구역`
 
+## Seonbong · 1932-04-08 · file page 4
+
+**r03** Between 년 and 월 only a short upper stroke and spot remain.
+
+- [r03 · line 1 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-08-4/r03/1) `一九三二년⟦?⟧월八일`
+**r09** Faint small type before 초우 and worn first block of the bottom line.
+
+- [r09 · line 4 · ⟦리?⟧](../viewer/index.html#seonbong-1932-04-08-4/r09/1) `이시다섯편을 평하는⟦리?⟧초우`
+- [r09 · line 36 · ⟦들?⟧](../viewer/index.html#seonbong-1932-04-08-4/r09/2) `⟦들?⟧저어 내어놓습니다。 그들은`
+- [r09 · line 40 · ⟦있?⟧](../viewer/index.html#seonbong-1932-04-08-4/r09/3) `⟦있?⟧게 합니다。`
+**r10** Pale broken ink in the predicate before 하여 on line 13.
+
+- [r10 · line 13 · ⟦없?⟧](../viewer/index.html#seonbong-1932-04-08-4/r10/1) `업을실행하는일이 ⟦없?⟧다고하여`
+- [r10 · line 39 · ⟦알?⟧](../viewer/index.html#seonbong-1932-04-08-4/r10/2) `일리츠를갓갑게⟦알?⟧앗으며 사람`
+**r11** Pale horizontal band through the line beginning 는 종 and weak ink in 달 above it.
+
+- [r11 · line 13 · ⟦겯?⟧](../viewer/index.html#seonbong-1932-04-08-4/r11/1) `것을자긔침대⟦겯?⟧에 고골리의것`
+- [r11 · line 17 · ⟦砍?⟧](../viewer/index.html#seonbong-1932-04-08-4/r11/2) `니다。 그러나그는형식만을 ⟦砍?⟧`
+- [r11 · line 25 · ⟦늘?⟧](../viewer/index.html#seonbong-1932-04-08-4/r11/3) `그는시를⟦늘?⟧기를 즐기엇으며특`
+**r17** Several numerals have missing sides, notably the day after 월 and digit after 5 before 만원.
+
+- [r17 · line 4 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-08-4/r17/1) `급파출소1⟦0?⟧0처,장갑자동차 경`
+- [r17 · line 8 · ⟦4?⟧](../viewer/index.html#seonbong-1932-04-08-4/r17/2) `돌리고지난 월1⟦4?⟧일경무국장이`
+- [r17 · line 15 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-08-4/r17/3) `허락하는5⟦0?⟧만원 범위내에서확`
+**r18** Diagonal crack across lower lines and rectangular gray patch over the center-right of lines 11 and 12. Isolated 다 survives at the right.
+
+- [r18 · line 2 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-08-4/r18/1) `는50만원의예산으로약⟦?⟧백명의`
+- [r18 · line 10 · ⟦는?⟧](../viewer/index.html#seonbong-1932-04-08-4/r18/2) `경경비에주력하⟦는?⟧ 것인데 그를`
+- [r18 · line 11 · ⟦돌?⟧](../viewer/index.html#seonbong-1932-04-08-4/r18/3) `넘어사상경계에 ⟦돌?⟧⟦…⟧으로조`
+- [r18 · line 11 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-08-4/r18/4) `넘어사상경계에 ⟦돌?⟧⟦…⟧으로조`
+- [r18 · line 12 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-08-4/r18/5) `선경찰정책의전환⟦…⟧다`
+**r19** Dark rectangular discoloration crosses the right side of the heading.
+
+**r20** Cracks cross the transport notice and the first digit before 00 is fragmentary.
+
+- [r20 · line 3 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-08-4/r20/1) `철도운수일군⟦?⟧00명을보내엇으`
+**r22** Dark scuffs on right ends of the place list and next line.
+
+- [r23 · line 2 · ⟦뻬?⟧](../viewer/index.html#seonbong-1932-04-08-4/r23/1) `본긔업소들에서는—5천명, ⟦뻬?⟧`
+**r25** Light printing along the left column edge and missing ink at the start of 100%.
+
+- [r25 · line 1 · ⟦쓱?⟧](../viewer/index.html#seonbong-1932-04-08-4/r25/1) `알⟦쓱?⟧시탄광을 중심하야서`
+**r32** Small worn type in the name before 택 and after 택 in the parenthesis.
+
+- [r32 · line 2 · ⟦용?⟧](../viewer/index.html#seonbong-1932-04-08-4/r32/1) `붉은촌 학교교원 전⟦용?⟧택은칠`
+- [r32 · line 7 · ⟦기?⟧](../viewer/index.html#seonbong-1932-04-08-4/r32/2) `며, (남을못쓰게만들택⟦기?⟧ 없`
+**r33** Ink loss after 및 and through the next word, with a dark blot below the gap.
+
+- [r33 · line 9 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-08-4/r33/1) `명자및 ⟦?⟧가⟦족?⟧들을 위한로따레`
+- [r33 · line 9 · ⟦족?⟧](../viewer/index.html#seonbong-1932-04-08-4/r33/2) `명자및 ⟦?⟧가⟦족?⟧들을 위한로따레`
+- [r33 · line 14 · ⟦푼?⟧](../viewer/index.html#seonbong-1932-04-08-4/r33/3) `우쑤이⟦푼?⟧구역 다화령일급`
+**r34** Broken type after 책임감 and pale first consonant after 이 on line 4.
+
+- [r34 · line 4 · ⟦송?⟧](../viewer/index.html#seonbong-1932-04-08-4/r34/1) `이⟦송?⟧종있다。`
+- [r34 · line 6 · ⟦없?⟧](../viewer/index.html#seonbong-1932-04-08-4/r34/2) `또는책임감⟦없?⟧는일들이 교육자`
+**r40** The second amount has only a faint arc after 2.
+
+- [r40 · line 2 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-08-4/r40/1) `2. 촌—쏘베트 2⟦0?⟧р.`
+**r44** Worn upper strokes on 뜨 and incomplete final under 이 after 몽.
+
+- [r44 · line 4 · ⟦쏘?⟧](../viewer/index.html#seonbong-1932-04-08-4/r44/1) `쓰빠쓰크 싼다헤재 리⟦쏘?⟧`
+- [r44 · line 8 · ⟦인?⟧](../viewer/index.html#seonbong-1932-04-08-4/r44/2) `몽⟦인?⟧ 금액들을 받으면서 동`
+**r46** First letter after the opening quote and digit before final 3 are mostly absent.
+
+- [r46 · line 3 · ⟦А?⟧](../viewer/index.html#seonbong-1932-04-08-4/r46/1) `Ред. „⟦А?⟧ВАНГАРД“`
+- [r46 · line 4 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-08-4/r46/2) `Тел. 11 ⟦0?⟧3`
+**r47** Ink merges at the far right of the Cyrillic name.
+
+**r48** Broken strokes in the circulation figures following 10.
+
+- [r48 · line 1 · ⟦5?⟧](../viewer/index.html#seonbong-1932-04-08-4/r48/1) `Г. Хабаровск, тип.-лит. Дальполиграфтреста, № 2, ул. Льва Толстого № 45. Заказ № 4957. Далькрайлит 568 Тираж 10. ⟦5?⟧⟦0?⟧0`
+- [r48 · line 1 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-08-4/r48/2) `Г. Хабаровск, тип.-лит. Дальполиграфтреста, № 2, ул. Льва Толстого № 45. Заказ № 4957. Далькрайлит 568 Тираж 10. ⟦5?⟧⟦0?⟧0`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`

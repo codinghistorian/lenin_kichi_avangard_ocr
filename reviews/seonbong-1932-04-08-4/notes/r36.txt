@@ -1,0 +1,1 @@
+One leading rule before 지방통신, no matching trailing dash.

@@ -1,0 +1,874 @@
+{
+  "counts": {
+    "a": 48,
+    "b": 48,
+    "disputed": 30,
+    "final": 48,
+    "nontext": 0,
+    "paired": 48,
+    "spans": 2,
+    "tentative": 28,
+    "text": 48,
+    "unreadable": 4
+  },
+  "date": "1932-04-08",
+  "frame": 1,
+  "git_blob": "1ba64ab243777e0b54f26cccbbeccabcb9244ab0",
+  "height": 4654,
+  "id": "seonbong-1932-04-08-4",
+  "image": "reviewed/seonbong-1932-04-08-4.png",
+  "image_sha256": "75a51fbcc95597feeafef408ea7deaaf00858443c2ffc5ea7dab390ea2f2b0ae",
+  "page": 4,
+  "page_note": "",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        404,
+        198,
+        360,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "48 (제七三三호)"
+    },
+    {
+      "bbox": [
+        1700,
+        182,
+        288,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "선 봉"
+    },
+    {
+      "bbox": [
+        2658,
+        174,
+        422,
+        59
+      ],
+      "damage": "Between 년 and 월 only a short upper stroke and spot remain.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r03",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 5
+        }
+      ],
+      "text": "一九三二년⟦?⟧월八일"
+    },
+    {
+      "bbox": [
+        3156,
+        175,
+        133,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "— 4—"
+    },
+    {
+      "bbox": [
+        1523,
+        276,
+        424,
+        64
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "문예에대한비판"
+    },
+    {
+      "bbox": [
+        455,
+        365,
+        1378,
+        106
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "40여장의 벽신문에문예로시다섯편"
+    },
+    {
+      "bbox": [
+        302,
+        475,
+        1756,
+        92
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "headline",
+      "marks": [],
+      "text": "하급출판물변강꼰꾸르쓰를기회로하고문예에대하야 (一)"
+    },
+    {
+      "bbox": [
+        1495,
+        568,
+        249,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "byline",
+      "marks": [],
+      "text": "김 준"
+    },
+    {
+      "bbox": [
+        235,
+        653,
+        636,
+        2308
+      ],
+      "damage": "Faint small type before 초우 and worn first block of the bottom line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦리?⟧",
+          "offset": 54
+        },
+        {
+          "mark": "⟦들?⟧",
+          "offset": 531
+        },
+        {
+          "mark": "⟦있?⟧",
+          "offset": 595
+        }
+      ],
+      "text": "이번하급출판물 변강꼰꾸\n르쓰에나아온 40여장의벽신문\n에문예로 시다서편뿐입니다。\n이시다섯편을 평하는⟦리?⟧초우\n에서나는 문예에대한우리의\n근본립장에중요히 머물겟다는\n것을미리약속하고 들어섭니다\n«문예는 생활의 지에이\n다。 예술이란 무엇이냐？무엇\n보다도 예술은 생활의 지에\n이다。 예술은 공상, 감동, 기\n분에서 끄집어내인 작난거리\n가 아니며 예술은 시인의 존\n재나 감촉에대한 주관적표현\n만이 아니며 예술은 독자에\n게서«좋은감동»을 니르키려는\n것을 첫목적으로하고 내여놓\n이우는것이아니다。 예술은과\n학과같이 생활을지에롭게 한\n다……； 과학은 분배한다면예\n술은 종합한다………； 과학은\n지식으로써 생활을 지에롭게\n한다면 예술은생적 (生的) 감\n정의상 (觀想) 의 형식에서그\n림으로써 생활을 지에롭게한\n다“ (보론쓰끼) 。\n이것은 사람의생활을지에\n롭게함에있어예술을 과학과의\n비교하는 방면에만한한 말입\n니다。 무엇보다도예술은 그\n계급을 옹호하는 그계급의리\n상적 무기입니다。 자본계급은\n자긔에게 복역하는 예술가,\n특히문예가의손을 거치어착취\n의 그물을여러가지갈내로빗을\n⟦들?⟧저어 내어놓습니다。 그들은\n쁘로레따리아문예가를 혹은질\n시하며 혹은자긔편으로전취하\n려는 투쟁을지금은 점점더힘\n⟦있?⟧게 합니다。"
+    },
+    {
+      "bbox": [
+        874,
+        649,
+        632,
+        2312
+      ],
+      "damage": "Pale broken ink in the predicate before 하여 on line 13.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦없?⟧",
+          "offset": 162
+        },
+        {
+          "mark": "⟦알?⟧",
+          "offset": 544
+        }
+      ],
+      "text": "현금우리의 문예는 사회\n주의건설에 뿌리를박고투쟁의\n칼을들고 버더집니다, 넓어\n지는생활을 놀애하며 버더집\n니다。\n„쁘로레따리아 문예를사\n회주의건설의 복무루！“ —문\n예에대한 오늘우리의 표어입\n니다。\n그런데 문예를 과소평가\n하는일이 우리에게종종있으며\n문예의발전을위하야 군중적사\n업을실행하는일이 ⟦없?⟧다고하여\n도 거즛말이아니겟읍니다。\n„어떤딴질 (異質) 을 가\n진사람만이 문예를쓴다던지혹\n은즐긴다“라고 생각하는사회\n일군들이 오늘까지도우리에게\n얼마던지있읍니다。\n세계를뒤흔던 정객으로의\n레닌이 문예와의어떻게 관계\n를가지엇던가하는것을 끄룹쓰\n까야 (레닌의부인) 의적은 론\n문에서 소개하겟읍니다:\n«처음나를 일리츠와의면\n목을익히어준동무가 나에게말\n하기를: „일리츠는 학설가임\n으로특별히 학설적책만닑으며\n전생에소설한권이나시(詩) 는\n언제던지 닑지아니 하엿읍니\n다。 나는놀낫읍니다 나는내젊\n은때에모든걸작들을 다시다시\n닑엇으며레르몬또브의작은 거\n반이나허망으로닑으리만치 웨\n우엇읍니다。 ……이것을 조금\n도즐기어하지아니하는 사람은\n나에게괴의하게 보이엇읍니다\n그다음에나는 사업에서\n일리츠를갓갑게⟦알?⟧앗으며 사람\n들에게대한그의평가를 알앗으\n며생활,사람들에게대한그의유\n심한견지 (見地) 를관찰 하엿\n니니 산 (生) 일리츠는 산사\n람보다낫게말하는 책을언제던\n지손에 쉬지아니하는사람의몰"
+    },
+    {
+      "bbox": [
+        1506,
+        647,
+        634,
+        2314
+      ],
+      "damage": "Pale horizontal band through the line beginning 는 종 and weak ink in 달 above it.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦겯?⟧",
+          "offset": 185
+        },
+        {
+          "mark": "⟦砍?⟧",
+          "offset": 257
+        },
+        {
+          "mark": "⟦늘?⟧",
+          "offset": 370
+        }
+      ],
+      "text": "골을 배척하엿읍니다。\n그러나우리가 이문제를가\n지고말할여가가없으리만치 그\n때에생활은 복잡하여젓읍니다\n그다음에 벌서나는 씨비리에\n서알앗읍니다: 레닌이 내만못\n하지않게걸작들을 닑엇을뿐만\n아니라레하면 뚜르겐네브의작\n은한번만다시 닑지아니한것을\n나는씨비리루 뿌스낀, 레르몬\n또브, 네크라쏘브의 작품들을\n가지고갓읍니다。 일리츠는 그\n것을자긔침대⟦겯?⟧에 고골리의것\n과같이놓고 저녁마당다시닑고\n또닑고하엿읍니다。 그는 누구\n보다도뿌스낀이를 사랑하엿읍\n니다。 그러나그는형식만을 ⟦砍?⟧\n을 준것이아닙니다………。\n일리츠생활의 맛으막달들\n이엇읍니다。 그의지시에 의하\n여나는저녁마당그에게 미문학\n을 닑어주엇읍니다 쎄드린작\n도닑엇으며막심고르끼의«나의\n대학»도 닑엇읍니다 이밖에도\n그는시를⟦늘?⟧기를 즐기엇으며특\n히제미얀베드늬의시를 즐기엇\n읍니다。 그에게시를 닑을때면\n그는생각을하면서 물그림히유\n리창으로들어오는 해를봅니다\n«언제던지, 언제던지꼼무나르\n는 종되지않으리라» 하는말\n로끝을맞후는 시가생각납니다\n„언제던지, 언제던지 혁명의\n전취를한나도 안주리라……“\n하는것을 중복하여닑을때면마\n치일리츠에게 맹서를주는것같\n하엿읍니다»(끄룹쓰까야)。\n레닌은 똘쓰또이를로씨야\n혁명의거울(鏡)이라고 하엿읍\n니다。 레닌은문예와의 그렇게\n관계를가져엇읍니다 —계속—"
+    },
+    {
+      "bbox": [
+        2820,
+        287,
+        334,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "header",
+      "marks": [],
+      "text": "국 제 소 식"
+    },
+    {
+      "bbox": [
+        2156,
+        393,
+        1177,
+        105
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "전술상중요한요색을부설한다"
+    },
+    {
+      "bbox": [
+        2134,
+        502,
+        622,
+        440
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "장춘통신에 의하면 일본\n은 길림—회령철도부설에착수\n하엿는바 이에대하여통신자들\n이지적한바에의하면«이철도는\n전술상또는 경제상중요한의의\n를 가진것이니이것은 장춘,\n회령긔타해안들간의 교통을원"
+    },
+    {
+      "bbox": [
+        2764,
+        501,
+        624,
+        439
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "만이보장한다고하엿으며 이렇\n게함으로 일본은만주에 새경\n제중앙을 조직하며만주철도운\n수체계 빨리접근하는일을보장\n하며 이와함께새만주정부는만\n주루수출하기위한 새출구를얻\n엇다»하엿다。"
+    },
+    {
+      "bbox": [
+        2318,
+        965,
+        874,
+        201
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "소위 ”사상경찰,(思想)\n망 을 더 늘 인 다"
+    },
+    {
+      "bbox": [
+        2143,
+        1175,
+        629,
+        1123
+      ],
+      "damage": "Several numerals have missing sides, notably the day after 월 and digit after 5 before 만원.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦0?⟧",
+          "offset": 52
+        },
+        {
+          "mark": "⟦4?⟧",
+          "offset": 121
+        },
+        {
+          "mark": "⟦0?⟧",
+          "offset": 229
+        }
+      ],
+      "text": "조선총독부 경무국은소위\n«사상경찰»을 확대한다 그의\n첫계획은: 경관1000명,주재소\n급파출소1⟦0?⟧0처,장갑자동차 경\n비전화(警備電話)선을 확장하\n려하엿으나 이것은다수한금전\n을 요구함으로제이차사업으로\n돌리고지난 월1⟦4?⟧일경무국장이\n하—경긔,함북,평북경남,전북\n5도경무부장및보안과각주임들\n이 서울에모혀서위선사상운동\n들방지할사상경찰망을 확대하\n기로 구체적결정이있엇다한다\n그의예산에의하면 : 예산액이\n허락하는5⟦0?⟧만원 범위내에서확\n장식이려하는데 이방법은만몽\n에신국가가 수립됨을따라령사\n관경찰이대증가되고 만주국가\n가경관을 창설할것임으로국경\n위험을덜보게됨으로써 거긔의\n비용을 어느정도까지 감축할"
+    },
+    {
+      "bbox": [
+        2776,
+        1175,
+        630,
+        698
+      ],
+      "damage": "Diagonal crack across lower lines and rectangular gray patch over the center-right of lines 11 and 12. Isolated 다 survives at the right.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 26
+        },
+        {
+          "mark": "⟦는?⟧",
+          "offset": 149
+        },
+        {
+          "mark": "⟦돌?⟧",
+          "offset": 169
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 173
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 188
+        }
+      ],
+      "text": "터이다그럼으로이것과 새로얻\n는50만원의예산으로약⟦?⟧백명의\n경관을증가하야 사상경비에전\n력을다하리라한다。 이새로 증\n설할경찰은 특히외지와련락이\n빈번한 경남,전남,경긔,평북,\n함북에 배치할것이며이외의지\n방에도상당히 실시되리라하는\n데 이것은: 종래조선경찰은국\n경경비에주력하⟦는?⟧ 것인데 그를\n넘어사상경계에 ⟦돌?⟧⟦…⟧으로조\n선경찰정책의전환⟦…⟧다"
+    },
+    {
+      "bbox": [
+        2953,
+        1929,
+        289,
+        91
+      ],
+      "damage": "Dark rectangular discoloration crosses the right side of the heading.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "headline",
+      "marks": [],
+      "text": "새경관대"
+    },
+    {
+      "bbox": [
+        2787,
+        2026,
+        618,
+        273
+      ],
+      "damage": "Cracks cross the transport notice and the first digit before 00 is fragmentary.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 34
+        }
+      ],
+      "text": "동경통신에 의하면 요사\n이에 동경으로붙어 장춘으루\n철도운수일군⟦?⟧00명을보내엇으\n며 225명의경관을 보내엇다\n한다。"
+    },
+    {
+      "bbox": [
+        2441,
+        2321,
+        649,
+        106
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "headline",
+      "marks": [],
+      "text": "중국에실업자들"
+    },
+    {
+      "bbox": [
+        2155,
+        2430,
+        624,
+        532
+      ],
+      "damage": "Dark scuffs on right ends of the place list and next line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "상해통신에 의하면 일본\n이상해루 침입한때로붙어 몃\n백개소의일본상업긔관이상해,\n쯔준잔,난찬,한꼬우,까이호니\n초센쪼우등 시에서페쇄되며 상\n해에있는 일본방직공장들에서\n는6천명이상의 로동자들이 방\n축되엇으며 이와함께여러긔업\n소들에서 님금이세배가락하된"
+    },
+    {
+      "bbox": [
+        2786,
+        2430,
+        623,
+        534
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦뻬?⟧",
+          "offset": 29
+        }
+      ],
+      "text": "다하며또는다이네르에있는 일\n본긔업소들에서는—5천명, ⟦뻬?⟧\n이민—묵쩬철도에서는—400명\n을해고시키엇으며,할빈에는25\n천명의실업자,봉천에는 130천\n명의실업자가 있다한다\n긔타 한꼬우와 후난, 초\n센쪼지성에있는 여러도시에실\n업자많다한다。"
+    },
+    {
+      "bbox": [
+        535,
+        3020,
+        724,
+        212
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "탄광로동자들에게\n문화일군을다구"
+    },
+    {
+      "bbox": [
+        265,
+        3238,
+        621,
+        1105
+      ],
+      "damage": "Light printing along the left column edge and missing ink at the start of 100%.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦쓱?⟧",
+          "offset": 1
+        }
+      ],
+      "text": "알⟦쓱?⟧시탄광을 중심하야서\n탄채굴, 건축, 쏩호즈에망라된\n고려인로동자가450여명에달한\n다。 그러나 이들의문화형편은\n어방없이 락후된상태에있다。\n곳그는 이생산로동자들에게지\n도적역할을갖인 문화일군이없\n으므로 그러한것이며 또이문\n제를 직업동맹단체와시당간부\n로붙어 원만한해결이없엇으므\n로그러한것이니 앞으로는 로\n동자까드로를 양성하기위하야\n당으로붙어 배정되는 학교자\n리수에 100%로다보내며 시\n로농긔자 대회에서결정한바와\n같이 „샤쪼르“ 신문에 고려로\n동자를두며 이들의문화사업을\n총지도할책임일군을 둠에대하\n야직업동맹, 시당간부는 속한\n긔한에 실행하라고제의한다。"
+    },
+    {
+      "bbox": [
+        535,
+        4344,
+        155,
+        44
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "byline",
+      "marks": [],
+      "text": "—막—"
+    },
+    {
+      "bbox": [
+        359,
+        4398,
+        530,
+        63
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "수청구역 탄광№10에도수"
+    },
+    {
+      "bbox": [
+        896,
+        3238,
+        619,
+        347
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "백명고려인로동자가있으나 정\n치및긔술에대한 크루속크가한\n번도있어보지 못하엿으며, 활\n자신문분배,벽신문사업이없음\n으로 모든깜빠니야의제때에이\n들을동원하지 못하며따라 사"
+    },
+    {
+      "bbox": [
+        1523,
+        3019,
+        624,
+        494
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "회주의적비기,공격운동이전혀\n없다。 그러므로 반듯이 이들\n을위한홍람소와책임일군을 두\n어 해석사업을전개하고, 문화\n수준을높임으로써 자발하는이\n들의 열성을 옳게생산에 조\n직하라고제의하면서 속히이책\n임을 직업동맹, 구역당간부는\n실행하라고부탁한다。"
+    },
+    {
+      "bbox": [
+        1658,
+        3519,
+        243,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "byline",
+      "marks": [],
+      "text": "—비행긔—"
+    },
+    {
+      "bbox": [
+        1033,
+        3603,
+        971,
+        86
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "headline",
+      "marks": [],
+      "text": "책임감없는교육자들을처결하라"
+    },
+    {
+      "bbox": [
+        898,
+        3697,
+        618,
+        763
+      ],
+      "damage": "Small worn type in the name before 택 and after 택 in the parenthesis.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦용?⟧",
+          "offset": 24
+        },
+        {
+          "mark": "⟦기?⟧",
+          "offset": 104
+        }
+      ],
+      "text": "하바롭쓰크시구역 신전쓰크\n붉은촌 학교교원 전⟦용?⟧택은칠\n팔세 먹은아이들께 몃낄노식\n되는상을 들기고 근반시동안\n식벌을세우며,공청회원임에도\n불구하고비판을 옳게하지안으\n며, (남을못쓰게만들택⟦기?⟧ 없\n다는리유로) 제수의피제수도\n갈일줄몰으며 선승대 후가감\n이라는 법측에의하야 승제나\n가감으로된 산술식에서 위치\n를 분간하고 승이나 가붙어\n먼저하는상식없는행동으로 아\n동들을 교육식이며"
+    },
+    {
+      "bbox": [
+        1527,
+        3696,
+        623,
+        764
+      ],
+      "damage": "Ink loss after 및 and through the next word, with a dark blot below the gap.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 128
+        },
+        {
+          "mark": "⟦족?⟧",
+          "offset": 132
+        },
+        {
+          "mark": "⟦푼?⟧",
+          "offset": 199
+        }
+      ],
+      "text": "동구역 „태평양별“ 꼴호\n즈내 일급학교교원 정용범은\n1931년에 소왕령에서 교원강\n습이 진행될때 구역학무부로\n붙어 파견비용 40원을 타서\n는 목적디루 가지않고 하바\n롭쓰크에서 분, 물향등화장품\n만을삿으며, 자본주의국가 혁\n명자및 ⟦?⟧가⟦족?⟧들을 위한로따레\n이를치는데 167호에일등이 있\n는것을비밀히알고 협잡하려다\n가발각되여 비판받은일이 있\n으며,\n우쑤이⟦푼?⟧구역 다화령일급"
+    },
+    {
+      "bbox": [
+        2161,
+        3733,
+        621,
+        430
+      ],
+      "damage": "Broken type after 책임감 and pale first consonant after 이 on line 4.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦송?⟧",
+          "offset": 46
+        },
+        {
+          "mark": "⟦없?⟧",
+          "offset": 72
+        }
+      ],
+      "text": "학교교원최춘범동무도 어린아\n이들의팔을 들니고 무거운나\n무통을 올녀놓는등벌을주는일\n이⟦송?⟧종있다。\n이상과같이 풍습적으로\n또는책임감⟦없?⟧는일들이 교육자\n들가운데많이잠겨있으니 해당\n긔관은 여긔에 엄정한대책을"
+    },
+    {
+      "bbox": [
+        2160,
+        4163,
+        106,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "쓰라"
+    },
+    {
+      "bbox": [
+        2446,
+        4163,
+        250,
+        62
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "byline",
+      "marks": [],
+      "text": "—지방통신"
+    },
+    {
+      "bbox": [
+        2353,
+        3021,
+        904,
+        107
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "headline",
+      "marks": [],
+      "text": "„선봉“의발전을위하야"
+    },
+    {
+      "bbox": [
+        2464,
+        3130,
+        630,
+        88
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r38",
+      "kind": "headline",
+      "marks": [],
+      "text": "긔자들의뜨거운열성"
+    },
+    {
+      "bbox": [
+        2159,
+        3225,
+        620,
+        259
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r39",
+      "kind": "body",
+      "marks": [],
+      "text": "다반촌내 로농긔자들은신\n문의 발전을위하야 각사회단\n체, 긔관들의 련합대회를 소\n집하고 아래와같은 큰수자의\n돈을 보내엿다。"
+    },
+    {
+      "bbox": [
+        2240,
+        3490,
+        538,
+        219
+      ],
+      "damage": "The second amount has only a faint arc after 2.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "table",
+      "marks": [
+        {
+          "mark": "⟦0?⟧",
+          "offset": 27
+        }
+      ],
+      "text": "1. 꼴호즈 „동방“ 50р.\n2. 촌—쏘베트 2⟦0?⟧р.\n3. 공리사 10р.\n4. 공청회야체이까 10р."
+    },
+    {
+      "bbox": [
+        2876,
+        3228,
+        536,
+        170
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "table",
+      "marks": [],
+      "text": "5. 농민청년학교 10р.\n6. 농촌직업회 5р.\n7. 교원직업회 10р."
+    },
+    {
+      "bbox": [
+        2792,
+        3390,
+        623,
+        183
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r42",
+      "kind": "body",
+      "marks": [],
+      "text": "합계 115원이다 이것은우\n리긔자브리가다의 창발적, 열\n성적활동이다。"
+    },
+    {
+      "bbox": [
+        2969,
+        3571,
+        339,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r43",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—김창호—"
+    },
+    {
+      "bbox": [
+        2792,
+        3630,
+        626,
+        533
+      ],
+      "damage": "Worn upper strokes on 뜨 and incomplete final under 이 after 몽.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r44",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦쏘?⟧",
+          "offset": 53
+        },
+        {
+          "mark": "⟦인?⟧",
+          "offset": 100
+        }
+      ],
+      "text": "꼬르따라쑴으의 „모쁘르“\n꼴호즈는 100원의 „선봉“ 후\n원금을 보내엇다。\n쓰빠쓰크 싼다헤재 리⟦쏘?⟧\n쏩호즈에서 „선봉“ 후원금으\n로30원을 보내엇다。\n동무들이 뜨거운열성으로\n몽⟦인?⟧ 금액들을 받으면서 동\n무적감사를 보냅니다。"
+    },
+    {
+      "bbox": [
+        2904,
+        4166,
+        430,
+        62
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r45",
+      "kind": "byline",
+      "marks": [],
+      "text": "«선봉» 편즙부에서。"
+    },
+    {
+      "bbox": [
+        2181,
+        4263,
+        576,
+        187
+      ],
+      "damage": "First letter after the opening quote and digit before final 3 are mostly absent.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r46",
+      "kind": "imprint",
+      "marks": [
+        {
+          "mark": "⟦А?⟧",
+          "offset": 38
+        },
+        {
+          "mark": "⟦0?⟧",
+          "offset": 59
+        }
+      ],
+      "text": "본 사 번 지\nГ.Хабаровск Шевченко 24\nРед. „⟦А?⟧ВАНГАРД“\nТел. 11 ⟦0?⟧3"
+    },
+    {
+      "bbox": [
+        2801,
+        4282,
+        617,
+        142
+      ],
+      "damage": "Ink merges at the far right of the Cyrillic name.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r47",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Врид.Отв РедактораКимДин\n임 시 책 임 주 필 김 진"
+    },
+    {
+      "bbox": [
+        699,
+        4476,
+        2326,
+        49
+      ],
+      "damage": "Broken strokes in the circulation figures following 10.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r48",
+      "kind": "imprint",
+      "marks": [
+        {
+          "mark": "⟦5?⟧",
+          "offset": 113
+        },
+        {
+          "mark": "⟦0?⟧",
+          "offset": 117
+        }
+      ],
+      "text": "Г. Хабаровск, тип.-лит. Дальполиграфтреста, № 2, ул. Льва Толстого № 45. Заказ № 4957. Далькрайлит 568 Тираж 10. ⟦5?⟧⟦0?⟧0"
+    }
+  ],
+  "sha256": "a35890c3fddcd37f0d129527b741d6fb720c57604f40ffbc38cc1ff6aaa4d23f",
+  "source": "seonbong/1932.04.08-4.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3544
+}
