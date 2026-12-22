@@ -839,6 +839,38 @@ A notch at the top edge and small edge fractures at the right lie outside the ty
 - [r44 · line 1 · ⟦4?⟧](../viewer/index.html#seonbong-1932-01-16-1/r44/1) `국자들은 그들을 리유없이 ⟦4?⟧`
 - [r44 · line 3 · ⟦놓을?⟧](../viewer/index.html#seonbong-1932-01-16-1/r44/2) `다가 ⟦놓을?⟧후에야서 비소로들`
 
+## Seonbong · 1932-01-16 · file page 2
+
+**r03** Ink merges in the small character just inside the opening parenthesis.
+
+- [r03 · line 1 · ⟦제?⟧](../viewer/index.html#seonbong-1932-01-16-2/r03/1) `8 (⟦제?⟧六九三호)`
+**r10** Heavy ink fills small counters near the beginning of lines 4 and 9 and in the currency sort after 3355.
+
+- [r10 · line 4 · ⟦롬?⟧](../viewer/index.html#seonbong-1932-01-16-2/r10/1) `더날카⟦롬?⟧은 형식으로될것입니`
+- [r10 · line 7 · ⟦긔?⟧](../viewer/index.html#seonbong-1932-01-16-2/r10/2) `네르기야와 발⟦긔?⟧가더 요구됩`
+- [r10 · line 31 · ⟦뻬?⟧](../viewer/index.html#seonbong-1932-01-16-2/r10/3) `⟦뻬?⟧라찌야를위하여 의주시키는`
+**r11** A faint narrow mark interrupts the type between 는 and 재 on line 62.
+
+- [r11 · line 62 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-16-2/r11/1) `합니다。 사용하는⟦?⟧재정으로붙`
+**r12** A light diagonal band reduces contrast across the brick quantities and text near the right ends of lines 61–66.
+
+- [r12 · line 66 · ⟦져?⟧](../viewer/index.html#seonbong-1932-01-16-2/r12/1) `있음을 탄산하여가⟦져?⟧고도 부`
+**r13** Patchy faint type near the first few blocks of line 66 and at the right edge around 21–23.
+
+- [r13 · line 66 · ⟦틀?⟧](../viewer/index.html#seonbong-1932-01-16-2/r13/1) `튼히⟦틀?⟧어쥐여야할 긔초적부분`
+**r14** A fine diagonal crack crosses the upper rows. Below it the print fades across 25–26 and an irregular pale tear removes the ends of lines 27–35, widest around 28–30. Partial strokes remain at the edge above 45%.
+
+- [r14 · line 27 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-2/r14/1) `매오일간마다 몇개의새⟦…⟧`
+- [r14 · line 28 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-2/r14/2) `가지고있는 까닭입니다⟦…⟧`
+- [r14 · line 29 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-2/r14/3) `기때문에 모쓰크바에서⟦…⟧`
+- [r14 · line 30 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-2/r14/4) `에긔초할수없음으로 이⟦…⟧`
+- [r14 · line 31 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-2/r14/5) `지나 저러한견지를 주⟦…⟧`
+- [r14 · line 32 · ⟦…⟧](../viewer/index.html#seonbong-1932-01-16-2/r14/6) `어렵엇읍니다。 이와같은⟦…⟧`
+- [r14 · line 33 · ⟦주?⟧](../viewer/index.html#seonbong-1932-01-16-2/r14/7) `으로 이수자들의질에지금⟦주?⟧`
+- [r14 · line 34 · ⟦넝?⟧](../viewer/index.html#seonbong-1932-01-16-2/r14/8) `요한주의를 ⟦넝?⟧어야할것입니⟦?⟧`
+- [r14 · line 34 · ⟦?⟧](../viewer/index.html#seonbong-1932-01-16-2/r14/9) `요한주의를 ⟦넝?⟧어야할것입니⟦?⟧`
+- [r14 · line 35 · ⟦설?⟧](../viewer/index.html#seonbong-1932-01-16-2/r14/10) `우리의재료에 의지하면⟦설?⟧`
+
 ## Seonbong · 1932-02-08 · file page 2
 
 The printed page number appears to be 3. The source filename ends in -2, which is used for filtering.
