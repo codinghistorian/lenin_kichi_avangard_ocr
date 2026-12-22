@@ -3044,6 +3044,86 @@ Dark losses along the top and right edges lie outside the type. A horizontal fol
 
 - [r47 · line 1 · ⟦탐?⟧](../viewer/index.html#seonbong-1932-04-10-3/r47/1) `—소⟦탐?⟧대에서`
 
+## Seonbong · 1932-04-10 · file page 4
+
+**r07** Weak ink in the date gap before 월10일.
+
+**r08** The face of 회 after 학우 is abraded.
+
+**r10** The first block before 맹 is reduced to pale horizontal traces.
+
+- [r10 · line 13 · ⟦괴?⟧](../viewer/index.html#seonbong-1932-04-10-4/r10/1) `자로 전매직공, 양말직공, ⟦괴?⟧`
+- [r10 · line 14 · ⟦력?⟧](../viewer/index.html#seonbong-1932-04-10-4/r10/2) `⟦력?⟧로동자및학생들의 우수한부`
+- [r10 · line 17 · ⟦동?⟧](../viewer/index.html#seonbong-1932-04-10-4/r10/3) `장에서 ⟦동?⟧맹파공을 10회이상`
+**r11** The syllable following 시대 is washed out along the bottom.
+
+- [r11 · line 11 · ⟦붙?⟧](../viewer/index.html#seonbong-1932-04-10-4/r11/1) `시대⟦붙?⟧어 공산당혐의로수차검`
+**r12** A horizontal change in paper tone cuts through the lower part of the first headline line.
+
+**r15** The rightmost digit beside 박 여 일 survives as a pale arc.
+
+- [r15 · line 2 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-10-4/r15/1) `박 여 일 10⟦0?⟧원`
+- [r15 · line 11 · ⟦택?⟧](../viewer/index.html#seonbong-1932-04-10-4/r15/2) `김 ⟦택?⟧ 준 50 „`
+- [r17 · line 3 · ⟦뻰?⟧](../viewer/index.html#seonbong-1932-04-10-4/r17/1) `최⟦뻰?⟧개동무들 10원식, 허금`
+- [r17 · line 8 · ⟦뿐?⟧](../viewer/index.html#seonbong-1932-04-10-4/r17/2) `우쑤이⟦뿐?⟧구역 당화령쏘`
+**r18** The first digit of 47 and the type before 호즈 in the lower notice are faint.
+
+- [r18 · line 8 · ⟦최?⟧](../viewer/index.html#seonbong-1932-04-10-4/r18/1) `회수⟦최?⟧로 67원59전을의연하엿`
+**r20** The block before 게되엿 has broken strokes at the lower right.
+
+- [r20 · line 17 · ⟦낢?⟧](../viewer/index.html#seonbong-1932-04-10-4/r20/1) `하급출판물사업에 아직⟦낢?⟧아있`
+**r21** The opening wedge before 좌경 and the 2 in 1932 are pale.
+
+- [r21 · line 20 · ⟦써?⟧](../viewer/index.html#seonbong-1932-04-10-4/r21/1) `곳, 특별히 뽀⟦써?⟧예트, 해삼,`
+**r22** A jagged light patch obscures the middle and lower part of the last three lines. The surviving right ends are darkened and scratched.
+
+- [r22 · line 23 · ⟦더?⟧](../viewer/index.html#seonbong-1932-04-10-4/r22/1) `린동무의 여섯가지훈시를 ⟦더?⟧`
+- [r22 · line 27 · ⟦젯?⟧](../viewer/index.html#seonbong-1932-04-10-4/r22/2) `여 소비⟦젯?⟧대⟦?⟧⟦…⟧ 우리변강을전`
+- [r22 · line 27 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-10-4/r22/3) `여 소비⟦젯?⟧대⟦?⟧⟦…⟧ 우리변강을전`
+- [r22 · line 27 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-10-4/r22/4) `여 소비⟦젯?⟧대⟦?⟧⟦…⟧ 우리변강을전`
+- [r22 · line 28 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-10-4/r22/5) `쎄쎄⟦…⟧⟦?⟧⟦력?⟧생산⟦째?⟧호`
+- [r22 · line 28 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-10-4/r22/6) `쎄쎄⟦…⟧⟦?⟧⟦력?⟧생산⟦째?⟧호`
+- [r22 · line 28 · ⟦력?⟧](../viewer/index.html#seonbong-1932-04-10-4/r22/7) `쎄쎄⟦…⟧⟦?⟧⟦력?⟧생산⟦째?⟧호`
+- [r22 · line 28 · ⟦째?⟧](../viewer/index.html#seonbong-1932-04-10-4/r22/8) `쎄쎄⟦…⟧⟦?⟧⟦력?⟧생산⟦째?⟧호`
+- [r22 · line 29 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-10-4/r22/9) `로⟦?⟧⟦…⟧`
+- [r22 · line 29 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-10-4/r22/10) `로⟦?⟧⟦…⟧`
+**r23** The diagonal lower edge of the patch crosses the title after 문예로 and clips the top of 편.
+
+- [r23 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-10-4/r23/1) `40여장의벽신문에문예로⟦…⟧⟦섯?⟧편`
+- [r23 · line 1 · ⟦섯?⟧](../viewer/index.html#seonbong-1932-04-10-4/r23/2) `40여장의벽신문에문예로⟦…⟧⟦섯?⟧편`
+**r26** Round dark mark touches the right of 식.
+
+**r27** A thin diagonal scratch crosses the second quotation and a pale patch weakens the block between 을 and 는작란.
+
+- [r27 · line 20 · ⟦푸?⟧](../viewer/index.html#seonbong-1932-04-10-4/r27/1) `을⟦푸?⟧는작란—그에서더한 헛작`
+- [r27 · line 22 · ⟦든?⟧](../viewer/index.html#seonbong-1932-04-10-4/r27/2) `(枝 를드⟦든?⟧ 새의놀애도,버들`
+- [r27 · line 30 · ⟦면?⟧](../viewer/index.html#seonbong-1932-04-10-4/r27/3) `리용하⟦면?⟧서 몃백만이다아는적`
+**r28** Blot after the attribution and a nearly erased block between 무 and 을.
+
+- [r28 · line 3 · ⟦“?⟧](../viewer/index.html#seonbong-1932-04-10-4/r28/1) `중앙간부결정에서)⟦“?⟧。`
+- [r28 · line 17 · ⟦엇?⟧](../viewer/index.html#seonbong-1932-04-10-4/r28/2) `이무⟦엇?⟧을 의미하는것입니까?`
+- [r28 · line 19 · ⟦넋?⟧](../viewer/index.html#seonbong-1932-04-10-4/r28/3) `⟦넋?⟧을사록귀엽은작품을 내여놓`
+**r29** A crease runs through 일정 at the right edge and the type above is darkened.
+
+- [r31 · line 1 · ⟦씬?⟧](../viewer/index.html#seonbong-1932-04-10-4/r31/1) `(⟦씬?⟧두헌까 꼴호즈청년학교벽`
+**r32** A diagonal abrasion weakens 력 in the first indented group.
+
+- [r34 · line 4 · ⟦참?⟧](../viewer/index.html#seonbong-1932-04-10-4/r34/1) `살림을 맛보지못하고 ⟦참?⟧답은`
+**r36** Ink dropout between Т and л in the telephone line.
+
+- [r36 · line 4 · ⟦е?⟧](../viewer/index.html#seonbong-1932-04-10-4/r36/1) `Т⟦е?⟧л. 11—63`
+**r37** Final letter of the name is smeared at the right edge.
+
+- [r37 · line 1 · ⟦н?⟧](../viewer/index.html#seonbong-1932-04-10-4/r37/1) `Врид.Отв.Редактора КимДи⟦н?⟧`
+**r38** Uneven ink and vertical streaks through the last two large blocks.
+
+**r39** Order number has a partially closed, uneven second digit.
+
+- [r39 · line 1 · ⟦9?⟧](../viewer/index.html#seonbong-1932-04-10-4/r39/1) `Г. Хабаровск, тип.-лит. Дальполиграфтреста, № 2, ул. Льва Толстого № 45. Заказ № 4⟦9?⟧57. Далькрайлит № 568 от 1/IV.32 г. Тираж 110·10`
+**r40** Sideways figures above the N are fused by heavy black ink.
+
+- [r40 · line 1 · ⟦49?⟧](../viewer/index.html#seonbong-1932-04-10-4/r40/1) `N ⟦49?⟧`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`

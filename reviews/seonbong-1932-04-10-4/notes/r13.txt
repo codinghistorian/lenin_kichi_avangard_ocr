@@ -1,0 +1,1 @@
+The fourth line breaks after the isolated 시 at the column rule.
