@@ -1,0 +1,1 @@
+The gap from the dot after г to среда spans about 90 pixels, several times the spacing within the date. Kept four spaces.

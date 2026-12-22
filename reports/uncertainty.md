@@ -1830,6 +1830,27 @@ Long horizontal streaks continue across gutters at several heights. Short irregu
 - [r45 · line 1 · ⟦Заказ?⟧](../viewer/index.html#lenin_kichi-1952-01-08-4/r45/1) `⟦Заказ?⟧ № ⟦5?⟧1`
 - [r45 · line 1 · ⟦5?⟧](../viewer/index.html#lenin_kichi-1952-01-08-4/r45/2) `⟦Заказ?⟧ № ⟦5?⟧1`
 
+## Lenin Kichi · 1952-01-09 · file page 1
+
+**r02** Left edge cuts into the upper brush stroke of 레.
+
+**r09** Part of the 5 in 1952 is faint between the top and bottom strokes.
+
+**r15** Dark wedges intrude from the left beside 직면, 하면서 and 계획을. Ink fills the lower parts of the disputed blocks on lines 30 and 36.
+
+- [r15 · line 30 · ⟦정?⟧](../viewer/index.html#lenin_kichi-1952-01-09-1/r15/1) `지⟦정?⟧하는것이다.`
+- [r15 · line 34 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-01-09-1/r15/2) `러나 이와 반면⟦에?⟧ 주내에는`
+- [r15 · line 36 · ⟦한?⟧](../viewer/index.html#lenin_kichi-1952-01-09-1/r15/3) `계획을 실행치못⟦한?⟧ 꼴호스들`
+**r16** Broken loop after 지난해 and merging strokes before the comma on line 37.
+
+- [r16 · line 12 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-01-09-1/r16/1) `그런데 지난해⟦에?⟧ 주내 일`
+- [r16 · line 37 · ⟦되?⟧](../viewer/index.html#lenin_kichi-1952-01-09-1/r16/2) `의하⟦되?⟧, 만일 일부 표시점에`
+**r26** The last signature block has heavy ink connecting its lower strokes.
+
+- [r26 · line 1 · ⟦낀?⟧](../viewer/index.html#lenin_kichi-1952-01-09-1/r26/1) `쏘련 최고쏘베트 상임위원회 비서    아. 고르⟦낀?⟧`
+**r30** A pale broken band crosses 시며 near the start of the penultimate line.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

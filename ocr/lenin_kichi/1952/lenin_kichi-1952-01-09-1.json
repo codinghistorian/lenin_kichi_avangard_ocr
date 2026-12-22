@@ -1,0 +1,497 @@
+{
+  "counts": {
+    "a": 31,
+    "b": 31,
+    "disputed": 9,
+    "final": 31,
+    "nontext": 1,
+    "paired": 31,
+    "tentative": 6,
+    "text": 31
+  },
+  "date": "1952-01-09",
+  "frame": 1,
+  "git_blob": "9c4f0c3cb1a5494be89e66c24f5244d0fb4b7fc6",
+  "height": 4590,
+  "id": "lenin_kichi-1952-01-09-1",
+  "image": "reviewed/lenin_kichi-1952-01-09-1.png",
+  "image_sha256": "35c6828b127747fa881e4b33b279261e1b6a044bcd75af6e412bce7465d01f57",
+  "page": 1,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        333,
+        76,
+        754,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계 쁘롤레따리들은 단합하라!"
+    },
+    {
+      "bbox": [
+        0,
+        142,
+        1118,
+        321
+      ],
+      "damage": "Left edge cuts into the upper brush stroke of 레.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌기치"
+    },
+    {
+      "bbox": [
+        255,
+        472,
+        685,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "ЛЕНИН КИЧИ"
+    },
+    {
+      "bbox": [
+        1215,
+        75,
+        270,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "발행 제 15년"
+    },
+    {
+      "bbox": [
+        1227,
+        174,
+        259,
+        338
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 7(1959)\n1952년\n정월 9일\n수 요 일"
+    },
+    {
+      "bbox": [
+        53,
+        571,
+        666,
+        167
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "카자흐쓰딴 공산당(볼) 크슬오\n르다 주위원회 및 시위원회, 로\n력자 대의원 주쏘베트 기관지"
+    },
+    {
+      "bbox": [
+        782,
+        578,
+        711,
+        164
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "header",
+      "marks": [],
+      "text": "Орган Кзыл-Ординского обкома,\nгоркома КП(б)К и облсовета депутатов\nтрудящихся"
+    },
+    {
+      "bbox": [
+        44,
+        744,
+        306,
+        38
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "header",
+      "marks": [],
+      "text": "15-й год издания"
+    },
+    {
+      "bbox": [
+        539,
+        750,
+        483,
+        45
+      ],
+      "damage": "Part of the 5 in 1952 is faint between the top and bottom strokes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "header",
+      "marks": [],
+      "text": "9 января 1952 г.    среда"
+    },
+    {
+      "bbox": [
+        1257,
+        754,
+        228,
+        42
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "header",
+      "marks": [],
+      "text": "цена 20 коп."
+    },
+    {
+      "bbox": [
+        2058,
+        188,
+        642,
+        93
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "오 늘 호 에 는:"
+    },
+    {
+      "bbox": [
+        1608,
+        321,
+        767,
+        325
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "말렌꼬브 그. 므. 동무에게 레\n닌훈장을 수여함에 대하여; 말렌꼬브\n게오르기 막씨밀리아노위츠 동무에\n게 (제일면).\n카스공화국 대신의회 시상을 앞\n에두고; 아. 뿌쏘셔긴——쓰딸린그라"
+    },
+    {
+      "bbox": [
+        2395,
+        324,
+        770,
+        328
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "드 초원개조 (제이면).\n아. 밀랴예브—꼴호스원들의 영\n농—축산술 강습에서의 교수방법에\n대하여 (제삼면).\n리기영——조선은 평화를 위하\n여 싸운다 (제사면)."
+    },
+    {
+      "bbox": [
+        106,
+        855,
+        1086,
+        218
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "년종결산은 꼴호스 사업의\n거 울"
+    },
+    {
+      "bbox": [
+        0,
+        1107,
+        652,
+        3439
+      ],
+      "damage": "Dark wedges intrude from the left beside 직면, 하면서 and 계획을. Ink fills the lower parts of the disputed blocks on lines 30 and 36.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦정?⟧",
+          "offset": 422
+        },
+        {
+          "mark": "⟦에?⟧",
+          "offset": 485
+        },
+        {
+          "mark": "⟦한?⟧",
+          "offset": 518
+        }
+      ],
+      "text": "꼴호스의 년종결산기가\n직면하엿다. 꼴호스 농부들은\n꼴호스의 생산을 거익 발전\n시키기 위한 투쟁에서 달성\n한 제반 성과로 경리년도를\n총결할것이다.\n꼴호스 생활의 기본 법\n측인 쓰딸린적 농업아르쩰리\n규약을 엄수하는 기초우에서\n농업의 기본과업인 농작물의\n수확고 향상과 축산업 발전\n을 위하여 과감하게 투쟁한\n그런 꼴호스들이 특히 현저\n한 성과를 도득하엿다.\n그런데 달성한 성과에\n안심치않고 그 성과를 고착\n하면서 앞으로 더 빛난 표\n시점을 달성하기 위한 투쟁\n을 계속 전개하는것이 우리\n쏘베트 인민들의 특성이다.\n꼴호스의 년종결산서를\n제때에 작성하고 그를 꼴호스\n원 총회에서 토의, 승인하는\n일이 특히 중요한 의의가 있\n다. 결산총회에서 꼴호스원들\n은 꼴호스의 년간 사업을 총\n화하며 사업상 장점과 결점\n들을 지적하는 동시에 발로\n한 결점들을 퇴치할 방도를\n지⟦정?⟧하는것이다.\n지난 농업경리 년도간에\n주내 다수 꼴호스들은 우수\n한 표시점을 달성하엿다. 그\n러나 이와 반면⟦에?⟧ 주내에는\n국정수확고 계획과 가축두수\n계획을 실행치못⟦한?⟧ 꼴호스들\n이 적지않다. 즉 이러한 결\n과에 전 주를 통하여 곡물납\n부계획을 실행하지못하엿다.\n이에 있어 치일리구역\n„볼세위크“ 꼴호스를 일례로\n들수있다. 이 꼴호스와 린접\n한 „선봉“ 꼴호스는 1951년도\n에 각종 작물의 수확고계획\n을 초과 실행하엿지만 „볼세\n위크“ 꼴호스는 아조 낮은 수\n확을 받엇다.\n„볼세위크“ 꼴호스원들은\n결산총회에서 왕년에 비하\n여 특히 1951년에 꼴호스가\n아조 낮은 수확을 받은 그 원\n인이 어데 있으며 금년도 농\n작업에서는 이러한 오류를\n절대 범하지말기 위하여 어떤\n방책을 취할데 대하여 반드시\n토의하여야 할것이다.\n년종결산서는 꼴호스 사\n업의 거울이며 꼴호스 사업\n상 제반 결점을 퇴치하기 위\n한 유력한 수단으로 된다."
+    },
+    {
+      "bbox": [
+        653,
+        1117,
+        641,
+        3422
+      ],
+      "damage": "Broken loop after 지난해 and merging strokes before the comma on line 37.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦에?⟧",
+          "offset": 150
+        },
+        {
+          "mark": "⟦되?⟧",
+          "offset": 499
+        }
+      ],
+      "text": "때문에 1951농업년도 결산\n서 작성과 그것을 꼴호스원\n총회에서 토의 및 승인하는\n사업을 반드시 높은 정치적\n수준에서 진행하여야 할것\n이다.\n농업아르쩰리 규약에 의\n하여 꼴호스의 결산개선총회\n는 꼴호스원 총수의 삼분이\n이상이 출석하고라야만 진행\n할수있다.\n그런데 지난해⟦에?⟧ 주내 일\n부 꼴호스들에서는 꼴호스\n관리에 대한 민주주의적 원\n측을 위반하고 지어 꼴호스\n원들의 반수이하가 참석한 회\n의에서도 경리년도를 총화하\n엿고 결산서를 승인한 사실\n이 있엇다. 이러한 회의에서\n는 비판과 자기비판이 광범\n히 전개될수없으며 또한 이\n러한 회의는 법적 실효를 가\n진 회의로 인정할수 없는것\n이다.\n금년도에는 이러한 오류\n를 거듭하지말고 결산총회에\n가급적 전체 꼴호스원들이\n참석하도록하며 비판과 자기\n비판을 날카롭게 전개할 조\n건을 그들에게 징어주어야\n할것이다.\n꼴호스 각 생산부문에 관\n한 국정계획은 엄격한 법측\n이다. 년종결산 총회에서는\n꼴호스 생산의 각 부문에서\n의 국정계획 실행여하를 토\n의하⟦되?⟧, 만일 일부 표시점에\n있어 국정계획을 실행하지 못\n하엿다면 그 원인을 발로하\n고 결점퇴치책을 반드시 강\n구하여야 할것이다.\n1951년도 계획실행여부를\n깊이 검열하여 토의하는것은\n1952년도 농작업의 국정계획\n의 실행 및 초과실행을 위한\n투쟁을 더욱 강조하는것이다.\n결산총회에서는 꼴호스의\n현물 및 재정수입을 종결적\n으로 분배하며 불분자본 범\n위에 대한 문제를 토의 결\n정한다. 꼴호스의 공동경리를\n거익 공고히하기 위하여 꼴\n호스의 재정수입을 증가시키\n며 불분자본을 보충하는것이\n중요한 의의가 있다.\n꼴호스 결산총회의 성과\n적 진행은 꼴호스를 조직—\n경리적으로 공고히하며 꼴호\n스앞에 나선 과업을 성과있\n게 해결하기 위한 기본 조\n건으로 된다."
+    },
+    {
+      "bbox": [
+        2946,
+        1059,
+        65,
+        1376
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r18",
+      "kind": "caption",
+      "marks": [],
+      "text": "전련맹 볼세위크 공산당 중앙위원회 정치뷰로 위원, 비서 겸"
+    },
+    {
+      "bbox": [
+        2872,
+        973,
+        65,
+        498
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r19",
+      "kind": "caption",
+      "marks": [],
+      "text": "쏘련 대신의회 부의장"
+    },
+    {
+      "bbox": [
+        2747,
+        1184,
+        75,
+        966
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r20",
+      "kind": "caption",
+      "marks": [],
+      "text": "게오르기 막씨밀리아노위츠 말렌꼬브"
+    },
+    {
+      "bbox": [
+        1765,
+        2558,
+        907,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "header",
+      "marks": [],
+      "text": "쏘련 최고쏘베트 상임위원회 정령"
+    },
+    {
+      "bbox": [
+        1421,
+        2683,
+        1624,
+        223
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "말렌꼬브 그. 므. 동무에게 레닌훈장을\n수 여 함 에 대 하 여"
+    },
+    {
+      "bbox": [
+        1329,
+        2927,
+        877,
+        209
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "전련맹 볼세위크 공산당 중앙위원\n회 비서이며 쏘련 대신의회 부의장인\n말렌꼬브 그.므.동무의 탄생 50주년과 련\n쇄하여, 공산당과 쏘베트 인민의 앞"
+    },
+    {
+      "bbox": [
+        2311,
+        2925,
+        867,
+        208
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "에 공헌한 그의 특출한 공로를 참작하면\n서 말렌꼬브 게오르기 막씨밀리아노위\n츠에게 레닌훈장을 수여할것."
+    },
+    {
+      "bbox": [
+        1805,
+        3151,
+        1266,
+        66
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "byline",
+      "marks": [],
+      "text": "쏘련 최고쏘베트 상임위원회 의장    느. 스웨르니크"
+    },
+    {
+      "bbox": [
+        1795,
+        3219,
+        1167,
+        60
+      ],
+      "damage": "The last signature block has heavy ink connecting its lower strokes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦낀?⟧",
+          "offset": 26
+        }
+      ],
+      "text": "쏘련 최고쏘베트 상임위원회 비서    아. 고르⟦낀?⟧"
+    },
+    {
+      "bbox": [
+        1428,
+        3280,
+        887,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "dateline",
+      "marks": [],
+      "text": "모쓰크와, 크레믈리 1952년 정월 7일."
+    },
+    {
+      "bbox": [
+        1472,
+        3420,
+        1532,
+        213
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "headline",
+      "marks": [],
+      "text": "말렌꼬브 게오르기 막씨밀리아노위츠\n동 무 에 게"
+    },
+    {
+      "bbox": [
+        1342,
+        3641,
+        869,
+        762
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "전련맹 볼세위크 공산당 중앙위원\n회와 쏘련 대신의회는 당신의 오십주\n년 생일을 당하여, 레닌의 신실한 제\n자요 쓰딸린 동무의 전우이며 공산당\n과 쏘베트 국가의 특수한 활동가인 당\n신에게 열렬한 축하를 보냅니다.\n당신의 전체 창조적 생애는 레닌\n—쓰딸린의 위업, 공산주의 승리를 위\n한 투쟁에 공헌되엿습니다.\n쏘베트 인민의 신실한 아들인 당\n신은 그 활동으로써, 공산당이 당신앞\n에 내여세운 과업을 정직하게 실행하\n면서 인민에게 교취적 모범을 보이고\n있습니다."
+    },
+    {
+      "bbox": [
+        2313,
+        3634,
+        871,
+        765
+      ],
+      "damage": "A pale broken band crosses 시며 near the start of the penultimate line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "당과 국가 사업의 모든 초소에서\n가장 책임적인 위임들을 실행하면서 당\n신은 우리의 위대한 스승들인 레닌과 쓰\n딸린의 강직한 계승자로서 당신에게 고\n유한 에네르기야와 과감성으로써 인류\n원쑤를 대치한 대조국전에서 우리 조\n국의 승리를 단련시켜냇습니다.\n우리의 친우요 동무인 귀중한 게\n오르기 막씨밀리아노위츠여, 우리의 위\n대한 조국의 복리를 위하여와 공산주\n의의 복리를 위하여 당신이 건강장수\n하시며 결과많은 사업을 앞으로 더 계\n속하기를 지원합니다."
+    },
+    {
+      "bbox": [
+        1730,
+        4407,
+        613,
+        128
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "byline",
+      "marks": [],
+      "text": "전련맹 볼세위크 공산당\n중앙위원회"
+    },
+    {
+      "bbox": [
+        2571,
+        4406,
+        392,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "byline",
+      "marks": [],
+      "text": "쏘련 대신의회"
+    }
+  ],
+  "sha256": "a8c0b459d71bfcfe87ca9fb3d49249db23c32516ad7b605dd6db4b230cac1e3a",
+  "source": "lenin_kichi/1952/1952-01-09-01.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3204
+}
