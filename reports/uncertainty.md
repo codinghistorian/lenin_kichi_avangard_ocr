@@ -2335,6 +2335,40 @@ Dark triangular upper right corner, scattered narrow marks along the left margin
 
 - [r60 · line 1 · ⟦비?⟧](../viewer/index.html#seonbong-1932-02-10-1/r60/1) `(기자—⟦비?⟧판)`
 
+## Seonbong · 1932-02-10 · file page 2
+
+The black upper left corner, several small right-edge holes and lower margin speckling are outside the type.
+
+**r03** The leading small digits and strokes just inside the parentheses are filled with ink.
+
+- [r03 · line 1 · ⟦20?⟧](../viewer/index.html#seonbong-1932-02-10-2/r03/1) `⟦20?⟧(제⟦七?⟧〇五호)`
+- [r03 · line 1 · ⟦七?⟧](../viewer/index.html#seonbong-1932-02-10-2/r03/2) `⟦20?⟧(제⟦七?⟧〇五호)`
+**r09** Patchy pale impressions near the right rule affect 중공 and the end of 사업서. Dark flecks break the lower strokes after 우에서.
+
+- [r09 · line 25 · ⟦낫?⟧](../viewer/index.html#seonbong-1932-02-10-2/r09/1) `은조직,이토대우에서⟦낫?⟧은것이`
+- [r10 · line 14 · ⟦계?⟧](../viewer/index.html#seonbong-1932-02-10-2/r10/1) `⟦계?⟧획에내세우어야 할것이니그`
+**r13** Almost all of the block before 려세울 is washed out, leaving a curved vertical trace.
+
+- [r13 · line 7 · ⟦드?⟧](../viewer/index.html#seonbong-1932-02-10-2/r13/1) `또는전체로 생산에 ⟦드?⟧려세울`
+- [r13 · line 12 · ⟦굳?⟧](../viewer/index.html#seonbong-1932-02-10-2/r13/2) `자일군이장성된 ⟦굳?⟧은건축긔관`
+- [r14 · line 2 · ⟦체?⟧](../viewer/index.html#seonbong-1932-02-10-2/r14/1) `고⟦체?⟧계하는 한모양의건축과부`
+- [r14 · line 3 · ⟦되?⟧](../viewer/index.html#seonbong-1932-02-10-2/r14/2) `분을 모혀⟦되?⟧는건축으로 결단`
+- [r17 · line 30 · ⟦팡?⟧](../viewer/index.html#seonbong-1932-02-10-2/r17/1) `계들에대한상당한리용,용⟦팡?⟧로`
+**r18** A thin diagonal mark runs through the middle of the column near the second 과학—탐구. The first block on line 18 is very faint.
+
+- [r18 · line 15 · ⟦굵?⟧](../viewer/index.html#seonbong-1932-02-10-2/r18/1) `소실험과이것을 새⟦굵?⟧은건축처`
+- [r20 · line 2 · ⟦세?⟧](../viewer/index.html#seonbong-1932-02-10-2/r20/1) `대한볼⟦세?⟧위끼적속도는 긔술적`
+**r22** A broad mottled band crosses the slogan. A dark horizontal crease reaches the right margin through the last character of line 31. The block before 실 on line 37 is very pale.
+
+- [r22 · line 31 · ⟦질?⟧](../viewer/index.html#seonbong-1932-02-10-2/r22/1) `료로 국가에산물을더주며,⟦질?⟧`
+- [r24 · line 9 · ⟦링?⟧](../viewer/index.html#seonbong-1932-02-10-2/r24/1) `⟦링?⟧령하엿으며 당을속이고 당`
+- [r24 · line 21 · ⟦몽?⟧](../viewer/index.html#seonbong-1932-02-10-2/r24/2) `임일군5—6명이⟦몽?⟧이여서 술취`
+- [r24 · line 23 · ⟦작?⟧](../viewer/index.html#seonbong-1932-02-10-2/r24/3) `바퀴를빼여 아메리까술에⟦작?⟧으`
+**r25** A narrow vertical scratch enters the top of 호 near the right end of line 9.
+
+- [r25 · line 4 · ⟦링?⟧](../viewer/index.html#seonbong-1932-02-10-2/r25/1) `면서 공금342원을⟦링?⟧령하엿으`
+- [r25 · line 9 · ⟦할?⟧](../viewer/index.html#seonbong-1932-02-10-2/r25/2) `이와같은사실들은 ⟦할?⟧호일`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
