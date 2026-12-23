@@ -1,0 +1,1 @@
+The price ends in a visible dot after коп.

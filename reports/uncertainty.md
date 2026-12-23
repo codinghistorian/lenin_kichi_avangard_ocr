@@ -5285,6 +5285,18 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r32 · line 1 · ⟦룡?⟧](../viewer/index.html#lenin_kichi-1952-01-24-4/r32/1) `주 필 남 해 ⟦룡?⟧`
 
+## Lenin Kichi · 1952-01-25 · file page 1
+
+**r13** The last parenthesis after 제사면 is dotted and faint at the right edge.
+
+- [r15 · line 24 · ⟦릐?⟧](../viewer/index.html#lenin_kichi-1952-01-25-1/r15/1) `대한 주농업국 국장 ⟦릐?⟧쓰베꼬`
+**r16** Small breaks in the strokes at the end of 원만히 on line 15 and in the paired initial before 렌 on line 20.
+
+- [r16 · line 20 · ⟦쩨?⟧](../viewer/index.html#lenin_kichi-1952-01-25-1/r16/1) `다. 께ㄴ드르 재배에서 ⟦쩨?⟧렌`
+**r20** Broken vertical strokes along the right margin affect the ends of 생산 and 생산계획 and the vowel after 사업 on line 30. The final circles are more legible than the upper strokes in several lines.
+
+- [r20 · line 30 · ⟦형?⟧](../viewer/index.html#lenin_kichi-1952-01-25-1/r20/1) `게 지도하며 그의 사업⟦형?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
