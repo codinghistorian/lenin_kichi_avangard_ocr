@@ -5333,6 +5333,28 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 **r26** The first line is crossed by a thin streak. Several rightmost blocks have patchy ink, especially 계 on line 16 and 때 on line 28.
 
 
+## Lenin Kichi · 1952-01-25 · file page 3
+
+**r01** Heavy stippling at upper left and a fine horizontal streak through the lower part of the year digits.
+
+**r06** A pointed black smear rises from the left margin into 수집 on the last line. Speckles surround the first syllables of most lines.
+
+**r08** A narrow vertical band of broken ink fills part of the gap between 을 and 준.
+
+**r09** A diagonal dark streak runs under 합격 and into the start of 금년도.
+
+- [r13 · line 10 · ⟦징?⟧](../viewer/index.html#lenin_kichi-1952-01-25-3/r13/1) `축할 가능성을 ⟦징?⟧어주엇다.`
+- [r15 · line 8 · ⟦통?⟧](../viewer/index.html#lenin_kichi-1952-01-25-3/r15/1) `는 광경. 왼쪽에는 ⟦통?⟧계`
+- [r24 · line 6 · ⟦쩨?⟧](../viewer/index.html#lenin_kichi-1952-01-25-3/r24/1) `„유나이떼드 쎄⟦쩨?⟧이 앤`
+- [r24 · line 13 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-01-25-3/r24/2) `기를, „현시⟦에?⟧ 군사상 정편`
+**r25** A thin diagonal crosses the area above 1819. A much heavier hooked mark obscures the initial of 꾸크란 and trails down toward the next line.
+
+- [r25 · line 26 · ⟦꾸?⟧](../viewer/index.html#lenin_kichi-1952-01-25-3/r25/1) `는 ⟦꾸?⟧크란 이름을 가지엿댓`
+- [r26 · line 24 · ⟦섹?⟧](../viewer/index.html#lenin_kichi-1952-01-25-3/r26/1) `년 봄초에 드⟦섹?⟧쏜 (씨드네`
+**r30** The initial above ㅜ in the surname is filled with coarse, uneven ink.
+
+- [r30 · line 1 · ⟦수?⟧](../viewer/index.html#lenin_kichi-1952-01-25-3/r30/1) `느. ⟦수?⟧보브`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

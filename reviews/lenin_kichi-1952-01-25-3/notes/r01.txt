@@ -1,0 +1,1 @@
+The first mask left the lower ends of 년 and 일 below y=77. Extending the box to y=87 captures the date above the double rule without changing the reading.
