@@ -1,0 +1,1 @@
+The Cyrillic credit splits хо and рим. Korean title has wider spaces than 최호림 below.

@@ -3470,6 +3470,69 @@ Irregular pale area above the date, tears extending inward from the left, and da
 
 - [r16 · line 1 · ⟦공?⟧](../viewer/index.html#seonbong-1932-04-16-3/r16/1) `—한⟦공?⟧보—`
 
+## Seonbong · 1932-04-16 · file page 4
+
+**r08** Light impressions in the third and twelfth lines obscure small strokes.
+
+- [r08 · line 12 · ⟦렴?⟧](../viewer/index.html#seonbong-1932-04-16-4/r08/1) `우경기⟦렴?⟧주의와맛그들과 융화`
+**r15** Solid black spots over the character before 행 and at the right edge of the following line.
+
+- [r15 · line 3 · ⟦거?⟧](../viewer/index.html#seonbong-1932-04-16-4/r15/1) `리첫날로 경절례식을⟦거?⟧행하엿`
+- [r15 · line 7 · ⟦는?⟧](../viewer/index.html#seonbong-1932-04-16-4/r15/2) `우고걸거와 귀라⟦는?⟧구, 종곡들`
+- [r15 · line 10 · ⟦표?⟧](../viewer/index.html#seonbong-1932-04-16-4/r15/3) `교학생, 녀자대⟦표?⟧,오쏘등 단`
+- [r15 · line 12 · ⟦긔?⟧](../viewer/index.html#seonbong-1932-04-16-4/r15/4) `지방당 책임서⟦긔?⟧—남봉선동무`
+**r16** Black mark extends across the gutter over the beginning of line 4. Third digit after 인 is pale.
+
+- [r16 · line 4 · ⟦하?⟧](../viewer/index.html#seonbong-1932-04-16-4/r16/1) `⟦하?⟧는 오늘에 우리주력대원들`
+- [r16 · line 6 · ⟦3?⟧](../viewer/index.html#seonbong-1932-04-16-4/r16/2) `인 74⟦3?⟧껙따르파종을 제때에실`
+**r22** Ink fills the bottom of the last name block.
+
+- [r22 · line 1 · ⟦베?⟧](../viewer/index.html#seonbong-1932-04-16-4/r22/1) `(기자—⟦베?⟧른⟦입?⟧)`
+- [r22 · line 1 · ⟦입?⟧](../viewer/index.html#seonbong-1932-04-16-4/r22/2) `(기자—⟦베?⟧른⟦입?⟧)`
+**r27** The compact initials in the two newspaper references are plugged.
+
+- [r27 · line 5 · ⟦삔?⟧](../viewer/index.html#seonbong-1932-04-16-4/r27/1) `에게서 받은편지를 필⟦삔?⟧신문`
+- [r27 · line 6 · ⟦삔?⟧](../viewer/index.html#seonbong-1932-04-16-4/r27/2) `„필리⟦삔?⟧게알리드“ 는 인용한`
+**r35** Dark shading and a white wedge cut through the right ends of lines 5–7. A diagonal scratch crosses the figures below. The last character before the stop is almost erased.
+
+- [r35 · line 3 · ⟦자?⟧](../viewer/index.html#seonbong-1932-04-16-4/r35/1) `한오늘학교에⟦자?⟧리없어 초등교`
+- [r35 · line 4 · ⟦불?⟧](../viewer/index.html#seonbong-1932-04-16-4/r35/2) `육의보급은 절대 ⟦불?⟧가능이라`
+- [r35 · line 5 · ⟦서?⟧](../viewer/index.html#seonbong-1932-04-16-4/r35/3) `한 „영일“ 군에⟦서?⟧는 학령아⟦?⟧`
+- [r35 · line 5 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-16-4/r35/4) `한 „영일“ 군에⟦서?⟧는 학령아⟦?⟧`
+- [r35 · line 6 · ⟦學?⟧](../viewer/index.html#seonbong-1932-04-16-4/r35/5) `이 3만여명인데 서당 (⟦學?⟧⟦…⟧`
+- [r35 · line 6 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-4/r35/6) `이 3만여명인데 서당 (⟦學?⟧⟦…⟧`
+- [r35 · line 7 · ⟦,?⟧](../viewer/index.html#seonbong-1932-04-16-4/r35/7) `까지합하야⟦,?⟧전체학생수용력은`
+- [r35 · line 8 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-16-4/r35/8) `1⟦0?⟧00명에불과하다한다 남아제`
+- [r35 · line 9 · ⟦2?⟧](../viewer/index.html#seonbong-1932-04-16-4/r35/9) `⟦2?⟧만9천명은배울곳이 어데가?`
+- [r35 · line 11 · ⟦십?⟧](../viewer/index.html#seonbong-1932-04-16-4/r35/10) `선아동으로하야곰 이⟦십?⟧세기문`
+- [r35 · line 14 · ⟦다?⟧](../viewer/index.html#seonbong-1932-04-16-4/r35/11) `책에서 나온것이⟦다?⟧。`
+**r39** Very weak impression between 야 and 회 in line 13 and across the last line after 毒.
+
+- [r39 · line 15 · ⟦까?⟧](../viewer/index.html#seonbong-1932-04-16-4/r39/1) `독 (毒) ⟦까?⟧즈의 군⟦구?⟧⟦름?⟧이사회`
+- [r39 · line 15 · ⟦구?⟧](../viewer/index.html#seonbong-1932-04-16-4/r39/2) `독 (毒) ⟦까?⟧즈의 군⟦구?⟧⟦름?⟧이사회`
+- [r39 · line 15 · ⟦름?⟧](../viewer/index.html#seonbong-1932-04-16-4/r39/3) `독 (毒) ⟦까?⟧즈의 군⟦구?⟧⟦름?⟧이사회`
+**r40** Faint type before 사들 and a nearly lost opening quote before 불.
+
+- [r40 · line 4 · ⟦密?⟧](../viewer/index.html#seonbong-1932-04-16-4/r40/1) `경찰의 봉급에서사는 ⟦密?⟧사들`
+**r41** Heavy double impression on lines 6–7. A white patch cuts through lines 15–17 at right. The foot under 부 in line 25 is almost gone.
+
+- [r41 · line 6 · ⟦쟁?⟧](../viewer/index.html#seonbong-1932-04-16-4/r41/1) `시의 공격을⟦쟁?⟧으려고하며사회`
+- [r41 · line 7 · ⟦긔?⟧](../viewer/index.html#seonbong-1932-04-16-4/r41/2) `적⟦긔?⟧분을⟦…⟧⟦려?⟧한다。 반쏘베`
+- [r41 · line 7 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-4/r41/3) `적⟦긔?⟧분을⟦…⟧⟦려?⟧한다。 반쏘베`
+- [r41 · line 7 · ⟦려?⟧](../viewer/index.html#seonbong-1932-04-16-4/r41/4) `적⟦긔?⟧분을⟦…⟧⟦려?⟧한다。 반쏘베`
+- [r41 · line 15 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-4/r41/5) `협하고있다。 그는 탄환과칼⟦…⟧`
+- [r41 · line 16 · ⟦며?⟧](../viewer/index.html#seonbong-1932-04-16-4/r41/6) `써전만주를 전취한것이⟦며?⟧⟦…⟧`
+- [r41 · line 16 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-4/r41/7) `써전만주를 전취한것이⟦며?⟧⟦…⟧`
+- [r41 · line 17 · ⟦토?⟧](../viewer/index.html#seonbong-1932-04-16-4/r41/8) `것을쏘베트령토에 침입하는⟦토?⟧`
+- [r41 · line 25 · ⟦붙?⟧](../viewer/index.html#seonbong-1932-04-16-4/r41/9) `제련맹의 승인으로⟦붙?⟧어 일본`
+- [r41 · line 39 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-16-4/r41/10) `⟦끝?⟧을 맷는다。`
+**r42** Very faint ink between Т and л on the telephone line.
+
+- [r42 · line 4 · ⟦е?⟧](../viewer/index.html#seonbong-1932-04-16-4/r42/1) `Т⟦е?⟧л. 11—68`
+**r44** Broken digit immediately after the point in the circulation figure.
+
+- [r44 · line 1 · ⟦8?⟧](../viewer/index.html#seonbong-1932-04-16-4/r44/1) `Г. Хабаровск, тип.-лит. Дальполиграфтреста, № 2, ул. Льва Толстого № 45. Заказ № 4957. Далькрайлит 568 Тираж 10.⟦8?⟧50`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
