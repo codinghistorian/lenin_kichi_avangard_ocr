@@ -1,0 +1,570 @@
+{
+  "counts": {
+    "a": 36,
+    "b": 36,
+    "disputed": 18,
+    "final": 36,
+    "nontext": 0,
+    "paired": 36,
+    "tentative": 6,
+    "text": 36
+  },
+  "date": "1932-04-12",
+  "frame": 1,
+  "git_blob": "cc196f13036451cdfd0d8e8c727b6743a9b47695",
+  "height": 4885,
+  "id": "seonbong-1932-04-12-3",
+  "image": "reviewed/seonbong-1932-04-12-3.png",
+  "image_sha256": "9071ebcc5164173dc8442f4f73478d444fe5fba951f6969d344d5b81eb788d02",
+  "page": 3,
+  "page_note": "Irregular pale area above the date, tears extending inward from the left, and dark losses at the outer right edge. The bottom margin below the columns is mottled.",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        230,
+        185,
+        121,
+        47
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "–3—"
+    },
+    {
+      "bbox": [
+        518,
+        185,
+        460,
+        52
+      ],
+      "damage": "The upper stroke of 二 immediately before 일 is very faint in the date.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "一九三二년四월一二일"
+    },
+    {
+      "bbox": [
+        1637,
+        178,
+        304,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "선 봉"
+    },
+    {
+      "bbox": [
+        2844,
+        173,
+        351,
+        57
+      ],
+      "damage": "The left edge of the 5 in 50 is pale compared with the adjacent 0.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "50 (제七三五호)"
+    },
+    {
+      "bbox": [
+        547,
+        277,
+        716,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "변강집행위원회삼 차쁠레눔"
+    },
+    {
+      "bbox": [
+        182,
+        392,
+        1182,
+        318
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "변강의중요한건축에대한체르\n따예브동무의보고와꾸뚜조브\n동무의첨부보고"
+    },
+    {
+      "bbox": [
+        230,
+        719,
+        1058,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "체르따예브동무는 변강에 대책을 취하여야하겟다。"
+    },
+    {
+      "bbox": [
+        109,
+        775,
+        657,
+        2767
+      ],
+      "damage": "The hundreds digit before 00 on line 7 is incomplete on the left. A branching crack in the darkened lower left crosses 자긔 and the following word on line 23 and runs down through the start of the next two lines. A further break nearly erases the block before the circle on line 47.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦5?⟧",
+          "offset": 109
+        },
+        {
+          "mark": "⟦힘?⟧",
+          "offset": 336
+        },
+        {
+          "mark": "⟦다?⟧",
+          "offset": 693
+        }
+      ],
+      "text": "서 맞으막몃해동안에투자액이\n장성됨에 대한것으로써 보고\n를 시작하엿다。 1929년도에\n투자액 86밀리온 루블리로붙\n어생산에 37밀리온혹은총투자\n액의43%루블리를 지불하엿다\n면 1932년도에는 투자액⟦5?⟧00\n밀리온루블리로 붙어 생산에\n342밀리온루블리 혹은58%를\n지불한다。 지나간년도에 특\n별히 꼬뻬라찌브밋구역건축에\n투자액을 원만히리용하지못하\n엿다는 것을 지적하여야 하\n겟다。금년에는 이과정을 반\n듯이 타산하여야할것이다。지\n나간해에건축사업을 약하게\n전개하엿든일은 다부분 로동\n력이 부족되엿든일과 건축재\n료를 잘공급하지 못하엿든것\n으로 설명된다。\n보는바와같이 금년도에각\n단체들이 여러가지건축재료를\n자긔⟦힘?⟧으로 준비하여야할필요\n를알지못하엿다。 만일1929년\n도에1000루블리의투자액에 83\n개의벽돌이 되엿다면 금년—\n1932년도 청구에있어서는1000\n루블리의투자액에 170개의벽\n돌을 만들게된다 우리가 전\n부108밀리온개의벽돌을만들게\n되는것인데 우리에게는405밀\n리온개의벽돌이 요구된다。\n회가 우리에게152천똔이\n요구되는데 집중된공급기관에\n서 다만 60천똔을 준비하게\n된다。\n판석에 대한수용이 544천\n립방메뜨르인데 집중된공급부\n에서는 다만160천메뜨르를공\n급할가능을가져엇다。\n이모든것은 다만 자긔힘\n으로 여러가지건축재료를 준\n비하며 사업의새방법을쓰며새\n건축재료를 사용함으로라야건\n축재료에 대한 란관으로붙어\n나올수 있다는것을 말하는것\n이⟦다?⟧。\n우리는반듯이지불한600밀\n리온의투자액을 원만이리용하\n여야할책임을 가져엇으며 변\n강에있는쏘베트들은 반듯이\n이재정을원만이리용함에 모든"
+    },
+    {
+      "bbox": [
+        775,
+        775,
+        625,
+        2767
+      ],
+      "damage": "A dark streak near the left rule obliterates parts of the first two blocks on line 30 and runs down into the following lines. The middle of the same line is unevenly inked.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦제도?⟧",
+          "offset": 412
+        },
+        {
+          "mark": "⟦홀?⟧",
+          "offset": 420
+        }
+      ],
+      "text": "꾸뚜조브동무가 첨부보\n고를가지고 출연하엿다。\n이동무는 지나간해와금년의차\n이에대한팍뜨르에대하여 말하\n엿다 금년에우리가공예작물을\n전개하는방법으로 농촌경리를\n넓이개조한다 싸하르꼼비나트\n가 450입방리(里) 를차지하엿\n으며 방직꼼비나트가이와관계\n있는여러농촌경리구역들의 면\n목을새롭게한다。 깨, 아마종\n유, 콩,벼는 여러남쪽구역에\n서지휘적작물로된다。\n우리는원유제제(再製) 공\n장을일에착수케 하는것이니우\n리에게루 짐을운반하는운반사\n업의조직을변하는것이다。 변\n강을곡물생산구역으로 만들기\n위한투쟁도 역시 하물유통,인\n민경제부문의호상관계에 여러\n가지변경을준다。\n꾸뚜조브동무는 오월일일\n에가서반듯이 긔술적초안을필\n하여승인을받어야할것인데 이\n에대한 믿음성이 없다고 지\n적하엿다。\n건축사업에서 돈을반듯이\n경제하여야할것을 요구하는몰\n로또브와 쓰딸린동무가 표둔\n⟦제도?⟧를 온⟦홀?⟧받엇다고 꾸뚜\n조브동무가 말하엿다. 우리\n가 만일이전대로 건축한다면\n경제절약에 대하여는 말할것\n도없다。\n우리가 오월일일에 가서\n는 이문제에대하여계획을잡엇\n다는것을 중앙간부와 인민위\n원쏘베트에 통지하여야할책임\n을 가지엇다 이것을타산하여\n야하겟다。\n변강에서 건축사업을진행\n하는82단체중 다만 일곱단체\n가 그래도 건축긔에대하여잘\n준비하엿으며 건축재료로 보\n장되엿다。\n꾸뚜조브동무는 맞으막결\n론에 건축재료를경제하지아니\n하며 도로부설에그구역에없는\n재료들을 쓰어버리려는경향들\n을 표시하는 여러가지례들을\n들엇다。"
+    },
+    {
+      "bbox": [
+        674,
+        3584,
+        280,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "notice",
+      "marks": [],
+      "text": "(2면에서)"
+    },
+    {
+      "bbox": [
+        133,
+        3662,
+        629,
+        829
+      ],
+      "damage": "The left edge is grey and the initial 의 on the last line is weak.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "1932년도원동변강의 발전에\n대한 근본과업들을담과같이정\n하엿읍니다: “공업—운수능력\n과금채굴업을앞으로 최고한도\n로발전시키며 식료부족의퇴치\n를신속히하며,농촌경리원료근\n거지를 확장하며건축재료생산\n을힘있게하며,새탄광들을건축\n하며 새석탄생산구역들을 소\n육하며생산행정을 긔계화하며\n시경리무엇보다도먼저 주택건\n축을 발전시키며 민족구역들\n의 문화건설을 앞으로 더확"
+    },
+    {
+      "bbox": [
+        775,
+        3662,
+        624,
+        113
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "장시키며 이구역들을 경제적\n으로 더튼튼히 할것이다“"
+    },
+    {
+      "bbox": [
+        775,
+        3792,
+        624,
+        111
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "credit",
+      "marks": [],
+      "text": "(변강당간부 정월쁠레눔결정\n에서)"
+    },
+    {
+      "bbox": [
+        774,
+        3917,
+        624,
+        514
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "원동변강집행위원회와 모\n든경제단체들은 1932년도우리\n사업설계를 작성할때에 이방\n향으로 붙어 출발하엿읍니다\n실지적과업으로 넘어가기\n전에 나의책임으로 간단하게\n5년계획의세번채해의 긔초적\n표시점에 대하여 말하겟읍"
+    },
+    {
+      "bbox": [
+        774,
+        4431,
+        139,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "니다。"
+    },
+    {
+      "bbox": [
+        1015,
+        4431,
+        295,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "notice",
+      "marks": [],
+      "text": "(담호에계속)"
+    },
+    {
+      "bbox": [
+        1509,
+        267,
+        1705,
+        421
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "로력분배를옳게하며사업의\n진행을통계, 검렬함으로써결점을\n제 때 에 퇴 치 하 라"
+    },
+    {
+      "bbox": [
+        1415,
+        729,
+        1255,
+        107
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "본사를방문한리찬식동무의담화"
+    },
+    {
+      "bbox": [
+        1417,
+        840,
+        1224,
+        234
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "금번원동변강쏘베트쁠레눔에출석하엿던 체\n르니곱까구역대표 리찬식동무는본사를 방문하\n고다음과같이 담화를하엿다:"
+    },
+    {
+      "bbox": [
+        1410,
+        1082,
+        627,
+        2705
+      ],
+      "damage": "A light horizontal band across the column between lines 24 and 25 touches the upper strokes of the latter.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "우리구역에는 6개의고려\n인꼴호즈가있읍니다 이6개의\n꼴호즈는 전구역고려인농호—\n90%를 망라한 단합경리로서\n년래로 문제중에있던 토지는\n금년에와서야 원만한해결을얻\n엇읍니다 이지대에는 긔술적\n작물인 벼농작과 또는 목축\n업발전에도 가장적당합니다그\n러나 교통이좀불편한것이 유\n감됩니다 어느때보담도 병원\n이다만구역긔관의 소재지에만\n있는까닭에 병자의치료를 교\n통상관계로 제때에못하게되니\n더욱유감으로 생각하는바이올\n시다마는 우리농촌들의 교통\n상관계는 멀지아니한 장래에\n도로수축과함게 자동차의 통\n행이있을것이니 도모지문제가\n되지아니합니다。\n전구역을통하여 고려인부\n분에서 준비된일군이3—40%\n밖에없으니 일군부족을 얼마\n던지늣기는바이올시다 그리하\n여서 각개꼴호즈에서는 일군\n양성문제를 중요하게세우면서\n우수한공격대원 남녀로력대를\n학교에루 강습에루 파견하엿\n으며앞으로도 더많이파견하기\n로합니다\n경제형편은 로시아인꼴호\n즈들에 비준하여서 어방없이\n낙후되엿읍니다 그원인은 꼴\n호즈조직시긔에 회원들로붙어\n집산된 물질원천이 적엇으며\n아직도농학상긔술이 약하며또\n는부업—목축, 과포,양금, 양\n봉등에 넘으나 등한시하는까\n닭이올시다 더구나 전구역을\n통하여 수의가없는관계로 목\n축업정리에 적지아니한지장을\n주는것이올시다\n문화정도는 문맹자가 아\n직도30%가되며 문화긔관의설\n치가 원만치못하며 더구나꼴\n호즈청년학교건축이 당면문제\n로되고있읍니다 그러나 내가\n소속된꼼문나 „엔겔쓰“ 에 한\n하여서는 문맹자가 다만7명\n뿐이올시다"
+    },
+    {
+      "bbox": [
+        1412,
+        3790,
+        623,
+        97
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "headline",
+      "marks": [],
+      "text": "꼼문나 „엔겔쓰“ 의 생산\n계획과파종준비:"
+    },
+    {
+      "bbox": [
+        1409,
+        3888,
+        625,
+        599
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "우리꼼문나는 로력자66명\n으로 286, 50겍따르의 파종을\n계획합니다 이에대한준비사업\n은사월1일전에 종곡선택, 긔\n계수선, 긔타각부문을 통하여\n서원만히 실현되엿읍니다 그\n러나 작년의 자연재앙으로인\n하여 식료가부족되는것이문제\n인데 금번에긔위밧던 거름이\n니변강긔관에 후원을요구하여\n보려고하는중이올시다 꼼문나"
+    },
+    {
+      "bbox": [
+        2045,
+        1082,
+        626,
+        2452
+      ],
+      "damage": "A round grey blot follows 하엿다 on line 25. The strokes in the block before 절 near the foot run together.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦긴?⟧",
+          "offset": 664
+        }
+      ],
+      "text": "의 경리로는 마—20, 소—47,\n도야지—33, 닭—111수가있으\n며꿀벌—67통이있읍니다 앞으\n로양봉업을대대적으로 확장하\n기로계획입니다\n로력조직은 꼼우나의총로\n력자를9개의브리가드로, 조직\n하고서 이들농업—4,목축1,건\n축—1, 아동교양 (탁아소, 아\n동공원) 1, 사무실 1, 긔타부\n업—1식 배속식이여 각각고\n정한책임을 맡이엿읍니다 그\n리고 이로력자중에서 4명을농\n업긔술학교에루 파송하기로예\n정하엿읍니다\n마즈막으로 긔자로 붙어\n『동무가 꼼문나에서 무슨책\n임으로 일을하십니까?』 물음\n에 리찬식동무는 책임이 넘\n우나 과한듯한 안색으로 나\n는: 1, 촌쏘베트회장, 2,벽신\n문주필, 3, 공청회지도원, 4\n꼼우나회장, 5, 경리부장, 6\n재무, 7, 양봉주임등책임으로\n일을합니다고하엿다\n꼼우나 „엔겔쓰“ 에서 책\n임분담을 옳게하지 못한것을\n이에증명할수있다 한사람에게\n중요한책임을 여러가지를맡이\n엇다면 그의실행할가능을생각\n지못한것이니 책임감이없는일\n을 퇴치하는방면에 힘쓰지아\n닌것이다 지금불어는 이런결\n함을 없이하여야되며 꼼무나\n의 조직—경제를 튼튼이하며\n수확고향상에 주력하며 부업\n을확장하며 로력조직을 옳은\n데샷제로하는동시에 녀자로력\n을100%로리용하며 쓰딸린동\n무의여섯가지훈시를 꾸준히실\n행하며 17차당 꼰페렌치야의\n결정을 군중화시키며 특히변\n강오년계획행진에 들어서서발\n맞후어 나가기로 ⟦긴?⟧절히부탁\n한다。"
+    },
+    {
+      "bbox": [
+        2156,
+        3535,
+        512,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "byline",
+      "marks": [],
+      "text": "„선봉“ 농촌경리부에서"
+    },
+    {
+      "bbox": [
+        2078,
+        3622,
+        560,
+        168
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "headline",
+      "marks": [],
+      "text": "파종준비에서상받\n은꼴호즈"
+    },
+    {
+      "bbox": [
+        2074,
+        3793,
+        565,
+        621
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "한까이구역 모로좁까\n«아츰놀»꼴호즈는 춘긔파종\n준비사업에서 그당국자들의\n민활한 주선과일반회원들의\n공격적 활동으로정치—경제\n적으로가장중요한파종준비\n깜빠니야를 제때에원만히실\n현하엿음으로구역꼴호즈동\n맹으로붙어75원의상을받고\n일반로력자들은파종 에서도\n이와같은상을받기로 맹세하"
+    },
+    {
+      "bbox": [
+        2073,
+        4414,
+        107,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "엿다"
+    },
+    {
+      "bbox": [
+        2282,
+        4414,
+        251,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "byline",
+      "marks": [],
+      "text": "(모로좁까)"
+    },
+    {
+      "bbox": [
+        2711,
+        729,
+        549,
+        195
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "headline",
+      "marks": [],
+      "text": "우경긔변주의\n적쏩호즈당국"
+    },
+    {
+      "bbox": [
+        2683,
+        925,
+        626,
+        1671
+      ],
+      "damage": "Dark mottling along the right edge affects the ends of the first two numbered items. The type between 심중 and 검렬 in item four is smeared.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "소왕령시내에있는 수농쏩\n호즈당국자들은 32년도 춘긔\n파종계획을 자연발전에 방임\n하고있다\n1. 32년도생산설계를. 지\n금까지 군중화시키지못하엿으\n며 더구나 각우차쓰트까책임\n자들까지도 설계를알지못함으\n로 로동자들과의계약체결을못\n하고있으며\n2. 파종시긔가 당면하는\n지금까지도 파종준비사업이시\n작되지못하엿으며\n3. 녀자로력을 리용하는\n데보장조건이되는 탁아소, 공\n동식당등 설치에대한 준비도\n전혀없으며\n4. 31년도결정이있음에도\n불구하고 아직까지 각우차쓰\n트까에 떡굽는 뻬치까를 설치\n하여주지못하엿음으로 로력자\n들의 식료에적지아니한 불평\n을주는동시에 로력에까지 많\n은지장을주는것이다\n이와같은 쏩호즈당국자들\n의게 시당간부, 로농검사부,\n직업동맹 긔타해당한긔관에서\n는 신속한긔한에 심중한검렬\n이있으며 그를처벌하는동시에\n쏩호즈의 혼돈된내부를 정돈\n하면서 파종준비를 볼셰비크\n적동원으로 속도를높이여 파\n종계획을 제때에 성과있게진"
+    },
+    {
+      "bbox": [
+        2683,
+        2589,
+        377,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "body",
+      "marks": [],
+      "text": "행하게하여야된다"
+    },
+    {
+      "bbox": [
+        3086,
+        2596,
+        199,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "byline",
+      "marks": [],
+      "text": "(봄파종)"
+    },
+    {
+      "bbox": [
+        2752,
+        2689,
+        496,
+        154
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "headline",
+      "marks": [],
+      "text": "파종지면을아니\n주는구역토지부"
+    },
+    {
+      "bbox": [
+        2681,
+        2844,
+        627,
+        1586
+      ],
+      "damage": "Pale patches on the right weaken the type before 70 and parts of the line ending 하며.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "수청구역 토지부당국은파\n종시긔가 당면한지금까지 각\n꼴호즈밋개인농호들에게 파종\n지면을 해결하여주지아니함으\n로 파종준비사업에지장을주고\n있다 이제그실례을들면: 선영\n동 『별』 꼴호즈에는 생산계획\n에비준하여 부족되는 파종지\n면—논40,륙전61겍따르이며중\n거우촌에거주하는 개인경리98\n호에는 파종지면이 전무없음\n으로 아직도 파종준비를못하\n게하엿다 이반면에는 청실촌\n에거주하는 5호의빈농에게 70\n겍따르파종지면을 주엇으니구\n역토지부책임자들은 자긔들의\n사업에서 해독을실습하고있는\n것이다\n구역당간부,구역집행위원\n회,로농검사부에서는이토지부\n의내부와사업을 엄중하게주목\n하고상당한 처치가있어야하며\n앞으로 토지부의사업을 계획\n적으로하게하며 또는그사업진\n행에서 통계,검렬이 제때에있\n게함으로써 이런모순이 다시\n없어야되며 위선 아직도 파종\n지면이없는 꼴호즈, 개인농호\n에게 토지를적당히주어서 파\n종계획이 파탄되지말게하여야"
+    },
+    {
+      "bbox": [
+        2682,
+        4430,
+        148,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "되겟다"
+    },
+    {
+      "bbox": [
+        2839,
+        4430,
+        469,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "byline",
+      "marks": [],
+      "text": "(선봉특파원—박영권)"
+    }
+  ],
+  "sha256": "ec95c8816da92a941bfd811b419eec21cc500b61807da45c15aadec60ac4c4bb",
+  "source": "seonbong/1932.04.12-3.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3559
+}

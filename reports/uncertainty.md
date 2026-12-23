@@ -3179,6 +3179,35 @@ Dark losses along the top and right edges lie outside the type. A horizontal fol
 - [r17 · line 49 · ⟦5?⟧](../viewer/index.html#seonbong-1932-04-12-2/r17/4) `우리가반듯이 석탄2⟦5?⟧밀리`
 - [r17 · line 61 · ⟦이?⟧](../viewer/index.html#seonbong-1932-04-12-2/r17/5) `시키는 일이 없⟦이?⟧는 성과있`
 
+## Seonbong · 1932-04-12 · file page 3
+
+Irregular pale area above the date, tears extending inward from the left, and dark losses at the outer right edge. The bottom margin below the columns is mottled.
+
+**r02** The upper stroke of 二 immediately before 일 is very faint in the date.
+
+**r04** The left edge of the 5 in 50 is pale compared with the adjacent 0.
+
+**r08** The hundreds digit before 00 on line 7 is incomplete on the left. A branching crack in the darkened lower left crosses 자긔 and the following word on line 23 and runs down through the start of the next two lines. A further break nearly erases the block before the circle on line 47.
+
+- [r08 · line 7 · ⟦5?⟧](../viewer/index.html#seonbong-1932-04-12-3/r08/1) `면 1932년도에는 투자액⟦5?⟧00`
+- [r08 · line 23 · ⟦힘?⟧](../viewer/index.html#seonbong-1932-04-12-3/r08/2) `자긔⟦힘?⟧으로 준비하여야할필요`
+- [r08 · line 47 · ⟦다?⟧](../viewer/index.html#seonbong-1932-04-12-3/r08/3) `이⟦다?⟧。`
+**r09** A dark streak near the left rule obliterates parts of the first two blocks on line 30 and runs down into the following lines. The middle of the same line is unevenly inked.
+
+- [r09 · line 30 · ⟦제도?⟧](../viewer/index.html#seonbong-1932-04-12-3/r09/1) `⟦제도?⟧를 온⟦홀?⟧받엇다고 꾸뚜`
+- [r09 · line 30 · ⟦홀?⟧](../viewer/index.html#seonbong-1932-04-12-3/r09/2) `⟦제도?⟧를 온⟦홀?⟧받엇다고 꾸뚜`
+**r11** The left edge is grey and the initial 의 on the last line is weak.
+
+**r20** A light horizontal band across the column between lines 24 and 25 touches the upper strokes of the latter.
+
+**r23** A round grey blot follows 하엿다 on line 25. The strokes in the block before 절 near the foot run together.
+
+- [r23 · line 44 · ⟦긴?⟧](../viewer/index.html#seonbong-1932-04-12-3/r23/1) `맞후어 나가기로 ⟦긴?⟧절히부탁`
+**r30** Dark mottling along the right edge affects the ends of the first two numbered items. The type between 심중 and 검렬 in item four is smeared.
+
+**r34** Pale patches on the right weaken the type before 70 and parts of the line ending 하며.
+
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
