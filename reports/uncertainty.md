@@ -5610,6 +5610,32 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r32 · line 1 · ⟦씰?⟧](../viewer/index.html#lenin_kichi-1952-01-30-2/r32/1) `—리 와⟦씰?⟧리—`
 
+## Lenin Kichi · 1952-01-30 · file page 3
+
+**r07** Speckling and heavy ink run down the left edge. A black splash covers the block before 손으로 on line 14. Another crosses the first two blocks before 여서는 on line 30 and touches the start of line 31.
+
+- [r07 · line 2 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-01-30-3/r07/1) `양⟦에?⟧루 즉 거기에루 들어가는`
+- [r07 · line 14 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-30-3/r07/2) `⟦?⟧ 손으로 부드럽게 만든다.`
+- [r07 · line 30 · ⟦위하?⟧](../viewer/index.html#lenin_kichi-1952-01-30-3/r07/3) `⟦위하?⟧여서는 보통으로는 아해`
+**r08** Scattered dropout and dark flecks affect the leftmost type, especially at 숨 and 물.
+
+**r10** A diagonal streak reaches the start of line 4. A dense blot with a long tail obscures the opening block before 계에서 on line 25 and reaches 항 below.
+
+- [r10 · line 25 · ⟦세?⟧](../viewer/index.html#lenin_kichi-1952-01-30-3/r10/1) `⟦세?⟧계에서 다섯재로가는 대양`
+**r11** The vowel strokes of the last blocks of lines 1 and 30 run together.
+
+- [r11 · line 1 · ⟦엿?⟧](../viewer/index.html#lenin_kichi-1952-01-30-3/r11/1) `가 제국주의의 주요 바사이⟦엿?⟧`
+- [r11 · line 30 · ⟦엿?⟧](../viewer/index.html#lenin_kichi-1952-01-30-3/r11/2) `우리를 둘려싼것이 아니⟦엿?⟧`
+**r12** The upper strokes of the first block after 를 on line 10 are broken and uneven.
+
+- [r12 · line 10 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-30-3/r12/1) `를 ⟦따?⟧라다니엿다.`
+**r17** The lower strokes of the block immediately before 어 on line 9 are thick and partly joined.
+
+- [r17 · line 9 · ⟦밎?⟧](../viewer/index.html#lenin_kichi-1952-01-30-3/r17/1) `성의 주문을 ⟦밎?⟧어 실행하지못`
+**r20** The leading figure before 273명 on line 11 is reduced to two short fragments.
+
+- [r20 · line 11 · ⟦1?⟧](../viewer/index.html#lenin_kichi-1952-01-30-3/r20/1) `⟦1?⟧273명, 농민 632명, 상업계`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

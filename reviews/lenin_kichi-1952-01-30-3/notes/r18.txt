@@ -1,0 +1,1 @@
+L2 there is white space between the round part of ㅎ and the low horizontal, giving 희. L6 the narrow stroke and separate dot after 랴 are rendered ! in line with r12 and r16.
