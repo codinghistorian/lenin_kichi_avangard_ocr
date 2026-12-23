@@ -3124,6 +3124,35 @@ Dark losses along the top and right edges lie outside the type. A horizontal fol
 
 - [r40 · line 1 · ⟦49?⟧](../viewer/index.html#seonbong-1932-04-10-4/r40/1) `N ⟦49?⟧`
 
+## Seonbong · 1932-04-12 · file page 1
+
+**r13** A diagonal crease crosses the second paragraph, erasing type after 시긔에 and weakening the lines below. A black nick crosses the start of the 8밀리온 line. Several numerals in the last line have only fragments of upright strokes.
+
+- [r13 · line 7 · ⟦가?⟧](../viewer/index.html#seonbong-1932-04-12-1/r13/1) `을 밀어⟦가?⟧며 앞서가기위하엿`
+- [r13 · line 12 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-12-1/r13/2) `비하는시긔에⟦…⟧, ⟦과연?⟧ 우리는`
+- [r13 · line 12 · ⟦과연?⟧](../viewer/index.html#seonbong-1932-04-12-1/r13/3) `비하는시긔에⟦…⟧, ⟦과연?⟧ 우리는`
+- [r13 · line 20 · ⟦찌?⟧](../viewer/index.html#seonbong-1932-04-12-1/r13/4) `렌⟦찌?⟧야의 변강에 대한근본지`
+- [r13 · line 21 · ⟦전로?⟧](../viewer/index.html#seonbong-1932-04-12-1/r13/5) `령과 ⟦전로?⟧중앙집행위원회 두`
+- [r13 · line 22 · ⟦째쎄씨야?⟧](../viewer/index.html#seonbong-1932-04-12-1/r13/6) `⟦째쎄씨야?⟧의 결정에의지하야꼬미`
+- [r13 · line 40 · ⟦획?⟧](../viewer/index.html#seonbong-1932-04-12-1/r13/7) `⟦획?⟧—8밀리온방을 훨신초월하`
+- [r13 · line 46 · ⟦1932?⟧](../viewer/index.html#seonbong-1932-04-12-1/r13/8) `은 ⟦1932?⟧년도계획—⟦5?⟧밀리온 5백`
+- [r13 · line 46 · ⟦5?⟧](../viewer/index.html#seonbong-1932-04-12-1/r13/9) `은 ⟦1932?⟧년도계획—⟦5?⟧밀리온 5백`
+**r14** A horizontal pale band cuts through the paragraph beginning 이상에. Ink spreads over the block after 완전.
+
+- [r14 · line 24 · ⟦히?⟧](../viewer/index.html#seonbong-1932-04-12-1/r14/1) `를 완전⟦히?⟧전취하려면둘재오년`
+**r20** A horizontal light fold crosses the line beginning 쟁에서. A slanting white cut passes through the first character of the last line.
+
+- [r20 · line 2 · ⟦일동?⟧](../viewer/index.html#seonbong-1932-04-12-1/r20/1) `내 동양부의로동자⟦일동?⟧은 둘`
+- [r20 · line 64 · ⟦삼?⟧](../viewer/index.html#seonbong-1932-04-12-1/r20/2) `⟦삼?⟧게뻬우인쇄소내동양부,뽀씨`
+**r27** An irregular dark patch at the left edge covers the first character of lines 27 and 28 and touches the next type.
+
+- [r27 · line 27 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-12-1/r27/1) `⟦?⟧소로동자들의선언을 볼셰비`
+- [r27 · line 28 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-12-1/r27/2) `⟦?⟧적으로받으며 그들의 의견`
+**r37** Ink fills the lower strokes of the middle and last name blocks and joins the final block to the dash.
+
+- [r37 · line 1 · ⟦쵸?⟧](../viewer/index.html#seonbong-1932-04-12-1/r37/1) `—쁘세니⟦쵸?⟧니⟦꼽?⟧—`
+- [r37 · line 1 · ⟦꼽?⟧](../viewer/index.html#seonbong-1932-04-12-1/r37/2) `—쁘세니⟦쵸?⟧니⟦꼽?⟧—`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
