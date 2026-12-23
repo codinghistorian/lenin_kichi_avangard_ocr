@@ -1,0 +1,635 @@
+{
+  "counts": {
+    "a": 34,
+    "b": 34,
+    "disputed": 19,
+    "final": 34,
+    "nontext": 0,
+    "paired": 34,
+    "spans": 8,
+    "tentative": 17,
+    "text": 34
+  },
+  "date": "1932-04-18",
+  "frame": 1,
+  "git_blob": "63d30227fd782093b986ae19749464f3350df6ae",
+  "height": 4742,
+  "id": "seonbong-1932-04-18-2",
+  "image": "reviewed/seonbong-1932-04-18-2.png",
+  "image_sha256": "4ecf1195fa834fb19e02bf8c1a30efed992274aa40cc293b302cc8e7e433b5a7",
+  "page": 2,
+  "page_note": "",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        315,
+        172,
+        461,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "一九三二년四월一八일"
+    },
+    {
+      "bbox": [
+        1745,
+        171,
+        282,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "선 봉"
+    },
+    {
+      "bbox": [
+        2590,
+        170,
+        350,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "53 (제七三八호)"
+    },
+    {
+      "bbox": [
+        3126,
+        173,
+        126,
+        45
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "—2—"
+    },
+    {
+      "bbox": [
+        276,
+        258,
+        1799,
+        312
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "원동변강의경제및문화건설에대한원동변강집\n행위원회 보고에의지한전로집행위원회제2차\n쎄씨야의 결정을실제화시킴에대하여"
+    },
+    {
+      "bbox": [
+        468,
+        596,
+        1396,
+        159
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "1932년4월3일변강집행위원회제삼차쁠레눔에\n아·이·뿌쩬꼬동무가한보고"
+    },
+    {
+      "bbox": [
+        375,
+        759,
+        345,
+        80
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "주택시경리"
+    },
+    {
+      "bbox": [
+        230,
+        845,
+        629,
+        3661
+      ],
+      "damage": "Black spot over two blocks between 및 and 도시 on line 43. Pale diagonal band weakens the lines on either side.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦보?⟧",
+          "offset": 293
+        },
+        {
+          "mark": "⟦기타?⟧",
+          "offset": 633
+        },
+        {
+          "mark": "⟦계?⟧",
+          "offset": 685
+        }
+      ],
+      "text": "시경리에 관한문제에 대\n한 보고가 특별히 있겟기때문\n에 나는 이문제에 대하여 자\n서하게 말하지아니하겟읍니다\n나는 다만이 쎄씨야의결\n정이 원동변강에 모든로력대\n중들과 과학—긔술일군들을위\n하여 특별히 큰 의의를 가지\n엿다는것을 지적하겟읍니다。\n쎄씨야는 이일에 예산표\n이상 30밀리온 루블리를 지불\n하기로 결정하엿나니 이결정\n은 우연적으로 된결정인것이\n아니라 이것은당과 쏘베트주\n권의 지도기관에서 엄밀하게\n생각한 결정입니다。\n지금 우리가 반듯이이사\n업부분에 엄중한 주의를돌리\n여야·할것이며 하바롭쓰크，\n해삼과 또는 수정，알쫌，기\n⟦보?⟧지등 새로건설되는 도시와\n신속히장성되며 생산중앙으로\n변경되는 커다로동자구역들에\n있는 로력자들의 생활형편을\n향상시키여야 하겟읍니다。예\n산표에 의한 시 경리의요구에\n은행대차를더주는것이니 18밀\n리온 루블리를지불하엿읍니다\n이밖에 중앙간부와 인민\n위원쏘베트의 결정에 의하여\n1932—33년도에 해삼과 하바\n롭쓰크에 과학적일군들과 전\n문긔술자들을 위하여 백명식\n거주할수있는 집 셋을반듯이\n건축하게됩니다。\n우리앞에는 이투자액을원\n만히 리용하여야 할과업이서\n고 있는것이니 시쏘베트들과\n구역집행위원회들이 이투자액\n을 잘리용 하여야할것을 우리\n가 엄중하게 요구하겟다는것\n을 긔억하게합시다。 작년도에\n해삼，하바롭쓰크및 ⟦기타?⟧도시\n들에서 시경리 건설에 지불한\n재정을 리용하지못하엿다면—\n이것은 사업이 방만적 관⟦계?⟧를\n가지엿든 결과입니다。\n벌서첫크와로따르와 둘재\n크와로따르초거름어 시경리부\n들은 시쏘베트의 지도아래에\n서 반듯이 큰힘을다하여야할\n것이며 주택및 시경리에대한\n강령을 실현하기 위하여 투쟁\n하여야 하겟읍니다。지금부터\n이사업에 착수하여야할것이며\n반듯이 벽돌，뚜크들을 자기\n힘으로 준비함에대한 계획을\n실현하기 위하여 투쟁하여야\n할것이며 운수사업을 조직하\n며，로동자들을 모집하며，기\n타여러가지 대책들을 취하여\n야하겟읍니다。\n이런관계에 있어 특히 하\n바롭쓰크에서는 이일이 잘되\n여나아가지 못합니다。그런까\n닭에 여기에서는 건축사업에\n매우약하게 준비되여 있음을\n말합니다。\n하바롭쓰크 시쏘베트들은"
+    },
+    {
+      "bbox": [
+        859,
+        753,
+        625,
+        910
+      ],
+      "damage": "Heavy ink fills the start of 쎅 before 치야.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "로동자 군중을 동원하며 건축\n사업에 쁘롤레따르 새군중을\n끄을어들이는일에 큰자발성과\n창발력을 나타내여야할것이며\n건축사업에대한진행을 감시할\n상당한 검렬사업을 조직하여\n야할것입니다。\n이모든과업들을 모든시쏘\n베트，구역집행위원회와 현집\n행위원회들의 사업에있어 매\n우 중요한것입니다。\n시쏘베트들은 반듯이 시\n경리의 각부문에 로력대중，\n첫차례로 시경리 쎅치야와쏘\n베트 데뿌따트들은열성있게실\n지적으로 참가 시키도록 자기\n사업을 개조하여야하겟읍니다"
+    },
+    {
+      "bbox": [
+        931,
+        1664,
+        493,
+        155
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "문화건설에대한\n문제들"
+    },
+    {
+      "bbox": [
+        859,
+        1819,
+        627,
+        2681
+      ],
+      "damage": "Pale crease through the lines around 8—11. A black spot touches 업 at the left before the indented 북방 paragraph.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "쎄씨야결정서에국민교육，\n일반적으로 문화혁명에대한문\n제가 큰자리를 차지하엿읍니\n다。 이것이 매우 옳은것이며\n이부분에서 우리에게는 적지\n아니한 요구가있읍니다。\n변강은 혁명후 지나간몇\n해동안에 문화건설사업에서적\n지아니한 여러가지성과들을가\n지엿읍니다。이성과들은8—11\n세되는 아동들의 전반적의무\n교육을 실시하엿으며 학교교\n육을 공예화시키는것으로 표\n현됩니다。 고려，중국，우크\n라인나，북방민족들에게 대한\n문화상수웅을 향상시키는일에\n서 많은성과들을 가지엿읍니\n다。중등 및 고급학교와，끼\n노，라지오통신이 장성되며성\n년자 70%까지 학업에 망라시\n키엿읍니다。\n1932년도에 251.546명의\n아동이공부하는것이니 1931년\n도에 비하여 34.390명이 더학\n업에 망라되엿읍니다。\n북방민족들가운데서 전반\n적 의무교육을 실시하는일이\n특별히 큰의의를가집니다。\n1931년도에 95개소의 학교에\n서 3.670명이 공부하엿는것이\n니 1932년도에는반듯이 7.130\n명 즉 8—10세된 아동—100%\n를 다 학교에 망라시키여야하\n겟읍니다。\n고급학교에대하여는 도시\n와 로동자구역에서 7년제의무\n교육실시를 완성하고 1932년\n도에 우리는 농촌에서의 7년\n제의무교육실시에 착수하는것\n이니 이것을 하기위하여 학생\n수효가 20천까지 니르게함으\n로 두배가 장성되게할것입니\n다。이중에는고려학생이2.700\n명이든 대신에 7천명，중국학\n생이 20명이든 대신에 80명，\n유태인학생이 115명이든 대신\n에 250명，우크라인나학생이\n870명이든 대신에 3천명이 되\n여야 할것이다。\n1932년도에 모든 학령전"
+    },
+    {
+      "bbox": [
+        1491,
+        752,
+        618,
+        3744
+      ],
+      "damage": "Horizontal fold across 근본삼아 and the final block of 인도하던.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "아동들을 전반적으로 학업에\n망라시킬 작정으로 아동공원\n을 확장시키기로 예정하엿읍\n니다。\n국민교육에 대한사업에있\n어 특히 학교들을 특별한학교\n집，공예화교육에 관한용품으\n로 보장함에 대한 여러가지\n중대한 결점들이 있읍니다。\n종람소，도서관 사업도 만족\n치못하게 되여나아갑니다。\n최근두해동안에 오아서종\n람소，구락부가 전체 20개소\n가 장성되엿읍니다。\n문화전선 (이것을 쁠레눔\n에서 특히지적하여야할것입니\n다)—이것 3혹 2전선이라하엿\n읍니다만은 나는말하기를: 문\n화 전선은—변강 공업화와 유\n일전이라 합니다。 동무들이\n지방에서 과업을 둘재혹은 셋\n재에 한계하여 문화부문은네\n번재자리에 놓으려고 시험한\n다면 이것은 확실한 긔변주의\n라 할수밖에없읍니다。왜그런\n고하면 특히 원동변강은이전\n제정시대에 있어 학교라고도\n시 57개소밖에 더 없엇던것이\n며 더군다나 북방소수민족들\n에게 대하여는 아모 교육적사\n업을 시설치 안이하고 착취를\n근본삼아 암흑으로 인도하던\n이지대에 있는것만치 원동변\n강은 이제앞으로 문화사업을\n더 힘써 하여야 되겟는까닭이\n라합니다。\n1932년도에 변강내 로력\n대중에게 확실한 문화상수웅\n을 하여주는 방면에서 결정적\n전환을 니르키어야 할것이니\n이와 련쇄하여 종람소는 1931\n년도에 47개소이든대신에 988\n개소까지 확장할것입니다。모\n든 긔업소들과꼴호즈에서는반\n듯이 붉은구석이 있어야할것\n이며；32년도에 원동변강에19\n개소의사회주의적 문화관을징\n을것이며 변강에 쏘베트화된\n십주년긔념전으로 변강내의성\n년자들로하야곰 대체적으로문\n맹자들이없게할것입니다\n학령전 아동들이나 학령\n전 아동들에게 성년된 인민을\n전반적 의무교육에 망라식힐\n과업해결에는 교육계의 일군\n들을 준비식히며 거듭준비식\n힐일이 요구되는것입니다。\n1932년도에 8625명의 일\n군들을 준비하여야 할것이니\n이중에서 교원이 3775명인데\n우크라이나학교교원—1042명，\n고려학교교원—370，중국학교\n교원—40명，유태인학교교원—\n40명，북방민족학교교원—231\n명이될것입니다。이밖에 학령\n전 아동들의 교육자들이—\n4100명이될것이며 종람소일군\n이—750명이 될것입니다。\n일군양성이나 거듭양성하\n는사업외에 전반문화사업자들\n을 다시강습을 시키여 전문적\n문화긔술을 향상시키기로 예"
+    },
+    {
+      "bbox": [
+        2126,
+        3276,
+        620,
+        1216
+      ],
+      "damage": "Almost all of the second digit after 소학교 is washed out.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦7?⟧",
+          "offset": 202
+        }
+      ],
+      "text": "정입니다。\n문화건설에 대한 방면으\n로 제일약한 자리를 차지하고\n있는것은 학교집들을 별로징\n어주지안이한것이외다。 사실\n상 최근 몇해동안에는 원동변\n강에서 학교집건축사업에 참\n말 불만족하게 정신을돌리엿\n읍니다。그러므로 1932년도는\n학교집건축에대하야 개혁의해\n가 되여야할것이외다。그리고\n학교건설에 10밀리온 루블리\n이상을 지출하는데 그중으로\n서 68개소의 소학교，1⟦7?⟧개소\n의 아동공원，4개소의 구락부\n을 건축하기로 하엿으며 또는\n문화관과농민관을 징기로예산\n입니다。1932년도에 지방예산\n표로 문화건설에 많은 재정을\n지불하는 것이니 1931년도에\n23.533.5천루블리를 지불하엿\n든대신에 37.881.800루블리를\n지불합니다。\n원동변강에 쏘베트주권이"
+    },
+    {
+      "bbox": [
+        2756,
+        3276,
+        624,
+        1212
+      ],
+      "damage": "The diagonal white edge cuts off the end of the first line. The next several lines are gray and rubbed.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦각?⟧",
+          "offset": 12
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 16
+        },
+        {
+          "mark": "⟦결승?⟧",
+          "offset": 359
+        }
+      ],
+      "text": "수립된 십주년긔념때에는⟦각?⟧⟦…⟧\n촌쏘베트에 일을 잘하는종람\n소들을 조직하여야할것이며긔\n업소와 새로건축처소에는—전\n문적 일군이있는 붉은구석을\n조직하여야할것이며 또는 적\n어도 구역에 2개소의 도서관\n을 조직하여야할것이며 가장\n큰긔업소들에서는 전반적으로\n라지오회와 활동사진관 화를\n시키여야 할것이다。\n국민—교육긔관들은 시쏘\n베트나 구역집행위원회와 함\n께 토의하야둘재오년계획에학\n교건설사업설계안을 작성하되\n1935년도에가서는 전 변강내\n에 학교사업에라던가 또는성\n인문화사업에 대하면 구락부\n나 문화관이나 활동사진관이\n나 도서관등에 대한 집들을\n상당하게 배부하여줄것을 타\n산하며 특히 민족적현이나 구\n역에대하여서는더욱히 주력하\n야서 문화혁명사업이 ⟦결승?⟧적\n으로전진하게할것이외다。"
+    },
+    {
+      "bbox": [
+        2875,
+        287,
+        217,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "header",
+      "marks": [],
+      "text": "국 방"
+    },
+    {
+      "bbox": [
+        2149,
+        385,
+        1176,
+        164
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "쎄쎄쎄르의국방을튼튼히하는것이사회\n주의적산업건설에한부문이된다"
+    },
+    {
+      "bbox": [
+        2290,
+        584,
+        895,
+        80
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "사회주의적비기에대답하라！"
+    },
+    {
+      "bbox": [
+        2122,
+        669,
+        618,
+        464
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "우ㅅ수이푼구역 홍리성공\n청회야체이까에서는 쏘베트동\n맹의 국방사업을위하여 각방\n면으로 (의연，연극등) 활동한\n결과에 비행긔 „고려인 로동\n자“ 건조비 100원，비행긔 „레\n닌“ 건조비 50원，붉은함대후\n원금 80원을 그의 해당한예금\n통장에루 보내고홍리성 공청"
+    },
+    {
+      "bbox": [
+        2752,
+        669,
+        622,
+        411
+      ],
+      "damage": "Lower part of the block after 신 is broken.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦김?⟧",
+          "offset": 64
+        }
+      ],
+      "text": "회원들은 파종전선에 죄다주\n력대원이 되기로 굳게맹서하\n면서 본구역 제일대선재，제이\n대전재，당화령，양현동，소풍\n동，신⟦김?⟧동공청회야체이까들을\n사회주의적비기에부르나니 오\n월일일전으로 „선봉“을 통하여\n볼세위끼적 대답을달라고 말"
+    },
+    {
+      "bbox": [
+        2752,
+        1080,
+        132,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "한다。"
+    },
+    {
+      "bbox": [
+        2929,
+        1080,
+        426,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "byline",
+      "marks": [],
+      "text": "홍리성 공청회에서"
+    },
+    {
+      "bbox": [
+        2298,
+        1173,
+        1005,
+        105
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "두오쏘사업을소생시키라"
+    },
+    {
+      "bbox": [
+        2122,
+        1282,
+        620,
+        728
+      ],
+      "damage": "Dark ink merges the strokes following 있는 on the bottom line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦때?⟧",
+          "offset": 199
+        },
+        {
+          "mark": "⟦제?⟧",
+          "offset": 208
+        }
+      ],
+      "text": "그로제꼽으구역 오쏘아비\n야힘간부는 그구역내 고려인\n오쏘야체이까에 구체적지도를\n주지안엇다。창신리，동흥평오\n쏘단체들은 작년이후로 회의\n한번도 하지않고 더구나 군사\n화에대한 사업을 닞어바리고\n있으나 구역오쏘간부에서는아\n모지시도 없이 그들의 자발적\n열성만 기다리고있는것이다。\n지금국제정세가 긴장하여가는\n동시에 우리쏘베트동맹의 로\n력군중은 국방을튼튼히할 임\n무가있는⟦때?⟧ 이와같이⟦제?⟧도없는"
+    },
+    {
+      "bbox": [
+        2754,
+        1282,
+        622,
+        673
+      ],
+      "damage": "White loss cuts across the right ends of lines 9–12. A diagonal crack crosses the last line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 133
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 146
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 160
+        },
+        {
+          "mark": "⟦오?⟧",
+          "offset": 176
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 180
+        }
+      ],
+      "text": "구역긔관 실행없는지방단체들\n은 엄중한 비판을 받아야되겟\n다 이상에말한두오쏘단체들은\n군사상 긔술을 배호며 세계혁\n명 연구크루수크를 열고 거긔\n에 로력군중을 끄어들이며 보\n고와 또는 선동사업을 계속하\n여야되겟다 그뿐만아니라 우\n리는 사격련습，⟦…⟧\n들을 일상적으로 ⟦…⟧\n행긔 „고려인로동자⟦…⟧\n모집에 군중적동원이 있⟦오?⟧⟦…⟧\n구역긔관과의 밀접한 련락이"
+    },
+    {
+      "bbox": [
+        2754,
+        1955,
+        307,
+        55
+      ],
+      "damage": "A diagonal crack runs through 야.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "있어야되겟다。"
+    },
+    {
+      "bbox": [
+        3090,
+        1955,
+        290,
+        55
+      ],
+      "damage": "Byline is faint on the dark patch below the tear.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "byline",
+      "marks": [],
+      "text": "그로제꼽에서"
+    },
+    {
+      "bbox": [
+        2250,
+        2039,
+        953,
+        106
+      ],
+      "damage": "Pale stripe through 원금 and the first digit.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "headline",
+      "marks": [],
+      "text": "붉은군대에후원금 100원"
+    },
+    {
+      "bbox": [
+        2125,
+        2146,
+        615,
+        321
+      ],
+      "damage": "Light horizontal band through 조련과 and the right end of the line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "수이푼구역 차거우 문화\n직업회에서는 쏘베트 국방사\n업을 힘있게실현하기위하여그\n지방에있는 로력자로하여곰군\n사상 조련과 화학연구에 주력\n하게하며 붉은군대○○련대에"
+    },
+    {
+      "bbox": [
+        2753,
+        2146,
+        617,
+        269
+      ],
+      "damage": "A black blot covers the top of the type after 주력 and touches the preceding line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦특?⟧",
+          "offset": 60
+        },
+        {
+          "mark": "⟦대?⟧",
+          "offset": 70
+        }
+      ],
+      "text": "후원금 100원을 보내엿으니그\n들의 국방사업에활동하는 열\n성을 다른단체와개인들까지라\n도 다 모범하고오쏘사업에⟦특?⟧\n투적 주력⟦대?⟧가되여야하겟다"
+    },
+    {
+      "bbox": [
+        2950,
+        2415,
+        198,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "byline",
+      "marks": [],
+      "text": "—유혁—"
+    },
+    {
+      "bbox": [
+        2301,
+        2509,
+        852,
+        104
+      ],
+      "damage": "Vertical stain at 사 in the headline.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "headline",
+      "marks": [],
+      "text": "국방사업을닞엇느냐！"
+    },
+    {
+      "bbox": [
+        2126,
+        2613,
+        619,
+        638
+      ],
+      "damage": "Dark mottling crosses the place name and the lines around 1931년도.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦레?⟧",
+          "offset": 8
+        },
+        {
+          "mark": "⟦붙?⟧",
+          "offset": 59
+        },
+        {
+          "mark": "⟦농?⟧",
+          "offset": 72
+        }
+      ],
+      "text": "한까이구역 뿌를⟦레?⟧따리야\n촌 오쏘 야체이까에서는 군사\n화에대한 사업을 닞어바리고\n있다 1931년도 가을⟦붙?⟧어 지금\n까지 총⟦농?⟧이，체조등련습이전\n부없엇으며 국방사업을습한회\n의가 한번도없엇다 오쏘단체\n의 책임자 김하일동무는 회원\n군중에게 군사화 사업을 인도\n하여주지않고 또는 쏘베트동\n맹의 국방을튼튼히하는과업을\n실현하지안엇다 김하일동무는\n빨리반성하라！지금 국제형편"
+    },
+    {
+      "bbox": [
+        2756,
+        2613,
+        618,
+        586
+      ],
+      "damage": "The right half of lines 9 and 10 is rubbed and the white break removes the ends of lines 11 and 12.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦제로붙어?⟧",
+          "offset": 146
+        },
+        {
+          "mark": "⟦급?⟧",
+          "offset": 163
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 167
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 179
+        }
+      ],
+      "text": "이 긴장하니만큼 군사화에대\n한 사업을 더힘있게 실행하여\n야될것이니 위선 사격，체조\n련습도 시작하려니와 까쓰방\n어긔를 각개회원들이 다준비\n하며 또는그것을 쓰는방법을\n잘련습하여야되겟다 지방당야\n체이까에서는오쏘단체에 지도\n를주지안엇음으로 이와같은현\n상을 보인것이니 이⟦제로붙어?⟧\n는 지나간 허물을⟦급?⟧⟦…⟧\n여 옳은지도를주⟦…⟧"
+    },
+    {
+      "bbox": [
+        2916,
+        3199,
+        294,
+        52
+      ],
+      "damage": "White loss begins just after 약 and reaches the thick horizontal rule.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 5
+        }
+      ],
+      "text": "긔자— 약⟦…⟧"
+    }
+  ],
+  "sha256": "0892aa6e59f55d4667b6b26df1cfc409957ddcff8a937cc356cf70e6afcbb111",
+  "source": "seonbong/1932.04.18-2.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3568
+}

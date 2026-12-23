@@ -3592,6 +3592,70 @@ Irregular dark losses at the right and bottom edges and a pale scrape at upper r
 - [r28 · line 54 · ⟦뜰?⟧](../viewer/index.html#seonbong-1932-04-18-1/r28/6) `니저바렷는가 날을⟦뜰?⟧이라! 파`
 - [r28 · line 58 · ⟦후?⟧](../viewer/index.html#seonbong-1932-04-18-1/r28/7) `회주의적비기를 넓히전개한⟦후?⟧`
 
+## Seonbong · 1932-04-18 · file page 2
+
+**r08** Black spot over two blocks between 및 and 도시 on line 43. Pale diagonal band weakens the lines on either side.
+
+- [r08 · line 21 · ⟦보?⟧](../viewer/index.html#seonbong-1932-04-18-2/r08/1) `⟦보?⟧지등 새로건설되는 도시와`
+- [r08 · line 43 · ⟦기타?⟧](../viewer/index.html#seonbong-1932-04-18-2/r08/2) `해삼，하바롭쓰크및 ⟦기타?⟧도시`
+- [r08 · line 46 · ⟦계?⟧](../viewer/index.html#seonbong-1932-04-18-2/r08/3) `이것은 사업이 방만적 관⟦계?⟧를`
+**r09** Heavy ink fills the start of 쎅 before 치야.
+
+**r11** Pale crease through the lines around 8—11. A black spot touches 업 at the left before the indented 북방 paragraph.
+
+**r12** Horizontal fold across 근본삼아 and the final block of 인도하던.
+
+**r13** Almost all of the second digit after 소학교 is washed out.
+
+- [r13 · line 14 · ⟦7?⟧](../viewer/index.html#seonbong-1932-04-18-2/r13/1) `서 68개소의 소학교，1⟦7?⟧개소`
+**r14** The diagonal white edge cuts off the end of the first line. The next several lines are gray and rubbed.
+
+- [r14 · line 1 · ⟦각?⟧](../viewer/index.html#seonbong-1932-04-18-2/r14/1) `수립된 십주년긔념때에는⟦각?⟧⟦…⟧`
+- [r14 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-2/r14/2) `수립된 십주년긔념때에는⟦각?⟧⟦…⟧`
+- [r14 · line 24 · ⟦결승?⟧](../viewer/index.html#seonbong-1932-04-18-2/r14/3) `야서 문화혁명사업이 ⟦결승?⟧적`
+**r19** Lower part of the block after 신 is broken.
+
+- [r19 · line 5 · ⟦김?⟧](../viewer/index.html#seonbong-1932-04-18-2/r19/1) `동，신⟦김?⟧동공청회야체이까들을`
+**r23** Dark ink merges the strokes following 있는 on the bottom line.
+
+- [r23 · line 14 · ⟦때?⟧](../viewer/index.html#seonbong-1932-04-18-2/r23/1) `무가있는⟦때?⟧ 이와같이⟦제?⟧도없는`
+- [r23 · line 14 · ⟦제?⟧](../viewer/index.html#seonbong-1932-04-18-2/r23/2) `무가있는⟦때?⟧ 이와같이⟦제?⟧도없는`
+**r24** White loss cuts across the right ends of lines 9–12. A diagonal crack crosses the last line.
+
+- [r24 · line 9 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-2/r24/1) `리는 사격련습，⟦…⟧`
+- [r24 · line 10 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-2/r24/2) `들을 일상적으로 ⟦…⟧`
+- [r24 · line 11 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-2/r24/3) `행긔 „고려인로동자⟦…⟧`
+- [r24 · line 12 · ⟦오?⟧](../viewer/index.html#seonbong-1932-04-18-2/r24/4) `모집에 군중적동원이 있⟦오?⟧⟦…⟧`
+- [r24 · line 12 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-2/r24/5) `모집에 군중적동원이 있⟦오?⟧⟦…⟧`
+**r25** A diagonal crack runs through 야.
+
+**r26** Byline is faint on the dark patch below the tear.
+
+**r27** Pale stripe through 원금 and the first digit.
+
+**r28** Light horizontal band through 조련과 and the right end of the line.
+
+**r29** A black blot covers the top of the type after 주력 and touches the preceding line.
+
+- [r29 · line 4 · ⟦특?⟧](../viewer/index.html#seonbong-1932-04-18-2/r29/1) `도 다 모범하고오쏘사업에⟦특?⟧`
+- [r29 · line 5 · ⟦대?⟧](../viewer/index.html#seonbong-1932-04-18-2/r29/2) `투적 주력⟦대?⟧가되여야하겟다`
+**r31** Vertical stain at 사 in the headline.
+
+**r32** Dark mottling crosses the place name and the lines around 1931년도.
+
+- [r32 · line 1 · ⟦레?⟧](../viewer/index.html#seonbong-1932-04-18-2/r32/1) `한까이구역 뿌를⟦레?⟧따리야`
+- [r32 · line 4 · ⟦붙?⟧](../viewer/index.html#seonbong-1932-04-18-2/r32/2) `있다 1931년도 가을⟦붙?⟧어 지금`
+- [r32 · line 5 · ⟦농?⟧](../viewer/index.html#seonbong-1932-04-18-2/r32/3) `까지 총⟦농?⟧이，체조등련습이전`
+**r33** The right half of lines 9 and 10 is rubbed and the white break removes the ends of lines 11 and 12.
+
+- [r33 · line 10 · ⟦제로붙어?⟧](../viewer/index.html#seonbong-1932-04-18-2/r33/1) `상을 보인것이니 이⟦제로붙어?⟧`
+- [r33 · line 11 · ⟦급?⟧](../viewer/index.html#seonbong-1932-04-18-2/r33/2) `는 지나간 허물을⟦급?⟧⟦…⟧`
+- [r33 · line 11 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-2/r33/3) `는 지나간 허물을⟦급?⟧⟦…⟧`
+- [r33 · line 12 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-2/r33/4) `여 옳은지도를주⟦…⟧`
+**r34** White loss begins just after 약 and reaches the thick horizontal rule.
+
+- [r34 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-2/r34/1) `긔자— 약⟦…⟧`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
