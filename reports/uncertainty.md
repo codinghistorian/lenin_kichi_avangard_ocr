@@ -5723,6 +5723,13 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r23** Horizontal streaks cross both 5% lines and the line beginning 크. A short edge mark touches the cement entry.
 
 
+## Lenin Kichi · 1952-02-03 · file page 3
+
+**r12** A dark horizontal mark enters from the left and merges with the first block of line 7, obscuring part of the square in 및. A narrow trail runs down to 한 on line 8.
+
+**r18** A branching mark cuts through 다 on line 16. A darker streak crosses 아 in line 36 and trails into 쏘 below. Another horizontal smear reaches 약 on line 39.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
