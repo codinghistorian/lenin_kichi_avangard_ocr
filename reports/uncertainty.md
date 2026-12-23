@@ -5549,6 +5549,18 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 - [r31 · line 17 · ⟦활?⟧](../viewer/index.html#lenin_kichi-1952-01-29-4/r31/1) `리 및 외무성 총관리 ⟦활?⟧로`
 - [r31 · line 39 · ⟦지?⟧](../viewer/index.html#lenin_kichi-1952-01-29-4/r31/2) `„와ㅁ뻬르“란 불란서 레약⟦지?⟧`
 
+## Lenin Kichi · 1952-01-30 · file page 1
+
+**r17** On line 31 the dark diagonal in the third syllable of 담시…다 overlaps the bottom strokes. A thin diagonal mark also enters from the left margin just below 지 on line 38.
+
+- [r17 · line 31 · ⟦킨?⟧](../viewer/index.html#lenin_kichi-1952-01-30-1/r17/1) `담시⟦킨?⟧다.`
+**r20** On line 18 the third digit after 두수는 is open at the bottom and much of its left side is absent.
+
+- [r20 · line 18 · ⟦0?⟧](../viewer/index.html#lenin_kichi-1952-01-30-1/r20/1) `두수는 40⟦0?⟧여수이며 모도 양`
+**r24** The cap of the last syllable of the place name before 종자개량 on line 3 is uneven and partly merged. Ink is also patchy at the right ends of several lines, especially 채 on line 10 and 획 on line 21.
+
+- [r24 · line 3 · ⟦친?⟧](../viewer/index.html#lenin_kichi-1952-01-30-1/r24/1) `에 속한 뜨르따⟦친?⟧ 종자개량`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

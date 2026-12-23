@@ -1,0 +1,1 @@
+The heading separates 종, 자 and 양 by about 30 pixels each, then leaves a larger gap before 토. The last four blocks also stand apart. Kept the display spacing as in r22.

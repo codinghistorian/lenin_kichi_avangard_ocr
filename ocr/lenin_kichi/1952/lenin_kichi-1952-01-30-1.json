@@ -1,0 +1,622 @@
+{
+  "counts": {
+    "a": 41,
+    "b": 41,
+    "disputed": 11,
+    "final": 41,
+    "nontext": 1,
+    "paired": 41,
+    "tentative": 3,
+    "text": 41
+  },
+  "date": "1952-01-30",
+  "frame": 1,
+  "git_blob": "37c1ec11e260a3d03e8299ef7e2cb293ec64a554",
+  "height": 4554,
+  "id": "lenin_kichi-1952-01-30-1",
+  "image": "reviewed/lenin_kichi-1952-01-30-1.png",
+  "image_sha256": "cd82f7f1ef92819f308fc090984ad5c18b46a7d7b0800cb645f7ffc37661d236",
+  "page": 1,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        360,
+        62,
+        755,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계 쁘롤레따리들은 단합하라!"
+    },
+    {
+      "bbox": [
+        1246,
+        64,
+        268,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "발행 제 15년"
+    },
+    {
+      "bbox": [
+        45,
+        130,
+        1105,
+        322
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌기치"
+    },
+    {
+      "bbox": [
+        260,
+        460,
+        710,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "ЛЕНИН КИЧИ"
+    },
+    {
+      "bbox": [
+        1257,
+        161,
+        243,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 23(1975)"
+    },
+    {
+      "bbox": [
+        1234,
+        255,
+        284,
+        250
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년\n정월 30 일\n수 요 일"
+    },
+    {
+      "bbox": [
+        84,
+        555,
+        666,
+        170
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "imprint",
+      "marks": [],
+      "text": "카사흐쓰딴 공산당(볼) 크슬오\n르다 주위원회 및 시위원회, 로\n력자 대의원 주쏘베트 기관지"
+    },
+    {
+      "bbox": [
+        814,
+        568,
+        708,
+        160
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Орган Кзыл-Ординского обкома,\nгоркома КП(б)К и облсовета депутатов\nтрудящихся"
+    },
+    {
+      "bbox": [
+        76,
+        726,
+        306,
+        45
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "header",
+      "marks": [],
+      "text": "15-й год издания"
+    },
+    {
+      "bbox": [
+        580,
+        733,
+        320,
+        45
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "header",
+      "marks": [],
+      "text": "30 января 1952 г."
+    },
+    {
+      "bbox": [
+        989,
+        747,
+        111,
+        38
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "header",
+      "marks": [],
+      "text": "среда"
+    },
+    {
+      "bbox": [
+        1290,
+        747,
+        226,
+        40
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "header",
+      "marks": [],
+      "text": "цена 20 коп."
+    },
+    {
+      "bbox": [
+        2084,
+        155,
+        646,
+        94
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "오 늘 호 에 는:"
+    },
+    {
+      "bbox": [
+        1636,
+        296,
+        773,
+        335
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "아. 유누쏘브——다리산은 우수\n한 차반 ; 농학의 성취 ; 종자양 토대\n확대 (제일면).\n쎄이또브——당학업에 대한 구\n역당위원회의 지도 ; 아베노브——공\n산당원들은 대회의 결정을 토의한"
+    },
+    {
+      "bbox": [
+        2428,
+        310,
+        768,
+        325
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "다 ; 깔리바예브——꼴호스의 민주주\n의를 엄수하라 (제이면).\n느. 페도렌꼬——인민 중국에서\n(제삼면).\n중화 인민공화국 부외상의 성명\n(제사면)."
+    },
+    {
+      "bbox": [
+        113,
+        840,
+        1105,
+        219
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "생산브리가다는 로력조직의\n기본적 형태"
+    },
+    {
+      "bbox": [
+        40,
+        1060,
+        628,
+        3446
+      ],
+      "damage": "On line 31 the dark diagonal in the third syllable of 담시…다 overlaps the bottom strokes. A thin diagonal mark also enters from the left margin just below 지 on line 38.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦킨?⟧",
+          "offset": 417
+        }
+      ],
+      "text": "꼴호스내 사회주의적 로\n력조직은, 대규모적 경리의\n우월성을 원만히 리용하며\n기술이 줄수있는 모든것을\n받을 가능성을 주며 꼴호스\n원들을 로력에 대한 공산주\n의적 관계의 정신으로 교양\n한다.\n꼴호스 제도의 창시자,\n쓰딸린 동무와 당과 정부는\n꼴호스내 정당한 로력조직문\n제에 대하여 가장 중요한\n의의를 부여하엿다. 우수한\n농업아르쩰리의 경험에 의거\n하여 당과 정부는 꼴호스내\n로력조직의 기본적 중요 형\n태는 고정적 생산브리가다\n라고 가르치엿다.\n브리가다에 대한 기본적\n정측은 꼴호스 생활의 기본\n법측인 농업아르쩰리 규약에\n기입되엿다.\n전원브리가다에는 전 륜\n작기간으로 륜작지 우차쓰크\n를 떼여주며 필요한 기구,\n역축, 경리건물들을 특별 시\n말서에 의거하여 고착시키며\n전 아르쩰리원들에게 임무와\n작업을 반드시 실행하며 로\n력규률을 엄수할 책임을 부\n담시⟦킨?⟧다.\n그런데 본주 다수 꼴호\n스들에서는 생산브리가다 공\n고문제에 대하여 심중한 주\n목을 가하지 아니한다. 브리\n가다 성분을 고정화하지 아\n니하고 자조 변경하며 륜작\n지 우차쓰크를 고착시키지\n아니하며 생산에서의 브리\n가다의 역할을 높이지 아니\n한다.\n씨르다리야구역 잠불 꼴\n호스내에는 리경재 브리가다\n와 아두라예브 브리가다가\n있다. 이 두브리가다는 작년\n에 동일한 조건하에서 농작\n업을 경영하엿다. 그러나 이\n두브리가다는 정반대되는 결\n과를 얻엇다. 43명으로된 리\n경재 브리가다는 립곡작물\n97가의 매가 평균 16쩬뜨네\n르, 그중 채밀 40겍따르의\n매가에서는 평균 20쩬뜨네르\n식 받앗다. 45명으로된 아두\n라예브 브리가다는 채밀 57겍\n따르에서 매가 평균 6,5쩬\n뜨네르식 수확하엿다.\n그런데 그 원인이 어디\n에 있엇는가? 위선 이 브리\n가다를 공고히 하지못하엿\n다. 브리가다는 임시로 존재\n한듯한 성질을 띠엿다. 성\n분이 자조 변경되므로 아르\n쩰리원들은 수확고 향상에\n대하여 취미를 적게 붙이며\n로력규률이 문란하며 농작"
+    },
+    {
+      "bbox": [
+        680,
+        1070,
+        622,
+        3427
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "업을 적기에 실행하지 아니\n하엿다. 브리가다는 채밀밭\n절반은 한번도 물을 대지아\n니하엿다. 이런 브리가다로\n부터 좋은 결과를 기대할수\n없는것은 사실이다.\n유감이지만 이런 브리가\n다는 잠불 한 꼴호스에만\n있는것이 아니다. 주내 수다\n한 꼴호스들에 있는것이다.\n꼴호스내 로력을 정당히\n조직한다면 엠떼쓰의 공업\n적 기술과 아르쩰리 생산기\n구를 더욱 능률있게 리용하\n며 대규모의 사회주의적 농\n업에 상당한 단합적 로력형\n태의 우월성을 원만히 리용\n할수 있다.\n브리가다에서 엠떼쓰의\n공업적 기술리용문제가 중심\n문제로 나선다. 근자 농업일\n꾼 주협의회에서 검토한바와\n같이 본주 수다한 엠떼쓰들\n은 뜨락또르 작업을 량적으\n로 실행함에만 몰두한다. 물\n론 엠떼쓰가 전 일년간 무\n엇이던지 실시할수 있다. 그\n런데 중요한것은 엠떼쓰가\n모든 뜨락또르 작업을 위선\n제시기에, 질적으로 수행하\n며 각종 작업별로 실시해야\n할것이다. 봄밭가리를 륙월\n말이나 칠월초에 가서 끝내\n며 밭가리 대신에 걸기질로\n체대하고도 엠떼쓰는 년간\n뜨락또르 작업계획을 실행하\n엿노라고 과장하는 사실이\n하나이나 둘이 아니다.\n수확고를 높이기 위한,\n엠떼쓰의 공업적 기술과 아\n르쩰리의 생산기구를 능률높\n게 리용하기 위한 투쟁에서\n브리가다의 역할과 책임감을\n더욱 높일것이다.\n생산브리가다를 백방으\n로 공고히하는 과업은 꼴호\n스내 로력조직에서의 기본\n적 과업으로 된다. 브리가다\n를 공고히하기 위한 투쟁은 즉\n꼴호스를 조직—경제적으로\n공고하기위한 투쟁인것이다.\n지금 주내 꼴호스들에서\n결산—선거총회가 진행된다.\n총회의 과업은 각개 브리가\n다들에 고정적 성분을 고착\n시키며 그들에게 일정한 륜\n작지 우차쓰크를 고착시키\n며 각개 브리가다에 부담시\n킨 과제들을 절대 실행하게\n하며 브리가다내에서 로력규\n률을 엄정히 세우게할 모든\n방책을 취할 그것이다.\n꼴호스내 정당한 로력조\n직을 위한 투쟁은 생산—기\n술적 과업인것뿐 아니라 경\n제 정치적 과업으로도 되는\n것이다."
+    },
+    {
+      "bbox": [
+        1388,
+        864,
+        461,
+        211
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "headline",
+      "marks": [],
+      "text": "다리산은\n우수한 차반"
+    },
+    {
+      "bbox": [
+        1317,
+        1110,
+        618,
+        2394
+      ],
+      "damage": "On line 18 the third digit after 두수는 is open at the bottom and much of its left side is absent.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦0?⟧",
+          "offset": 257
+        }
+      ],
+      "text": "씨르다리야구역 „오월 1\n일“ 꼴호스에서 십오년이상\n로력하는 유명한 차반 쁘림\n꿀로와 다리산은 카스공화국\n최고쏘베트의 대의원이다.\n이 동무는 근년에 수천\n수의 양과 염소를 자래우엇\n으며 수백장의 아양피를 국\n가에 납부하엿다.\n쁘림꿀로와 동무는 자기\n의 경험을 젊은 차반들에게\n열심으로 소개하여준다. 그는\n작년도에 매 100수의 모양에\n게서 127수의 아양을 받앗다.\n현하 차반 쁘림꿀로와의\n양무리에는 487수의 양과 염\n소가 있는바 그중에서 모양의\n두수는 40⟦0?⟧여수이며 모도 양\n호한 비육정도를 가지엇다.\n차반 다리산은 금년 가\n축과동준비를 제때에 완수하\n엿는바 양사들은 덥으며 사\n료가 넉넉하다.\n가축들을 모범있게 과\n동시키기 위하여 쁘림꿀로와\n동무는 자기의 전가정 식솔\n을 동원하여 양들을 간호하\n고 있다. 그의 언니 쁘르나\n사로와 파찌마와 기하 오빠\n는 매일 힘써 양사를 건\n우며 양들을 간호한다.\n농후사료는 특별 장소에\n저장하엿다.\n쁘르나사로와는 1949—\n1950년도간에 첨부로력보수쪼\n로 30—40수의 양을 받앗다.\n꼴호스 집행부는 그들에게\n동복을 내여주엇다.\n다리산과 그의 언니 쁘르\n나사로와는 양들의 비육정도\n를 보전하기 위하여 가축\n과동진행에 전힘을 다하고\n있다."
+    },
+    {
+      "bbox": [
+        1523,
+        3517,
+        366,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "byline",
+      "marks": [],
+      "text": "—아. 유누쏘브—"
+    },
+    {
+      "bbox": [
+        2230,
+        880,
+        644,
+        103
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "농 학 의 성 취"
+    },
+    {
+      "bbox": [
+        1951,
+        987,
+        617,
+        1447
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "전련맹 레닌 농학아까제\n미야 지부 카사흐 농업연구\n원 학자 쏘베트 쎄씨야는 정\n월 25일에 끝낫다. 과학원 사\n업과 또는 과학성취를 생산\n에 보급시킴에 관한 총화를\n맞훈 이 쎄씨야는 15일간 계\n속되엿던 것이다. 쎄씨야 각\n분과 회의들에서 청취한 보\n고, 과학적 사업결산 및 통\n신적 보고등이 90여 가지에\n달하엿다. 카사흐쓰딴에서 농\n작업의 사초결제륜작제를 연\n구하며 보급시키는 문제가 토\n의되엿고 또는 꼭—싸기스와\n께ㄴ드리, 사탕무우, 다년초,\n립곡, 채소—과류작물, 과실\n—장과식물, 아열대 작물등에\n관한 과학탐구 사업을 더욱\n전개할 문제가 토의되엿다.\n이 농학연구원은 공화국\n내 각종 자연계 지대에 있\n는 24개소의 실험장, 농장,\n지점들의 사업을 련결시키엇\n다. 연구원 직원들은 립곡작\n물, 제유작물, 과실, 채소\n작물, 감자 및 류체르나에서\n의 발견한 새 품종이 16종"
+    },
+    {
+      "bbox": [
+        2586,
+        996,
+        614,
+        1380
+      ],
+      "damage": "The cap of the last syllable of the place name before 종자개량 on line 3 is uneven and partly merged. Ink is also patchy at the right ends of several lines, especially 채 on line 10 and 획 on line 21.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦친?⟧",
+          "offset": 39
+        }
+      ],
+      "text": "에 달한다. 이 품종들이 다\n구역화된것이다. 이 연구원\n에 속한 뜨르따⟦친?⟧ 종자개량\n실험장에다가 금년에 파종할\n춘파채밀 „아크몰린까—1“ 만\n하여도 500천가 이상이다.\n지난해에 연구원은 전망\n있는 새 품종들을 국립품종\n실험소에 넘겨준것이니, 즉 :\n사탕무우 2종, 대두 2종, 채\n소작물 8종, 과실 17종, 호도\n20종, 춘파 및 추파 채밀 2종\n이다.\n립곡작물, 다년생초, 까\n우추크노쓰, 께ㄴ드리에 관한\n영농술 개량에 있어 거대한\n사업을 수행하엿다. 연구원에\n서 권고한 농작업 방식이 생\n산에 넓이 전파되고 있다.\n농업방면에서 쓰딸린그라드\n운하지역을 령유하려는 계획\n안 작성사업에 학원이 참가\n하는 그것이 이 연구의 과학\n적 활동에서 적지아니한 지위\n를 차지하고 있다.\n학자 쏘베트 쎄씨야는\n1952년도 과학연구 강령을 승"
+    },
+    {
+      "bbox": [
+        2589,
+        2376,
+        216,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "인하엿다."
+    },
+    {
+      "bbox": [
+        2833,
+        2376,
+        322,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "byline",
+      "marks": [],
+      "text": "(카스따그에서)"
+    },
+    {
+      "bbox": [
+        2296,
+        2470,
+        585,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "headline",
+      "marks": [],
+      "text": "종 자 양 토 대 확 대"
+    },
+    {
+      "bbox": [
+        1951,
+        2554,
+        620,
+        1014
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "지방종 양들을 개량하려\n고 종자양들을 미리 선택하\n는 일이 카사흐쓰딴 꼴호스\n페르마들에서 시작되엿다.\n우수한 양들을 따로 가리여\n내여 각 그루빠에 난호고 특\n별히 사양하며 더 잘 간호한\n다. 종자양들의 가치를 판정\n할 작정으로 양 12천수 이\n상을 준비하는데, 판매하기\n위한 이 가치판정사업은 사\n월달에 시작된다.\n지금 공화국내 꼴호스들\n에는 종자양 페르마가 159\n개소가 있다. 종자양 토대가\n금년에 확대된다. 15개 페르\n마가 더 조직된다. 이 페르\n마들에서는 카사흐종 세모양"
+    },
+    {
+      "bbox": [
+        2586,
+        2555,
+        618,
+        958
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "과 알하르메리노쓰종 양들을\n사양할것이다.\n395개 꼴호스가 카사흐\n종 세모양만을 사양할것이\n다. 최근 몇해어간으로 공화\n국내에는 이 생산성 높은 양\n종자가 필시 2밀리온수에 달\n할것이다.\n종자개량 사업에 있어\n학자들이 공화국내 목양업자\n들에게 과학-방법상 후원을\n주고있다. 전련맹 레닌 농학\n아까제미야 지부인 카자흐\n축산대학과 카사흐 공화국 과\n학 아까제미야내 생물실험대\n학 과제안에는 새 양종자를\n완성함에 관한 연구사업이 거\n대한 자리를 차지하고 있다."
+    },
+    {
+      "bbox": [
+        2783,
+        3513,
+        331,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "byline",
+      "marks": [],
+      "text": "(카스따그에서)"
+    },
+    {
+      "bbox": [
+        3097,
+        3715,
+        59,
+        771
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r32",
+      "kind": "caption",
+      "marks": [],
+      "text": "로련 최고쏘베트 대의원이며 모쓰"
+    },
+    {
+      "bbox": [
+        3045,
+        3620,
+        52,
+        868
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r33",
+      "kind": "caption",
+      "marks": [],
+      "text": "크와 마르꼬브 직조공장의 우수한 직"
+    },
+    {
+      "bbox": [
+        2991,
+        3620,
+        54,
+        866
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r34",
+      "kind": "caption",
+      "marks": [],
+      "text": "조공인 므. 브. 체레쁘니나는 수십명 녀"
+    },
+    {
+      "bbox": [
+        2937,
+        3620,
+        54,
+        839
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r35",
+      "kind": "caption",
+      "marks": [],
+      "text": "자들에게 직조기술을 배호하 주엇다."
+    },
+    {
+      "bbox": [
+        2886,
+        3620,
+        51,
+        861
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r36",
+      "kind": "caption",
+      "marks": [],
+      "text": "그는 그들에게 자기의 지식과 선진 로"
+    },
+    {
+      "bbox": [
+        2832,
+        3620,
+        54,
+        433
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r37",
+      "kind": "caption",
+      "marks": [],
+      "text": "력방식을 전해준다."
+    },
+    {
+      "bbox": [
+        2778,
+        3716,
+        54,
+        769
+      ],
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r38",
+      "kind": "caption",
+      "marks": [],
+      "text": "그림에는: 므. 브. 체레쁘니나가 젊"
+    },
+    {
+      "bbox": [
+        2725,
+        3620,
+        53,
+        865
+      ],
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r39",
+      "kind": "caption",
+      "marks": [],
+      "text": "은 녀직공 예. 브. 사이체와 및 므."
+    },
+    {
+      "bbox": [
+        2672,
+        3620,
+        53,
+        867
+      ],
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r40",
+      "kind": "caption",
+      "marks": [],
+      "text": "이. 빼뜨로와에게 북기에 실을 감는 선"
+    },
+    {
+      "bbox": [
+        2618,
+        3620,
+        54,
+        610
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r41",
+      "kind": "caption",
+      "marks": [],
+      "text": "진방식을 보이어주는 광경."
+    },
+    {
+      "bbox": [
+        2563,
+        3959,
+        55,
+        437
+      ],
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r42",
+      "kind": "credit",
+      "marks": [],
+      "text": "따쓰 쁘레쓰클리세."
+    }
+  ],
+  "sha256": "57cc9ee90af202c60499b4c887d05ab167700e67ab365afcdd39de15cc2c3db2",
+  "source": "lenin_kichi/1952/1952-01-30-01.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3216
+}

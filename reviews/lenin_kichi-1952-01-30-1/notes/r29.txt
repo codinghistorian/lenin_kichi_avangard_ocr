@@ -1,0 +1,2 @@
+11 The stroke between 학 and 방 spans about 30 pixels, shorter than the full block dash in r23 after 채소. Used a hyphen.
+13 At the right end the fork after 카 carries a horizontal cap. The corresponding fork in 카사흐 one line below lacks it. Kept 카자흐 here.

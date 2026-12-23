@@ -5901,8 +5901,14 @@
     },
     {
       "counts": {
-        "nontext": 0,
-        "text": 0
+        "a": 41,
+        "b": 41,
+        "disputed": 11,
+        "final": 41,
+        "nontext": 1,
+        "paired": 41,
+        "tentative": 3,
+        "text": 41
       },
       "frame": 1,
       "id": "lenin_kichi-1952-01-30-1",
@@ -5910,7 +5916,7 @@
       "sha256": "57cc9ee90af202c60499b4c887d05ab167700e67ab365afcdd39de15cc2c3db2",
       "source": "lenin_kichi/1952/1952-01-30-01.tif",
       "stale": false,
-      "status": "prepared"
+      "status": "reviewed"
     },
     {
       "counts": {
@@ -8275,6 +8281,7 @@
     "ocr/lenin_kichi/1952/1952-01-26.txt": "6a603008afec388db96f01e0fde00e83a6823323497184b45d6e26dd5571d69a",
     "ocr/lenin_kichi/1952/1952-01-27.txt": "ab6b30d8766327f532baaafecd8bc9cee3a3ff0651b3ff7958b917699d219261",
     "ocr/lenin_kichi/1952/1952-01-29.txt": "6a9451ed7c62eb373be1a402b73a1074de13fd541deabb0d4f08dc3357165631",
+    "ocr/lenin_kichi/1952/1952-01-30.txt": "36040b346bef0cbd9df233f96a143ac34a3f5e693dcf573f0c8a435b8449437b",
     "ocr/lenin_kichi/1952/1952-03-05.txt": "3c04aa7e76be5b30344928e86c9006c409a4c0d21d1bd2f99605bfe8739583d2",
     "ocr/lenin_kichi/1952/lenin_kichi-1952-01-01-1.json": "ac1f0390f2b1b34befbea71c5a04e1f19c1189938617db82fe57495a19416572",
     "ocr/lenin_kichi/1952/lenin_kichi-1952-01-01-1.txt": "c2651b4778e31f8b2fb2f0102e39a2c1fedc0ff6ff81377032b800e4cb5267b9",
@@ -8438,12 +8445,14 @@
     "ocr/lenin_kichi/1952/lenin_kichi-1952-01-29-3.txt": "83c3ab60f0a82b583175a651b0658bbe0593f884fd19d1a1fa7a7eae829ed047",
     "ocr/lenin_kichi/1952/lenin_kichi-1952-01-29-4.json": "0c6e99495dfa845be86e2e2f4a512593799596b07f57b4a62fc793f6d3f98275",
     "ocr/lenin_kichi/1952/lenin_kichi-1952-01-29-4.txt": "52c212818aafe9be80780c1393d2b8fe618a2d6933784a2a4389e542296e1d8b",
+    "ocr/lenin_kichi/1952/lenin_kichi-1952-01-30-1.json": "cf326a7c03c6c269abf0cc4a521b6d31fcae70c1bf3b512f738272781c45a434",
+    "ocr/lenin_kichi/1952/lenin_kichi-1952-01-30-1.txt": "36040b346bef0cbd9df233f96a143ac34a3f5e693dcf573f0c8a435b8449437b",
     "ocr/lenin_kichi/1952/lenin_kichi-1952-03-05-3.json": "8643334b9ed18610c3e8f218488b01400c70360343b1a6a4b1b3bd7c667c8c1f",
     "ocr/lenin_kichi/1952/lenin_kichi-1952-03-05-3.txt": "3c04aa7e76be5b30344928e86c9006c409a4c0d21d1bd2f99605bfe8739583d2",
     "ocr/lenin_kichi/1953/1953-03-06.txt": "7ba28b38322ab0cc0ae309ae73c29c65e3d5fde1191346bc78878ed9e50584d5",
     "ocr/lenin_kichi/1953/lenin_kichi-1953-03-06-5.json": "f74abcd6ee9b7a68425e76682c86594f43b1ec07449b836c61496008de7bfa56",
     "ocr/lenin_kichi/1953/lenin_kichi-1953-03-06-5.txt": "7ba28b38322ab0cc0ae309ae73c29c65e3d5fde1191346bc78878ed9e50584d5",
-    "ocr/lenin_kichi/lenin_kichi.txt": "a5434fcb0b98090d50d2d6ba7b326e151c4e8a9b7ffe2194b092fad4da6b84e2",
+    "ocr/lenin_kichi/lenin_kichi.txt": "c3670f8d5853b7b213635bcc8374cbd34c942dd4fa03f1e8c3585fc63b9de155",
     "ocr/seonbong/1932/1932-01-10.txt": "547d08c1e11c90574519756dcef749feb0111e7f6da9cbf788082789fb9e8aae",
     "ocr/seonbong/1932/1932-01-12.txt": "67072c225899aae8333eb4771d84bc4961d44ce67a8c0dac642af78c99d71b87",
     "ocr/seonbong/1932/1932-01-14.txt": "0a490a739323525db6c54472ae086202339397ad739875b29596a2393b0d0c62",
