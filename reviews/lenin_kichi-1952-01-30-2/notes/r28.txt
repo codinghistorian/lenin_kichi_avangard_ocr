@@ -1,0 +1,1 @@
+The short closing line has 동철 between dashes above the bottom rule.

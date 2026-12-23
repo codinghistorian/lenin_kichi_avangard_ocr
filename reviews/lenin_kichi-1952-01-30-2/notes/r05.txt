@@ -1,0 +1,1 @@
+The wide breaks follow 에 and 한. 지도 closes the same line.

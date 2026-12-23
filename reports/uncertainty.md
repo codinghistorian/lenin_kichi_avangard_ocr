@@ -5561,6 +5561,55 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r24 · line 3 · ⟦친?⟧](../viewer/index.html#lenin_kichi-1952-01-30-1/r24/1) `에 속한 뜨르따⟦친?⟧ 종자개량`
 
+## Lenin Kichi · 1952-01-30 · file page 2
+
+**r06** Horizontal tracks bracket the line beginning 구역당위원회는 and touch the tops of the next line.
+
+**r07** A stripe touches the bottom of 파악한다. The first type before 닐 in the lower parenthesis is poorly inked.
+
+- [r07 · line 27 · ⟦다?⟧](../viewer/index.html#lenin_kichi-1952-01-30-2/r07/1) `루소크 (선전원 한 ⟦다?⟧닐) 에`
+**r08** Lines cross under 표준학과 and along the top of the line beginning 볼.
+
+**r11** Thin bands cut the bases of 조직—경제적으로 and the middle of the line with 김홍빈.
+
+**r12** Horizontal interference through 농업기관들은 and 의의를. The final consonant before 어주어야 is inked together.
+
+- [r12 · line 36 · ⟦세?⟧](../viewer/index.html#lenin_kichi-1952-01-30-2/r12/1) `이것은 꼴호스 생활⟦세?⟧서 큰`
+- [r12 · line 41 · ⟦짛?⟧](../viewer/index.html#lenin_kichi-1952-01-30-2/r12/2) `할 조건을 ⟦짛?⟧어주어야 할것`
+**r15** Several tracks through 일부 일군들은 and a heavy band through the lower part of the example preceding 전권위원.
+
+- [r15 · line 23 · ⟦례거하면?⟧](../viewer/index.html#lenin_kichi-1952-01-30-2/r15/1) `획을 실행치못한다. ⟦례거하면?⟧`
+**r16** Bands run through 매수계획 and across the lower lines about 당적 책임.
+
+**r17** Parallel lines run through the phrase following 투쟁하며 and the lower half of 새 성과를.
+
+- [r17 · line 4 · ⟦쓸떼?⟧](../viewer/index.html#lenin_kichi-1952-01-30-2/r17/1) `자면 살베로브, ⟦쓸떼?⟧노브, 또`
+- [r17 · line 22 · ⟦이렇케?⟧](../viewer/index.html#lenin_kichi-1952-01-30-2/r17/2) `투쟁하며 ⟦이렇케?⟧함으로써 뜨`
+**r20** Streaks through the line starting 12명 and the line starting 그중에서.
+
+**r21** Bands cross the lines starting 스로 and 서 받은 and graze the last line.
+
+**r24** A sloping double track runs through the headline.
+
+**r25** Tracks touch the tops of 장 한 니꼴라이 and the last line.
+
+**r26** Fine rules cross the third and fifth lines and run just below the final line.
+
+**r27** Narrow ink transfer between 회 and 선 on the first line. Bands through the third, fifth and last two lines.
+
+**r29** Two thin tracks through the lower parts of the title.
+
+**r30** The last three lines are crossed by increasingly heavy horizontal streaks including the figure 25 and the final 엿.
+
+- [r30 · line 7 · ⟦칩?⟧](../viewer/index.html#lenin_kichi-1952-01-30-2/r30/1) `이 탐구대는 ⟦칩?⟧이 20—`
+- [r30 · line 8 · ⟦엄?⟧](../viewer/index.html#lenin_kichi-1952-01-30-2/r30/2) `25도가되는 ⟦엄?⟧동에 수일간 방`
+**r31** Thin streak across 축사 and 수십좌 and broken ink on the name following 김득.
+
+- [r31 · line 8 · ⟦한?⟧](../viewer/index.html#lenin_kichi-1952-01-30-2/r31/1) `로브 꼴호스원 김득⟦한?⟧ 동무`
+**r32** A dark horizontal track cuts across the name at the height of the initial consonants.
+
+- [r32 · line 1 · ⟦씰?⟧](../viewer/index.html#lenin_kichi-1952-01-30-2/r32/1) `—리 와⟦씰?⟧리—`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

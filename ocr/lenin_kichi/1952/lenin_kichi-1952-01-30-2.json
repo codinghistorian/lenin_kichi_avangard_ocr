@@ -1,0 +1,543 @@
+{
+  "counts": {
+    "a": 32,
+    "b": 32,
+    "disputed": 17,
+    "final": 32,
+    "nontext": 0,
+    "paired": 32,
+    "tentative": 10,
+    "text": 32
+  },
+  "date": "1952-01-30",
+  "frame": 1,
+  "git_blob": "65b3411ca8587bbf2c3a0a1d570d5e6325abbd36",
+  "height": 6097,
+  "id": "lenin_kichi-1952-01-30-2",
+  "image": "reviewed/lenin_kichi-1952-01-30-2.png",
+  "image_sha256": "a516b8d313118b9cb3a2969592965b33f7146c8f4618bc35723f04defd00cfad",
+  "page": 2,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        147,
+        115,
+        215,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 2 면"
+    },
+    {
+      "bbox": [
+        1492,
+        98,
+        304,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2666,
+        73,
+        337,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 23(1975)"
+    },
+    {
+      "bbox": [
+        3608,
+        45,
+        503,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 30일"
+    },
+    {
+      "bbox": [
+        290,
+        249,
+        1986,
+        143
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "당학업에 대한 구역당위원회의 지도"
+    },
+    {
+      "bbox": [
+        16,
+        455,
+        834,
+        2172
+      ],
+      "damage": "Horizontal tracks bracket the line beginning 구역당위원회는 and touch the tops of the next line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "body",
+      "marks": [],
+      "text": "야니꾸르간구역 당단체들\n은 사상문제에 관한 전련맹\n볼쉐위크 공산당 중앙위원회\n의 력사적 결정을 실천하면\n서 현학년도에 공산당원, 우\n리 인재들의 맑쓰—레닌주의\n학업조직 및 그의 사상적 수\n준 제고에 있어 현저한 성\n과를 도득하엿다.\n1951년—1952학년도에 구\n역내에 야간 당학교 1교, 당\n력사 연구크루소크 11개, 레\n닌과 쓰딸린 동무의 전기 연\n구크루소크 15개, 정치학교\n5교가 사업한다. 이외에 무식\n및 소식 공산당원들을 위하\n여 11교의 성년학교를 조직하\n엿다. 120여명의 당—쏘베트\n열성자들이 볼쉐위슴의 력사\n와 리론을 자습한다. 상기 각\n종 정치학업에는 849명이 포\n괄되엿는데, 그중에는 공산당\n원 622명, 공청동맹원 120명,\n비당원 열성자 107명이 있다.\n구역당위원회는 현학년도\n에 선전원들의 선발 및 양\n성에 최대 주목을 돌리엿다.\n구역내 선전원중 34명은 일\n개월 혹은 일주일 강습에서\n공부하엿다. 구역당위원회는"
+    },
+    {
+      "bbox": [
+        873,
+        451,
+        829,
+        2167
+      ],
+      "damage": "A stripe touches the bottom of 파악한다. The first type before 닐 in the lower parenthesis is poorly inked.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦다?⟧",
+          "offset": 407
+        }
+      ],
+      "text": "선전원들의 5일간 쎄미나르\n를 두번 진행하엿으며 그들\n을 위하여 리론상 및 방법\n론상 문제로 강연을 조직하\n엿다. 구역당위원회는 당학업\n진행상황을 뷰로회의에서 체\n계적으로 토의한다. 이 회의\n에서는 당학업상 결점들을 발\n현하며 그의 개선책을 취하\n엿다. 그런 결과에 현학년도\n상반기 총화는 다수 크루소\n크 및 정치학교들에서의 학\n과의 질이 자못 높아지엿음\n을 증시한다.\n례하면 „전련맹 레닌 공\n청동맹 30주년“ 학교 당력\n사 연구크루소크 (선전원 알\n라마감베또브) 에는 22명의\n청강생들이 포괄되엿는바, 그\n들은 정치학업에 열중한다.\n여기에서는 위선 학과가 고상\n한 사상적 수준에서 정기적\n으로 진행되며 청강생들이 배\n혼 재료를 잘 파악한다. 동\n구역 „붉은 별“ 꼴호스내 중\n학교 고급형식 당력사 연구크\n루소크 (선전원 한 ⟦다?⟧닐) 에\n서도 학과를 고상한 사상적\n수준에서 진행한다.\n구역당위원회는 자습 공"
+    },
+    {
+      "bbox": [
+        1719,
+        430,
+        830,
+        1959
+      ],
+      "damage": "Lines cross under 표준학과 and along the top of the line beginning 볼.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "산당원들에게 방조를 줄 목\n적으로 개학초에 24명의 고\n문원들을 선발하여 각각 그\n들에게 7—8명식의 자습 공\n산당원들을 배속시키엿다. 이\n외에도 자습 공산당원들을\n위하여 맑쓰—레닌주의 기본\n저서에 대한 강연을 수행하\n엿다.\n고문원들은 자습 공산당\n원들에게 개별적 연구설계안\n작성에 방조를 주엇으며 그\n들과 더브러 담화하며 리해\n하기 어려운 문제를 해석한\n다. 이런 결과에 일부 자습하\n는 공산당원들, 이를테면 아세\n르베꼬브, 남 알렉쎄이, 최\n가브릴, 다빌로브, 사게또브\n등 동무들은 개별적 연구설\n계안대로 성과있게 당력사\n를 연구한다.\n현하 구역내 공산당원들\n과 열성자들은 크루소크 및\n정치학교에서 표준학과 강령\n대로 학습하면서 카사흐쓰딴\n볼쉐위크 공산당 제V차 대\n회의 결정을 연구한다."
+    },
+    {
+      "bbox": [
+        1910,
+        2392,
+        640,
+        213
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "byline",
+      "marks": [],
+      "text": "야니꾸르간 구역당위원\n회 선동—선전부 부장\n쎄이또브"
+    },
+    {
+      "bbox": [
+        2810,
+        199,
+        1129,
+        289
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "headline",
+      "marks": [],
+      "text": "꼴호스의 민주주의를\n엄 수 하 라"
+    },
+    {
+      "bbox": [
+        2568,
+        515,
+        844,
+        3339
+      ],
+      "damage": "Thin bands cut the bases of 조직—경제적으로 and the middle of the line with 김홍빈.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "꼴호스의 최고 지도기관\n은 꼴호스원들의 총회다. 총\n회의 결정은 꼴호스 집행부\n와 또는 각개 꼴호스원들에\n게 있어 의무적이다.\n회원 입회와 출회, 년간\n생산계획과 수지예산안 승\n인, 엠떼쓰와의 계약승인, 꼴\n호스 수입분배, 꼴호스 물산\n판매와 구입 및 기타등 중요\n한 문제는 꼴호스원 총회의\n결정이 없이는 처리할수없는\n것이다. 이것은, 꼴호스의 주\n인은 꼴호스원들이오 그들이\n선거한 꼴호스 회장과 집행부\n는 그들의 의향 즉 꼴호스원\n총회의 결정을 실행할 책임\n을 가지엿다는것을 말함이다.\n꼴호스 관리의 민주주의\n적 원측을 엄수하며 꼴호스\n원 총회를 정기적으로 진행\n하는 꼴호스에서는 꼴호스가\n조직—경제적으로 든든하여지\n며 그와 반대로 이 원측을\n준수하지않는 그런 꼴호스는\n꼴호스 생산에서 좋은 결과\n를 주지못한다는것을 실제가\n증시한다.\n치일리구역 „선봉“ 꼴호\n스 회장 김홍빈 동무는 벌\n서 15년새 꼴호스를 지도한\n다. 그는 꼴호스원들의 제의\n에 민첩하게 관계하며 꼴호\n스 관리에서 민주주의적 원측\n을 엄수한다.\n지난해에 꼴호스에서는\n꼴호스원 총회 20번을 진행\n하엿다. 꼴호스 회장은 총회\n에서 토의할 문제들을 집행\n부 위원들 및 꼴호스 열성자\n들과 더브러 미루 협의한다.\n꼴호스내에서는 꼴호스\n집행부의 사업을 총회에서\n자조 청취한다. 결과에 꼴호\n스원들의 로력규률이 더욱\n든든하여지엿다.\n그렇지만 주내에는 아직"
+    },
+    {
+      "bbox": [
+        3421,
+        501,
+        846,
+        3274
+      ],
+      "damage": "Horizontal interference through 농업기관들은 and 의의를. The final consonant before 어주어야 is inked together.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦세?⟧",
+          "offset": 519
+        },
+        {
+          "mark": "⟦짛?⟧",
+          "offset": 596
+        }
+      ],
+      "text": "까지 꼴호스 생활의 중요한\n문제를 꼴호스원 총회에서 해\n결하지 않고 꼴호스 회장\n이나 집행부가 자의로 처리\n하는 사실이 적지않다. 실례\n를 들면 잘라가스구역 쓰딸\n린 꼴호스 회장 깔다스바예\n브는 지난해 십이월에 물산\n등록 꼬미씨야를 꼴호스원\n총회에서 선거하지않고 자의\n로 지적하엿다.\n치일리구역 몰로또브 꼴\n호스에서는 꼴호스원 총회를\n정기적으로 소집하지 않으며\n꼴호스원들에게 회의 일자와\n토의할 문제에 대하여 미루\n통지하지않는다. 꼴호스원들\n의 토론을 회록에 기록하지\n않으며 총회의 결정실행여부\n를 전혀 검열하지않는다. 때\n문에 수다한 결정은 실행되\n지못한채로 남아있다.\n농업기관들은 꼴호스 생\n활의 기본 문제들을 토의하기\n위하여 꼴호스원 총회를 정\n기적으로 소집하는 여하를 엄\n격히 검열하여야 할것이다.\n꼴호스원 총회는 꼴호스원\n교양의 학교로 된다. 회의는\n로력규률을 공고히하며 국정\n계획 실행에 대한 꼴호스원\n들의 책임감을 제고시킴에 큰\n의의를 가지엿다.\n주내에서는 지금 꼴호스\n의 결산총회의가 진행된다.\n이것은 꼴호스 생활⟦세?⟧서 큰\n사변이다. 각개 꼴호스에서\n는 이 회의에 꼴호스원 전체\n를 다 참가하게하며 또한 비\n판과 자기비판을 광범히 전개\n할 조건을 ⟦짛?⟧어주어야 할것\n이다. 금년도에는 결산총회에\n꼴호스원 삼분이 이하가 참\n가케하는 이런 오류를 거\n듭하지말어야 할것이다."
+    },
+    {
+      "bbox": [
+        3719,
+        3778,
+        435,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "byline",
+      "marks": [],
+      "text": "—깔리바예브—"
+    },
+    {
+      "bbox": [
+        271,
+        2750,
+        2046,
+        139
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "공산당원들은 대회의 결정을 토의한다"
+    },
+    {
+      "bbox": [
+        34,
+        2948,
+        839,
+        1919
+      ],
+      "damage": "Several tracks through 일부 일군들은 and a heavy band through the lower part of the example preceding 전권위원.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦례거하면?⟧",
+          "offset": 327
+        }
+      ],
+      "text": "잘라가스구역 공산당원들\n은 카사흐쓰딴 볼쉐위크 공\n산당 제V차 대회의 결정을\n토의하며 연구함에 착수하엿\n다. 매수성 구역전권위원부내\n당단체는 구역내에서 처음으\n로 카사흐쓰딴 볼쉐위크들의\n제V차 대회의 결정을 토의\n하엿다. 당회의에서 구역당위\n원회 비서 이싸베꼬브 동무\n가 보고하엿는바, 그는 대회\n의 결정을 실천함에 관한\n당단체의 과업을 철저히 지\n적하엿다.\n회의에서는 구역내에서\n가축의 생산성 제고를 위하여\n서와 축산품 국정 납부계획실\n행을 위하여 약하게 투쟁하\n엿음을 지적하엿다.\n매수성 구역전권위원부\n일부 일군들은 모물, 수육, 우\n유 및 기타 축산품 매수계\n획을 실행치못한다. ⟦례거하면?⟧\n전권위원이며 공산당원인 정\n종환 및 산다블베또브등 동무\n들은 1951년도 축산품 매수"
+    },
+    {
+      "bbox": [
+        892,
+        2943,
+        833,
+        1912
+      ],
+      "damage": "Bands run through 매수계획 and across the lower lines about 당적 책임.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "계획의 60—70%를 실행하\n엿다.\n회의에서 토론한 구역\n가축매수소 지배인 아크살\n로브, 잘라가스구역에 관한\n매수성 전권위원 엘데쏘브,\n구역우유 매수소 지배인 꼬\n얀바예브등 동무들은 각종 축\n산품 매수계획 실행에 공\n산당원들의 주목을 반드시\n돌리여야 하겟다고 호소하\n엿다.\n까라께트께ㄴ 엠떼쓰내\n당단체에서도 카사흐쓰딴 볼\n쉐위크 공산당 제V차 대회의\n결정을 토의하는 당회의가\n진행되엿다.\n회의에서는, 엠떼쓰 공산\n당원들속에서 당—조직사업이\n낮은 수준에서 수행하며 다\n수 공산당원들에게 당적 책\n임을 부담시키지 않엇으며\n혹 일부 공산당원들에게 책\n임을 부담시켯다고 할지라도\n그 실행여부를 감시치않는다\n는것을 지적하엿다. 여기에서"
+    },
+    {
+      "bbox": [
+        1740,
+        2933,
+        834,
+        1836
+      ],
+      "damage": "Parallel lines run through the phrase following 투쟁하며 and the lower half of 새 성과를.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦쓸떼?⟧",
+          "offset": 55
+        },
+        {
+          "mark": "⟦이렇케?⟧",
+          "offset": 334
+        }
+      ],
+      "text": "는 당단체 비서가 공산당원\n들의 학업을 지도감시치 않\n음으로 일부 공산당원, 말하\n자면 살베로브, ⟦쓸떼?⟧노브, 또\n크모씨노브, 김창호, 리해직\n등 동무들은 온갖 구실하에\n서 크루소크의 학과에 자조\n무고흠석한다. 일부 공산당원\n——안춘길, 바싸로브 기타\n동무들은 맑쓰—레닌주의 리\n론 자습 명부에 이름만 기입\n하고 실제에서 자기의 사상\n—정치적 수준을 제고하려고\n노력하지않는다. 그들은 심지\n어 신문과 잡지도 읽지않는\n다. 그렇지만 이 초급당단체\n는 당회의에서 그들에게 대한\n문제를 토의치않으며 융화한\n다. 회의에서는 카사흐쓰딴\n볼쉐위크 공산당 제V차 대회\n의 결정실행을 위하여 꾸준히\n투쟁하며 ⟦이렇케?⟧함으로써 뜨\n락또르 및 농업기계 수선에서\n새 성과를 달성하자고 엠떼\n쓰내 전체 기계공——공산당\n원들을 호소하엿다."
+    },
+    {
+      "bbox": [
+        2076,
+        4771,
+        376,
+        66
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "byline",
+      "marks": [],
+      "text": "—아베노브—"
+    },
+    {
+      "bbox": [
+        3096,
+        3931,
+        663,
+        93
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "headline",
+      "marks": [],
+      "text": "진급장을 수여"
+    },
+    {
+      "bbox": [
+        2600,
+        4043,
+        831,
+        1086
+      ],
+      "damage": "Streaks through the line starting 12명 and the line starting 그중에서.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "근일에 치일리구역 „볼쉐\n위크“ 꼴호스 총회에서는 축\n산술 강습 제일학년 졸업생\n진급장 수여식이 거행되엿다.\n전체 제일학년 진급생은\n12명인데 모도다 최우등, 우\n등의 성적으로 진급하엿다.\n그중에서 꼴호스내 우유상품\n페르마에서 10여년동안 우수\n하게 일하는 도야르까 문선\n옥, 박울리가와 페르마 주임\n리규학, 김 니꼴라이 동무들\n이 최우등 성적으로 진급하\n엿다.\n진급생, 페르마 주임 남"
+    },
+    {
+      "bbox": [
+        3457,
+        4040,
+        826,
+        1016
+      ],
+      "damage": "Bands cross the lines starting 스로 and 서 받은 and graze the last line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "형조 동무는 말하기를, „축\n산술 강습은 가축들을 사양,\n간호함에 있어 우리에게 많\n은 지식을 주엇다. 강습생들\n은 가축들이 병세 걸리면 스\n스로 벌서 응급치료와 예방\n책을 실시할줄 안다. 강습에\n서 받은 지식은 금년도 축\n산업발전 계획실행에 있어서\n우리에게 큰 방조를 줄것이\n다. 우리는 금년에 제이학년\n에서 공부한다. 우리는 금년\n에도 최우등 성적을 받으\n려고 열성스럽게 공부하겟"
+    },
+    {
+      "bbox": [
+        3464,
+        5059,
+        106,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "다."
+    },
+    {
+      "bbox": [
+        3848,
+        5059,
+        373,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "byline",
+      "marks": [],
+      "text": "—본사기자—"
+    },
+    {
+      "bbox": [
+        698,
+        5018,
+        1315,
+        106
+      ],
+      "damage": "A sloping double track runs through the headline.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "선 전 원 들 의 쎄 미 나 르"
+    },
+    {
+      "bbox": [
+        59,
+        5154,
+        822,
+        866
+      ],
+      "damage": "Tracks touch the tops of 장 한 니꼴라이 and the last line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "따스께ㄴ트주 하칠칙 구\n역당위원회 선동—선전부 (부\n장 한 니꼴라이 동무)는 현\n학년도에 당교육망의 각 학\n급을 통하여 학과의 사상—\n리론적 수준을 제고함에 일\n상 전념한다.\n그는 매월에 한번식 구\n역내 선전원들의 쎄미나르\n를 진행한다.\n근자에 구역내 선전원들"
+    },
+    {
+      "bbox": [
+        910,
+        5145,
+        823,
+        872
+      ],
+      "damage": "Fine rules cross the third and fifth lines and run just below the final line.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "의 네번채 쎄미나르가 진행\n되엿는바, 여기에서는 일반\n선전원들의 사업 및 교수방\n법에 대한 보고를 청취토의\n하엿다. 선전원들은 보고에\n의하여 선전사업상 심중한\n결점들을 지적하는 동시에\n자기들의 사업경험을 이야기\n하엿다. 쎄미나르는 고상한\n사상적 수준에서 진행되엿다.\n쎄미나르에서는 정치학\n과의 질을 제고할 방도에 대"
+    },
+    {
+      "bbox": [
+        1756,
+        5138,
+        825,
+        797
+      ],
+      "damage": "Narrow ink transfer between 회 and 선 on the first line. Bands through the third, fifth and last two lines.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "하여 구역당위원회 선동—선\n전부 부장 한 니꼴라이 동무\n가 자세히 말하엿다.\n쎄미나르에서는 선전원\n들의 열성적 참가하에서 교\n수상 의문되는 문제, 견학품\n및 첨부적 서적 리용에 관\n한 재미있는 문답이 있엇다.\n선전원들은 구역당위원\n회로부터 금후사업 개선에 대\n한 구체적 지시를 받앗다."
+    },
+    {
+      "bbox": [
+        2177,
+        5936,
+        258,
+        64
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "byline",
+      "marks": [],
+      "text": "—동철—"
+    },
+    {
+      "bbox": [
+        3107,
+        5196,
+        742,
+        98
+      ],
+      "damage": "Two thin tracks through the lower parts of the title.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "headline",
+      "marks": [],
+      "text": "동기 방목장을 탐구"
+    },
+    {
+      "bbox": [
+        2609,
+        5299,
+        830,
+        721
+      ],
+      "damage": "The last three lines are crossed by increasingly heavy horizontal streaks including the figure 25 and the final 엿.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦칩?⟧",
+          "offset": 86
+        },
+        {
+          "mark": "⟦엄?⟧",
+          "offset": 103
+        }
+      ],
+      "text": "딸디꾸르간주 까라딸구역\n농업부는 구역내 꼴호스들에\n동기 방목장들을 보장하기 위\n하여 근자에 탐구대를 조직\n하여 방목장을 탐구하려 보\n내엿다.\n이 탐구대는 ⟦칩?⟧이 20—\n25도가되는 ⟦엄?⟧동에 수일간 방\n목장을 탐구한 결과에 이전\n바이들의 방목장을 얻어내엿"
+    },
+    {
+      "bbox": [
+        3462,
+        5307,
+        826,
+        646
+      ],
+      "damage": "Thin streak across 축사 and 수십좌 and broken ink on the name following 김득.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦한?⟧",
+          "offset": 104
+        }
+      ],
+      "text": "다. 이 방목장에는 이전 바\n이들의 축사 수십좌가 있으\n며 또한 웅물들이 있다.\n이 방목장에서는 구역내\n꼴호스들의 가축 수천수를\n방목할수 있다.\n이 탐구사업에서 워로실\n로브 꼴호스원 김득⟦한?⟧ 동무\n가 열성있게 참가하엿다."
+    },
+    {
+      "bbox": [
+        3767,
+        5954,
+        404,
+        72
+      ],
+      "damage": "A dark horizontal track cuts across the name at the height of the initial consonants.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦씰?⟧",
+          "offset": 4
+        }
+      ],
+      "text": "—리 와⟦씰?⟧리—"
+    }
+  ],
+  "sha256": "d05d6dd9089498a2f4b373a703a574ea3b6d0e82cea17fba9556e7b1581e5909",
+  "source": "lenin_kichi/1952/1952-01-30-02.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 4311
+}
