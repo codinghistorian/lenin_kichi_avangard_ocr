@@ -5376,6 +5376,21 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 **r51** A dark wedge below 들 in 빠르크들의 trails down toward the last line. Rightmost vertical strokes are faint.
 
 
+## Lenin Kichi · 1952-01-26 · file page 1
+
+**r16** Dark pointed mark through the lower part of the second syllable on line 2. Another streak crosses 없는 on the last line.
+
+- [r16 · line 2 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-01-26-1/r16/1) `거⟦익?⟧ 공고, 발전하여간다.`
+**r17** A thin rising streak from the left margin touches the top of 씨 in the line beginning 씨르다리야구역.
+
+**r18** A dark wedge with stippled loss beside 이 on line 18 extends down to the initial of 락 on line 19.
+
+**r19** A white break cuts the right stem in 어 in 잘되어간다고.
+
+**r30** The far right ends of several lines are faint and perforated, especially the final syllable following 가하 on line 5.
+
+- [r30 · line 5 · ⟦게?⟧](../viewer/index.html#lenin_kichi-1952-01-26-1/r30/1) `참가자들의 주의를 가하⟦게?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

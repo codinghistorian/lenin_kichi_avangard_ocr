@@ -1,0 +1,1 @@
+The raised serif V between 제 and 차 is visible on L14. The last two lines divide 가축 across the line break.
