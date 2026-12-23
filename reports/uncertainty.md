@@ -5418,6 +5418,25 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 **r19** Curved ink trace below 하 on line 5 runs to the right edge. Horizontal bands at lines 1 and 7–8. Faint ink in the lower third near 공유경리.
 
 
+## Lenin Kichi · 1952-01-26 · file page 3
+
+**r03** Most of the left edge and bottom of the digit following 2 are absent. The top and right arc survive.
+
+- [r03 · line 1 · ⟦0?⟧](../viewer/index.html#lenin_kichi-1952-01-26-3/r03/1) `№ 2⟦0?⟧ (1972)`
+**r06** Dark streak from the left edge approaches 30 on the penultimate line. Both digits remain visible.
+
+**r12** Heavy fill in the second syllable of the bold surname obscures the upper strokes.
+
+- [r12 · line 1 · ⟦림?⟧](../viewer/index.html#lenin_kichi-1952-01-26-3/r12/1) `카스공화국 최고쏘베트 상임위원회 의장 드. 께⟦림?⟧바예브`
+**r13** The initial consonant and vowel in the first block of the surname run together.
+
+- [r13 · line 1 · ⟦녜?⟧](../viewer/index.html#lenin_kichi-1952-01-26-3/r13/1) `카스공화국 최고쏘베트 상임위원회 비서 대리 아. ⟦녜?⟧글류도브`
+**r15** A fine diagonal mark reaches the left side of 험 on line 5. A separate dark slash lies left of 아 on line 27.
+
+**r21** The block between 쟁 and 서 on line 32 has fragmented left strokes.
+
+- [r21 · line 32 · ⟦체?⟧](../viewer/index.html#lenin_kichi-1952-01-26-3/r21/1) `투쟁⟦체?⟧서 볼세위크 공산당“이`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

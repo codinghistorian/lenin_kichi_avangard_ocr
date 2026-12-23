@@ -1,0 +1,1 @@
+The second digit after № has a curved top and right side but the left and foot are missing. Retain uncertainty on 0.
