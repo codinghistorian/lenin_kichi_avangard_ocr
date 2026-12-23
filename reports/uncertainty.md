@@ -4794,6 +4794,28 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 **r29** Patchy vertical loss in the rightmost 데 and 체 on lines 2 and 3.
 
 
+## Lenin Kichi · 1952-01-22 · file page 2
+
+**r05** Parallel fine streaks run through the lower part of the first line and the tops of the spaced second line.
+
+**r06** Horizontal bands intersect the opening paragraph and the line ending 실시하엿다. Heavy ink fills the repeated block after 대 on lines 33 and 35.
+
+- [r06 · line 33 · ⟦폴?⟧](../viewer/index.html#lenin_kichi-1952-01-22-2/r06/1) `을한 대⟦폴?⟧대신에 12낄로메뜨`
+- [r06 · line 35 · ⟦폴?⟧](../viewer/index.html#lenin_kichi-1952-01-22-2/r06/2) `은 대⟦폴?⟧을 시설한 결과에`
+**r07** Fine horizontal scratches cross 있엇음 and 배당된. The type after 고랑 has joined lower strokes.
+
+- [r07 · line 17 · ⟦짛?⟧](../viewer/index.html#lenin_kichi-1952-01-22-2/r07/1) `고랑⟦짛?⟧는 기계등을 가지고`
+**r08** Parallel lines run through the first two figures and later through 춘기전원작업.
+
+**r11** Horizontal tracks cross the middle of 쩰리들앞에는 and the base of 주심치않는다. The last syllable before the final comma is deformed.
+
+- [r11 · line 36 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-22-2/r11/1) `산 재료를 리용하여 유르⟦따?⟧,`
+**r12** A streak intersects the top of 면직물과 and the following initial. Further lines cross 지방산 원료 and 새 품종소유를.
+
+- [r12 · line 1 · ⟦로?⟧](../viewer/index.html#lenin_kichi-1952-01-22-2/r12/1) `노전, 광주리, 면직물과 ⟦로?⟧직`
+**r18** A pair of oblique horizontal streaks runs through the foot of 월로그다주 and across the date.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
