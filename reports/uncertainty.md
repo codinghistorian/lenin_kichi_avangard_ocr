@@ -4465,6 +4465,39 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r25 · line 19 · ⟦„?⟧](../viewer/index.html#lenin_kichi-1952-01-21-1/r25/1) `딸린의 우정“, ⟦„?⟧이. 위. 쓰딸`
 
+## Lenin Kichi · 1952-01-21 · file page 2
+
+**r07** Halftone dots break up the tiny slanting signature beside the lectern.
+
+- [r07 · line 1 · ⟦…⟧](../viewer/index.html#lenin_kichi-1952-01-21-2/r07/1) `⟦…⟧`
+**r08** Dark smudge along the baseline between 맹 and 제 and heavy ink under 한 in the last line.
+
+**r09** Parallel fine lines cut across the five display blocks.
+
+**r10** Horizontal streaks cross several oath paragraphs, including both 튼 blocks near the lower left.
+
+**r11** A dark straight line runs through the first line of the credit.
+
+**r17** A thin line passes through the middle of the spaced headline.
+
+**r18** The block between 가 and 게 on line 4 is almost solid black.
+
+- [r18 · line 4 · ⟦늘?⟧](../viewer/index.html#lenin_kichi-1952-01-21-2/r18/1) `간 가⟦늘?⟧게 뜬, 면목있고 아`
+**r21** Two fine horizontal streaks cross 편즙부 and the names of the organization on line 7.
+
+**r22** Repeated horizontal lines cross the finals of 있엇다 and the next line of quoted titles.
+
+**r25** A horizontal band cuts across 명백히 near the foot of the column.
+
+**r26** Parallel horizontal marks cross the first 자미있게.
+
+**r28** Broken ink on 써 in line 5 and streaks through the letter account below it.
+
+**r30** A dark line crosses the two names on the penultimate line.
+
+**r31** The lowest strokes of the byline nearly touch the bottom edge of the scan.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

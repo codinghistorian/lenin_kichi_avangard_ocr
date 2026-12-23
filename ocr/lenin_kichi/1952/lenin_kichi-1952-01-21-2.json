@@ -1,0 +1,475 @@
+{
+  "counts": {
+    "a": 30,
+    "b": 30,
+    "disputed": 12,
+    "final": 30,
+    "nontext": 1,
+    "paired": 30,
+    "spans": 1,
+    "tentative": 1,
+    "text": 30
+  },
+  "date": "1952-01-21",
+  "frame": 1,
+  "git_blob": "2dd4e9c2b3a1cd657cf11ef97afdb6cc0561103b",
+  "height": 4542,
+  "id": "lenin_kichi-1952-01-21-2",
+  "image": "reviewed/lenin_kichi-1952-01-21-2.png",
+  "image_sha256": "83c2469e6283216930abe7f16016bc8a1155764d11a1218db212b74ca77337a3",
+  "page": 2,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        124,
+        38,
+        166,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 2 면"
+    },
+    {
+      "bbox": [
+        1128,
+        48,
+        240,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2006,
+        42,
+        258,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 16(1968)"
+    },
+    {
+      "bbox": [
+        2715,
+        38,
+        389,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 21일"
+    },
+    {
+      "bbox": [
+        436,
+        149,
+        2303,
+        117
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "레닌 사상은 인민에게 공산주의의 길을 밝혀준다!"
+    },
+    {
+      "bbox": [
+        931,
+        1944,
+        86,
+        39
+      ],
+      "damage": "Halftone dots break up the tiny slanting signature beside the lectern.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "signature",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 0
+        }
+      ],
+      "text": "⟦…⟧"
+    },
+    {
+      "bbox": [
+        63,
+        2110,
+        1162,
+        205
+      ],
+      "damage": "Dark smudge along the baseline between 맹 and 제 and heavy ink under 한 in the last line.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "caption",
+      "marks": [],
+      "text": "이. 위. 쓰딸린이 전련맹 제Ⅱ회 쏘베트 대\n회석상에서 레닌의 유언을 수행하겟다고 서\n약한다. (1924년)"
+    },
+    {
+      "bbox": [
+        184,
+        2366,
+        886,
+        106
+      ],
+      "damage": "Parallel fine lines cut across the five display blocks.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "headline",
+      "marks": [],
+      "text": "수 령 의 서 약"
+    },
+    {
+      "bbox": [
+        0,
+        2500,
+        1264,
+        1853
+      ],
+      "damage": "Horizontal streaks cross several oath paragraphs, including both 튼 blocks near the lower left.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "„레닌 동무는 우리를 떠나가면서 당원이란 고귀한\n칭호를 고상하게 직히며 또는 순결하게 보존하라고 우\n리에게 유언하셧다. 레닌 동무여, 우리는 당신의 이 계\n명을 영예롭게 수행하겟다는것을 당신에게 맹서하나\n이다!…\n레닌 동무는 우리를 떠나가면서 당의 통일을 눈동\n자처럼 보호하라고 우리에게 유언하셧다. 레닌 동무\n여, 우리는 당신의 이 계명도 영예롭게 수행할것을\n당신에게 맹서하나이다!…\n레닌 동무는 우리를 떠나가면서 쁘롤레따리야 독재를\n보존하며 공고케 하라고 우리에게 유언하셧다. 레닌 동\n무여, 우리는 당신의 이 계명도 영예롭게 수행하기 위\n하여 우리의 힘을 앗기지않을것을 당신에게 맹서하나\n이다!…\n레닌 동무는 우리를 떠나가면서 모든힘을 다하여\n로동자와 농민의 동맹을 공고케하라고 우리에게 유언하\n셧다. 레닌 동무여, 우리는 당신의 이 계명도 영예롭게\n수행할것을 당신에게 맹서하나이다!…\n레닌 동무는 우리를 떠나가면서 공화국들의 련맹을\n공고케하며 또는 확장하라고 우리에게 유언하셧다. 레\n닌 동무여, 우리는 당신의 이 계명도 영예롭게 수행할\n것을 당신에게 맹서하나이다!….“\n레닌은 붉은군대를 공고케하고 그의 상태를 개선하\n는것이 우리당의 가장 주요한 임무중 하나이라고 수차\n지적하셧다…동무들, 우리의 붉은군대와 우리의 붉은 해\n군을 튼튼케하기 위하여 힘을 앗기지 아니할것을 맹서\n하나이다!…\n레닌 동무는 우리를 떠나가면서 국제공산당의 원측\n에 충실하라고 우리에게 유언하셧다. 레닌 동무여, 우리\n는 전세계 근로자들의 련맹인 국제공산당을 공고케하며\n또는 확대하기 위하여 우리의 생명을 앗기지 아니할것\n을 당신에게 맹서하나이다!“."
+    },
+    {
+      "bbox": [
+        166,
+        4383,
+        957,
+        130
+      ],
+      "damage": "A dark straight line runs through the first line of the credit.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "credit",
+      "marks": [],
+      "text": "(전련맹 제Ⅱ회 쏘베트 대회에서 진술한\n쓰딸린 동무의 연설에서)"
+    },
+    {
+      "bbox": [
+        1480,
+        353,
+        1520,
+        215
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "headline",
+      "marks": [],
+      "text": "쏘 련 에 서 1917—1951년 간\n브. 이. 레닌의 저서 출판"
+    },
+    {
+      "bbox": [
+        1300,
+        572,
+        628,
+        952
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "우리 국내에 맑쓰—레닌\n주의 로작들이 광범히 전파\n되엿다. 전련맹 서적고 통계\n에 의하면 쏘베트주권 이\n래 깔맑쓰, 프. 엥겔쓰, 브.\n이. 레닌, 이. 위. 쓰딸린의\n저서들이 889밀리온부가 출\n판되엿다.\n브. 이. 레닌의 저서는\n222.360천부에 달한다. 그의\n영재적 로작은 78개국어로\n발행되는바, 그중에는 위대한\n사회주의 십월혁명전까지도\n문자가 없는 쏘련 민족어 :\n레스긴, 따뜨쓰까바르진, 아\n듸게이, 하까쓰, 뚜와 및 기\n타 민족어로도 발행된다.\n브. 이. 레닌의 전집은"
+    },
+    {
+      "bbox": [
+        1931,
+        572,
+        637,
+        952
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "로어, 우크라이나어, 백로씨\n야어,우스베크어, 카사흐어,\n그루시야어, 리뜨와어, 라뜨\n위야어, 아르메니야어,에쓰또\n니야어, 아세르바이드산어등\n11개의 국어로 출판된다.\n브. 이. 레닌의 일부 저서들\n은 여러번 재판되엿다. „인\n민의벗“이란 무엇이며 그\n들은 사회—민주주의자들을\n반대하여 어떻게 투쟁하는\n가?“의 저서는 23개의 국\n어로 총 3970천부수로 71번\n출판되엿다. „로씨야에서의\n자본주의 발전“의 로작은\n2534천부, „무엇을 할가?“—\n4705천부가 출판되엿다. „자\n본주의 최고계단인 제국주"
+    },
+    {
+      "bbox": [
+        2570,
+        572,
+        630,
+        952
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "의“ 로작은 41개국어로 163번\n출판되엿다. „국가와 혁명“이\n란 저서는 5.280천부로 150번\n출판되엿다.\n브. 이. 레닌의 저서 „한\n거름 앞으로, 두거름 뒤으\n로“, „민주주의 혁명에서의\n사회—민주주의자들의 두전\n술“, „유물론과 경험비판론“,\n„쁘롤레따리야트 혁명과 변\n절자 까우뜨쓰끼“, „쏘베트\n주권의 당면과업“, „공산주\n의 소아병“, „식량세에 대하\n여“,„적더라도 더 낫게하라“,\n„꼬뻬라찌야에 대하여“, „위\n대한 발단, „로씨야 사회 민\n주주의자들의 과업“, „공청동\n맹의 과업“등은 루백만부로\n몇십번 출판되엿다."
+    },
+    {
+      "bbox": [
+        3012,
+        1467,
+        157,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "credit",
+      "marks": [],
+      "text": "(따쓰)"
+    },
+    {
+      "bbox": [
+        1640,
+        1560,
+        1218,
+        116
+      ],
+      "damage": "A thin line passes through the middle of the spaced headline.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "소 년 레 닌 네 츠 들"
+    },
+    {
+      "bbox": [
+        1291,
+        1681,
+        623,
+        743
+      ],
+      "damage": "The block between 가 and 게 on line 4 is almost solid black.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦늘?⟧",
+          "offset": 46
+        }
+      ],
+      "text": "공부하러 학교로 온 아\n동들은 학교 문턱을 넘으면\n서 처음 보는것은—눈을 약\n간 가⟦늘?⟧게 뜬, 면목있고 아\n주 친절한, 영명한 일리이츠\n의 초상이며 그 곁에 걸린\n쏘베트 아동들의 첫 친우며\n아버지인 이오씨프 위싸리오\n노위츠 쓰딸린의 초상이다.\n이렇게 아동은 교내에서나\n교외에서나 거름마다, 매사에\n서마다 레닌처럼 살며, 일하\n며, 배호며 행동할것을 배\n혼다."
+    },
+    {
+      "bbox": [
+        1533,
+        2427,
+        63,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "number",
+      "marks": [],
+      "text": "1."
+    },
+    {
+      "bbox": [
+        1306,
+        2484,
+        576,
+        141
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "삐오네르는 소년 레닌\n네츠—쓰딸린네츠이다"
+    },
+    {
+      "bbox": [
+        1264,
+        2631,
+        648,
+        1894
+      ],
+      "damage": "Two fine horizontal streaks cross 편즙부 and the names of the organization on line 7.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "요즘에는 전련맹 레닌공\n청동맹 20주년 녀중학교 삐오\n네르들한테 할사업이 많다 :\n드루시나와 오뜨랴드들은 림\n박하여오는 레닌사망 기념을\n열성있게 준비하는중이다. 벽\n신문 편즙부는 공청동맹원,\n녀학생 꼬쓰쩬꼬 왈랴, 쓰쩨\n빠노와 류쌰, 파쎄르 차라등\n동무들의 지도하에서 블라지\n미르 일리이츠에게 대한 사\n진첩을 준비한다. 이 사진첩\n에는 „레닌과 아동들“ 및\n„레닌과 쓰딸린“이란 제재가\n중요 자리를 찾이할것이다.\n사진첩에 리용할 재료들을\n수다히 수집하엿다. 벽신문\n편즙부 임원들은 설계안을\n작성하고 도화, 사진들을 골\n나내며 시구들을 골라내엿\n다. 사진첩은 몹시 흥미를\n끄은다.\n벽신문에는 삐오네르들\n의 사업성적이 반영되엿다.\n오뜨랴드들은, 근자에 녀학생\n들이 „사점“과 „오점“을 받\n엇으며 학생 규률이 현저히\n낫아지엿다는것을 전한다. 어\n떤 학생들은 : „레닌 사망기\n념을 맞으면서 나쁜 성적을\n받은것은 소년 삐오네르에게\n수치스럽다“는것을 말하며\n„항상 량심있게 공부하여야\n한다. 공부는 어떠한 시기적\n운동이 아니다“라고 다른 삐\n오네르들은 옳바르게 말한"
+    },
+    {
+      "bbox": [
+        1904,
+        1681,
+        650,
+        2073
+      ],
+      "damage": "Repeated horizontal lines cross the finals of 있엇다 and the next line of quoted titles.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "다. 좌우간 일반적 조직성과\n심중성이 보인다. 오뜨랴드들\n은 집합을 준비한다 : „레닌\n은—세계에서 첫 사회주의\n국가의 창립자“, „레닌과 쓰\n딸린“, „레닌이 공부하던것\n처럼 그렇게 공부하자“, „블\n라지미르 일리이츠 레닌의\n생애“등 제재에 의하여 담\n화하엿다. 칠년급 학생들은\n라지오 회집을 준비하엿는바,\n„평화를 위한 투쟁에서 청\n년들“이란 제재를 시내 방\n송국을 걸처 들엇다. 학과에\n관한 집합도 있엇다. „우리\n의 위대한 언어“, „월가강\n상 쓰딸린적 공산주의 건\n축“, 쏘베트 사람들은 자연\n을 정복한다“등 제재들에\n의하여 담화하엿다.\n까쨔 찌호노와, 왈랴 이\n와노와, 리 소야, 세냐 할라\n이드시등 이년급 학생들은\n레닌 사망 기념을 몹시 기\n다리엿다. 그날 그들은 삐오\n네르대에 입대하엿다. 레닌\n추도일에 삐오네르대에 입대\n하는것은 아주 행복한 일이\n다. 수다한 학생들이 소년\n삐오네르의 맹약서를 의독하\n엿다 : „나는 쏘련의 소년 삐\n오네르…자기의 조국의 충직\n한 국민이 되도록 배호겟다\n고 맹약한다“. —이 말마디들\n을 까쨔와 왈랴, 소야와 세\n냐등 소녀들이 잘 기억한\n다. 그들은 자기들의 목에\n붉은 수건을 걸어줄때를, 소\n년 삐오네르 즉 소년 레닌\n네츠—쓰딸린네츠 될 그 시\n각을 몹시 기다리엿다."
+    },
+    {
+      "bbox": [
+        2154,
+        3758,
+        71,
+        62
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "number",
+      "marks": [],
+      "text": "2."
+    },
+    {
+      "bbox": [
+        1995,
+        3827,
+        453,
+        135
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "레닌처럼 그렇게\n공부하자"
+    },
+    {
+      "bbox": [
+        1897,
+        3970,
+        640,
+        572
+      ],
+      "damage": "A horizontal band cuts across 명백히 near the foot of the column.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "삼학년 담임교원 라이싸\n겐나지예브나 하비뚤리나는\n벌서 아이들과 더브러 레닌\n에게 대하여 수차 담화하엿\n다. 녀교원은 금일 „블라지미\n르 일리이츠 레닌처럼 공부\n하자“란 제재에 의하여 담\n화한다. 교원은 레닌의 아\n동시대에 대하여 명백히 이\n야기하엿다. 레닌이 공부할때\n에 어떻게 시간을 준비하엿"
+    },
+    {
+      "bbox": [
+        2558,
+        1681,
+        636,
+        817
+      ],
+      "damage": "Parallel horizontal marks cross the first 자미있게.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "으며 동무들과 어떻게 교제\n한 그 모든것을 죄다 이야\n기하엿다. 교원은,월로쟈 울\n리야노브는 어느때던지 최우\n등생으로 공부하엿는바 중학\n을 졸업할때에 금훈패를 받엇\n다는것을 이야기하엿다. 그\n의 가정 식솔들에게 대하여\n자미있게 이야기하엿다. 교사\n의 자미있는 이야기가 끝나\n자 꼬쓰쩬꼬 류바 및 클리\n멘꼬등 녀학생들은 레닌에게\n대한 시를 을프엇다. 녀학\n생들은 만족을 느끼고 또 위\n대한 레닌처럼 공부하고 노\n력할것을 결심하엿다."
+    },
+    {
+      "bbox": [
+        2635,
+        2503,
+        455,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "headline",
+      "marks": [],
+      "text": "네와—씨르다리야"
+    },
+    {
+      "bbox": [
+        2538,
+        2581,
+        666,
+        1203
+      ],
+      "damage": "Broken ink on 써 in line 5 and streaks through the letter account below it.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "학교는 여러곳에서 우\n리 졸업생들이 보낸 편지를\n받앗다. 그중에서 레닌그라드\n에서 리쟈 꼬실로 및 따마\n라 모르시니나가 써보낸 편\n지가 특히 자미있엇다. 레\n닌그라드 대학들에서 우리\n학교 졸업생 6—7명이 재학\n중이다. 그중에 한 학생인\n리쟈는 이전에 드루시나 쏘\n베트의 회장이엿다. 리쟈는 작\n년 동기방학에 우리 학교에\n왓댓는데 레닌그라드시에 대\n하여,그 도시의 회관,박물관,\n거리, 네와강, 쓰몰리니에 대\n하여와 영웅적 도시의 시\n민들에게 대하여 자미있게\n이야기하엿다. 그의 이야기를\n들은 학생들은 레닌그라드와\n또 거기로부터 멀고먼 카사\n흐쓰딴의 한곧에 놓인 크슬\n오르다시 사이에 아주 깊은\n인연이 맺힌것을 다시 감촉\n하엿다."
+    },
+    {
+      "bbox": [
+        2691,
+        3788,
+        325,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "separator",
+      "marks": [],
+      "text": "× × ×"
+    },
+    {
+      "bbox": [
+        2530,
+        3839,
+        652,
+        658
+      ],
+      "damage": "A dark line crosses the two names on the penultimate line.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "레닌의 유언이 실천되는\n것이 날날이 더욱더 감촉된\n다. 레닌의 사상은 쓰딸린적\n위대한 공산주의 건축들을\n찬란히 밝힌다. 승리한 공산\n주의적 세계의 장래 주인—\n레닌네츠들은, 쏘련 인민들\n에게 행복한 생활, 자유로\n운 평화적 창조적 로력을\n보장하엿고 공산사회루 향한\n광명의 길을 열어준 인류의\n위대한 영재—레닌과 쓰딸린\n에게 감사를 드린다."
+    },
+    {
+      "bbox": [
+        2716,
+        4497,
+        399,
+        45
+      ],
+      "damage": "The lowest strokes of the byline nearly touch the bottom edge of the scan.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "byline",
+      "marks": [],
+      "text": "—우 블라지미르—"
+    }
+  ],
+  "sha256": "581e16f0ec0d8be6b392ad276718f68803e87937599a6676cc676e8122720959",
+  "source": "lenin_kichi/1952/1952-01-21-02.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3204
+}
