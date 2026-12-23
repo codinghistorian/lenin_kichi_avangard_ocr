@@ -3439,6 +3439,37 @@ Irregular pale area above the date, tears extending inward from the left, and da
 - [r16 · line 44 · ⟦2?⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/12) `꼴호즈의 다부분이 193⟦2?⟧`
 - [r16 · line 69 · ⟦채?⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/13) `⟦채?⟧로 되고있읍니다。만일 „보`
 
+## Seonbong · 1932-04-16 · file page 3
+
+**r06** Broad diagonal discoloration at lines 22–28 obscures the left opening and parts of the middle of 24–26. A pale intrusion at lines 47–49 removes initial type. Thin ink after 들수 on 18.
+
+- [r06 · line 18 · ⟦있?⟧](../viewer/index.html#seonbong-1932-04-16-3/r06/1) `땀봅쓰크 구역을 들수⟦있?⟧는것`
+- [r06 · line 24 · ⟦쏩?⟧](../viewer/index.html#seonbong-1932-04-16-3/r06/2) `꼴호즈및⟦쏩?⟧호즈일군들에게 엄`
+- [r06 · line 25 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-3/r06/3) `격한책임을 ⟦…⟧서 지우엇읍니다`
+- [r06 · line 26 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-3/r06/4) `⟦…⟧리에게는 상당한결점이있`
+- [r06 · line 44 · ⟦로?⟧](../viewer/index.html#seonbong-1932-04-16-3/r06/5) `앞에 꼴호즈안에 서⟦로?⟧호분자`
+- [r06 · line 47 · ⟦호?⟧](../viewer/index.html#seonbong-1932-04-16-3/r06/6) `⟦호?⟧즈를와해시기려는 사회—이`
+- [r06 · line 48 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-3/r06/7) `⟦…⟧자들을 청산함에 대한`
+- [r06 · line 62 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-16-3/r06/8) `로 계산됩니다. ⟦?⟧쏩호즈들이`
+**r07** A thin diagonal scratch and fading cross the left side near 엇읍니다 on line 32.
+
+- [r07 · line 74 · ⟦겸?⟧](../viewer/index.html#seonbong-1932-04-16-3/r07/1) `다. 꼴을 ⟦겸?⟧우고 곡물뿐아니`
+**r09** Black blot crosses the right column rule alongside lines 49–50, just beyond the end of the longer line.
+
+**r10** Weak impression in 가치가 near the left of line 6 and the second 기 of line 14.
+
+- [r10 · line 11 · ⟦물?⟧](../viewer/index.html#seonbong-1932-04-16-3/r10/1) `근작⟦물?⟧의 파종준비를 약하게`
+**r12** Black patch covers most of the syllable immediately before 15일 on line 10. Another touches the left of 일학년 on line 11.
+
+- [r12 · line 1 · ⟦께?⟧](../viewer/index.html#seonbong-1932-04-16-3/r12/1) `쓰빠쓰크 북볼호리 세⟦께?⟧`
+- [r12 · line 10 · ⟦어?⟧](../viewer/index.html#seonbong-1932-04-16-3/r12/2) `5일붓⟦어?⟧ 15일까지 일할것이며`
+**r14** Uneven pale print on the opening of line 6 and around 수선 on line 19.
+
+- [r14 · line 13 · ⟦도?⟧](../viewer/index.html#seonbong-1932-04-16-3/r14/1) `문4⟦도?⟧, 연극네번,붉은야회,산`
+**r16** Heavy merged central strokes in the small name between dashes.
+
+- [r16 · line 1 · ⟦공?⟧](../viewer/index.html#seonbong-1932-04-16-3/r16/1) `—한⟦공?⟧보—`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`

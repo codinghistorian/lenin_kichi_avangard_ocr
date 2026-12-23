@@ -1,0 +1,4 @@
+3,37,63,65,66,71 The low fork is single on 엿 and 엇, unlike 있 on 58. 15,21,33,36,45,51,53,74 Same single spreading foot on 겟, faint at the left edge on 33 and 36.
+7 Stacked horizontal steps in 를 after 개. 10,14,53,61,65 Lower vowel bar projects left of the vertical in 긔. 11,34 One inward vowel branch on 세. 16 Dark double tick after ㄹ favors 례. 19 Closed bottom box in 담. 20 Only one inward tick in 어.
+40 Two short blocks with ㅂ feet on either side of 고어즈, flat baseline on 즈. 48 Extended low stroke on 듸. 50 Long bar below ㅇ makes 의. 52 Short stroke runs left from the stem of 저, unlike 지 two lines below. 63 and 66 Initial has two uprights between bars before ㅏ, particularly clear on 63, hence 팡.
+3,69 The hook following 시 lacks a cross stroke, particularly visible alongside the next 기 on 3.
