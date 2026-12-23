@@ -4524,6 +4524,26 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 **r31** The lowest strokes of the byline nearly touch the bottom edge of the scan.
 
 
+## Lenin Kichi · 1952-01-21 · file page 3
+
+**r01** A horizontal streak runs through the lower part of the date, especially the year.
+
+**r06** A black wedge from the left margin obscures the top of the first block on line 17. Speckling continues into the two lines below.
+
+- [r06 · line 17 · ⟦로?⟧](../viewer/index.html#lenin_kichi-1952-01-21-3/r06/1) `⟦로?⟧전기화위원회 ( „ГОЭРЛО“ )`
+**r11** A curved dark streak from the margin touches the top of 름 at the start of line 11.
+
+- [r14 · line 9 · ⟦꿀?⟧](../viewer/index.html#lenin_kichi-1952-01-21-3/r14/1) `동구역 „막빨 ⟦꿀?⟧리“, „붉`
+**r17** Heavy ink bridges the internal strokes of the first large caption block above 미.
+
+- [r17 · line 1 · ⟦꼬?⟧](../viewer/index.html#lenin_kichi-1952-01-21-3/r17/1) `⟦꼬?⟧미—뻬르먀크 민족현. 꾸듬까`
+- [r19 · line 1 · ⟦아?⟧](../viewer/index.html#lenin_kichi-1952-01-21-3/r19/1) `사진수 ⟦아?⟧. 우슬란.`
+- [r22 · line 17 · ⟦쩔?⟧](../viewer/index.html#lenin_kichi-1952-01-21-3/r22/1) `착수하엿다. 이들은 ⟦쩔?⟧은 기`
+**r33** A pointed black mark in the left margin reaches the top of 리 at the start of line 22.
+
+- [r36 · line 24 · ⟦뚱?⟧](../viewer/index.html#lenin_kichi-1952-01-21-3/r36/1) `—⟦뚱?⟧—⟦뚱?⟧한 녀자가 물어보`
+- [r36 · line 24 · ⟦뚱?⟧](../viewer/index.html#lenin_kichi-1952-01-21-3/r36/2) `—⟦뚱?⟧—⟦뚱?⟧한 녀자가 물어보`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

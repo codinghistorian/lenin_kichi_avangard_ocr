@@ -1,0 +1,587 @@
+{
+  "counts": {
+    "a": 37,
+    "b": 37,
+    "disputed": 16,
+    "final": 37,
+    "nontext": 1,
+    "paired": 37,
+    "tentative": 7,
+    "text": 37
+  },
+  "date": "1952-01-21",
+  "frame": 1,
+  "git_blob": "aa3d54911ab9a6a5129fabe74d8a7fe58bf72579",
+  "height": 4524,
+  "id": "lenin_kichi-1952-01-21-3",
+  "image": "reviewed/lenin_kichi-1952-01-21-3.png",
+  "image_sha256": "0ce8f31073331a03130501554379e12fc85dd1c9ad4dd8b3d984f003b99fe218",
+  "page": 3,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        118,
+        23,
+        410,
+        57
+      ],
+      "damage": "A horizontal streak runs through the lower part of the date, especially the year.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 21일"
+    },
+    {
+      "bbox": [
+        1266,
+        40,
+        230,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2023,
+        45,
+        252,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 16(1968)"
+    },
+    {
+      "bbox": [
+        2934,
+        45,
+        156,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "제 3 면"
+    },
+    {
+      "bbox": [
+        145,
+        138,
+        1041,
+        114
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "브. 이. 레닌을 추억하여"
+    },
+    {
+      "bbox": [
+        21,
+        255,
+        623,
+        1066
+      ],
+      "damage": "A black wedge from the left margin obscures the top of the first block on line 17. Speckling continues into the two lines below.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦로?⟧",
+          "offset": 224
+        }
+      ],
+      "text": "브. 이. 레닌의 일홈가\n진 쏘련 국립도서관에서는\n볼쉐위크당의 조직자이며 세\n계에서 첫 사회주의 국가의\n창건자인 브. 이. 레닌의 사\n망 28주년에 제하여 „전기\n화에 대한 레닌—쓰딸린적\n학설의 력사적 승리“에 대\n한 전람회를 정월 19일에 열\n엇다.\n진렬상의 중앙에는 우리\n나라에 있어서의 전기화의\n의의에 대한 브. 이. 레닌과\n이. 위. 쓰딸린의 어구들을\n쓰어 부치엿다.\n전람회의 한분과에는 „전\n⟦로?⟧전기화위원회 ( „ГОЭРЛО“ )\n계획으로부터 공산주의의 위\n대한 건물까지“란 제재에 대\n한 재료들을 출품하엿다. 이"
+    },
+    {
+      "bbox": [
+        662,
+        260,
+        621,
+        1011
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "분과의 재료들은 전기화의\n성과를 반영하며 이. 위. 쓰\n딸린 동무의 지도하에서 레\n닌의 사상을 어떻게 실생활\n에 실천함을 보이어준다.\n서적, 소책자, 비교표 잡\n지 및 신문의 론문들은 로\n력자들의 위대한 수령 이.\n위. 쓰딸린 동무의 창의에\n의하여 시작한 공산주의의\n위대한 건축의 굉대한 전개\n력에 대하여 반영한다.\n브. 이. 레닌의 일홈가진\n쏘련 국립도서관에서는 일반\n적 및 과학적 독서실내에와\n아동 및 유동서적실내에 „레\n닌의 기치를 들고 쓰딸린의\n령도하에서 공산주의 승리를\n위하여 앞으로!“란 제재로"
+    },
+    {
+      "bbox": [
+        664,
+        1271,
+        374,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "전람회를 열엇다."
+    },
+    {
+      "bbox": [
+        1103,
+        1273,
+        163,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "byline",
+      "marks": [],
+      "text": "( 따쓰 )"
+    },
+    {
+      "bbox": [
+        318,
+        1357,
+        669,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "headline",
+      "marks": [],
+      "text": "브. 이. 레닌의 고향에서"
+    },
+    {
+      "bbox": [
+        21,
+        1441,
+        623,
+        836
+      ],
+      "damage": "A curved dark streak from the margin touches the top of 름 at the start of line 11.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "(울리야눕쓰크, 정월 19\n일발 따쓰통신). 주내 근로자\n들은 브. 이. 레닌을 추억하\n며 그의 전기와 작품들을 연\n구한다. 이즈음에 천여명의\n강사, 보고원, 선동원들은 기\n업소, 꼴호스 및 기관들에서\n브. 이. 레닌에 대한 담화,\n보고, 강연을 한다.\n어제 브. 이. 레닌의 이\n름가진 문화궁전내에서 레닌\n에 대한 강연이 시작되엿다.\n„레닌 없이 28년간 쓰딸린 동\n무의 령도하에서“ 란 제재의\n강연이 있엇다. 강연제재 설\n계안중에는 „씸비르쓰크-울"
+    },
+    {
+      "bbox": [
+        662,
+        1440,
+        621,
+        836
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "리야눕쓰크는— 브. 이. 레닌\n의 고향“, „문예서적과 인민\n의 구전(口傳)적 창작에서의\n브. 이. 레닌의 모습“, „쓰딸\n린은——오늘의 레닌“ 및 기\n타 제재가 편입되엿다.\n주내 여러 도시와 농촌\n근로자들의 수다한 수학려행\n단들은 브. 이. 레닌 저택-\n박물관을 참방하여 브. 이.\n레닌의 생애와 혁명사업에 대\n한 과학일군들의 강연을 여기\n에서 듯는다.\n어제 브. 이. 레닌의 저\n택—박물관과 중앙 박물관 지\n부에 약 2000명이 참관하엿다"
+    },
+    {
+      "bbox": [
+        181,
+        2314,
+        940,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "레닌의 생애에 대한 담화와 전람회"
+    },
+    {
+      "bbox": [
+        21,
+        2392,
+        623,
+        463
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦꿀?⟧",
+          "offset": 120
+        }
+      ],
+      "text": "잘라가스구역내 꼴호스,\n기업소 및 학교들에서는 레\n닌의 서거 28주년에 제하여\n볼쉐위크당과 쏘베트 국가의\n영재적 창건자이며 수령인\n브. 이. 레닌의 생애와 혁명\n사업에 대한 보고와 담화가\n진행되엿다.\n동구역 „막빨 ⟦꿀?⟧리“, „붉"
+    },
+    {
+      "bbox": [
+        662,
+        2387,
+        620,
+        464
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "은 십월“ 및 쓰딸린 중학교\n에서는 브. 이. 레닌의 생애\n및 혁명사업에 대한 서적\n전람회를 열엇다.\n구역 도서관에서도 레닌\n의 저서에 관한 전람회를\n열엇다. 수다한 로력자들이\n도서관에 와서 레닌의 저서\n를 고람한다."
+    },
+    {
+      "bbox": [
+        2997,
+        329,
+        64,
+        757
+      ],
+      "damage": "Heavy ink bridges the internal strokes of the first large caption block above 미.",
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r17",
+      "kind": "caption",
+      "marks": [
+        {
+          "mark": "⟦꼬?⟧",
+          "offset": 0
+        }
+      ],
+      "text": "⟦꼬?⟧미—뻬르먀크 민족현. 꾸듬까"
+    },
+    {
+      "bbox": [
+        2941,
+        216,
+        56,
+        388
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r18",
+      "kind": "caption",
+      "marks": [],
+      "text": "르시 쏘베트 거리."
+    },
+    {
+      "bbox": [
+        2941,
+        660,
+        56,
+        403
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r19",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦아?⟧",
+          "offset": 4
+        }
+      ],
+      "text": "사진수 ⟦아?⟧. 우슬란."
+    },
+    {
+      "bbox": [
+        2884,
+        573,
+        57,
+        424
+      ],
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r20",
+      "kind": "byline",
+      "marks": [],
+      "text": "따쓰 쁘레쓰클리세."
+    },
+    {
+      "bbox": [
+        1358,
+        1208,
+        512,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "headline",
+      "marks": [],
+      "text": "높은 수확을 위하여"
+    },
+    {
+      "bbox": [
+        1300,
+        1319,
+        617,
+        1472
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦쩔?⟧",
+          "offset": 219
+        }
+      ],
+      "text": "잘라가스구역 잠불 꼴호\n스내 사이메노브 술딴바이\n의 농작 브리가다 대원들은\n금년도에 채밀과 벼의 높은\n수확을 받을 의무를 자담하\n엿다.\n브리가다 대원들은 자담\n한 의무를 성실히 실행하기\n위하여 지금 파종준비에 전\n력한다.\n이들은 벌서 각종 종곡\n을 다 세정하엿으며 말 가\n닥이 4채, 걸기 6개, 수레\n4채를 수선하엿다.\n브리가다 대원들은 벌서\n지난가을부터 관개망 수선에\n착수하엿다. 이들은 ⟦쩔?⟧은 기\n간내에 새돌을 시설하엿으며\n이전에 있던 관개망들을 수\n선하엿다.\n이들은 꼴호스가 사용하\n는 대돌을 3낄로메뜨르 가량\n더 연장시키엿는바, 이것은\n새 땅 80가를 개간하고 정상\n적 관개를 보장할수 있게하\n는것이다."
+    },
+    {
+      "bbox": [
+        1497,
+        2791,
+        328,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "byline",
+      "marks": [],
+      "text": "—알리바예브—"
+    },
+    {
+      "bbox": [
+        2159,
+        1202,
+        725,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "정미공들의 협의회의"
+    },
+    {
+      "bbox": [
+        1939,
+        1314,
+        614,
+        1074
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "근자에 시계획부내 기술\n쏘베트의 주최로 벼돌피 정\n미기술자들의 협의회의가 진\n행되엿다.\n협의회의에서는 벼돌피\n정미에 대한 경험을 교환하\n엿다.\n크슬오르다 생산기업소들\n중에서 „뜨루도위크“, „옥쨔\n브리“ 산업아르쩰리와 식료품\n꼼비나트가 벼돌피를 정미한\n다. 이 생산기업소들은 정미\n공장에서 같은 벼돌피를 타\n다가 정미하엿다. „옥쨔브\n리“ 산업아르쩰리에서는 쌀\n35%를 내엿는데, 그중 입\n쌀싸래기는 8%이며 „뜨루\n도위크“ 산업아르쩰리에서는\n쌀 37%를 내엿는데 그중\n입쌀싸래기는 8%이며 시식료"
+    },
+    {
+      "bbox": [
+        2572,
+        1313,
+        612,
+        967
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "품 꼼비나트에서는 쌀 37%\n를 내엿는데, 그중 입쌀싸래\n기는 10%가 되엿다.\n정미공들은 벼돌피 정미에\n서 돌피쌀 37%식 찌여내\n되, 그중에서 입쌀싸래기는\n10%까지 받을 의무를 자담\n하엿다.\n„옥쨔브리“ 산업아르쩰리\n기공 리 동무는 년간 벼돌\n피 정미에서 쌀을 더 많이\n낼 높은 의무를 자담하면서\n시내 생산기업소 벼돌피정미\n기술자들을 사회주의 경쟁에\n불럿다.\n계획부내 기술 쏘베트는\n기공 리 동무의 창의를 지\n지하엿다."
+    },
+    {
+      "bbox": [
+        2704,
+        2280,
+        429,
+        110
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "byline",
+      "marks": [],
+      "text": "시계획부 부장\n가리프사노브"
+    },
+    {
+      "bbox": [
+        2070,
+        2445,
+        981,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "headline",
+      "marks": [],
+      "text": "시내 벽신문 편즙부 부장들의 협의회"
+    },
+    {
+      "bbox": [
+        1933,
+        2538,
+        615,
+        313
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "정월 18일에 크슬오르다\n시당위원회는 시내 생산기업\n소, 운수기관, 기관 및 학교\n들의 벽신문 편즙부 부장들의\n협의회를 소집하엿다."
+    },
+    {
+      "bbox": [
+        2570,
+        2538,
+        613,
+        312
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "협의회에 참석한자들은\n벽신문의 과업에 대한 „레닌\n솔리“ 신문 주필 코낙바예브\n동무의 보고를 청취하엿다.\n벽신문 편즙부장들은 사\n업 경험을 호상 교환하엿다."
+    },
+    {
+      "bbox": [
+        399,
+        2911,
+        750,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "headline",
+      "marks": [],
+      "text": "정 월 9 일 (일 절)"
+    },
+    {
+      "bbox": [
+        500,
+        3027,
+        432,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "byline",
+      "marks": [],
+      "text": "막 씸 고 르 끼"
+    },
+    {
+      "bbox": [
+        9,
+        3111,
+        627,
+        1393
+      ],
+      "damage": "A pointed black mark in the left margin reaches the top of 리 at the start of line 22.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "…사람의 무리는 폭풍의\n첫 회오리바람에 깨여난 대\n양의 검은 파도를 련상시키\n엇다. 그는 천천히 앞으로\n흘러나아갓다. 사람들의 부—\n연 얼굴은 흐린물결 거품치\n는 파도의 일어서는 고개같\n으엇다.\n눈은 흥분스럽게 반짝이\n엇으나 사람들은 맛히 자기\n의 결심을 믿지않는듯이 서\n로 쳐다 보앗으며 자기 자체\n로도 놀랍게 녁이엇다. 말소\n리는 사람의 무리우에서 부연\n적은 새처럼 떠돌아치엇다.\n맛히 서로 변명이나 하\n는듯이 낫욱하고 신중하게\n말들하엿다.\n—더 참을수없기때문에\n가는것이지…\n—리유없이는 인민이 자\n리를 떼지않는걸…\n—그래, „그“가 이것을\n알아보아주지 않을수없지?…\n무엇보다도 „그“에게 대\n하여 많이 말하엿으며 „그“는"
+    },
+    {
+      "bbox": [
+        655,
+        3106,
+        617,
+        1388
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "착하고 친절한이오 또는 모\n든것을 다 알아보리라는것을\n서로서로 믿도록하엿다. 그\n러나 그의 형상을 묘사하는\n언사에는 색채가 없엇다.\n„그“에게 대하여 오래전에,\n그렇지않으면 언제던지 신중\n하게 생각하지않엇으며 그를\n산사람으로, 현실적 인물로\n상상하지않엇으며 그것이 무\n엇임을 몰랏으며 저어 „그“가\n무엇때문에 있으며 무엇을 할\n수있을가?까지를 잘 알지못\n하엿다는 표증이 나타낫다…\n때로는 사람의 무리속\n에서 :\n—동무들! 자기 자신을\n속이지 마시오…하는 대담한\n사람의 목소리가 울려낫다…\n모든것을 여드들으면서\n조심스럽게 걸어갓으며 눈\n으로는 무엇인지 고집스럽\n게 찾으면서 앞을 내다보\n앗다…\n희망은 오앗으며 그는\n낫욱한 의혹의 속삭임을 눌"
+    },
+    {
+      "bbox": [
+        1289,
+        2907,
+        615,
+        1576
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "러버리면서 사람들을 휩싸안\n고 격동시키엿다. 사람들은\n오래전부터 기다리던 그 기\n분을 가지려고 급급해하엿으\n며 그들은 한뜻품은 몸둥이\n들의 거대한 뭉치에 서로서\n로 빽빽히 뭉켜섯고 또는 어\n개와 옆구리가 서로 갓갑게\n있는것은 확신성과 성과에\n대한 희망의 열정으로 그들\n의 심장을 덥히여주엇다.\n—우리에게는 붉은기가\n요구되지않는다—번대머리 한\n사람이 소리치엇다. 그는 모\n자를 휘젓으면서 사람들의\n앞에서 걸어갓는데 그의 번\n대머리는 어슴프레하게 번\n쩌ㄱ이엇고 자기에게 사람들\n의 주목을 끄으면서 사람들\n의 눈앞에서 얼른거리엇다.\n—우리는 아버지한테루\n간다!…\n—우리를 섭게 굴지않을\n것이다!\n—동무들! 붉은 빛은 우\n리의 피빛입니다!—챙챙한\n외사람의 목소리는 사람들의\n무리우에서 울리어왓다.\n—인민 자체의 힘외에는"
+    },
+    {
+      "bbox": [
+        1921,
+        2908,
+        618,
+        1571
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦뚱?⟧",
+          "offset": 311
+        },
+        {
+          "mark": "⟦뚱?⟧",
+          "offset": 316
+        }
+      ],
+      "text": "인민을 해방시킬 힘이 없다.\n—건어치워라!…\n—란폭한놈들, 비러먹을\n놈들!…\n—승려 가뽀ㄴ은 십자패를\n들고가는데 그놈은 기를 들고\n나가네…\n사람의 무리가 거리에서\n쏟아져 나와 강역에 다다럿\n을때 그들은 자기앞에서, 다\n리로 가는길을 가로막은 길\n다랗고 굽을—굽을한 군인들\n의 대렬을 보앗다. 그러나 이\n가느다란 회색 울타리는 사람\n들을 멈추어세우지못하엿다.\n누른 견장을 억게에 부\n친 장교는 칼집에서 군도를\n쑥빼어내어 공중에 휘들으면\n서 사람무리를 향하여 무엇\n이라고 소리치엇다. 군인들은\n서로 억게를 맛대고 기착하\n고 서있엇다.\n저들이 어째서 저러오?\n—⟦뚱?⟧—⟦뚱?⟧한 녀자가 물어보\n앗다.\n그에게 대답하지않엇다.\n모든 사람들은 웬일인지 갑\n작히 앞으로 나가기를 힘들\n여하엿다."
+    },
+    {
+      "bbox": [
+        2558,
+        2907,
+        621,
+        1482
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "body",
+      "marks": [],
+      "text": "—물러가라!—장교의 고\n함소리가 들려왓다.\n몇사람이 앞에 나서서\n흰기를 흔들면서 장교를 향\n하여 나갓다. 가면서 소리\n쳣다 :\n—우리는 우리 황제한테\n루 갑니다…\n—아조 온순하게 갑니다.\n—물러가라! 그렇지않으\n면 나는 사격하라고 명령할\n것이다!…\n장교의 목소리가 사람무\n리에게까지 들려오자 사람들\n은 엄숙한 놀란 목소리로 대\n답하엿다.\n떠들어치는 소리는 높아\n졋다. 분노의 목소리가 울려\n낫으며 비웃음 소리가 들려\n왓다. 사람들의 동작은 더욱\n긴장적으로 되엿고 조급해\n졋으며 강쪽으로부터는 몸살\n이 치는 차디찬기운이 풍겨왓\n다. 창끝은 움죽이지 않고\n번쩌ㄱ 거리엇다.\n감탄의 말을 서로 주고\n받으면서 뒤에서 내여미는\n기운에 사람들은 앞으로 움"
+    },
+    {
+      "bbox": [
+        2711,
+        4409,
+        358,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "notice",
+      "marks": [],
+      "text": "( 제사면에 계속 )"
+    }
+  ],
+  "sha256": "70275fb528b15523e2894a941504157154971de89d3ad2957a078d7af91bf436",
+  "source": "lenin_kichi/1952/1952-01-21-03.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3198
+}
