@@ -1,0 +1,1 @@
+L5 a single short dash separates 학 and 탐. L14 the continuous line between 은 and 쏘 spans two character widths, rendered with two em dashes. L19 시 has a sloping apex without the broad flat cap visible on the adjacent 점.

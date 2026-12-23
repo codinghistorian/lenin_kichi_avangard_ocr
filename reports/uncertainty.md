@@ -5496,6 +5496,27 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 **r29** Thin broken strokes in the rightmost 함 and in 략 near the start of line 7.
 
 
+## Lenin Kichi · 1952-01-29 · file page 2
+
+**r06** Thin horizontal streaks cross 사업 형식, the line beginning 다. 선거소 and the line ending 발간한다.
+
+**r07** A dark hairline passes through 볼수있다.말하자면 and lighter streaks cut through 비하며 수행한다.
+
+- [r07 · line 26 · ⟦.?⟧](../viewer/index.html#lenin_kichi-1952-01-29-2/r07/1) `행총화를 알지못한다⟦.?⟧ 최근에`
+**r08** Horizontal marks traverse 정치적 선동 and the upper strokes of 사상적 수준.
+
+**r09** Ink bridges the first strokes of the surname and a small detached mark sits just left of it.
+
+- [r09 · line 2 · ⟦싸?⟧](../viewer/index.html#lenin_kichi-1952-01-29-2/r09/1) `⟦싸?⟧쎄께예브`
+**r11** The streak through 금년도 continues across 우유매수. Parallel marks run below 행하지못하엿다.
+
+- [r11 · line 17 · ⟦레?⟧](../viewer/index.html#lenin_kichi-1952-01-29-2/r11/1) `배인 누⟦레?⟧께예브 동무는 지`
+**r12** The right edge of the final box in 름 is interrupted. A horizontal line cuts across the top of 치소 주임.
+
+- [r12 · line 43 · ⟦삺?⟧](../viewer/index.html#lenin_kichi-1952-01-29-2/r12/1) `가를 보⟦삺?⟧인후 필요한 경우`
+**r15** Parallel streaks cross 정월분 생산과제를 and a thin line touches 카스공화국.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
