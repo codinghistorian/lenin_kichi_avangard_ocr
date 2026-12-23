@@ -3153,6 +3153,32 @@ Dark losses along the top and right edges lie outside the type. A horizontal fol
 - [r37 · line 1 · ⟦쵸?⟧](../viewer/index.html#seonbong-1932-04-12-1/r37/1) `—쁘세니⟦쵸?⟧니⟦꼽?⟧—`
 - [r37 · line 1 · ⟦꼽?⟧](../viewer/index.html#seonbong-1932-04-12-1/r37/2) `—쁘세니⟦쵸?⟧니⟦꼽?⟧—`
 
+## Seonbong · 1932-04-12 · file page 2
+
+**r09** Dark irregular patch over the last block after 하엿 in line 29 extends down to the upper strokes of 도 in line 31.
+
+- [r09 · line 29 · ⟦음?⟧](../viewer/index.html#seonbong-1932-04-12-2/r09/1) `들—쏩호즈들을 건설 하엿⟦음?⟧`
+- [r09 · line 31 · ⟦도?⟧](../viewer/index.html#seonbong-1932-04-12-2/r09/2) `모든이것으로써 우리는⟦도?⟧`
+**r10** The same patch crosses the gutter and hides the left of the block before 시키면서 on line 30.
+
+- [r10 · line 10 · ⟦긔?⟧](../viewer/index.html#seonbong-1932-04-12-2/r10/1) `경⟦긔?⟧변주의자들과 또이들과융`
+- [r10 · line 30 · ⟦괴?⟧](../viewer/index.html#seonbong-1932-04-12-2/r10/2) `⟦괴?⟧시키면서더깊어갑니다。 제`
+**r13** The 3 of 1932 on line 20 and the block after 천 on line 31 are faint compared with neighboring type.
+
+- [r13 · line 14 · ⟦돈?⟧](../viewer/index.html#seonbong-1932-04-12-2/r13/1) `낄로와트시⟦돈?⟧대신에100밀리아`
+- [r13 · line 54 · ⟦허?⟧](../viewer/index.html#seonbong-1932-04-12-2/r13/2) `우리앞에 내세운 특⟦허?⟧중`
+**r14** Dark mottling across the lower right of the column affects 준비, the end of the line with 쎄쎄쎄르 and the block before 있게또.
+
+- [r14 · line 38 · ⟦준?⟧](../viewer/index.html#seonbong-1932-04-12-2/r14/1) `새군사적출동을 ⟦준?⟧비하며`
+- [r14 · line 45 · ⟦힘?⟧](../viewer/index.html#seonbong-1932-04-12-2/r14/2) `리로하여곰국방력을 ⟦힘?⟧있게또`
+**r17** A diagonal break through the shaded patch across lines 24–28 interrupts strokes after 장성시키 and around 계획. A second horizontal break near 석탄2 leaves very little of the next digit. A pale abrasion removes most of the upright between 없 and 는 on line 61.
+
+- [r17 · line 25 · ⟦며?⟧](../viewer/index.html#seonbong-1932-04-12-2/r17/1) `업을 장성시키⟦며?⟧, ⟦튼튼케?⟧하는`
+- [r17 · line 25 · ⟦튼튼케?⟧](../viewer/index.html#seonbong-1932-04-12-2/r17/2) `업을 장성시키⟦며?⟧, ⟦튼튼케?⟧하는`
+- [r17 · line 26 · ⟦년?⟧](../viewer/index.html#seonbong-1932-04-12-2/r17/3) `방법으로 둘재오년계획⟦년?⟧간에`
+- [r17 · line 49 · ⟦5?⟧](../viewer/index.html#seonbong-1932-04-12-2/r17/4) `우리가반듯이 석탄2⟦5?⟧밀리`
+- [r17 · line 61 · ⟦이?⟧](../viewer/index.html#seonbong-1932-04-12-2/r17/5) `시키는 일이 없⟦이?⟧는 성과있`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
