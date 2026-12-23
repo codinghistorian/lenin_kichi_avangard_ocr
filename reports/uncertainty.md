@@ -5667,6 +5667,28 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r14 · line 7 · ⟦쏘?⟧](../viewer/index.html#lenin_kichi-1952-02-01-3/r14/1) `와서 ⟦쏘?⟧따하노브적 속도를`
 
+## Lenin Kichi · 1952-02-01 · file page 4
+
+**r14** Heavy ink fills the final consonant of 알 before 드 in line 1.
+
+- [r14 · line 1 · ⟦알?⟧](../viewer/index.html#lenin_kichi-1952-02-01-4/r14/1) `의 12개 구역과 특히 ⟦알?⟧드`
+- [r16 · line 30 · ⟦킨?⟧](../viewer/index.html#lenin_kichi-1952-02-01-4/r16/1) `이시 로동을 시⟦킨?⟧다. 수다한`
+**r19** Rightmost strokes are thin and broken at 격 and at the end of 고사포병대.
+
+**r22** A dark branching mark reaches 차 in the first line. Several right ends are faint and a diagonal streak runs through 좋 in line 16.
+
+**r25** The right edge loses ink intermittently. A dark line crosses 심 in 의심 and the last strokes of 계엄 are faint.
+
+**r27** Black blot above 이 in 같이 between the first two lines.
+
+- [r27 · line 5 · ⟦만?⟧](../viewer/index.html#lenin_kichi-1952-02-01-4/r27/1) `화국 기폭이 거⟦만?⟧하게 날리`
+**r29** The third digit of the count after 리승만파 has a dark overprint inside its oval.
+
+- [r29 · line 7 · ⟦0?⟧](../viewer/index.html#lenin_kichi-1952-02-01-4/r29/1) `리승만파 20⟦0?⟧0명으로 편`
+**r31** The final Korean name block has gaps through the vowel and only fragments of the bottom strokes.
+
+- [r31 · line 1 · ⟦룬?⟧](../viewer/index.html#lenin_kichi-1952-02-01-4/r31/1) `주 필 남 해 ⟦룬?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
