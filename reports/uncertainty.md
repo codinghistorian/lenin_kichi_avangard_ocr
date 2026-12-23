@@ -5701,6 +5701,28 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r23 · line 20 · ⟦충분?⟧](../viewer/index.html#lenin_kichi-1952-02-03-1/r23/1) `명확하게 또는 ⟦충분?⟧히 증명`
 
+## Lenin Kichi · 1952-02-03 · file page 2
+
+**r06** Two fine horizontal lines run through the attribution.
+
+**r12** Horizontal bands cross the oil, building materials, light industry and film rows.
+
+**r14** Parallel lines cut across the machinery list, chemical products and the line containing 통조림.
+
+**r15** A dark irregular impression lies below and between 지 and 품. The bottom line is crossed by horizontal streaks.
+
+**r16** Fine horizontal lines intersect the last line of the column.
+
+**r20** Thin bands pass through 압연품 and the turbine generator row.
+
+**r21** Bands cross the tractor and railway rows and the fertilizer figure.
+
+- [r21 · line 9 · ⟦꿀찌?⟧](../viewer/index.html#lenin_kichi-1952-02-03-2/r21/1) `뜨락또르 ⟦꿀찌?⟧와또르 117`
+**r22** Several right-hand figures have broken or doubled contours, particularly 106 and 144.
+
+**r23** Horizontal streaks cross both 5% lines and the line beginning 크. A short edge mark touches the cement entry.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

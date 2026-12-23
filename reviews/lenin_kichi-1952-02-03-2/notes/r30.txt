@@ -1,0 +1,1 @@
+A low opening double mark precedes 쁘 and a raised closing double mark follows 다. The second line contains 29일 and the closing parenthesis.

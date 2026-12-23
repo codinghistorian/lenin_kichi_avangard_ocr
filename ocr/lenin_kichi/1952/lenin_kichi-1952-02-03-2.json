@@ -1,0 +1,464 @@
+{
+  "counts": {
+    "a": 30,
+    "b": 30,
+    "disputed": 10,
+    "final": 30,
+    "nontext": 0,
+    "paired": 30,
+    "tentative": 1,
+    "text": 30
+  },
+  "date": "1952-02-03",
+  "frame": 1,
+  "git_blob": "5d95e06cee3f26219f5cb2317456f46cd00e06cf",
+  "height": 4572,
+  "id": "lenin_kichi-1952-02-03-2",
+  "image": "reviewed/lenin_kichi-1952-02-03-2.png",
+  "image_sha256": "64b69c0713d65bc9ef54be44ab6dbad168cbc159ecc8f0f42a37b6f46f2aa263",
+  "page": 2,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        125,
+        40,
+        161,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 2 면"
+    },
+    {
+      "bbox": [
+        1134,
+        42,
+        227,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2012,
+        26,
+        252,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 25(1977)"
+    },
+    {
+      "bbox": [
+        2719,
+        14,
+        370,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 이월 3일"
+    },
+    {
+      "bbox": [
+        434,
+        126,
+        2307,
+        129
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "1951년도 쏘련 인민경제 발전에 대한 국정계획 실행총결"
+    },
+    {
+      "bbox": [
+        1000,
+        286,
+        1198,
+        80
+      ],
+      "damage": "Two fine horizontal lines run through the attribution.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "byline",
+      "marks": [],
+      "text": "쏘련 대신의회내 중앙통계국 보도"
+    },
+    {
+      "bbox": [
+        23,
+        390,
+        615,
+        170
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "1951년도 공업과 농촌경\n리 및 운수업의 발전, 기본\n건축, 상품유통의 전개 또는"
+    },
+    {
+      "bbox": [
+        660,
+        390,
+        616,
+        170
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "인민의 물질 및 문화생활\n수준향상은 다음과 같은 재\n료로서 설명된다 :"
+    },
+    {
+      "bbox": [
+        598,
+        608,
+        74,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "headline",
+      "marks": [],
+      "text": "I."
+    },
+    {
+      "bbox": [
+        119,
+        733,
+        1060,
+        99
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "headline",
+      "marks": [],
+      "text": "공업에서의 생산계획 실행"
+    },
+    {
+      "bbox": [
+        23,
+        854,
+        619,
+        328
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "공업에서의 1951년도 총\n산품 생산에 대한 년간계\n획은 총괄적 103,5파센트로\n실행되엿다. 각개 대신성들\n은 총산품 생산계획을 다\n음과 같이 실행하엿다 :"
+    },
+    {
+      "bbox": [
+        47,
+        1183,
+        600,
+        1876
+      ],
+      "damage": "Horizontal bands cross the oil, building materials, light industry and film rows.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "table",
+      "marks": [],
+      "text": "1951년도 년간계\n획실행 파센트\n흑색야금업성 104\n유색야금업성 102\n석탄공업성 100,7\n원유공업성 103\n발전소성 102\n화학공업성 104\n전기공업성 103\n체신자료 공업성 102\n중기계 건조성 100\n자동차 및 뜨락\n또르 공업성 100,6\n기대 건조성 100\n기계 및 도구건조성 100,9\n건축 및 도로부설\n기계건조성 106\n운수기계 건조성 100,9\n농업기계 건조성 104\n쏘련 건축재료 공업성 102\n쏘련 림업성 94\n제지 및 목재 가공\n업성 103\n쏘련 경공업성 102\n쏘련 어업성 109\n쏘련 수육 및 우유\n공업성 103\n쏘련 식료공업성 107\n쏘련 면화 재배성\n공업기업소들 99,7\n교통성 공업기업소들 99,1\n쏘련 보건성 공업\n기업소들 106\n쏘련 영화성 공업기\n업소들 103"
+    },
+    {
+      "bbox": [
+        703,
+        862,
+        532,
+        163
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "table",
+      "marks": [],
+      "text": "가맹공화국 지방산업 및\n지방연료 산업성들 106\n산업꼬뻬라치야 106"
+    },
+    {
+      "bbox": [
+        657,
+        1026,
+        626,
+        2046
+      ],
+      "damage": "Parallel lines cut across the machinery list, chemical products and the line containing 통조림.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "1951년도 생산계획을 초\n과실행한 산품종류들은 다음\n과 같다 : 흑색금속중 몇종,\n유색금속중 몇종,철관,석탄,\n꼭쓰,원유, 자연가스, 벤신,\n리그로인, 지셀리용 연료, 니\n탄, 전력, 전기발동기,전기와\n꿈 도구, 금속가공기대, 방적\n기계, 직조기대, 조방사 (粗\n紡絲)기계, 뜨락또르,립곡 꼼\n바인,아마꼼바인,복잡한 타곡\n기, 아마인발 (引拔)기, 식목\n기계, 하물 및 경편자동차,\n승객자동차, 간선 기관차, 내\n연기관차, 굴착기, 그레이제\n르, 불리도세르, 발동기 까또\n크, 자동차 기중기,자동 적재\n기, 구입승축, 인조고무, 자\n동차바퀴 외피, 인조 암미아\n크, 가성 (苛性) 쏘다, 류\n산, 광물비료, 농작물 해충\n및 잡초와의 투쟁용 독성화\n학품, 유기염료 및 기타 화\n학품, 탄성 니영재료, 시\n페르 (니영재료의 일종),\n창문 유리, 조히, 주정 및\n기타 공업산품등.\n규정된 년간계획 이상\n첨부적 공업품 및 식료품\n생산에 대한 정부의 과제를\n초과실행하엿다. 주민을 위하\n여 1951년에 계획이상 다대\n한 수효의 면직물, 모직 및\n견직물, 재봉품, 양말, 고무\n신발, 재봉침, 시계,사진기,\n꼴바싸등속, 응유,써르, 식물\n성유, 사탕, 과자류,통조림,\n마까론등속, 차, 포도주, 삼"
+    },
+    {
+      "bbox": [
+        1298,
+        385,
+        619,
+        1134
+      ],
+      "damage": "A dark irregular impression lies below and between 지 and 품. The bottom line is crossed by horizontal streaks.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "빤주, 맥주, 비누, 권연 및\n기타등을 생산하엿다.\n총생산고 계획과 다부분\n주요 품종의 공업산품생산\n년간계획을 실행 및 초과실\n행함에 있어 일부 대신성들\n은 몇몇 종류의 산품생산계\n획을 채워 실행치못하엿다.\n그런데 일부 기업소들은 국\n정계획에 규정된 산품생산\n계획은 실행하지 못하면서도\n부차적 산품을 생산하는것으\n로써 총생산고 계획을 초과\n실행하엿다.\n1951년도에 공업품 품질\n의 거익 개선과 그의 품종\n확대가 계속되엿다. 그렇지\n만 국정계획에 예정된 몇몇\n가지 품종의 산품생산과 납\n부에 대한 과제, 규정된 품\n종과 품질에 대한 과제를"
+    },
+    {
+      "bbox": [
+        1930,
+        372,
+        627,
+        1147
+      ],
+      "damage": "Fine horizontal lines intersect the last line of the column.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "공업의 전체 부문을 통하여\n전부 다 실행한것은 아니다.\n례하면, 흑색야금업성은 일부\n종류의 흑색야금 압연품 (壓\n延品) 생산계획을 채워 실행\n치못하엿고 중기계 건조성은\n증기 기관과 증기 뚜르비나\n생산계획을 실행치못하엿고\n기계 및 도구건조성은 일부\n종류의 화학설비품, 압착기\n및 계산기등 생산계획을 실\n행치못하엿으며 농촌경리 기\n계건조성은 뜨락또르용 파종\n기,뜨리예르, 정선기 및 기타\n몇종의 농업기계 생산계획을\n실행하지못하엿으며 쏘련 건\n축재료 공업성은 몇종의 쩨\n멘트, 쏘련 림업성은 기본종\n류 목재의 반출계획을 실\n행치못하엿다."
+    },
+    {
+      "bbox": [
+        1820,
+        1568,
+        105,
+        93
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "II."
+    },
+    {
+      "bbox": [
+        1566,
+        1701,
+        710,
+        106
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "공업품 생산 장성"
+    },
+    {
+      "bbox": [
+        1300,
+        1838,
+        620,
+        152
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "1951년도 주요 공업품 생\n산은 1950년도에 비하여 다\n음과 같이 변경되엿다 ;"
+    },
+    {
+      "bbox": [
+        1332,
+        1991,
+        588,
+        1082
+      ],
+      "damage": "Thin bands pass through 압연품 and the turbine generator row.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "table",
+      "marks": [],
+      "text": "1950년도에 비한\n1951년도 파센트\n주철 114\n강철 115\n압연품 115\n철관 114\n구리 114\n연 125\n아연 115\n석탄 108\n원유 112\n자연가스 108\n벤신 120\n석유 103\n지셀리 연료 145\n전력 114\n증기 뚜르비나 110\n대 수력 뚜르비나 245\n뚜르비나 발전기 211\n수력발전기 193"
+    },
+    {
+      "bbox": [
+        1978,
+        1837,
+        536,
+        2703
+      ],
+      "damage": "Bands cross the tractor and railway rows and the fertilizer figure.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "table",
+      "marks": [
+        {
+          "mark": "⟦꿀찌?⟧",
+          "offset": 87
+        }
+      ],
+      "text": "대 전기기계 137\n전기 발동기 124\n전등 120\n대, 중 기대들과\n중 기대들 111\n화학 설비품 138\n농업기계 115\n뜨락또르 파종기 115\n뜨락또르 ⟦꿀찌?⟧와또르 117\n립곡 꼼바인 115\n철도간선 전기기관차 111\n승객자동차 134\n자동자전차 102\n굴착기 105\n계산기 201\n구입승축 130\n깔리치화한 쏘다 109\n가성쏘다 108\n유기염료 115\n광물비료 107\n농작물 해충 및 잡\n초와의 투쟁용 독성\n화학품 185\n인조고무 120\n쩨멘트 119\n벽돌 120\n탄성 예영재료 113\n시페르 (예영재료의\n일종—역자) 127\n표준가옥 116\n목재반출 117\n조히 112\n자전거 178\n재봉침 133\n시계 127\n사진기 137\n라지오 수화기 116\n축음기 124\n삐아니노와 로얄 121\n면화 섬유 133\n면직물 122\n아마직물 111\n모직물 113\n견직물 134\n양말 126\n가죽신발 117"
+    },
+    {
+      "bbox": [
+        2615,
+        367,
+        531,
+        1088
+      ],
+      "damage": "Several right-hand figures have broken or doubled contours, particularly 106 and 144.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "table",
+      "marks": [],
+      "text": "고무신발 111\n물고기 122\n수육 112\n꼴바싸 등속 117\n동물성유 106\n우유제품 144\n응유 144\n씨르 120\n식물성 기름 112\n과자품 116\n사탕 118\n주정 111\n포도주 124\n삼빤주 121\n맥주 116\n통조림 118\n석양 106\n권연 113\n차 131"
+    },
+    {
+      "bbox": [
+        2576,
+        1471,
+        623,
+        3017
+      ],
+      "damage": "Horizontal streaks cross both 5% lines and the line beginning 크. A short edge mark touches the cement entry.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "1951년도 총 생산량은\n1950년도에 비하여 16%가\n더 자라낫다.\n작년에 쏘련 인민경제\n는 국가공급 계획에 해당\n하게 원료, 재료, 연료, 전\n력 및 설비품을 1950년도보\n다 훨신 더 많이 받앗다.\n공업에서 설비리용을 거\n익 개선시키는 일이 1951년\n도에 계속되엿다. 흑색야금\n업에서 지난해동안 용광로\n들의 유효용적 리용이 1950\n년도에 비하여 5%나 더 개\n선되엿다. 마르뗀 용광로 로\n상면적 한 평방메뜨르에서\n받아내는 강철이 거진 5%\n나 증가되엿다.원유공업성 기\n업소들에서는 천공작업 속도\n가 증가되엿다. 맑진 원유품\n산출률이 증가되엿다. 석탄\n공업성 기업소들에서는 석탄\n꼼바인들의 생산능률이 지난\n해어간에 19%가 높아지엿\n다. 화학 공업성 기업소들에\n서는 인조고무와 인조 암미아\n크 생산능력 리용이 개선\n되엿다. 면직물 공업과 쩨\n멘트 공업이 낮게 설비되\n엿다.\n1951년도에 산품단위에 소\n모한 원료,재료,연료 및 전력\n이 1950년도에 비하여 적어\n지엿고 여러 산업부문들에서\n는 계획적 정량에 비하여서\n도 역시 적어지엿다. 1951\n년도에 예정한 공업품 원가인\n하 계획이 초과실행되엿다.\n1951년도 공업품 원가인하에\n서 절약된 금액은,원료와 물\n재도매가격 인하쪼로 생긴\n절약을 계산하지않고도 26밀\n리온 루블리 이상에 달한다.\n산업발전에서의 1951년도에\n달성한 성과의 기초우에서,\n로력능률 장성과 산품원가\n인하의 기초우에서 정부는\n1952년도 정월 1일부터 금속,\n기계 및 설비품, 연료, 화학\n품, 건축재료, 조히등 도매가\n격을 더 인하시키엿고 또는\n전력과 열력 및 하물운반 세\n금을 인하시키엿다."
+    },
+    {
+      "bbox": [
+        2925,
+        4500,
+        163,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "notice",
+      "marks": [],
+      "text": "(미완)"
+    },
+    {
+      "bbox": [
+        169,
+        3120,
+        1601,
+        111
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "headline",
+      "marks": [],
+      "text": "사회주의적 경제와 문화의 유력한 향상"
+    },
+    {
+      "bbox": [
+        128,
+        3230,
+        349,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "notice",
+      "marks": [],
+      "text": "(제일면의 계속)"
+    },
+    {
+      "bbox": [
+        31,
+        3297,
+        622,
+        1204
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "일상적 헌념을 표현하면서\n우리 인민은 끊음없이 자기\n의 로력적 열성과 자발성을\n높이며 경제 및 문화건설의\n속도를 강화한다. 쏘베트 사\n람들의 지망은 국정계획을\n계속 실행 및 초과실행하며\n이 목적으로 생산의 내부후\n비를 아주 완전히 아주 낮게\n리용함에 정향되엿다.\n국정계획을 실행하지못\n하는 산업부문이 아주 우리\n한테 있다는것이 중앙통계국\n보도에서 알리는바이다. 림\n업성과 면화재배성 및 교통성\n직속 공업기업소들이 지난해\n에 계획을 채 실행치못하\n엿다.\n여러 공업부문들이 총생\n산고 계획을 실행 또는 초과\n실행하엿다할지라도 계획안에\n예정된 일대 주요종류 제조"
+    },
+    {
+      "bbox": [
+        670,
+        3231,
+        622,
+        1271
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "품 과제는 노상 실행한다고\n말할수없는것을 또한 잊어버\n려서는 안된다. 례를들면 지\n난해에 흑색 야금업성, 중기\n계 건조성, 기계 및 기구 건\n조성, 농기건조성 및 건축재\n료 공업성들이 일부 주요종류\n산품계획을 원만히 실행한것\n은 아니다.\n이런 결점들이 반드시\n제거되여야 할것이다. 매 기\n업소마다 물품명류과 등품에\n지정된 계획을 실행하여야\n된다. 산품의 질을 백방으로\n높이며 또는 원가를 인하시\n키면서 그렇게하여야 된다는\n것이다. 이렇게하기 위하여\n서는 위선 우리 기업소들이\n장비된 그 유력한 기술을\n완전히 리용하며 매 기업소\n작업에서, 우수한 질적 표시\n점을 도달하려는 사회주의\n경쟁을 더욱 광범히 전개하"
+    },
+    {
+      "bbox": [
+        1310,
+        3240,
+        612,
+        1151
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "여야 할것이다.\n당단체들은 대중의 사회\n주의 경쟁선두에 나설 사명\n을 가지엿으며 생산기업소,\n꼴호스, 엠떼쓰 및 쏩호스들\n에서 군중—정치사업을 개선\n하며 로력과 사회공유물에\n대한 공산주의적 정신으로\n로력자들을 교양하며 결섬에\n대한 비판과 자기비판을 전\n개하며 경제 및 문화건설의\n온갖 우차쓰크에서 거익 향상\n을 달성할 사명을 가진것\n이다.\n레닌—쓰딸린당의 지도하\n에서 달성한 사회주의적 경\n제 및 문화의 특출한 성과\n는 쏘베트 인민을 우리 조국\n위력의 거익 공고를 위한,\n공산주의 승리를 위한 투쟁에\n루 고무시킨다."
+    },
+    {
+      "bbox": [
+        1451,
+        4394,
+        466,
+        124
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "byline",
+      "marks": [],
+      "text": "(„쁘라우다“지 1952년\n정월 29일 사설)"
+    }
+  ],
+  "sha256": "116fda76fdfc5ad497eba8e6d411f8c3af09c49b8bf3af74a9009e54267bec3b",
+  "source": "lenin_kichi/1952/1952-02-03-02.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3216
+}
