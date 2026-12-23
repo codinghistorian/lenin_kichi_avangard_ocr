@@ -5689,6 +5689,18 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r31 · line 1 · ⟦룬?⟧](../viewer/index.html#lenin_kichi-1952-02-01-4/r31/1) `주 필 남 해 ⟦룬?⟧`
 
+## Lenin Kichi · 1952-02-03 · file page 1
+
+**r13** The digits and 년 at the right end of line 2 are thin and broken, especially the 2.
+
+**r18** Dark streaks from the left margin touch 다 on line 16, 는 on line 35 and 훈 on line 57.
+
+- [r19 · line 50 · ⟦할이?⟧](../viewer/index.html#lenin_kichi-1952-02-03-1/r19/1) `교양⟦할이?⟧ 현하 쏘베트 인쩰`
+- [r21 · line 20 · ⟦륨?⟧](../viewer/index.html#lenin_kichi-1952-02-03-1/r21/1) `업의 하물⟦륨?⟧통 년간계획을`
+**r23** A dense wedge of ink obscures the upper portions of two syllables before 히 on line 20. Several line ends along the right edge are faint.
+
+- [r23 · line 20 · ⟦충분?⟧](../viewer/index.html#lenin_kichi-1952-02-03-1/r23/1) `명확하게 또는 ⟦충분?⟧히 증명`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
