@@ -3533,6 +3533,65 @@ Irregular pale area above the date, tears extending inward from the left, and da
 
 - [r44 · line 1 · ⟦8?⟧](../viewer/index.html#seonbong-1932-04-16-4/r44/1) `Г. Хабаровск, тип.-лит. Дальполиграфтреста, № 2, ул. Льва Толстого № 45. Заказ № 4957. Далькрайлит 568 Тираж 10.⟦8?⟧50`
 
+## Seonbong · 1932-04-18 · file page 1
+
+Irregular dark losses at the right and bottom edges and a pale scrape at upper right remain outside the columns.
+
+**r03** Extra horizontal ink across the fourth Cyrillic letter obscures its shape.
+
+- [r03 · line 1 · ⟦Н?⟧](../viewer/index.html#seonbong-1932-04-18-1/r03/1) `先 „АВА⟦Н?⟧ГАРД“鋒`
+**r05** Opening parenthesis in issue number nearly erased.
+
+- [r05 · line 1 · ⟦(?⟧](../viewer/index.html#seonbong-1932-04-18-1/r05/1) `№ 53⟦(?⟧738)`
+**r10** Two pale wedges from the left edge erase line starts around lines 11–14 and 37–41. A black patch covers type before 잡이 on line 23.
+
+- [r10 · line 9 · ⟦관?⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/1) `당과⟦관?⟧은 정신을 가다듬고 성`
+- [r10 · line 11 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/2) `⟦…⟧변강을 건지어`
+- [r10 · line 12 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/3) `⟦…⟧는 표어를들고 제`
+- [r10 · line 13 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/4) `⟦…⟧긔 석달동안에 변강내금년`
+- [r10 · line 16 · ⟦과?⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/5) `⟦과?⟧시 볼셰위끼적 속력으로 사`
+- [r10 · line 23 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/6) `차지 하엿으며 ⟦…⟧⟦기?⟧잡이살림`
+- [r10 · line 23 · ⟦기?⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/7) `차지 하엿으며 ⟦…⟧⟦기?⟧잡이살림`
+- [r10 · line 37 · ⟦한?⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/8) `⟦한?⟧것이 ⟦5?⟧54똔이니 작년도에비`
+- [r10 · line 37 · ⟦5?⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/9) `⟦한?⟧것이 ⟦5?⟧54똔이니 작년도에비`
+- [r10 · line 38 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/10) `⟦…⟧똔이나 더채굴한 해`
+- [r10 · line 39 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/11) `⟦…⟧긔 계획안을 102%`
+- [r10 · line 40 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/12) `⟦…⟧한것이니 이도 역시`
+- [r10 · line 41 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/13) `⟦…⟧성적을 나타내인것이`
+- [r10 · line 47 · ⟦큼?⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/14) `얼마⟦큼?⟧되는 장성의 수ㅅ자를`
+- [r10 · line 48 · ⟦만?⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/15) `가지엇지⟦만?⟧은 금년도 설계안`
+- [r10 · line 55 · ⟦려?⟧](../viewer/index.html#seonbong-1932-04-18-1/r10/16) `⟦려?⟧판차수선공장이나, „조선공`
+**r11** Large type around 실패의 and 변강 is locally washed out. Fine diagonal cracks cross the column.
+
+- [r11 · line 11 · ⟦세?⟧](../viewer/index.html#seonbong-1932-04-18-1/r11/1) `관⟦세?⟧서 사업을⟦축?⟧성적으로해부`
+- [r11 · line 11 · ⟦축?⟧](../viewer/index.html#seonbong-1932-04-18-1/r11/2) `관⟦세?⟧서 사업을⟦축?⟧성적으로해부`
+- [r11 · line 19 · ⟦밀?⟧](../viewer/index.html#seonbong-1932-04-18-1/r11/3) `들이 당의 지도를 ⟦밀?⟧게받고`
+- [r11 · line 22 · ⟦의?⟧](../viewer/index.html#seonbong-1932-04-18-1/r11/4) `그래서 „실패⟦의?⟧ 역에 빠진`
+- [r11 · line 31 · ⟦새?⟧](../viewer/index.html#seonbong-1932-04-18-1/r11/5) `산업설계안 실행⟦새?⟧는 „전동`
+**r12** Small pale break at 긔 on line 8 and weak ink on bottom date figures.
+
+- [r12 · line 24 · ⟦발?⟧](../viewer/index.html#seonbong-1932-04-18-1/r12/1) `즉 파종사업을 실질⟦발?⟧고 실행`
+- [r14 · line 2 · ⟦행?⟧](../viewer/index.html#seonbong-1932-04-18-1/r14/1) `사업의속도를긴장시키며매일실⟦행?⟧을검열지도하자!!`
+**r20** Horizontal white crease crosses the line with 7, 2% and fades some lower strokes.
+
+- [r20 · line 10 · ⟦통?⟧](../viewer/index.html#seonbong-1932-04-18-1/r20/1) `즈계⟦통?⟧은 54%를 실행하엿으`
+**r22** Weak impression at the end of the second and fourth lines.
+
+- [r22 · line 4 · ⟦。?⟧](../viewer/index.html#seonbong-1932-04-18-1/r22/1) `작될것이다⟦。?⟧`
+**r23** A transverse fold runs across the repeated 튼 and a black blemish touches the rule beside the last line.
+
+**r25** Faded right side of zero after 5 in the area figure and uneven impression near the lower lines.
+
+**r28** A transverse crease crosses the line below 콩씨52첸. A black patch touches 명이며 and the figure 36 below. A syllable before 기는일을 has only disconnected upper and lower ink.
+
+- [r28 · line 14 · ⟦하?⟧](../viewer/index.html#seonbong-1932-04-18-1/r28/1) `야되겟슴에도 불구⟦하?⟧고 3월중`
+- [r28 · line 37 · ⟦며?⟧](../viewer/index.html#seonbong-1932-04-18-1/r28/2) `명이⟦며?⟧ 로력자는 남자 35,`
+- [r28 · line 44 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-18-1/r28/3) `소가없다는빙자로 ⟦?⟧기는일을`
+- [r28 · line 45 · ⟦3?⟧](../viewer/index.html#seonbong-1932-04-18-1/r28/4) `실행치안으며 20세이상 ⟦3?⟧0세`
+- [r28 · line 53 · ⟦필?⟧](../viewer/index.html#seonbong-1932-04-18-1/r28/5) `4월1일전으로 ⟦필?⟧준비할것—을`
+- [r28 · line 54 · ⟦뜰?⟧](../viewer/index.html#seonbong-1932-04-18-1/r28/6) `니저바렷는가 날을⟦뜰?⟧이라! 파`
+- [r28 · line 58 · ⟦후?⟧](../viewer/index.html#seonbong-1932-04-18-1/r28/7) `회주의적비기를 넓히전개한⟦후?⟧`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`

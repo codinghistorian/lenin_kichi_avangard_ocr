@@ -1,0 +1,1 @@
+The first line has a wider interval after 비 than between 에 and 군. The last two blocks are widely spaced.
