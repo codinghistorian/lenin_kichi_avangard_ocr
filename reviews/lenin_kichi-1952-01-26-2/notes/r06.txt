@@ -1,0 +1,1 @@
+Both parentheses around the continuation are visible.

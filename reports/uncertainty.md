@@ -5391,6 +5391,33 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r30 · line 5 · ⟦게?⟧](../viewer/index.html#lenin_kichi-1952-01-26-1/r30/1) `참가자들의 주의를 가하⟦게?⟧`
 
+## Lenin Kichi · 1952-01-26 · file page 2
+
+**r07** Broken ink on the first block of line 2. A horizontal hairline touches the bottom of line 25.
+
+- [r07 · line 2 · ⟦래?⟧](../viewer/index.html#lenin_kichi-1952-01-26-2/r07/1) `⟦래?⟧ 주내 일부 꼴호스들은 전`
+**r08** Thin horizontal line just below line 26.
+
+**r10** Horizontal line cuts the base of line 24.
+
+**r11** Fine line crosses the lower strokes on line 23.
+
+**r12** Dark diagonal streak through the end of line 16 and a hairline through line 23.
+
+**r14** Two horizontal streaks across the upper title line.
+
+**r15** Fine horizontal bands through and under lines 2 and 3.
+
+**r16** Horizontal bands overlap the dashes on line 3, distinct from the underlining farther down.
+
+**r17** Horizontal streaks through line 1 and lines 7–8.
+
+- [r17 · line 2 · ⟦맡?⟧](../viewer/index.html#lenin_kichi-1952-01-26-2/r17/1) `가르치기를, 그들에게 ⟦맡?⟧긴`
+**r18** Bands cross the first and seventh lines and obscure upper strokes on line 8.
+
+**r19** Curved ink trace below 하 on line 5 runs to the right edge. Horizontal bands at lines 1 and 7–8. Faint ink in the lower third near 공유경리.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
