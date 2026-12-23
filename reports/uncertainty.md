@@ -5749,6 +5749,20 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r32** The right ends of the lines are lightly printed, with only fragments of the closing parenthesis on line 6.
 
 
+## Lenin Kichi · 1952-02-05 · file page 1
+
+**r13** Diagonal broken patch in the first character of 교수.
+
+**r14** A thin dark streak enters from the left under 전 in line 16. Ink partly fills 인재 on line 12.
+
+**r15** A diagonal streak runs through 용품 and a dark triangular edge mark reaches 에 near the bottom. The lower strokes after 주 on line 30 merge.
+
+- [r15 · line 30 · ⟦섭?⟧](../viewer/index.html#lenin_kichi-1952-02-05-1/r15/1) `주⟦섭?⟧한다. 그들은 선전원들`
+**r21** Heavy mottling fills much of 행 at the right end of 진행 on line 32, with the lower circular contour still visible.
+
+**r24** Scattered ink between 공 and 아 in column 9 and faint fragments in the gap following 새해를 in column 5. The upright of 와 in 모쓰크와 is broken.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

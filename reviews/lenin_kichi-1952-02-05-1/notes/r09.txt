@@ -1,0 +1,1 @@
+The baseline has wide breaks after г. and вторник, with a double vertical rule in the second break. Kept the spaced fields of B.
