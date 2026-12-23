@@ -1,0 +1,1 @@
+Both telephone numbers are preceded by a long mid-height rule, visibly longer than the hyphens inside 0-84 and 0-89. Used em dashes for these two rules.

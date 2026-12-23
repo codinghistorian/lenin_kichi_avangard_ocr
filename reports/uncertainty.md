@@ -4573,6 +4573,25 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 - [r36 · line 24 · ⟦뚱?⟧](../viewer/index.html#lenin_kichi-1952-01-21-3/r36/1) `—⟦뚱?⟧—⟦뚱?⟧한 녀자가 물어보`
 - [r36 · line 24 · ⟦뚱?⟧](../viewer/index.html#lenin_kichi-1952-01-21-3/r36/2) `—⟦뚱?⟧—⟦뚱?⟧한 녀자가 물어보`
 
+## Lenin Kichi · 1952-01-21 · file page 4
+
+**r17** Patchy loss of ink in 략 at the right end of the line beginning 서 성명하기를.
+
+**r18** The outer upright of 리 in 승리 is speckled and broken near the right edge.
+
+- [r20 · line 4 · ⟦.?⟧](../viewer/index.html#lenin_kichi-1952-01-21-4/r20/1) `한, 뚜니쓰⟦.?⟧ 인민의 민족해`
+**r21** A dark wedge descends towards 진 in the first line. A fine diagonal streak crosses the bottom two lines and a heavier mark extends rightward from the last 다.
+
+**r24** The ends of the rightmost syllables, particularly 에 and 삽, have thin broken strokes.
+
+- [r27 · line 2 · ⟦하?⟧](../viewer/index.html#lenin_kichi-1952-01-21-4/r27/1) `던사람들은 옆으로 돌⟦하?⟧젓으`
+- [r29 · line 16 · ⟦웅?⟧](../viewer/index.html#lenin_kichi-1952-01-21-4/r29/1) `게 맞⟦웅?⟧하는것을 보지못합`
+**r31** A jagged line runs through 말 at the right edge beneath 녀. Several line ends are abraded. A dark triangular mark appears below 살인자 near the double rule.
+
+**r36** Ink fills much of ф in the printer name. The second small mark following ССР is faint and irregular.
+
+- [r36 · line 1 · ⟦.?⟧](../viewer/index.html#lenin_kichi-1952-01-21-4/r36/1) `Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР.⟦.?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
