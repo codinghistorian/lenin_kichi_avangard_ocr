@@ -4858,6 +4858,27 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 **r18** A pair of oblique horizontal streaks runs through the foot of 월로그다주 and across the date.
 
 
+## Lenin Kichi · 1952-01-22 · file page 3
+
+**r07** A diagonal black streak meets the dash before 레닌 on line 11. Another crosses the foot of the first 한 on line 25.
+
+**r09** Left edge streak through 등 on line 13 and patchy ink on the first block of line 18.
+
+- [r09 · line 18 · ⟦쁘?⟧](../viewer/index.html#lenin_kichi-1952-01-22-3/r09/1) `⟦쁘?⟧롤레따리아트의 해방투쟁의`
+**r14** Ink merges across the upper strokes before 란드 on line 9.
+
+- [r14 · line 9 · ⟦뀨?⟧](../viewer/index.html#lenin_kichi-1952-01-22-3/r14/1) `련“협회 ⟦뀨?⟧란드 현단체의`
+**r16** The upper box of the first syllable of line 15 is broken on the right.
+
+- [r16 · line 15 · ⟦막?⟧](../viewer/index.html#lenin_kichi-1952-01-22-3/r16/1) `⟦막?⟧능당성에 대하여 확신케`
+**r19** Partial dropout in the inner vowel stem of the first character on line 20.
+
+**r20** Very pale strokes in 밤 on line 4 and broken lower strokes in 댓 on line 61.
+
+**r21** Faint broken strokes in 략 on line 49 followed by a heavily inked first character on line 50.
+
+- [r21 · line 50 · ⟦탈?⟧](../viewer/index.html#lenin_kichi-1952-01-22-3/r21/1) `⟦탈?⟧취하는 남조선 농민들의`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
