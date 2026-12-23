@@ -1,0 +1,1 @@
+L3 has about 30 pixels of white after 22, comparable to the gap before it. Kept a space before 일.

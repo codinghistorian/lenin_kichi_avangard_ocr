@@ -1,0 +1,1 @@
+L2 the closing quote sits in the gap between 브 and 운 with about ten pixels to 운, much smaller than the word gap before 빙극. Kept the quote directly adjacent.

@@ -4645,6 +4645,19 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r36 · line 1 · ⟦.?⟧](../viewer/index.html#lenin_kichi-1952-01-21-4/r36/1) `Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР.⟦.?⟧`
 
+## Lenin Kichi · 1952-01-22 · file page 1
+
+**r15** A diagonal streak enters from the left beside 천과 and a second touches 조직. Ink fills the middle of the character before 담한 on line 55.
+
+- [r15 · line 55 · ⟦자?⟧](../viewer/index.html#lenin_kichi-1952-01-22-1/r15/1) `써 ⟦자?⟧담한 의무실행에 대한`
+**r23** Rightmost type is mottled and doubled, particularly around 이상 and 박물관. Narrow vertical fragments appear between 루천명 and 모쓰크와인들과.
+
+- [r23 · line 26 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-22-1/r23/1) `루천명 ⟦?⟧ 모쓰크와인들과`
+**r26** Ink breaks up at the right edge of the column, especially at the end of 북극지방 and around 모쓰.
+
+**r29** Patchy vertical loss in the rightmost 데 and 체 on lines 2 and 3.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
