@@ -1,0 +1,825 @@
+{
+  "counts": {
+    "a": 46,
+    "b": 46,
+    "disputed": 22,
+    "final": 46,
+    "nontext": 0,
+    "paired": 46,
+    "spans": 8,
+    "tentative": 20,
+    "text": 46,
+    "unreadable": 3
+  },
+  "date": "1932-04-18",
+  "frame": 1,
+  "git_blob": "19ac8ccf0a277719b11baf7b7b3b4eb58a5a302f",
+  "height": 4742,
+  "id": "seonbong-1932-04-18-3",
+  "image": "reviewed/seonbong-1932-04-18-3.png",
+  "image_sha256": "ff2caf99fb24d48d92bc75be8898fa6e9fd4769f1614b63cbe8e65cddec62f9d",
+  "page": 3,
+  "page_note": "",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        225,
+        202,
+        141,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "—3—"
+    },
+    {
+      "bbox": [
+        524,
+        198,
+        482,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "一九三二년四월 一八일"
+    },
+    {
+      "bbox": [
+        1570,
+        192,
+        294,
+        64
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "선 봉"
+    },
+    {
+      "bbox": [
+        2913,
+        180,
+        369,
+        63
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "53 (제七三八호)"
+    },
+    {
+      "bbox": [
+        813,
+        320,
+        462,
+        94
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "로농긔자운동"
+    },
+    {
+      "bbox": [
+        224,
+        420,
+        1099,
+        215
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "로농긔자들아 ! 파종깜빠니\n야에낫을돌리라 !"
+    },
+    {
+      "bbox": [
+        120,
+        640,
+        663,
+        3895
+      ],
+      "damage": "Two white losses intrude from the left. The upper one cuts the starts of lines 21–23 with a gray diagonal scuff extending across 계급 and the following lines. The lower one removes starts on lines 46–49. Only a low bent stroke survives at the start of line 69.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦동?⟧",
+          "offset": 284
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 288
+        },
+        {
+          "mark": "⟦로보?⟧",
+          "offset": 294
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 307
+        },
+        {
+          "mark": "⟦산?⟧",
+          "offset": 310
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 328
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 342
+        },
+        {
+          "mark": "⟦발?⟧",
+          "offset": 432
+        },
+        {
+          "mark": "⟦쩬뜨?⟧",
+          "offset": 627
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 697
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 711
+        },
+        {
+          "mark": "⟦지?⟧",
+          "offset": 714
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 728
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 744
+        },
+        {
+          "mark": "⟦흐린?⟧",
+          "offset": 880
+        },
+        {
+          "mark": "⟦결?⟧",
+          "offset": 994
+        },
+        {
+          "mark": "⟦차?⟧",
+          "offset": 1027
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 1042
+        }
+      ],
+      "text": "„1932년의춘긔 파종은반\n듯이쏩호즈,긔계—뜨락또르지\n정소, 꼴호즈들을 조직—경제\n적으로 튼튼히하며 변강의 전\n반적 단합화와 32—33년도에\n토호를 계급으로 청산하는일\n을 근본적으로 완성하는토대\n우에서 농촌경제를 앞으로사\n회주의적으로 전개하는데 대\n한새승리를 줄것이다“ (32년\n도춘긔파종에대한 변강당간부\n1월29일결정)\n—로농긔자들과 하급출\n판물들아 ! 『금년의 춘긔파\n종깜빠니야는 정치급경제적\n으로 다른때보다더 큰 의의를\n가졋다—전변강 춘긔파종계\n획1.237천겍따르를질적으로량\n적으로 원만히실행하려면 로\n⟦동?⟧⟦?⟧계급으⟦로보?⟧와 근본적으로\n⟦…⟧⟦산?⟧하는 계급투쟁속에서, 농\n⟦…⟧ 완전한 사회주의경\n⟦…⟧로 옴기며 개인빈농민과 중\n농민까지 다사회주의 편으루\n돌리여세우는 승리적조건 아\n래에서 로력자들의 창발적의\n견,높은열성과 있는가능을다\n리용하는 둘재5년계획 ⟦발?⟧전에\n영웅적으로 나서야될것이다。\n1. 긔계—뜨락또르지정소\n쏩호즈, 꼴호즈마다 하급출판\n물편집부사업에 로동자, 꼴호\n즈회원 긔타개인빈—중농민들\n을 넓히참가시키며 교양사업\n을높이는동시에 파종깜빠니야\n특별호를 발간하며 뒤를따라\n파종계획실행여하를 분석적으\n로 계속반성할것이다。\n2 „……쏩호즈에서와 꼴\n호즈에서 알곡작물중등 수확\n고를매겍따르에서3,5⟦쩬뜨?⟧네르\n이상으로 달성하는—1932년도\n농촌경제의 중추과업으로되며\n이것은 변강에서 곡물부족을\n청산함에 거대한거름으로될것\n⟦…⟧고 변강당간부는 우\n⟦…⟧⟦지?⟧시하엿다。그럼으로\n⟦…⟧는 파종깜빠니야를 량적\n⟦…⟧로 만이아니라 질적으로향\n상시키는데 특별한주의를돌리\n며농학상긔술을 높이며수확의\n모든 손실과의투쟁을 더일층\n힘쏘어야 될것이다。\n3. 춘긔파종깜빠니야에서\n계급적원수들의 반동을 가장\n굳세게 타격하는동시에반혁명\n뜨로츠끼주의의 잔재와우경긔\n변주의적⟦흐린?⟧파 또는그와동화\n하는자들과의 투쟁에 특별한\n주의를 돌리여야할것이며대로\n시야애국주의와 지방민족주의\n에 큰타격을주며 관료주의와\n해독분자들을 모조리쓸어버리\n며 비판의무긔를 더높이들어\n야할것이다。\n4. ⟦결?⟧정수자에 향응계획\n을 군중적으로접수하고 그계\n획이 우⟦차?⟧쓰크, 부리가다와개\n⟦?⟧로력대에까지 분석적으로배\n정하며사회주의메기를 최고한\n도로전개하고 항상검열,비판,"
+    },
+    {
+      "bbox": [
+        780,
+        631,
+        638,
+        3904
+      ],
+      "damage": "A vertical stain crosses the underlined passage in item 6 around 할 and the following lines. Thin impressions at the start of the word before 전 on line 34.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦제?⟧",
+          "offset": 471
+        },
+        {
+          "mark": "⟦힘전?⟧",
+          "offset": 499
+        }
+      ],
+      "text": "총화하며주력대운동에 한사람\n도참가하지아니한 로력자가없\n게하며 공격대원들에게 상주\n는문제를 때때로실시하며 가\n면의주력대원들과 노도리, 주\n정방이들과의 투쟁을날카롭게\n하며 로력조직과 로력규률을\n튼튼히함으로써 결석또는 조\n퇴나 만도하는일이 전부없게\n하며 평균임금제를 반대하고\n수량임금과 종차임금제를 엄\n격히실시하며 경제자립을튼튼\n히하여야할것이다。\n5. 생산협의회를 자조열\n고 파종에대한사업을 군중적\n으로미루미루 연구하며 실시\n하는동시에 부리가다와부리가\n다사이에 경험을교환하는일을\n넓히전개하며 파종계획실행의\n여하와 그꼴호즈, 쏩호즈, 긔\n계뜨락또르지정소의 우승한경\n험들을 활자신문에 계속적으\n로반영하여야할것이다。\n6. 파종계획을 100%로,\n또는넘치여실행하기위하여 몬\n저사회화한부분에 중심력을집\n중하면서 로농긔자들은 당과\n쏘베트의지도아래에서 아직꼴\n호즈에 들어오지아니한 빈농\n과 중농민들의파종사업에 지\n도와 후원을힘있게전개하여야\n할것이며 변강당간부의⟦제?⟧시대\n로 „모든토호경리에는 그들의\n살림의모든⟦힘전?⟧을 원만히 리\n용하게할 계책으로 큰々한배\n정수자를줄것이며 이튼튼한배\n정수자실행을 늘검열하며 이\n배정을 고의적으로실행치아니\n하는때에는 형법적대책을 쓸\n것이다。\n7. 변강에서의 채소의부\n족을 원만히 퇴치하기위하여\n1237천파종면적중에서 채소경\n작지면18776겍따르를파종할일\n에시선을돌리며 공예용농작물\n을설계이상으로 실행하여야될\n것이다。\n8. 종자들을 선택하여싹\n을길구어보고 입종할것이며종\n자들을절약하여쓰되 이꼴호즈\n의남은종자와 저꼴호즈의 남\n은종자를 종자가불족한꼴호즈\n루대부식히며 긔계, 긔구, 사\n용,보관이나마소걸우는일과긔\n타의 모든살림하는일에서 등\n한시하거나무책임한일을 절대\n로없게하여야할것이다。\n9. 원동에서 우리의생산\n긔관책임자들이«문화사업이고\n무엇이고 계획만실행하면 그\n만이다»라고 정치문화사업을\n과소평가하는 경향들이적지않\n다。 이경향들과의 투쟁을힘있\n게하면서 로력군중에게 파종\n을위한 정치문화사업을 일층\n더높이여 로동자들—꼴호즈니\n크들을 사회주의적교양을시키\n여야할것이다。\n10. 아동공원,탁아소, 세\n탁소와 공동식당급순회식당을\n원만히시설하고 녀자들의로력"
+    },
+    {
+      "bbox": [
+        1419,
+        3396,
+        631,
+        1019
+      ],
+      "damage": "A pale abrasion touches 변 after the separated dots on line 14.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "을 최대한도로리용하며 쎄쎄\n쎄르중앙집행위원회 상무위원\n부의 결정대로 „…도시로붙어\n파종을후원하기위하여조직적\n으로오는힘들을 옳게리용…“\n하여야할것이다\n로농통신긔자들과 하급출\n판물들아 ! 이상에 지적한과업\n들을 우리는원만히실행하기위\n하여 로농긔자북씨르를 조직\n하여 파종에나선일반로력자들\n을끄어주며 비판, 검열.통제.\n조직자로써 원동변강당간부의\n지시 „․ …변강을통하여 파\n종깜빠니야를 6월상반긔(늦은\n곡물은제외하고)전에될수있는\n대로 끝막자 ! “ 의표어를 원\n만히실행하자 !"
+    },
+    {
+      "bbox": [
+        1532,
+        4413,
+        504,
+        112
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "byline",
+      "marks": [],
+      "text": "„선봉“ 군중문화부에서\n—한—"
+    },
+    {
+      "bbox": [
+        2517,
+        283,
+        364,
+        122
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "header",
+      "marks": [],
+      "text": "당 생 활"
+    },
+    {
+      "bbox": [
+        1410,
+        407,
+        1899,
+        252
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "headline",
+      "marks": [],
+      "text": "위대한성과를전취하는로력녀자들에\n게사회적보호조건을더넓이실현하자"
+    },
+    {
+      "bbox": [
+        1590,
+        691,
+        894,
+        105
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "녀 자 공 격 대 의 활 동"
+    },
+    {
+      "bbox": [
+        1411,
+        801,
+        626,
+        709
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "이와놉까구역 중앙도비허\n녀자로력대원들은 도랑파는데\n열성적로력으로 활동한다。 그\n들은 삼월19붙어 녀자공격\n대 20명이 자원적으로출연하\n여모든녀자들을 북시리하고도\n랑치기에 동원되엿으며 금년\n농작에 끝까지열성을다하여성\n과를전취하려고 결심하는것이\n니누구던지 이들을찬성하지않\n을수없는것이다。\n그런데 안올리가동무는녀\n자대표원으로서 자기의책임을"
+    },
+    {
+      "bbox": [
+        2041,
+        798,
+        623,
+        641
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "물으고있으니 중앙도비허녀자\n군중들이 종곡선택공격대를조\n직하여가지고 밤낫로력하는데\n안올리가동무는 공격대원명부\n에 등록도하지않고 자기가로\n력에참가하지 아닐뿐만아니라\n주민녀자들에게 일이넘우밥바\n서 못하겟다는말로써 악영향\n을주는것이다 안동무는녀자공\n격대원보기 붓구럽지아닌가 ?\n사회주의건설에 로력을회피하\n는자에게는 군중적비판을높이"
+    },
+    {
+      "bbox": [
+        2048,
+        1439,
+        268,
+        63
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "여야되겟다。"
+    },
+    {
+      "bbox": [
+        2359,
+        1439,
+        167,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자 X"
+    },
+    {
+      "bbox": [
+        1682,
+        1551,
+        661,
+        84
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "붓구럽지아니냐 ?"
+    },
+    {
+      "bbox": [
+        1415,
+        1644,
+        627,
+        764
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "우ㅅ수이푼구역 제일대전\n제 녀자대표회는 대표40명을\n망라하엿는데 파종준비 시긔\n에있어 2—3차회의를 소집하\n엿다가 종내못하고만일이있으\n니그는 대표원들이 출석하지\n아닌관계와 또는지도자들이오\n지아닌까닭이엿다。 대전제녀\n자대원들과 그지도자들아 ! 파\n종준비가시급한시긔에 이와같\n은일은 더말할여지도없는 결\n점이다。 우리의투쟁적 과업은\n쓰딸린동무의훈시와 당17차꼰\n페렌찌야의결정, 중앙, 원동"
+    },
+    {
+      "bbox": [
+        2048,
+        1636,
+        621,
+        710
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "변강당간부의 파종때대한중요\n결성들을실행할것이 아닌가 ?\n그뿐만아니라 파종준비에공격\n대운동, 사회주의비기를 조직\n하는일은 반듯이회의로붙어결\n정할터인데 위선회을하지못하\n게되는것이 참으로붓구러운일\n이다지방당야체이까는 이에대\n한 지도가약한 책임을지어야\n된다。 지도자들경유하여 옳은\n레닌주의적방향으로 인도하며\n또는 파종깜빠니야에녀자로력\n의100%를 다리용하여야 된다"
+    },
+    {
+      "bbox": [
+        2256,
+        2346,
+        207,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "byline",
+      "marks": [],
+      "text": "참가한눈"
+    },
+    {
+      "bbox": [
+        1447,
+        2434,
+        564,
+        85
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "입당을반대합니다"
+    },
+    {
+      "bbox": [
+        1417,
+        2520,
+        623,
+        380
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦아?⟧",
+          "offset": 32
+        }
+      ],
+      "text": "하바롭쓰크 시내 └붉은암\n물┐ 제모알쩰리에서 일하는김\n마리⟦아?⟧엘이셈으나는 원래토호\n의딸로써 그부모가정과의지금\n까지도 련락을계속하고있으니\n후보당원될자격이없다 그알쩰\n리내 당야체이까에서는 그를\n후보당에받지말아야 되겟다。"
+    },
+    {
+      "bbox": [
+        1616,
+        2899,
+        224,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "byline",
+      "marks": [],
+      "text": "—밤 눈—"
+    },
+    {
+      "bbox": [
+        1427,
+        2976,
+        562,
+        163
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "headline",
+      "marks": [],
+      "text": "반대재료가있으면\n주시오"
+    },
+    {
+      "bbox": [
+        1419,
+        3140,
+        622,
+        180
+      ],
+      "damage": "The bottom of the first sort of line 4 is partly washed out.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦있?⟧",
+          "offset": 44
+        }
+      ],
+      "text": "그로제꼽으구역 창신리당야\n체이까에 입당청원한 류영수\n가후보당원되는데 반대재료가\n⟦있?⟧으면 본야체이까로 보내여"
+    },
+    {
+      "bbox": [
+        1420,
+        3319,
+        140,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "주시오"
+    },
+    {
+      "bbox": [
+        1559,
+        3318,
+        464,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "byline",
+      "marks": [],
+      "text": "—창신리당야체이까—"
+    },
+    {
+      "bbox": [
+        2118,
+        2452,
+        474,
+        78
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "headline",
+      "marks": [],
+      "text": "새전환이있으라 !"
+    },
+    {
+      "bbox": [
+        2049,
+        2533,
+        627,
+        868
+      ],
+      "damage": "Dense irregular black patch obliterates the right end of line 10 after 는, immediately above 지도.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 150
+        }
+      ],
+      "text": "체르니곱까구역 신흥동녀\n자대표회는 1932년도를당하여\n회의는한번도 하지않고 (삼월\n20일까지) 지도원이누구인지\n도몰으게되엿다。 지방당야체\n이까에서는 녀자대표 사업을\n당사업으로 보지아닌까닭이다\n지금 파종준비시긔에 있어이\n와같은일은 실로 한심한결점\n이다。 지방당야체이까는 ⟦…⟧\n대표회사업을 힘있게지도하며\n더욱히 파종깜빠니야와변강오\n년계획행진에 녀자 대표회는"
+    },
+    {
+      "bbox": [
+        2052,
+        3401,
+        378,
+        69
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "body",
+      "marks": [],
+      "text": "들어 서야되겟다。"
+    },
+    {
+      "bbox": [
+        2475,
+        3401,
+        195,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "byline",
+      "marks": [],
+      "text": "특파원박"
+    },
+    {
+      "bbox": [
+        2067,
+        3504,
+        572,
+        164
+      ],
+      "damage": "A black rectangular impression with a white internal gap directly follows 장. No interior letter can be resolved.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "headline",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 15
+        }
+      ],
+      "text": "파종에지장을주려\n는꼴호즈회장⟦?⟧"
+    },
+    {
+      "bbox": [
+        2052,
+        3665,
+        635,
+        863
+      ],
+      "damage": "Pale spot on the first block of line 2 and broken ink immediately after 협의도 on line 8.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦엿?⟧",
+          "offset": 116
+        }
+      ],
+      "text": "웃수이푼구역 솔밤관 „깔\n닌“ 꼴호즈회장 문왕범동무는\n단합경리에대한 사업을 넘우\n나경홀히하며 또는 독단적으\n로하는까닭에 꼴호즈의경리향\n상에 지장이되는일이있으니이\n동무는 꼴호즈마초를 집행부\n와협의도없이 파라버리⟦엿?⟧음으\n로 꼴호즈말들은 먹지못하여\n여비여지더니 파종이당면하는\n근일에와서는 말들이 날마저\n로 죽는것이다 이지대에는 뜨\n락또르사용을못하게됨으로 파\n종을 순전한말힘이아니면 할\n수없는형편이니 파종의계획에\n위험성이보이는것이다 이러함"
+    },
+    {
+      "bbox": [
+        2693,
+        4007,
+        629,
+        459
+      ],
+      "damage": "Gray wear crosses 검열 and the line below, especially the character before 치하.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦퇴?⟧",
+          "offset": 119
+        }
+      ],
+      "text": "에도불구하고 지방당, 공청회\n쏘베트당국자들로붙어 방관적\n태도로 하등의 대책이없음은\n용서하지못할일이다 구역꼴호\n즈동맹, 당 긔타해당한긔관에\n서는 신속한긔한에 이꼴호즈\n형편을 정밀히 검열하여보고\n서 모든결점을 제때에 ⟦퇴?⟧치하"
+    },
+    {
+      "bbox": [
+        2698,
+        4466,
+        285,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "body",
+      "marks": [],
+      "text": "게하여야된다"
+    },
+    {
+      "bbox": [
+        3005,
+        4466,
+        295,
+        61
+      ],
+      "damage": "Ink fills the small strokes after the dash within the parentheses.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦폭발?⟧",
+          "offset": 4
+        }
+      ],
+      "text": "(긔자—⟦폭발?⟧)"
+    },
+    {
+      "bbox": [
+        2717,
+        692,
+        555,
+        302
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "headline",
+      "marks": [],
+      "text": "모범할녀자대\n표회의파종\n준 비"
+    },
+    {
+      "bbox": [
+        2670,
+        995,
+        631,
+        890
+      ],
+      "damage": "Upper lines are pale around the district name and 32. The base of the small unit after 2 on line 12 is filled solid.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r39",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦쳘?⟧",
+          "offset": 177
+        },
+        {
+          "mark": "⟦베?⟧",
+          "offset": 182
+        }
+      ],
+      "text": "레닌구역비인구민촌 녀자\n대표회에서는 32년도춘긔파종\n깜빠니야에 승리를전취하기위\n하여 녀자로력100%를다조합\n파종준비에 동원시키고 탁아\n소를설치하기위하여 녀자대표\n회의주최로 연극을흥행한결과\n에 입장료로70원을수입하여탁\n아소설비에 보충하여쓰게하고\n탁아소시설에 백방으로활동하\n는중이며 장내에유치원설립과\n탁아소후원을위하여벼2⟦쳘?⟧두⟦베?⟧\n리반을 공동로력으로경작하기\n로하는데 파종준비까지되엿으\n니 이녀자대표회는 고려인농\n촌에 큰모범이될것이다"
+    },
+    {
+      "bbox": [
+        2880,
+        1885,
+        289,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—조종일"
+    },
+    {
+      "bbox": [
+        2702,
+        1982,
+        577,
+        163
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "headline",
+      "marks": [],
+      "text": "로력녀자들은공격\n대행렬에들어서라"
+    },
+    {
+      "bbox": [
+        2678,
+        2142,
+        626,
+        780
+      ],
+      "damage": "Dark smear under the last block of line 10 extends left under 력.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r42",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦치불?⟧",
+          "offset": 86
+        }
+      ],
+      "text": "한까이구역씬두힌까 녀자\n대표원은 22명의공격대원으로\n나섯는데 이미열성적으로로력\n을계속하여왓다。 그리하여«씬\n두힌예초»꼴호즈로붙어 상급\n으로 3월—7월까지에⟦치불?⟧품을\n주엇는데 그중에우승한공격대\n원은 유정순, 장마리야.전인\n오봉애,김한나,엄정숙,신정소\n등동무들이엿다。 녀자로력대\n들은 지금파종준비에열성적으\n로 활동하고있으니 이곳녀자\n군중은 자원적으로공격대행렬\n에 들어서야되겟다。"
+    },
+    {
+      "bbox": [
+        2880,
+        2922,
+        290,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r43",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—남봉식"
+    },
+    {
+      "bbox": [
+        2712,
+        3017,
+        569,
+        165
+      ],
+      "damage": "Diagonal black mark trails below 문 toward the space before 조.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r44",
+      "kind": "headline",
+      "marks": [],
+      "text": "문맹퇴치사업을방\n조 하 라"
+    },
+    {
+      "bbox": [
+        2680,
+        3184,
+        632,
+        735
+      ],
+      "damage": "Broken upper left strokes on the first sort after 구역.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r45",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦꼴?⟧",
+          "offset": 8
+        }
+      ],
+      "text": "하바롭쓰크구역 ⟦꼴?⟧따르진\n쓰크“ 태평양별 „조합내 녀자\n대표회는 31년말에조직되엿는\n데 9명의회원들은 조합주력대\n에 자원적으로가입되고 조합\n로력녀자의문맹자15명을 문맹\n퇴치소에 끄어들이엿는데 두\n구룹빠를난호아조직하여 열성\n으로 공부시킨다。그런데등유\n긔타일용품이부족되여 심히곤\n란중에있으니 촌쏘베트와 문\n맹퇴치야체이까에서 적극적활\n동과방조가있어야되겟다"
+    },
+    {
+      "bbox": [
+        2890,
+        3919,
+        292,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r46",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자—리봉부"
+    }
+  ],
+  "sha256": "136bb7a7b9dd3edbab8e43b062d7662227eb533916a09d64f41a98d8568abe22",
+  "source": "seonbong/1932.04.18-3.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3552
+}

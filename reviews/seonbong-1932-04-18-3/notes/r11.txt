@@ -1,0 +1,1 @@
+Three individually spaced blocks inside a rectangular border.

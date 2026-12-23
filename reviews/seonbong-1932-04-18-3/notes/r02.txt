@@ -1,0 +1,1 @@
+The date mixes numeric ideographs with 년 월 일 and a gap before 一八.

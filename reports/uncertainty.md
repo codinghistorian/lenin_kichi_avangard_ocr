@@ -3656,6 +3656,66 @@ Irregular dark losses at the right and bottom edges and a pale scrape at upper r
 
 - [r34 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-2/r34/1) `긔자— 약⟦…⟧`
 
+## Seonbong · 1932-04-18 · file page 3
+
+**r07** Two white losses intrude from the left. The upper one cuts the starts of lines 21–23 with a gray diagonal scuff extending across 계급 and the following lines. The lower one removes starts on lines 46–49. Only a low bent stroke survives at the start of line 69.
+
+- [r07 · line 20 · ⟦동?⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/1) `⟦동?⟧⟦?⟧계급으⟦로보?⟧와 근본적으로`
+- [r07 · line 20 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/2) `⟦동?⟧⟦?⟧계급으⟦로보?⟧와 근본적으로`
+- [r07 · line 20 · ⟦로보?⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/3) `⟦동?⟧⟦?⟧계급으⟦로보?⟧와 근본적으로`
+- [r07 · line 21 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/4) `⟦…⟧⟦산?⟧하는 계급투쟁속에서, 농`
+- [r07 · line 21 · ⟦산?⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/5) `⟦…⟧⟦산?⟧하는 계급투쟁속에서, 농`
+- [r07 · line 22 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/6) `⟦…⟧ 완전한 사회주의경`
+- [r07 · line 23 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/7) `⟦…⟧로 옴기며 개인빈농민과 중`
+- [r07 · line 28 · ⟦발?⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/8) `리용하는 둘재5년계획 ⟦발?⟧전에`
+- [r07 · line 41 · ⟦쩬뜨?⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/9) `고를매겍따르에서3,5⟦쩬뜨?⟧네르`
+- [r07 · line 46 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/10) `⟦…⟧고 변강당간부는 우`
+- [r07 · line 47 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/11) `⟦…⟧⟦지?⟧시하엿다。그럼으로`
+- [r07 · line 47 · ⟦지?⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/12) `⟦…⟧⟦지?⟧시하엿다。그럼으로`
+- [r07 · line 48 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/13) `⟦…⟧는 파종깜빠니야를 량적`
+- [r07 · line 49 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/14) `⟦…⟧로 만이아니라 질적으로향`
+- [r07 · line 58 · ⟦흐린?⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/15) `변주의적⟦흐린?⟧파 또는그와동화`
+- [r07 · line 66 · ⟦결?⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/16) `4. ⟦결?⟧정수자에 향응계획`
+- [r07 · line 68 · ⟦차?⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/17) `획이 우⟦차?⟧쓰크, 부리가다와개`
+- [r07 · line 69 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-18-3/r07/18) `⟦?⟧로력대에까지 분석적으로배`
+**r08** A vertical stain crosses the underlined passage in item 6 around 할 and the following lines. Thin impressions at the start of the word before 전 on line 34.
+
+- [r08 · line 32 · ⟦제?⟧](../viewer/index.html#seonbong-1932-04-18-3/r08/1) `할것이며 변강당간부의⟦제?⟧시대`
+- [r08 · line 34 · ⟦힘전?⟧](../viewer/index.html#seonbong-1932-04-18-3/r08/2) `살림의모든⟦힘전?⟧을 원만히 리`
+**r09** A pale abrasion touches 변 after the separated dots on line 14.
+
+- [r23 · line 3 · ⟦아?⟧](../viewer/index.html#seonbong-1932-04-18-3/r23/1) `마리⟦아?⟧엘이셈으나는 원래토호`
+**r26** The bottom of the first sort of line 4 is partly washed out.
+
+- [r26 · line 4 · ⟦있?⟧](../viewer/index.html#seonbong-1932-04-18-3/r26/1) `⟦있?⟧으면 본야체이까로 보내여`
+**r30** Dense irregular black patch obliterates the right end of line 10 after 는, immediately above 지도.
+
+- [r30 · line 10 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-18-3/r30/1) `이다。 지방당야체이까는 ⟦…⟧`
+**r33** A black rectangular impression with a white internal gap directly follows 장. No interior letter can be resolved.
+
+- [r33 · line 2 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-18-3/r33/1) `는꼴호즈회장⟦?⟧`
+**r34** Pale spot on the first block of line 2 and broken ink immediately after 협의도 on line 8.
+
+- [r34 · line 8 · ⟦엿?⟧](../viewer/index.html#seonbong-1932-04-18-3/r34/1) `와협의도없이 파라버리⟦엿?⟧음으`
+**r35** Gray wear crosses 검열 and the line below, especially the character before 치하.
+
+- [r35 · line 8 · ⟦퇴?⟧](../viewer/index.html#seonbong-1932-04-18-3/r35/1) `서 모든결점을 제때에 ⟦퇴?⟧치하`
+**r37** Ink fills the small strokes after the dash within the parentheses.
+
+- [r37 · line 1 · ⟦폭발?⟧](../viewer/index.html#seonbong-1932-04-18-3/r37/1) `(긔자—⟦폭발?⟧)`
+**r39** Upper lines are pale around the district name and 32. The base of the small unit after 2 on line 12 is filled solid.
+
+- [r39 · line 12 · ⟦쳘?⟧](../viewer/index.html#seonbong-1932-04-18-3/r39/1) `탁아소후원을위하여벼2⟦쳘?⟧두⟦베?⟧`
+- [r39 · line 12 · ⟦베?⟧](../viewer/index.html#seonbong-1932-04-18-3/r39/2) `탁아소후원을위하여벼2⟦쳘?⟧두⟦베?⟧`
+**r42** Dark smear under the last block of line 10 extends left under 력.
+
+- [r42 · line 6 · ⟦치불?⟧](../viewer/index.html#seonbong-1932-04-18-3/r42/1) `으로 3월—7월까지에⟦치불?⟧품을`
+**r44** Diagonal black mark trails below 문 toward the space before 조.
+
+**r45** Broken upper left strokes on the first sort after 구역.
+
+- [r45 · line 1 · ⟦꼴?⟧](../viewer/index.html#seonbong-1932-04-18-3/r45/1) `하바롭쓰크구역 ⟦꼴?⟧따르진`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`
