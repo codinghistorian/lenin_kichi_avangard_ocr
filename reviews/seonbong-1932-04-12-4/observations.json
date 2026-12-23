@@ -1,0 +1,15 @@
+{
+  "damage": {
+    "r06": "The first two digits of the amount before .300.000 are broken at the left edge.",
+    "r07": "Patchy ink in the total before 명이다 leaves the third and fifth digits faint.",
+    "r08": "Pale patches break up the left side of the shooting-practice line and the right end of 군벌하에.",
+    "r14": "First syllable of the repeated 적십자 on line four is almost washed away.",
+    "r23": "A horizontal light band crosses the first numbered resolution.",
+    "r28": "A branching crease through the dark lower half cuts through the wording after 구체적 and erases most of the block after 결.",
+    "r32": "Uneven ink weakens the place name after 그로데꼽으 and the first block before 비를.",
+    "r33": "A pale patch after 쑤 leaves only a trace before 전까. Near the foot two numerals and type after 여일 are nearly absent.",
+    "r34": "A tear from the right edge intersects the parenthesis after 레 and the line below. Type between 결 and 코 is abraded.",
+    "r36": "Upper stroke of the telephone digit before 8 is very faint.",
+    "r38": "Tiny footer type is clogged in the printer name and order number, with missing upper strokes in the circulation figure."
+  }
+}

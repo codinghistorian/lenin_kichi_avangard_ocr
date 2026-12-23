@@ -1,0 +1,1 @@
+Compact double angles around 선봉 inside the long dashes.

@@ -1,0 +1,1 @@
+Small dark baseline dot separated from the right dash.

@@ -3208,6 +3208,59 @@ Irregular pale area above the date, tears extending inward from the left, and da
 **r34** Pale patches on the right weaken the type before 70 and parts of the line ending 하며.
 
 
+## Seonbong · 1932-04-12 · file page 4
+
+**r06** The first two digits of the amount before .300.000 are broken at the left edge.
+
+- [r06 · line 7 · ⟦징?⟧](../viewer/index.html#seonbong-1932-04-12-4/r06/1) `형편» 을 ⟦징?⟧으며 제국주의에`
+- [r06 · line 24 · ⟦3?⟧](../viewer/index.html#seonbong-1932-04-12-4/r06/2) `⟦3?⟧⟦7?⟧5.300.000똘라르를 소비하`
+- [r06 · line 24 · ⟦7?⟧](../viewer/index.html#seonbong-1932-04-12-4/r06/3) `⟦3?⟧⟦7?⟧5.300.000똘라르를 소비하`
+**r07** Patchy ink in the total before 명이다 leaves the third and fifth digits faint.
+
+- [r07 · line 9 · ⟦1?⟧](../viewer/index.html#seonbong-1932-04-12-4/r07/1) `45⟦1?⟧.4⟦5?⟧0명이다。 (1914년에북`
+- [r07 · line 9 · ⟦5?⟧](../viewer/index.html#seonbong-1932-04-12-4/r07/2) `45⟦1?⟧.4⟦5?⟧0명이다。 (1914년에북`
+**r08** Pale patches break up the left side of the shooting-practice line and the right end of 군벌하에.
+
+- [r08 · line 15 · ⟦시?⟧](../viewer/index.html#seonbong-1932-04-12-4/r08/1) `단체들은 ⟦시?⟧격련습꼬미쩨트,`
+**r14** First syllable of the repeated 적십자 on line four is almost washed away.
+
+- [r14 · line 4 · ⟦적?⟧](../viewer/index.html#seonbong-1932-04-12-4/r14/1) `붙어지금까지 ⟦적?⟧십자야체이까`
+**r23** A horizontal light band crosses the first numbered resolution.
+
+**r28** A branching crease through the dark lower half cuts through the wording after 구체적 and erases most of the block after 결.
+
+- [r28 · line 1 · ⟦똡?⟧](../viewer/index.html#seonbong-1932-04-12-4/r28/1) `쓰꼬⟦똡?⟧요구역 고려인로농`
+- [r28 · line 14 · ⟦붉?⟧](../viewer/index.html#seonbong-1932-04-12-4/r28/2) `4. «⟦붉?⟧은의병»꼼무나와 싸얀`
+- [r28 · line 16 · ⟦중?⟧](../viewer/index.html#seonbong-1932-04-12-4/r28/3) `흥⟦중?⟧동과 한흥동벽신문사업검`
+- [r28 · line 26 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-12-4/r28/4) `은 구체적을지적한 결⟦?⟧들을`
+**r32** Uneven ink weakens the place name after 그로데꼽으 and the first block before 비를.
+
+- [r32 · line 7 · ⟦홍?⟧](../viewer/index.html#seonbong-1932-04-12-4/r32/1) `그로데꼽으 신⟦홍?⟧리로력학`
+**r33** A pale patch after 쑤 leaves only a trace before 전까. Near the foot two numerals and type after 여일 are nearly absent.
+
+- [r33 · line 3 · ⟦먼?⟧](../viewer/index.html#seonbong-1932-04-12-4/r33/1) `일당루학교 교원으로 있으⟦먼?⟧`
+- [r33 · line 12 · ⟦일?⟧](../viewer/index.html#seonbong-1932-04-12-4/r33/2) `으로 학생들은겁이나서 ⟦일?⟧호`
+- [r33 · line 15 · ⟦업?⟧](../viewer/index.html#seonbong-1932-04-12-4/r33/3) `물품은 혼자다갓⟦업?⟧다。`
+- [r33 · line 16 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-12-4/r33/4) `소왕령구역 쑤⟦?⟧전까송정`
+- [r33 · line 22 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-12-4/r33/5) `1⟦0?⟧뿌드의 쌀을검우엇으며. 소`
+- [r33 · line 24 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-12-4/r33/6) `라고1⟦0?⟧여일⟦?⟧의교⟦훈?⟧을 ⟦닐?⟧엇으`
+- [r33 · line 24 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-12-4/r33/7) `라고1⟦0?⟧여일⟦?⟧의교⟦훈?⟧을 ⟦닐?⟧엇으`
+- [r33 · line 24 · ⟦훈?⟧](../viewer/index.html#seonbong-1932-04-12-4/r33/8) `라고1⟦0?⟧여일⟦?⟧의교⟦훈?⟧을 ⟦닐?⟧엇으`
+- [r33 · line 24 · ⟦닐?⟧](../viewer/index.html#seonbong-1932-04-12-4/r33/9) `라고1⟦0?⟧여일⟦?⟧의교⟦훈?⟧을 ⟦닐?⟧엇으`
+**r34** A tear from the right edge intersects the parenthesis after 레 and the line below. Type between 결 and 코 is abraded.
+
+- [r34 · line 5 · ⟦글?⟧](../viewer/index.html#seonbong-1932-04-12-4/r34/1) `만 먹고돌아단니며 (레⟦글?⟧운⟦락?⟧`
+- [r34 · line 5 · ⟦락?⟧](../viewer/index.html#seonbong-1932-04-12-4/r34/2) `만 먹고돌아단니며 (레⟦글?⟧운⟦락?⟧`
+- [r34 · line 7 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-12-4/r34/3) `라쳐주는 사람이지 결⟦?⟧코교`
+**r36** Upper stroke of the telephone digit before 8 is very faint.
+
+- [r36 · line 4 · ⟦6?⟧](../viewer/index.html#seonbong-1932-04-12-4/r36/1) `Тел 11 ⟦6?⟧8`
+**r38** Tiny footer type is clogged in the printer name and order number, with missing upper strokes in the circulation figure.
+
+- [r38 · line 1 · ⟦8?⟧](../viewer/index.html#seonbong-1932-04-12-4/r38/1) `Г. Хабаровск, тип.-лит. Дальполиграфтреста, № 2, ул. Льва Толстого № 45. Заказ № 4⟦8?⟧57. Далькрайлит 5⟦6?⟧8 Тираж 10.3⟦5?⟧0`
+- [r38 · line 1 · ⟦6?⟧](../viewer/index.html#seonbong-1932-04-12-4/r38/2) `Г. Хабаровск, тип.-лит. Дальполиграфтреста, № 2, ул. Льва Толстого № 45. Заказ № 4⟦8?⟧57. Далькрайлит 5⟦6?⟧8 Тираж 10.3⟦5?⟧0`
+- [r38 · line 1 · ⟦5?⟧](../viewer/index.html#seonbong-1932-04-12-4/r38/3) `Г. Хабаровск, тип.-лит. Дальполиграфтреста, № 2, ул. Льва Толстого № 45. Заказ № 4⟦8?⟧57. Далькрайлит 5⟦6?⟧8 Тираж 10.3⟦5?⟧0`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`

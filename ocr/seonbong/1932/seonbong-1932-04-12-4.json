@@ -1,0 +1,696 @@
+{
+  "counts": {
+    "a": 38,
+    "b": 38,
+    "disputed": 23,
+    "final": 38,
+    "nontext": 0,
+    "paired": 38,
+    "tentative": 24,
+    "text": 38,
+    "unreadable": 4
+  },
+  "date": "1932-04-12",
+  "frame": 1,
+  "git_blob": "c6f800674bf9cf25f001e056a3a310b09fc94af0",
+  "height": 4872,
+  "id": "seonbong-1932-04-12-4",
+  "image": "reviewed/seonbong-1932-04-12-4.png",
+  "image_sha256": "19e5b27aa789bf7be561f0d15de77367c28719f5476912a76555b8d03709c304",
+  "page": 4,
+  "page_note": "",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        458,
+        191,
+        352,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "50 (제七三五호)"
+    },
+    {
+      "bbox": [
+        1754,
+        197,
+        281,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "선 봉"
+    },
+    {
+      "bbox": [
+        2709,
+        205,
+        464,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "一九三二년四월一二일"
+    },
+    {
+      "bbox": [
+        3206,
+        208,
+        127,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "—4—"
+    },
+    {
+      "bbox": [
+        320,
+        277,
+        1186,
+        316
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "아메리까자본가들과\n일본자본가들은세계를\n분할하기위한투쟁에준비한다"
+    },
+    {
+      "bbox": [
+        253,
+        599,
+        636,
+        1332
+      ],
+      "damage": "The first two digits of the amount before .300.000 are broken at the left edge.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦징?⟧",
+          "offset": 97
+        },
+        {
+          "mark": "⟦3?⟧",
+          "offset": 366
+        },
+        {
+          "mark": "⟦7?⟧",
+          "offset": 370
+        }
+      ],
+      "text": "공황은 아메리까자본주의\n에힘있는타격을 가지어오앗다\n와신그똔,니우—니오르크, 치\n까고,보쓰똔—자본주의적아메\n리까의 모든끝에서 대상업가\n들, 상회, 생산들이 «군사상\n형편» 을 ⟦징?⟧으며 제국주의에\n거대한 리익을 가지어오든\n1914—1918년전쟁의 경험을거\n듭하려 애쓰고있다。 이견지는\n새점령과세계를 새로분할할목\n적으로 능력있는무긔적힘을설\n치함에대하여 아메리까자본주\n의가 하여놓은 그거대한사업\n에 큰주의를끗는다。 이재료로\n써 자유주의적말공부쟁이들의\n자긔허위를 폭로시킨다。 (생\n략) 북미합중국은 군사상예산\n표가광범한것으로 세계에첫재\n가는국가다。 1930—31경제년\n도에 대한공식적재료에 의하\n면 륙전대에 350.5000.000똘\n라르를 소비하엿으며 함대에\n⟦3?⟧⟦7?⟧5.300.000똘라르를 소비하\n엿다。"
+    },
+    {
+      "bbox": [
+        250,
+        1931,
+        631,
+        629
+      ],
+      "damage": "Patchy ink in the total before 명이다 leaves the third and fifth digits faint.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦1?⟧",
+          "offset": 128
+        },
+        {
+          "mark": "⟦5?⟧",
+          "offset": 134
+        }
+      ],
+      "text": "현재 북미합중국에 항구\n적으로있는 군대가—12천명의\n장교와 125천명의군인으로 계\n산되며 „국민자위대“ 가—13\n천명의장교와 174천명의군인\n이있으며„조직된후비대“ 가—\n122천명의 장교와 4천명의군\n인—지도자들이있다。 전체\n45⟦1?⟧.4⟦5?⟧0명이다。 (1914년에북\n미합중국에 전체군대가 자위\n대까지 넣어서 228.410명으로\n계산되엿다。"
+    },
+    {
+      "bbox": [
+        240,
+        2560,
+        634,
+        1892
+      ],
+      "damage": "Pale patches break up the left side of the shooting-practice line and the right end of 군벌하에.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦시?⟧",
+          "offset": 218
+        }
+      ],
+      "text": "군대이외의 군사상준비와\n군사화된사회단체들을 헤아리\n지안는다면 북미합중국의 무\n장적력량에 대하여 명료한관\n념을 얻을수없다。 첫재에 종\n속되는것은 장교의후비로준비\n하는 꼬르뿌쓰, 군사상지식을\n배호는 국민진영이다。 군대와\n군계이외의군인준비에의해 직\n접혹은 간접으로 군무내각과\n련락하여가지고 넓은 국민들\n가운데서 군사상준비를 진행\n하는 여러군사상 『사회단체』\n들이있다。 이들중에서 가장큰\n단체들은 ⟦시?⟧격련습꼬미쩨트,\n아메리깐쓰크『레기온』,회원\n이 700.000명 이상으로 계산\n되며 11.000단체련합된 국수\n주의자들의단체(국민들가운데\n서 군사상준비를진행하는) 총\n회원수 800천명이상을 가진아\n메리까보이쓰—까우트들과 청\n년단체들, 거이 한밀리온되는\n기독교청년동맹,라지오련맹,\n화학련맹, 군대및 함대들의동\n맹들과기타들이다。 전체 적어\n도 18.000.000명이 군벌하에\n망라되엿다。 전체북미합중국\n에있는남자들의 총수에서군대\n복무에 (18,5밀리온명)을가지\n어갓으며 1932년도에 5,5밀리\n온 명이 군사준비를 경과하\n엿다。 (생략) 북미합중국이\n4.500.000명까지되는 여섯야\n전보병군단을 펴놓을수있다。"
+    },
+    {
+      "bbox": [
+        894,
+        599,
+        628,
+        1492
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "북미합중국의 무장적력량\n에 대한특별성을 알자면 반\n듯이 그들의조직체를 간단하\n게나마 알어야한다。 북미합중\n국보병대에 일반적으로현대보\n병대발전에 대한경향이 명백\n히반영되엿나니 사격능력을확\n장하는등그것이다。 새로조직\n한 보병사단에는 1320의 적은\n속사포와 270의 큰속사포가있\n다。 긔계화하며 모또르화하는\n일과함께 자동적긔계들로채우\n며 중독제를더향상시키는등—\n이것이 미국보병대발전의 근\n본경향이다。 1914년도에 아메\n리까 한보병사단 이 한분동안\n에—1634000방을 발사할수있\n으며 새로조직한 보병사단은\n4223000방을 발사할수있다。\n군대를 펴놓을경우에 있어서\n마병대는 13마병사단으로 조\n직된다。 네련대로조직되는마\n병사단내에는 24척의 땅크,\n36의철갑자동차13척의비행긔,\n24문의대포, 거이300개의자동\n차, 97개의자동자전차 가있다\n중독제를만드는방면에서도 열\n광적으로 탐구한다。 (생략)"
+    },
+    {
+      "bbox": [
+        882,
+        2091,
+        629,
+        1219
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "비행긔의수자로보아 아메리까\n가 프란치야의담을 즉세계에\n두번채자리를 차지하엿다。\n총운수력(1.256.20똔) 을\n보아 아메리까군함이 영국군\n함의 운수력을딸어갓다。 1932\n년도초에1936년도까지120척의\n군함을 만들강령을연구하엿다\n그러나 운수력과 함대의수효\n가 더한것과또사격력이 장성\n된것으로 보아 아메리까 함대\n가 영국함대와 동등의지위에\n있음에도불구하고 전체적으로\n자긔의 전투적준비에대하여서\n는 영국및일본의함대들에양보\n한다는것을 시인하여야 할것\n이다。\n아메리까의 무장적힘은넓\n은 경제및 기술적바자에 근\n거한 능력있는힘으로 되고있\n다。 그러나 이능력있는힘에는\n제일위험한 부분이 있는것이\n니—이것은사람들이다(생략)"
+    },
+    {
+      "bbox": [
+        878,
+        3310,
+        625,
+        362
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "공황의 결과로 자본국가에서\n생기는 계급투쟁의 예민성은\n자긔의 영향을 군영과함대에\n서도 나타낸다。\n『쁘라브다』 담호에 일본\n의무장적힘에 대한형편을 긔\n재하기로 하엿다。"
+    },
+    {
+      "bbox": [
+        964,
+        3672,
+        515,
+        107
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "byline",
+      "marks": [],
+      "text": "(전보로받은 『쁘라브다』\n의론문)"
+    },
+    {
+      "bbox": [
+        918,
+        3818,
+        558,
+        156
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "적십자야체이까사\n업을소생시기라"
+    },
+    {
+      "bbox": [
+        876,
+        3979,
+        622,
+        420
+      ],
+      "damage": "First syllable of the repeated 적십자 on line four is almost washed away.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦적?⟧",
+          "offset": 52
+        }
+      ],
+      "text": "우ㅅ수이푼구역 제일대전\n재적십자야체이까 책임자로있\n는송춘희(녀자)동무는31년 도\n붙어지금까지 ⟦적?⟧십자야체이까\n회의한번도 하지않고 있엇으\n니 그사업이야 더말할여지도\n없는것이엇다。 지방당야체이\n까로붙어 이사업을소생시기어"
+    },
+    {
+      "bbox": [
+        876,
+        4400,
+        221,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "야되겟다。"
+    },
+    {
+      "bbox": [
+        1185,
+        4400,
+        196,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "byline",
+      "marks": [],
+      "text": "긔자새벽"
+    },
+    {
+      "bbox": [
+        2623,
+        295,
+        369,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "header",
+      "marks": [],
+      "text": "로농긔자운동"
+    },
+    {
+      "bbox": [
+        1674,
+        379,
+        987,
+        211
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "긔 자 운 동 을\n전개하기위한로력자총회"
+    },
+    {
+      "bbox": [
+        1528,
+        597,
+        625,
+        964
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "이와놉까구역 빼뜨로빠울\n놉까촌 „선봉“ 조합내긔자운\n동을전개하려고 로력자총회는\n지난 2월28일에 남녀60여명을\n망라하엿다。 총회에나온 문제\n는: „선봉“ 꼴호즈내벽신문\n사업보고와 로농긔자운동의새\n방식과 하급출판물사업에대한\n보고가있엇다。\n많은문답과 지난결정을낫\n々히검토한후 구체적결정을접\n수하고 다음과같은사업을 진\n행하엿다。\n벽신문편즙부원: 리춘우,\n조화룡, 김옥춘.강진우, 리리\n혁, 리정선,정현도등;\n파종준비검렬대이다: 김\n동낙, 리정선.김사윤등세동무"
+    },
+    {
+      "bbox": [
+        2160,
+        597,
+        629,
+        907
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "쏘딸린열설을 실지화시키\n며 그의실행을검렬할대이다:\n림찌모페이, 리웨라,림일련나\n등세동무;\n활자신문후원 부리가다:\n림모이쎄이, 김순옥, 최마뜨론\n등세동무;\n비행긔건조금 부리가다:\n김아가피야, 정동준. 리채옥등\n세동무로써조직하엿다。\n우리는 말로만사업할것이\n아니라。 각정치,경제적깜빠니\n야에 로력군중을동원조직할것\n이며 로농긔자들로써북써로를\n조직하여 로력군중을끄어줄것\n이며 출판물, 특별히 „선봉“\n을위하여공격대로선언하엿다。"
+    },
+    {
+      "bbox": [
+        2337,
+        1508,
+        284,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "byline",
+      "marks": [],
+      "text": "—정현도— ."
+    },
+    {
+      "bbox": [
+        1664,
+        1588,
+        1001,
+        208
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "『븕은군대』꼴호즈에\n새로조직된벽신문편즙부"
+    },
+    {
+      "bbox": [
+        1517,
+        1798,
+        636,
+        771
+      ],
+      "damage": "A horizontal light band crosses the first numbered resolution.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "블라고베셴쓰크구역 그립\n쓰까촌 『븕은군대』 꼴호즈 로\n력자총회는 3월9일에 열리엿\n는데 『선봉』 신문후원에대한\n보고와 『로농긔자운동의 새방\n식과 우리의당면과업』 이란보\n고를 유종적동무에게서듣고군\n중이날뛰는 환영리에서다음과\n같이 결정하고 사업을 시작하\n엿다。\n1. 우리꼴호즈운동을선전\n하며 조직, 지도하는 변강당\n긔관보 『선봉』 을위하여 정신\n적 또는 물질적후원을 힘있게"
+    },
+    {
+      "bbox": [
+        2156,
+        1798,
+        623,
+        711
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "줄것이며 꼴호즈회원 100% 가\n『선봉』 의계속독자가 되자!\n2. 『븕은군대』 꼴호즈회\n원은 죄다벽신문 『사회주의길\n루』 의긔자가되는동시에 로동\n계급의출판물,특별히 『선봉』\n을위하여 공격대원이되자!\n3. 로농긔자 북써로를조\n직하여 꼴호즈회원들을 끄어\n줌으로써 꼴호즈생산계획을넘-\n치여실행하도록할것이며 위선\n금년봄 파종지면 150겍따르를\n긔한전에 다실행할것을 굳게"
+    },
+    {
+      "bbox": [
+        2157,
+        2510,
+        260,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "맹세하엿다。"
+    },
+    {
+      "bbox": [
+        2440,
+        2510,
+        199,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "byline",
+      "marks": [],
+      "text": "—박영—"
+    },
+    {
+      "bbox": [
+        2867,
+        387,
+        541,
+        200
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "headline",
+      "marks": [],
+      "text": "제이차로농긔\n자총회"
+    },
+    {
+      "bbox": [
+        2783,
+        598,
+        634,
+        1900
+      ],
+      "damage": "A branching crease through the dark lower half cuts through the wording after 구체적 and erases most of the block after 결.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦똡?⟧",
+          "offset": 2
+        },
+        {
+          "mark": "⟦붉?⟧",
+          "offset": 209
+        },
+        {
+          "mark": "⟦중?⟧",
+          "offset": 241
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 397
+        }
+      ],
+      "text": "쓰꼬⟦똡?⟧요구역 고려인로농\n긔자 제2차대회는 3월5일뽀루\n시까촌 종람소에서 5개의농촌\n대표 17명과 수많은로력군중\n을망라한 성황리에서 오일득\n동무의개회사로써 열리엿다。\n대회의순서: 1. 로농긔자\n운동과하급출판물사업의 새방\n식에대하여(보고인박영권) ;\n2. 17차당꼰페렌치야 총화와\n우리의과업(보고인남창원) ;\n3. 파종깜빠니야와 로농긔자\n들의과업(보고인박영권) ;\n4. «⟦붉?⟧은의병»꼼무나와 싸얀\n발벽신문편즙부사업보고 급신\n흥⟦중?⟧동과 한흥동벽신문사업검\n렬한총화보고등。\n회의벽두에 각대표들의열\n열한축하가있엇고 회의가진행\n되는과정에서 지방오쏘, 녀자\n대표,삐오네르단체로붙어 대\n회를 환영하는축하식이있엇으\n며 이상에지적한문제들을 해\n결할때마다 많은문답과열열한\n토론들이있엇으며 장래과업들\n은 구체적을지적한 결⟦?⟧들을\n만장일치로 접수한후 «이결\n정을말로만이아니라 실지로서\n실행하자! »를굳게약속하엿으\n며 저녁에는 꼴호즈청년학교\n학생자치회주체로 대회를위하\n여 연극, 무도, 창가, 유희등\n으로 재미있는야회가진행되여\n200여명의군중에게 많은호긔\n심을 니르키엿다。"
+    },
+    {
+      "bbox": [
+        2868,
+        2509,
+        423,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "byline",
+      "marks": [],
+      "text": "—«선봉»부리가다—"
+    },
+    {
+      "bbox": [
+        1560,
+        2617,
+        1811,
+        258
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "headline",
+      "marks": [],
+      "text": "교원들아! 사회주의적문화건설을\n위하여볼세비끼적으로일하라"
+    },
+    {
+      "bbox": [
+        1686,
+        2876,
+        1559,
+        106
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "headline",
+      "marks": [],
+      "text": "문화전선에서와해된분자들을심사하라"
+    },
+    {
+      "bbox": [
+        1501,
+        2994,
+        630,
+        1463
+      ],
+      "damage": "Uneven ink weakens the place name after 그로데꼽으 and the first block before 비를.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦홍?⟧",
+          "offset": 93
+        }
+      ],
+      "text": "하바롭쓰크시—구역 오씨\n뽑까 로력학교교원 채와실리\n는 술을먹고사무실에 토하고,\n학생들을 강당에가두어넣고밖\n으로 문을채우어놓는등 불건\n전한행동을 하여스며,\n그로데꼽으 신⟦홍?⟧리로력학\n교교장 김영진이는 어린이들\n께 정신상태로 완전하지못한\n노래들을 삐오네르들이 요구\n치안음을불구하고 교묘한리론\n을 쓰어가면서 교수하엿으며,\n소왕령구역 육성촌에열닌\n태평양농촌 경리대학준비과교\n장 김영조동무는 강습생들에\n게나오는 관비를적은 리유에\n의하야 제감하고주며, 또자긔\n의 금전상리익을 옹호하기위\n하야 학생들의 건강을진단할\n때 의사와비밀히 약속하야병\n자도 건강하다는진단을 주게\n하엿으며, 3개월동안 학과실\n행은 40,1%밖에 실행하지안\n엿으며, 한반으로도 너너한때\n모든조건(교원및긔타) 이 허\n락되지 안음을불구하고 두반\n을 열엇으니 이것은그에따라\n나오는 월급을위함이라고 지\n적한다"
+    },
+    {
+      "bbox": [
+        2136,
+        2994,
+        629,
+        1245
+      ],
+      "damage": "A pale patch after 쑤 leaves only a trace before 전까. Near the foot two numerals and type after 여일 are nearly absent.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦먼?⟧",
+          "offset": 41
+        },
+        {
+          "mark": "⟦일?⟧",
+          "offset": 184
+        },
+        {
+          "mark": "⟦업?⟧",
+          "offset": 229
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 243
+        },
+        {
+          "mark": "⟦0?⟧",
+          "offset": 333
+        },
+        {
+          "mark": "⟦0?⟧",
+          "offset": 371
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 377
+        },
+        {
+          "mark": "⟦훈?⟧",
+          "offset": 382
+        },
+        {
+          "mark": "⟦닐?⟧",
+          "offset": 388
+        }
+      ],
+      "text": "한까이구역 일심학교에교\n장으로있는 강진우는 소왕령\n일당루학교 교원으로 있으⟦먼?⟧\n서학생들에게 관료주의적행동\n을하엿다는 비판긔사가«선봉»\n에 반영되엿엇음을 불구하고\n여긔와서도 학생김철순을 구\n타하야 니가세대 꺽거지엿으\n며 따라 3학년을 36번,사학년\n3번이나 벌을주느라고오후8시\n까지 (하학후) 가두어두엇음\n으로 학생들은겁이나서 ⟦일?⟧호\n동안공부하러 가지않은일까지\n있고, 공리사교원폰드로 오는\n물품은 혼자다갓⟦업?⟧다。\n소왕령구역 쑤⟦?⟧전까송정\n동학교 교장 허명렬은 식솔을\n소왕령시에서 식료를타게하면\n서 꼴호즈로붙어매월 1¹⁄₂뿌드\n식쌀을타며,이외에꼴호즈니크\n의 『자발적 후원』 이라하면서\n1⟦0?⟧뿌드의 쌀을검우엇으며. 소\n왕령에와서 잡게(도박)를노느\n라고1⟦0?⟧여일⟦?⟧의교⟦훈?⟧을 ⟦닐?⟧엇으\n며,술을매일먹는다。"
+    },
+    {
+      "bbox": [
+        2770,
+        2994,
+        627,
+        1197
+      ],
+      "damage": "A tear from the right edge intersects the parenthesis after 레 and the line below. Type between 결 and 코 is abraded.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦글?⟧",
+          "offset": 73
+        },
+        {
+          "mark": "⟦락?⟧",
+          "offset": 78
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 110
+        }
+      ],
+      "text": "깔리닌구역 오일촌세께엠\n교원으로있는 정모이크 (공청\n회원)는 『나는내멋대로산다』\n등용어를쓰며, 전문적으로 술\n만 먹고돌아단니며 (레⟦글?⟧운⟦락?⟧\n함)그리고이는 『나는과학을가\n라쳐주는 사람이지 결⟦?⟧코교\n원답은 행동으로교육자답은위\n신을갓이려는 사람이아니다』\n라는절대표방을 갓이고 사회\n적지위를 무인하는 방랑자적\n의론을 갓이고있으며, 리력도\n이사람이나,저사람과하는말이\n판々다르며,또시간을 따라갈\n지안이하야 군중의의혹을 닐\n으킨다。\n이상의재료들은 문화건설\n에서 와해된분자들의 진상을\n폭로하는것이니 해당긔관, 단\n체들은 검렬하매 이부족점들\n을 하루밧비지체하지말고 청\n산하야 우리의문화건설에 해\n독이밋지말도록하라。"
+    },
+    {
+      "bbox": [
+        2893,
+        4193,
+        391,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "byline",
+      "marks": [],
+      "text": "—지방재료에서—"
+    },
+    {
+      "bbox": [
+        2153,
+        4272,
+        573,
+        182
+      ],
+      "damage": "Upper stroke of the telephone digit before 8 is very faint.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "imprint",
+      "marks": [
+        {
+          "mark": "⟦6?⟧",
+          "offset": 55
+        }
+      ],
+      "text": "본 사 번 지\nГ.Хабаровск Шевченко 24\nРед. „АВАНГАРД“\nТел 11 ⟦6?⟧8"
+    },
+    {
+      "bbox": [
+        2776,
+        4294,
+        613,
+        135
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Врид.Отв РедактораКимДин\n임 시 책 임 주필 김 진"
+    },
+    {
+      "bbox": [
+        659,
+        4471,
+        2317,
+        64
+      ],
+      "damage": "Tiny footer type is clogged in the printer name and order number, with missing upper strokes in the circulation figure.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r38",
+      "kind": "imprint",
+      "marks": [
+        {
+          "mark": "⟦8?⟧",
+          "offset": 82
+        },
+        {
+          "mark": "⟦6?⟧",
+          "offset": 103
+        },
+        {
+          "mark": "⟦5?⟧",
+          "offset": 119
+        }
+      ],
+      "text": "Г. Хабаровск, тип.-лит. Дальполиграфтреста, № 2, ул. Льва Толстого № 45. Заказ № 4⟦8?⟧57. Далькрайлит 5⟦6?⟧8 Тираж 10.3⟦5?⟧0"
+    }
+  ],
+  "sha256": "2cdebaf87018c080730ea5d2ca264a621f79cda58fd5897714aa270e2f81ff64",
+  "source": "seonbong/1932.04.12-4.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3567
+}

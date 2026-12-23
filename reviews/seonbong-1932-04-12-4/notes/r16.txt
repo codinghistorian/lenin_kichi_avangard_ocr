@@ -1,0 +1,1 @@
+Separate four-block credit aligned with the final line.
