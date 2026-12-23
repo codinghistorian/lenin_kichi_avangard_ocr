@@ -1,0 +1,428 @@
+{
+  "counts": {
+    "a": 27,
+    "b": 27,
+    "disputed": 13,
+    "final": 27,
+    "nontext": 0,
+    "paired": 27,
+    "tentative": 2,
+    "text": 27
+  },
+  "date": "1952-01-24",
+  "frame": 1,
+  "git_blob": "8edf5e357c05bd547e79d6f53bbde53e752e8986",
+  "height": 4548,
+  "id": "lenin_kichi-1952-01-24-1",
+  "image": "reviewed/lenin_kichi-1952-01-24-1.png",
+  "image_sha256": "24fb1536db593f8ce16ae24a05ab795dc7488b53dc99e412c380832c3a666a10",
+  "page": 1,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        338,
+        45,
+        766,
+        64
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계 쁘롤레따리들은 단합하라 !"
+    },
+    {
+      "bbox": [
+        1220,
+        42,
+        265,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "발행 제 15년"
+    },
+    {
+      "bbox": [
+        2,
+        115,
+        1125,
+        323
+      ],
+      "damage": "White horizontal breaks run through the heavy black brush strokes of the masthead.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌기치"
+    },
+    {
+      "bbox": [
+        241,
+        445,
+        710,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "ЛЕНИН КИЧИ"
+    },
+    {
+      "bbox": [
+        1232,
+        139,
+        242,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 18(1970)"
+    },
+    {
+      "bbox": [
+        1208,
+        234,
+        286,
+        247
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년\n정월 24 일\n목 요 일"
+    },
+    {
+      "bbox": [
+        68,
+        544,
+        664,
+        166
+      ],
+      "damage": "Ink joins the two initial peaks above ㅗ in the third imprint line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "imprint",
+      "marks": [],
+      "text": "카사흐쓰딴 공산당(볼) 크슬오\n르다 주위원회 및 시위원회, 로\n력자 대의원 주쏘베트 기관지"
+    },
+    {
+      "bbox": [
+        796,
+        548,
+        710,
+        163
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Орган Кзыл-Ординского обкома,\nгоркома КП(б)К и облсовета депутатов\nтрудящихся"
+    },
+    {
+      "bbox": [
+        58,
+        716,
+        308,
+        38
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "header",
+      "marks": [],
+      "text": "15-й год издания"
+    },
+    {
+      "bbox": [
+        553,
+        722,
+        519,
+        40
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "header",
+      "marks": [],
+      "text": "24 января 1952 г.     чтверг"
+    },
+    {
+      "bbox": [
+        1275,
+        724,
+        227,
+        35
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "header",
+      "marks": [],
+      "text": "цена 20 коп."
+    },
+    {
+      "bbox": [
+        1615,
+        193,
+        1557,
+        300
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌주의 사상은—쏘베트 사람들을 공산주의적 정신\n으로 교양하는, 자기 조국에 향하여와 또 우리 인민을\n공산주의 승리에루 인도하는 레닌—쓰딸린당에 향한 무한\n한 경애심의 정신으로 교양하는 기본으로 되는것이다。"
+    },
+    {
+      "bbox": [
+        2024,
+        524,
+        722,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "byline",
+      "marks": [],
+      "text": "(뽀쓰뻴로브 동무의 보고에서)"
+    },
+    {
+      "bbox": [
+        714,
+        831,
+        1745,
+        132
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "브. 이. 레 닌 서 거 28 주 년"
+    },
+    {
+      "bbox": [
+        335,
+        985,
+        2514,
+        115
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "headline",
+      "marks": [],
+      "text": "모쓰크와 추도회에서 진술한 쁘. 느. 뽀쓰뻴로브 동무의 보고"
+    },
+    {
+      "bbox": [
+        24,
+        1135,
+        626,
+        1721
+      ],
+      "damage": "A thin dark streak from the left margin reaches the top of 따리 below 레닌주의.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "인류의 영재, 경애하는\n수령, 전세계 근로자들의 아\n버지이며 스승인 블라지미\n르 일리이츠 레닌이 우리를\n떠나간, 그 비애의 날로부터\n28년이 지나갓다。\n영생불멸의 레닌의 학설,\n레닌위업의 위대한 계승자인\n쓰딸린 동무가 발전시킨 그\n학설은 지금 근로인류의 지\n혜와 심장을 령유하며 자\n본주의 철쇄에서 해방될 길\n을 인류에게 가르쳐주며 사\n회주의적 기초우에서 세계를\n갱신시킬 길을 가르쳐준다。\n레닌주의—제국주의와 쁘롤레\n따리 혁명시대의 맑쓰주의—\n는 세월이 갈사록 점점 더\n자기의 위대한 백전백승의\n력량을 확증하며 사회주의\n및 공산주의의 건설자 전체\n에 있어서, 자본주의를 반\n대하여, 자본주의적 예속\n을 반대하여 투쟁하는 전\n체 투사들에게 있어서 믿\n음있는 지침으로 되며 등\n대로 된다。\n브. 이. 레닌 서거 일주\n년 기념에 쓰딸린 동무는\n이렇게 쓰엿다 :\n„우리의 스승, 우리의"
+    },
+    {
+      "bbox": [
+        670,
+        1143,
+        619,
+        1708
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "수령 일리이츠를 기억하\n며 사랑하며 연구하라。\n일리이츠처럼 투쟁하며\n내부와 외부의 원쑤를\n타승하라。\n새 생활, 새 풍습, 새\n문화를 일리이츠처럼 건\n설하라。\n일에서 적은것이라하여\n언제던지 거절하지말라,\n웨 그러냐하면 적은것으\n로부터 큰것이 일우어지\n는것이다。 즉 여기에 일\n리이츠의 중요한 유언\n중 하나가 있다“。\n위대한 레닌—쓰딸린당\n의 지도를 받는 쏘베트 인\n들은 영생불멸의 레닌의 유언\n을 실행해가면서 일리이츠처\n럼 투쟁하엿으며 내부와 외\n부의 원쑤를 타승하엿으며\n새 생활을 건설하엿기때문에\n사회주의의 전세계—력사적\n승리를 달성한것이다。\n공산당과 쏘베트 인민의\n백전백승의 담보로는 즉 그\n들이 어떤 일에서나 레닌의\n유언을 직혀가며 또 그들이\n자기의 전체 활동에서 레닌\n위업의 위대한 계승자—쓰딸\n린 동무의 영재적 훈시를 지\n도로 삼는 그것이다 ! (박수 )"
+    },
+    {
+      "bbox": [
+        43,
+        2891,
+        1198,
+        227
+      ],
+      "damage": "A fine line from the left edge touches 사 on the second display line.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "I. 새 전형의 맑쓰주의 당은\n사회를 개조하는 위대한 력량"
+    },
+    {
+      "bbox": [
+        46,
+        3160,
+        628,
+        1366
+      ],
+      "damage": "A ragged black patch and speckling approach 당 at the left of line 20.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "레닌과 쓰딸린은, 제II국\n제당의 낡은 개량주의적 당들\n보다 원측적으로 판이한 새전\n형의 혁명적 맑쓰주의적 당,\n주권전취를 위한 투쟁에 쁘\n롤레따리아트를 인솔하기에\n능력있고 사회주의의 기초에\n서 세계를 혁신하기에 능력\n있는 그런 당을 창건하기\n위하여 기회주의자들을 반대\n하여 다년간 투쟁하여왓다。\n요즘, 1952년 정월 18일\n에 우리당 생활에서의 중요\n한 사변—1912년 쁘라가 꼰\n페렌치야 즉 로동계급의 당\n으로 부터 멘쉐위크 변절자\n들을 몰아내고 볼쉐위크당의\n독립적 존재를 일우엇으며\n새 전형의 혁명적 맑쓰주의\n당, 레닌당의 시초를 짛어놓\n은 그 사변의 40주년이 돌\n아왓섯다。\n제일차 세계대전이 일어\n낫을때에 제II국제당의 개량"
+    },
+    {
+      "bbox": [
+        685,
+        3150,
+        627,
+        1355
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "주의적 당들은 로동운동에서\n의 부르수아의 사환꾼들인,\n정치적으로 와해된 기회주의\n적 당수들과 함께 로동자들\n의 국제적 련대성의 위업에\n변절하고 사실상 제국주의자\n들의 리기주의적 략탈적 리\n해를 위하여 „조국옹호“라는\n기만적 표어하에서 제국주의\n전쟁을 지지하기 시작하엿다。\n오직 새 전형의 혁명적\n맑쓰주의당, 볼쉐위크당만이\n로동자들의 국제적 련대성의\n기치를 구원하엿으며 제국주\n의 전쟁을 반대하여, 제국주\n의적 정부들의 전복을 위하\n여, 제국주의 전쟁으로부터\n의 혁명적 출구를 위하여\n출연하엿다。\n전쟁년도들에 레닌—쓰딸\n린당은 정의전과 비정의전에\n대한, 제국주의 전쟁을 반대\n한 투쟁방도에 대한 레닌적\n학설로 무장되엿다。 당은,"
+    },
+    {
+      "bbox": [
+        1303,
+        1132,
+        623,
+        1678
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "처음으로는 많지않은 국가\n혹은 개별적으로 취한 자본\n국가 하나에서의 사회주의\n승리에 대한 영재적 레닌적\n학설로 무장하엿다。\n우리당 력사에서의 어렵\n은 모멘트중 하나인, 당이\n제국주의적 께렌쓰끼 정부의\n혹독한 박해를 당하고 있을\n때, 즉 1917년 칠월 이후 그\n시일에 레닌은 비밀리에 숨\n겨있으면서 볼쉐위크당에 대\n하여 고취적으로 쓰엿다 :\n„그를 우리는 믿는다, 그에\n서 우리는 우리 시대의 지\n혜, 명예, 량심을 본다“(레닌\n전집, 25권 239페지 ) 。\n정치적 광기와 군사적 잉\n여리윤의 인육포식적 탐욕에\n쌔운 밀리아르데르와 밀리오\n네르들이 인민을 제국주의 전\n쟁, 형언할수없는 재액과 고통\n에 쓸어넣는 제국주의 시대에\n레닌은 우리 시대의 리지가\n공산당에 있는것을 보앗다。\n레닌은, 제국주의 전쟁을 어\n떻게 끝낼길을 인민에게 가\n르쳐주며 또 그 투쟁에 인\n민을 고취시킬수있는 그 위\n대한 력량이 공산당에 있는\n것을 보앗다。"
+    },
+    {
+      "bbox": [
+        1317,
+        2810,
+        632,
+        1679
+      ],
+      "damage": "Parts of 과 after 레닌 and the strokes near 앞에서 are very pale in the lower half.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "자본주의적 노예소유자\n들의 쇠퇴하여가는 주권을\n지지하기 위하여, 사멸하여\n가며 부패하여가는 자본주의\n가 가장 비량심적이고 야수\n적인 범죄를 감행하며 제국\n주의자들이 명예와 량심에\n대한 관념의 자체까지도 쓸\n데없는 „망상“이라고 인정하\n는 제국주의 시대에 레닌\n은, 우리 시대의 팔리우지않\n은 량심, 인민들의 생명, 명\n예와 자유를 구원하는 위대\n한 힘이 공산당에 있는것을\n보앗다。\n1917년에 레닌과 쓰딸린\n은 자본주의 철쇄의 고리\n가 로씨야에서 다른데서보담\n더 쉽게 끊어지리라는것을\n보앗다。 때문에 혁명의 수령\n레닌과 쓰딸린은 „모든 주\n권은 쏘베트에루 ! “란 표어\n하에서 당과 로동계급을 사\n회주의 혁명의 승리에루 확\n신성있게 인도하엿다。 볼쉐위\n크당은 인민들의 앞에서 지\n주들의 당, 자본가들의 당들\n(흑백조파, 립헌민주파), 자\n본가와 지주들의 옹호자로\n되엿고 또는 제국주의자들의\n사환군으로된 소부르수아적,"
+    },
+    {
+      "bbox": [
+        1936,
+        1128,
+        624,
+        1728
+      ],
+      "damage": "The closing parenthesis after 214페지 survives as a few short dots and a curve.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "타협적 당들 (에쎄르, 멘쉐\n위크 및 기타)을 폭로시키\n엇다。 레닌—쓰딸린당은 그가\n실제에 있어서 유일한 반지\n주적, 반자본주의적 당으로 나\n섯고 또 제국주의 전쟁과\n자본가들의 통치하에 종국을\n짛으며 진실한 인민주권을\n보장할 능력가진 유일한 당\n으로서 나섯기 때문에 인민\n다수의 신임을 전취하엿고\n주권을 잡은것이다。\n„우리, 볼쉐위크당은 로\n씨야를 확신시키엇다。 우리\n는 로씨야를, 빈천자들을 위\n하여 부자들께서, 로력자들\n을 위하여 착취자들께서 돌\n우 빼앗앗다“고 레닌은 1918\n년초에 쓰엿다 ( 브. 이. 레\n닌 전집 제27권, 214페지 ) 。\n1917년 십월 26일에 진\n술한, 평화법령의 기초를 일\n우어준 그 력사적 연설에서\n레닌은 어린 쁘롤레따리 국\n가의 막능당한 력량이 대중\n의 의식성에 있다는 영\n재적 정의를 나리엿다。 레\n닌은, 력량에 대한 우리의\n관념이 력량에 대한 부르수\n아적 관념과 어떻게 원측적\n으로 다르다는것을 표시하\n엿다。"
+    },
+    {
+      "bbox": [
+        1949,
+        2856,
+        634,
+        1626
+      ],
+      "damage": "Thin strokes break up across the middle quotation and the left part of 써 in 영재로써.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "레닌은 말하기를, „부르\n수아적 관념에 의하면 대중\n이 제국주의 정부들의 지령에\n순종하여 맹목적으로 도살장\n으로 들어가는 때에라야 그\n것이 즉 력량이다。 부르수\n아지야는, 국가가 전체 정부\n기관들의 세력을 리용하여\n가지고 부르수아 집정자들이\n하고싶은대로 대중을 아모데\n나 쓸어넣게 되여야만 그 국\n가가 력강하다고 시인한다。\n력량에 대한 우리의 인식은\n다른것이다。 우리의 관념에\n의하면 국가는 대중의 의식\n성으로써 력강하다。 그는, 대\n중이 다 알며, 어떤것에 대\n하여던지 판단할수 있으며\n어떠한 일에던지 의식적으로\n나가는때에라야 력강하다“고\n하엿다( 브. 이. 레닌. 전집\n제26권 224페지) 。\n레닌의 영재로써 창건된\n쏘베트 국가의 전체 력사는\n그가, 자기의 사회주의 조국\n을 위대한 강의성으로 옹호\n하는 대중의 의식성으로써\n력강하다는것을 증시하엿다。\n„지금와서, 1917년 십월\n25일부터 시작하여 우리는 방"
+    },
+    {
+      "bbox": [
+        2569,
+        1127,
+        632,
+        1779
+      ],
+      "damage": "The right upright of the last block on line 20 has several small ink projections.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦닞?⟧",
+          "offset": 302
+        }
+      ],
+      "text": "어파다。 우리는 이날부터 조\n국옹호를 위하여 나선다。 웨\n그러냐하면 우리는 우리가 제\n국주의와 더브러 관계를 끊\n엇음을 실제에서 증시하엿다“\n고 레닌 동무는 지적하엿\n다。 ( 브. 이. 레닌 전집 제\n27권 , 42페지) 。\n혁명으로서 격파된 지주\n및 자본가 계급들과 무력간\n섭을 시작한 제국주의 국가\n들이 우리에게 억지로 붙인\n국내전쟁은 쏘베트 인민의\n승리로서 끝낫다。 미영불 및\n기타 제국주의자들의 계획과\n로씨야를 분할하며 또 예속\n시키려고 희망하던 구웨르들\n과 우트크와르트들의 계획은\n실패하엿다。 쏘베트 인민은\n우리 인민에게 어렵고도 ⟦닞?⟧\n어버릴수없는 고통과 거대한\n물질적 손해를 끼친 외국강\n점자들을 자국령토에서 몰아\n내엿다\n쏘베트 공화국은, 붉은\n군대의 후방과 전선의 지도\n적 핵심으로는 자기의 유일\n성으로와 결속성으로써 또는\n루백만 대중을 조직할줄 잘\n아는것으로써 힘있는 레닌—\n쓰딸린당이 되여있엇기때문\n에 무력간섭자들과 백파들\n의 군세를 승리한것이다。"
+    },
+    {
+      "bbox": [
+        2585,
+        2906,
+        638,
+        1489
+      ],
+      "damage": "The vowel strokes in the pair before 이라고 on line 16 are broken and the final box is flattened.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦현?⟧",
+          "offset": 239
+        }
+      ],
+      "text": "1921년에 쓰딸린 동무는\n이렇게 말하엿다 : „만일 로씨\n야가 세계 제국주의의 공격\n을 막아치우엇고, 만일 그가\n의부전선에서 허다한 신중한\n성과를 달성하엿으며, 만일\n그가 세계 제국주의의 기초\n를 전률시키는 그런 힘을\n2—3년간으로 자기에게서 발\n휘하엿다면 그는 하여간, 결\n속되엿고 전투에서 시련되엿\n으며 견고한 강철로써 만들\n어낸 공산당 즉 당원의 수\n효를 뿔구려고 애쓰지않고 당\n원들의 질적 성분개선을 자\n기의 첫째가는 ⟦현?⟧념이라고\n인정한 그 공산당에 은혜를\n갚아야한다“ ( 이. 위. 쓰딸린\n전집 제V권, 99페지) 。\n쏘베트 국가는 벌서 자\n기의 존재 첫 년도들에, 비\n록 기술—경제적 방면에 있어\n서 우리 나라가 더욱 강대\n한 자본국가들에 비하여 그\n때에는 아직 락후되엿고 또\n는 약하엿지만 도덕—정치적\n력량, 견고성과 확고성을 보\n이엿다。"
+    },
+    {
+      "bbox": [
+        2743,
+        4410,
+        366,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "notice",
+      "marks": [],
+      "text": "(제이면에 계속)"
+    }
+  ],
+  "sha256": "7427ee03cd1e3d16549f738c582a76ef6c5d38261ce8ae06c51584ea65a2ec35",
+  "source": "lenin_kichi/1952/1952-01-24-01.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3246
+}

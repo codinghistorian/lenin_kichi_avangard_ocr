@@ -5007,6 +5007,31 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 **r35** Some thin strokes in the printing credit are faint and the ф in Казполиграфиздата is ink-filled.
 
 
+## Lenin Kichi · 1952-01-24 · file page 1
+
+**r03** White horizontal breaks run through the heavy black brush strokes of the masthead.
+
+**r07** Ink joins the two initial peaks above ㅗ in the third imprint line.
+
+**r16** A thin dark streak from the left margin reaches the top of 따리 below 레닌주의.
+
+**r18** A fine line from the left edge touches 사 on the second display line.
+
+**r19** A ragged black patch and speckling approach 당 at the left of line 20.
+
+**r22** Parts of 과 after 레닌 and the strokes near 앞에서 are very pale in the lower half.
+
+**r23** The closing parenthesis after 214페지 survives as a few short dots and a curve.
+
+**r24** Thin strokes break up across the middle quotation and the left part of 써 in 영재로써.
+
+**r25** The right upright of the last block on line 20 has several small ink projections.
+
+- [r25 · line 20 · ⟦닞?⟧](../viewer/index.html#lenin_kichi-1952-01-24-1/r25/1) `우리 인민에게 어렵고도 ⟦닞?⟧`
+**r26** The vowel strokes in the pair before 이라고 on line 16 are broken and the final box is flattened.
+
+- [r26 · line 16 · ⟦현?⟧](../viewer/index.html#lenin_kichi-1952-01-24-1/r26/1) `기의 첫째가는 ⟦현?⟧념이라고`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
