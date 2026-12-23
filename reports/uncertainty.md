@@ -3397,6 +3397,48 @@ Irregular pale area above the date, tears extending inward from the left, and da
 
 - [r47 · line 1 · ⟦한?⟧](../viewer/index.html#seonbong-1932-04-16-1/r47/1) `긔자—⟦한?⟧—`
 
+## Seonbong · 1932-04-16 · file page 2
+
+**r04** A hairline descends through the rule immediately after the faint page number.
+
+**r08** Ink is weak in 및 in the spring and summer paragraph and heavy in the quarter name near the top.
+
+- [r08 · line 4 · ⟦따?⟧](../viewer/index.html#seonbong-1932-04-16-2/r08/1) `것입니다。첫크와르⟦따?⟧로에 수`
+- [r08 · line 46 · ⟦기?⟧](../viewer/index.html#seonbong-1932-04-16-2/r08/2) `맹, 변강직업동맹 ⟦기?⟧타여러단`
+- [r08 · line 69 · ⟦늣?⟧](../viewer/index.html#seonbong-1932-04-16-2/r08/3) `한 큰사업을 ⟦늣?⟧어버리지말어`
+**r11** Several type faces fill in, notably the first parenthesized port ending and the block following 새 on line 54.
+
+- [r11 · line 21 · ⟦딘?⟧](../viewer/index.html#seonbong-1932-04-16-2/r11/1) `⟦딘?⟧도에 있는 레이늄쓰크지선`
+- [r11 · line 36 · ⟦꼬?⟧](../viewer/index.html#seonbong-1932-04-16-2/r11/2) `롭쓰⟦꼬?⟧) 건축에는 500천루불`
+- [r11 · line 54 · ⟦려?⟧](../viewer/index.html#seonbong-1932-04-16-2/r11/3) `는일과 련계하여 새⟦려?⟧선건축`
+**r12** The left side of 다른 on line 18 is very faint and the two blocks before the final 답 on line 20 run together.
+
+- [r12 · line 20 · ⟦젠체?⟧](../viewer/index.html#seonbong-1932-04-16-2/r12/1) `범을주엇읍니다 그러나⟦젠체?⟧답`
+- [r12 · line 55 · ⟦옙?⟧](../viewer/index.html#seonbong-1932-04-16-2/r12/2) `⟦옙?⟧쓰크, „넬깐“ 으루 가는북`
+**r13** The middle syllable of the name at the right edge of line 5 has a solid dark base.
+
+- [r13 · line 5 · ⟦일?⟧](../viewer/index.html#seonbong-1932-04-16-2/r13/1) `니다 변강통신국국장 싸⟦일?⟧에`
+**r15** A dark vertical smudge crosses the quotation around lines 10–14, especially the character following 담과.
+
+- [r15 · line 11 · ⟦같?⟧](../viewer/index.html#seonbong-1932-04-16-2/r15/1) `문제에 관하여 담과⟦같?⟧이말하`
+- [r15 · line 16 · ⟦따자?⟧](../viewer/index.html#seonbong-1932-04-16-2/r15/2) `시키며 튼튼케하는⟦따자?⟧우에서`
+- [r15 · line 41 · ⟦타?⟧](../viewer/index.html#seonbong-1932-04-16-2/r15/3) `금년에 조직하며 기⟦타?⟧는일이`
+**r16** An irregular opaque patch interrupts lines 17–21. A crease crosses the surviving right ends and a darker band continues across the underlined paragraph. A diagonal pale area weakens the right ends of lines 40–46 including the year on 44.
+
+- [r16 · line 2 · ⟦?⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/1) `리⟦?⟧면으로 잘조직하며 튼튼`
+- [r16 · line 17 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/2) `행위원회들이⟦…⟧호즈생산브리`
+- [r16 · line 18 · ⟦조?⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/3) `가다를 ⟦조?⟧⟦…⟧일에어떻게`
+- [r16 · line 18 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/4) `가다를 ⟦조?⟧⟦…⟧일에어떻게`
+- [r16 · line 19 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/5) `지도를 주⟦…⟧⟦게하여서?⟧`
+- [r16 · line 19 · ⟦게하여서?⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/6) `지도를 주⟦…⟧⟦게하여서?⟧`
+- [r16 · line 20 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/7) `는 우리는⟦…⟧`
+- [r16 · line 21 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/8) `조하라는⟦…⟧⟦결할?⟧것입`
+- [r16 · line 21 · ⟦결할?⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/9) `조하라는⟦…⟧⟦결할?⟧것입`
+- [r16 · line 37 · ⟦쩨?⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/10) `즈 „꼼쏘몰⟦쩨?⟧쯔써웨⟦따?⟧“ 는`
+- [r16 · line 37 · ⟦따?⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/11) `즈 „꼼쏘몰⟦쩨?⟧쯔써웨⟦따?⟧“ 는`
+- [r16 · line 44 · ⟦2?⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/12) `꼴호즈의 다부분이 193⟦2?⟧`
+- [r16 · line 69 · ⟦채?⟧](../viewer/index.html#seonbong-1932-04-16-2/r16/13) `⟦채?⟧로 되고있읍니다。만일 „보`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`

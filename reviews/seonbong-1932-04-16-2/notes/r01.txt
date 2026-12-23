@@ -1,0 +1,1 @@
+The date mixes numeral type with 년 월 일.
