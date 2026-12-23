@@ -1,0 +1,1 @@
+The large type has a wide break after 과 and ends in 들.

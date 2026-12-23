@@ -5456,6 +5456,22 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r29 · line 27 · ⟦꿀찌?⟧](../viewer/index.html#lenin_kichi-1952-01-27-1/r29/1) `의 ⟦꿀찌?⟧와또르와 파종기를`
 
+## Lenin Kichi · 1952-01-27 · file page 3
+
+**r06** Dark pointed marks enter from the left beside lines 15–16 and 31–32. Speckling reaches the first letters near 가 없기때문에. A shorter streak lies beside 비한다 on line 51.
+
+**r10** A dark wedge and stippled patch cross the left part of 대 in 대하여 and reach the top of 전 on the next line.
+
+- [r14 · line 5 · ⟦눔?⟧](../viewer/index.html#lenin_kichi-1952-01-27-3/r14/1) `차 쁠레⟦눔?⟧의 결정은 우리`
+**r16** Fine strokes break up in the name split over lines 39–40. The upright immediately after 없 on line 68 is interrupted in the middle.
+
+- [r16 · line 39 · ⟦뻭?⟧](../viewer/index.html#lenin_kichi-1952-01-27-3/r16/1) `치사업에 관한 부총장), ⟦뻭?⟧`
+- [r16 · line 40 · ⟦뻬?⟧](../viewer/index.html#lenin_kichi-1952-01-27-3/r16/2) `⟦뻬?⟧ㅁ베또브 (학무부 부장),`
+- [r16 · line 68 · ⟦이?⟧](../viewer/index.html#lenin_kichi-1952-01-27-3/r16/3) `준비가 없⟦이?⟧ 낮은 사상—정`
+**r17** Uneven ink thickens the vowel stem of the first block after 한 and leaves short projections along its left side.
+
+- [r17 · line 2 · ⟦이?⟧](../viewer/index.html#lenin_kichi-1952-01-27-3/r17/1) `한 ⟦이?⟧완`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
