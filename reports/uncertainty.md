@@ -5437,6 +5437,25 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r21 · line 32 · ⟦체?⟧](../viewer/index.html#lenin_kichi-1952-01-26-3/r21/1) `투쟁⟦체?⟧서 볼세위크 공산당“이`
 
+## Lenin Kichi · 1952-01-27 · file page 1
+
+**r13** The far right of the first notice line has broken, faint strokes in 경제.
+
+**r15** Dark marks from the left margin reach 자 beside 꼴호스원 and the foot of 크 in 크에서. Another irregular patch approaches 원들의 near the bottom.
+
+**r19** The first syllable of 쓰는 after 흡취기에 is filled with a dark loop of ink.
+
+- [r19 · line 8 · ⟦곤?⟧](../viewer/index.html#lenin_kichi-1952-01-27-1/r19/1) `이되는 ⟦곤?⟧에서 물을 빨아올`
+**r21** Strokes run together inside the first syllable of the parenthesized credit.
+
+- [r21 · line 1 · ⟦써?⟧](../viewer/index.html#lenin_kichi-1952-01-27-1/r21/1) `(⟦써?⟧쓰)`
+- [r23 · line 13 · ⟦판?⟧](../viewer/index.html#lenin_kichi-1952-01-27-1/r23/1) `브. 소또브, 활색제조부 ⟦판?⟧`
+**r27** The small 에 near the right end of the boxed heading is faint and fragmented.
+
+**r29** Ink thins along the right edge, especially in the last digit of 1938 and the upright of 치 after 발동기놓은.
+
+- [r29 · line 27 · ⟦꿀찌?⟧](../viewer/index.html#lenin_kichi-1952-01-27-1/r29/1) `의 ⟦꿀찌?⟧와또르와 파종기를`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

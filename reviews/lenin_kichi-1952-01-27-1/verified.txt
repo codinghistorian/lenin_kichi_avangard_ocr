@@ -1,0 +1,6 @@
+sha256 51a6cc3fa09abe189d4df598b5dc09d59057479aca3c6d5e65a60232c12c46fa
+I inspected the 3240 by 4560 page in overview, in full-resolution crops with overlap through the long columns, and in the uncovered mask. I checked the four edges, masthead and date box, Korean and Russian imprints, price and issue strip, contents columns, article joins and credits. The editorial continues from 구역당 into 위원회의. The middle columns join at 건축자들에게 and the ЗИС line, and at 완성시 and 기엇다. I checked the detached endings and parenthetical credits above the lower rules.
+
+The halftone in r32 shows framed exhibits, visitors and a statue. I could distinguish no readable lettering within the photograph. The six vertical caption columns run right to left, with the short 따쓰쁘레쓰클리세 credit separately at left. I checked the dash in 사진에는—새, the quoted Cyrillic model numbers, the faint 치 near the right edge and the single final ㅅ in 엇 and 엿 against doubled forms in 있.
+
+The mask leaves the date frame, rules, dotted and wavy remnants, scattered flecks and dark intrusions from the left edge. I checked the small broken mark under the thick rule near x2460 and the flecks above the Russian masthead and beside the imprint. I found no distinct additional type, marginal folio or seal. All 33 textual regions have final files. No additional region was needed.
