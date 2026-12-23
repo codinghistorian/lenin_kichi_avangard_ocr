@@ -5091,6 +5091,28 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r26 · line 16 · ⟦현?⟧](../viewer/index.html#lenin_kichi-1952-01-24-1/r26/1) `기의 첫째가는 ⟦현?⟧념이라고`
 
+## Lenin Kichi · 1952-01-24 · file page 2
+
+**r08** Fine horizontal line crosses the lower strokes of line 5.
+
+**r09** Narrow line crosses the top of line 7. The closing mark after 377페지 on line 69 is reduced to a thin stroke.
+
+- [r09 · line 69 · ⟦)?⟧](../viewer/index.html#lenin_kichi-1952-01-24-2/r09/1) `린 전집 13권 377페지⟦)?⟧.`
+**r12** Hairline across the upper strokes of the second headline row.
+
+**r13** Faint dotted remnants at quote height before 내다 on line 13 and after 다 on line 36.
+
+- [r13 · line 13 · ⟦“?⟧](../viewer/index.html#lenin_kichi-1952-01-24-2/r13/1) `있다. 우리당은 더 앞을 ⟦“?⟧내다`
+- [r13 · line 36 · ⟦“?⟧](../viewer/index.html#lenin_kichi-1952-01-24-2/r13/2) `최고 로동생산능률이다⟦“?⟧ (브.`
+**r14** Broken impression after 라야 on line 33. Scattered fragments before 전화 on line 37 and a nearly blank character before 기계 on line 46. Weak strokes before 념 on line 53.
+
+- [r14 · line 33 · ⟦한?⟧](../viewer/index.html#lenin_kichi-1952-01-24-2/r14/1) `라야⟦한?⟧ 기계를 리용하는 자`
+- [r14 · line 46 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-24-2/r14/2) `아조 복잡한 ⟦?⟧기계들과`
+- [r14 · line 53 · ⟦현?⟧](../viewer/index.html#lenin_kichi-1952-01-24-2/r14/3) `높일데 대한 ⟦현?⟧념, 원료, 전`
+**r15** Dense black blot extends from 되 through the letter after 자각성 toward 완. Thin streaks run into the right margin at 록 and 계 on lines 28 and 47.
+
+- [r15 · line 13 · ⟦이?⟧](../viewer/index.html#lenin_kichi-1952-01-24-2/r15/1) `는 필수물로되며 자각성⟦이?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
