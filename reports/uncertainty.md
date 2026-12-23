@@ -3261,6 +3261,142 @@ Irregular pale area above the date, tears extending inward from the left, and da
 - [r38 · line 1 · ⟦6?⟧](../viewer/index.html#seonbong-1932-04-12-4/r38/2) `Г. Хабаровск, тип.-лит. Дальполиграфтреста, № 2, ул. Льва Толстого № 45. Заказ № 4⟦8?⟧57. Далькрайлит 5⟦6?⟧8 Тираж 10.3⟦5?⟧0`
 - [r38 · line 1 · ⟦5?⟧](../viewer/index.html#seonbong-1932-04-12-4/r38/3) `Г. Хабаровск, тип.-лит. Дальполиграфтреста, № 2, ул. Льва Толстого № 45. Заказ № 4⟦8?⟧57. Далькрайлит 5⟦6?⟧8 Тираж 10.3⟦5?⟧0`
 
+## Seonbong · 1932-04-16 · file page 1
+
+**r07** Heavy ink joins strokes in the two left price heading blocks.
+
+- [r07 · line 1 · ⟦신?⟧](../viewer/index.html#seonbong-1932-04-16-1/r07/1) `⟦신?⟧ ⟦문?⟧ 대 금`
+- [r07 · line 1 · ⟦문?⟧](../viewer/index.html#seonbong-1932-04-16-1/r07/2) `⟦신?⟧ ⟦문?⟧ 대 금`
+**r14** A light folded edge and dark irregular patch cover the middle of lines 10–16, leaving fragments on either side.
+
+- [r14 · line 10 · ⟦달?⟧](../viewer/index.html#seonbong-1932-04-16-1/r14/1) `과에만⟦달?⟧된것⟦…⟧로 해삼 „보`
+- [r14 · line 10 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r14/2) `과에만⟦달?⟧된것⟦…⟧로 해삼 „보`
+- [r14 · line 11 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r14/3) `로실롭으“ ⟦…⟧수천명로동`
+- [r14 · line 12 · ⟦기자?⟧](../viewer/index.html#seonbong-1932-04-16-1/r14/4) `자, ⟦기자?⟧⟦…⟧영웅적창`
+- [r14 · line 12 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r14/5) `자, ⟦기자?⟧⟦…⟧영웅적창`
+- [r14 · line 13 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r14/6) `⟦…⟧5년계획`
+- [r14 · line 14 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r14/7) `⟦…⟧의 변강행⟦…⟧하고 그에`
+- [r14 · line 14 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r14/8) `⟦…⟧의 변강행⟦…⟧하고 그에`
+- [r14 · line 15 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r14/9) `대하야 „⟦…⟧“ 편집부와`
+- [r14 · line 16 · ⟦쁘?⟧](../viewer/index.html#seonbong-1932-04-16-1/r14/10) `원동에있는 „⟦쁘?⟧라브다“의 대`
+- [r14 · line 24 · ⟦더?⟧](../viewer/index.html#seonbong-1932-04-16-1/r14/11) `게 ⟦더?⟧—설명하는것이다그러므`
+- [r14 · line 25 · ⟦본?⟧](../viewer/index.html#seonbong-1932-04-16-1/r14/12) `로 벌서 ⟦본?⟧행진에 큰—기업`
+- [r14 · line 27 · ⟦슥?⟧](../viewer/index.html#seonbong-1932-04-16-1/r14/13) `⟦슥?⟧크 인쇄소, „광동꼼문나“`
+**r15** Fine sloping scratches cross the first words and the left edge of several lower lines.
+
+- [r15 · line 13 · ⟦갖?⟧](../viewer/index.html#seonbong-1932-04-16-1/r15/1) `을⟦갖?⟧움즉여야할것이니 각개농`
+**r16** Pale printing at the end of the 엠떼에쓰 line and over the number 17.
+
+- [r18 · line 3 · ⟦끌?⟧](../viewer/index.html#seonbong-1932-04-16-1/r18/1) `진에 ⟦끌?⟧이여세우며, 사회주의`
+**r21** The pale diagonal strip cuts off the right side near 로, 하 and 소.
+
+- [r21 · line 1 · ⟦로?⟧](../viewer/index.html#seonbong-1932-04-16-1/r21/1) `회주의적사회에로 들어설 ⟦로?⟧⟦…⟧`
+- [r21 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r21/2) `회주의적사회에로 들어설 ⟦로?⟧⟦…⟧`
+- [r21 · line 2 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r21/3) `력자들의 지식소유를 위하⟦…⟧`
+- [r21 · line 3 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r21/4) `문맹을전수히 퇴치하며소⟦…⟧`
+**r22** The pale diagonal strip cuts off the right side near 지 and the fragment after 과.
+
+- [r22 · line 1 · ⟦기녀?⟧](../viewer/index.html#seonbong-1932-04-16-1/r22/1) `⟦기녀?⟧꼰쓰를 백방으로 ⟦지?⟧⟦…⟧`
+- [r22 · line 1 · ⟦지?⟧](../viewer/index.html#seonbong-1932-04-16-1/r22/2) `⟦기녀?⟧꼰쓰를 백방으로 ⟦지?⟧⟦…⟧`
+- [r22 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r22/3) `⟦기녀?⟧꼰쓰를 백방으로 ⟦지?⟧⟦…⟧`
+- [r22 · line 2 · ⟦로?⟧](../viewer/index.html#seonbong-1932-04-16-1/r22/4) `며, 볼세비끼적 성과⟦로?⟧⟦…⟧`
+- [r22 · line 2 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r22/5) `며, 볼세비끼적 성과⟦로?⟧⟦…⟧`
+**r23** The pale diagonal strip cuts off the right side near 이, 앞에서 and 총.
+
+- [r23 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r23/1) `하여야 할것이다。 이⟦…⟧`
+- [r23 · line 2 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r23/2) `문화기관들앞에서 ⟦…⟧`
+- [r23 · line 3 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r23/3) `강행진에들어설 총⟦…⟧`
+**r24** The pale diagonal strip cuts off the right side near 되, 무 and 한.
+
+- [r24 · line 1 · ⟦되?⟧](../viewer/index.html#seonbong-1932-04-16-1/r24/1) `으로 ⟦되?⟧⟦…⟧`
+- [r24 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r24/2) `으로 ⟦되?⟧⟦…⟧`
+- [r24 · line 2 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r24/3) `무⟦…⟧`
+- [r24 · line 3 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r24/4) `적한⟦…⟧`
+**r25** The pale diagonal strip cuts off the right side near 성 and the isolated strokes below.
+
+- [r25 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r25/1) `성⟦…⟧`
+- [r25 · line 2 · ⟦군?⟧](../viewer/index.html#seonbong-1932-04-16-1/r25/2) `⟦군?⟧⟦…⟧`
+- [r25 · line 2 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r25/3) `⟦군?⟧⟦…⟧`
+- [r25 · line 3 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r25/4) `⟦…⟧`
+**r26** The diagonal edge clips the left side at the triangular trace above 야.
+
+- [r26 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r26/1) `⟦…⟧⟦스?⟧`
+- [r26 · line 1 · ⟦스?⟧](../viewer/index.html#seonbong-1932-04-16-1/r26/2) `⟦…⟧⟦스?⟧`
+- [r26 · line 2 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r26/3) `⟦…⟧야`
+- [r26 · line 3 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r26/4) `⟦…⟧⟦식?⟧자`
+- [r26 · line 3 · ⟦식?⟧](../viewer/index.html#seonbong-1932-04-16-1/r26/5) `⟦…⟧⟦식?⟧자`
+**r27** The diagonal edge clips the left side at 개하 and 전취.
+
+- [r27 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r27/1) `⟦…⟧개하`
+- [r27 · line 2 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r27/2) `⟦…⟧전취`
+**r28** The diagonal edge clips the left side at 사업들은 and the start of the last line.
+
+- [r28 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r28/1) `⟦…⟧⟦사?⟧업들은`
+- [r28 · line 1 · ⟦사?⟧](../viewer/index.html#seonbong-1932-04-16-1/r28/2) `⟦…⟧⟦사?⟧업들은`
+- [r28 · line 2 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r28/3) `⟦…⟧듯이 변`
+- [r28 · line 3 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r28/4) `⟦…⟧⟦속?⟧화된강령`
+- [r28 · line 3 · ⟦속?⟧](../viewer/index.html#seonbong-1932-04-16-1/r28/5) `⟦…⟧⟦속?⟧화된강령`
+**r29** The diagonal edge clips the left side at 어야 and 화기관들아.
+
+- [r29 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r29/1) `⟦…⟧어야할것이다。`
+- [r29 · line 2 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r29/2) `⟦…⟧화기관들아! 이상에지`
+**r30** The diagonal edge clips the left side at 과업들은 and the block before 있게.
+
+- [r30 · line 1 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r30/1) `⟦…⟧과업들은 둘재오년계획을`
+- [r30 · line 2 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r30/2) `⟦…⟧⟦사?⟧있게 영접하려는 우리의`
+- [r30 · line 2 · ⟦사?⟧](../viewer/index.html#seonbong-1932-04-16-1/r30/3) `⟦…⟧⟦사?⟧있게 영접하려는 우리의`
+- [r30 · line 3 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r30/4) `⟦…⟧원이다。 이것을실행하는 과`
+**r31** The diagonal edge clips the left side at 업 and 방 above the reappearing column rule.
+
+- [r31 · line 1 · ⟦업?⟧](../viewer/index.html#seonbong-1932-04-16-1/r31/1) `⟦업?⟧에서 우리의로력, 지도적,`
+- [r31 · line 2 · ⟦방?⟧](../viewer/index.html#seonbong-1932-04-16-1/r31/2) `⟦방?⟧조적힘이 각 생산기관과 련`
+**r35** The middle digit in the count before 명 is almost white.
+
+- [r35 · line 3 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-16-1/r35/1) `동—2⟦0?⟧0명—은 둘재오년계획`
+- [r35 · line 12 · ⟦ㅣ?⟧](../viewer/index.html#seonbong-1932-04-16-1/r35/2) `„좌경“ 우경분자들과⟦ㅣ?⟧⟦굽?⟧세게`
+- [r35 · line 12 · ⟦굽?⟧](../viewer/index.html#seonbong-1932-04-16-1/r35/3) `„좌경“ 우경분자들과⟦ㅣ?⟧⟦굽?⟧세게`
+**r36** A pale diagonal strip interrupts the percentages and the lines of items 2 and 3.
+
+- [r36 · line 2 · ⟦대?⟧](../viewer/index.html#seonbong-1932-04-16-1/r36/1) `사무원들중에는 주력⟦대?⟧원이아`
+- [r36 · line 6 · ⟦기?⟧](../viewer/index.html#seonbong-1932-04-16-1/r36/2) `2. 생산을 더 합리화시⟦기?⟧`
+- [r36 · line 7 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r36/3) `므로써 매월계획⟦…⟧의 70%를실`
+- [r36 · line 8 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r36/4) `행하던대신에 1⟦…⟧0⟦0?⟧%를 실행할`
+- [r36 · line 8 · ⟦0?⟧](../viewer/index.html#seonbong-1932-04-16-1/r36/5) `행하던대신에 1⟦…⟧0⟦0?⟧%를 실행할`
+- [r36 · line 9 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r36/6) `것이며 산물의 ⟦…⟧품질을 70%까`
+- [r36 · line 10 · ⟦는?⟧](../viewer/index.html#seonbong-1932-04-16-1/r36/7) `지 (작년에⟦는?⟧ ⟦…⟧50% 향상) 향`
+- [r36 · line 10 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r36/8) `지 (작년에⟦는?⟧ ⟦…⟧50% 향상) 향`
+- [r36 · line 11 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r36/9) `상시킬것이⟦…⟧。`
+- [r36 · line 12 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r36/10) `3. 생⟦…⟧품의원가를 7%까`
+- [r36 · line 13 · ⟦것?⟧](../viewer/index.html#seonbong-1932-04-16-1/r36/11) `지 낫을⟦것?⟧⟦…⟧이며 또는 소용없는`
+- [r36 · line 13 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r36/12) `지 낫을⟦것?⟧⟦…⟧이며 또는 소용없는`
+- [r37 · line 8 · ⟦굴?⟧](../viewer/index.html#seonbong-1932-04-16-1/r37/1) `넘⟦굴?⟧것이며 각개의 재봉침에`
+**r39** A small stain abuts 358 and the beginning of 107 is faint.
+
+- [r39 · line 1 · ⟦꼰?⟧](../viewer/index.html#seonbong-1932-04-16-1/r39/1) `미하일롭쓰크구역 꼰쓰⟦꼰?⟧`
+**r44** The block before 으나 and part of the cooperative name below are faded.
+
+- [r44 · line 8 · ⟦엿?⟧](../viewer/index.html#seonbong-1932-04-16-1/r44/1) `기잡이에서 수치를가지⟦엿?⟧으나`
+- [r44 · line 10 · ⟦꼴?⟧](../viewer/index.html#seonbong-1932-04-16-1/r44/2) `중—제일호어업⟦꼴?⟧⟦떽?⟧찌브는 첫`
+- [r44 · line 10 · ⟦떽?⟧](../viewer/index.html#seonbong-1932-04-16-1/r44/3) `중—제일호어업⟦꼴?⟧⟦떽?⟧찌브는 첫`
+**r45** A slanting white break splits the right ends of lines 16–20.
+
+- [r45 · line 16 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r45/1) `고기가없다“는 기변주의적 ⟦…⟧⟦살?⟧`
+- [r45 · line 16 · ⟦살?⟧](../viewer/index.html#seonbong-1932-04-16-1/r45/2) `고기가없다“는 기변주의적 ⟦…⟧⟦살?⟧`
+- [r45 · line 17 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r45/3) `공부에 굳센타격을주어야⟦…⟧⟦서?⟧며`
+- [r45 · line 17 · ⟦서?⟧](../viewer/index.html#seonbong-1932-04-16-1/r45/4) `공부에 굳센타격을주어야⟦…⟧⟦서?⟧며`
+- [r45 · line 18 · ⟦강?⟧](../viewer/index.html#seonbong-1932-04-16-1/r45/5) `특히둘재오년계획의 변⟦강?⟧⟦…⟧적행`
+- [r45 · line 18 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r45/6) `특히둘재오년계획의 변⟦강?⟧⟦…⟧적행`
+- [r45 · line 19 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r45/7) `진에 어업기관, 부리가⟦…⟧다, 어`
+- [r45 · line 20 · ⟦…⟧](../viewer/index.html#seonbong-1932-04-16-1/r45/8) `부들을 볼세비끼적으로 ⟦…⟧내어`
+**r46** The same break crosses the first four lines from 행 down to the punctuation after 끼.
+
+- [r46 · line 1 · ⟦행?⟧](../viewer/index.html#seonbong-1932-04-16-1/r46/1) `이과업들을 실⟦행?⟧함과 함`
+- [r46 · line 2 · ⟦비?⟧](../viewer/index.html#seonbong-1932-04-16-1/r46/2) `께녀름고기잡이준⟦비?⟧에 특별한`
+- [r46 · line 3 · ⟦야?⟧](../viewer/index.html#seonbong-1932-04-16-1/r46/3) `성적을 나타내어⟦야?⟧할것이니:`
+**r47** Heavy ink fills the name between the dashes.
+
+- [r47 · line 1 · ⟦한?⟧](../viewer/index.html#seonbong-1932-04-16-1/r47/1) `긔자—⟦한?⟧—`
+
 ## Seonbong · 1932-04-18 · file page 4
 
 - [r06 · line 21 · ⟦끝?⟧](../viewer/index.html#seonbong-1932-04-18-4/r06/1) `⟦끝?⟧까지 위하야`

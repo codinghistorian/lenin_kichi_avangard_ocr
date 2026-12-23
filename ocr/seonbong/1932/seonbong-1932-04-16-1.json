@@ -1,0 +1,1090 @@
+{
+  "counts": {
+    "a": 47,
+    "b": 47,
+    "disputed": 31,
+    "final": 47,
+    "nontext": 0,
+    "paired": 47,
+    "spans": 46,
+    "tentative": 43,
+    "text": 47
+  },
+  "date": "1932-04-16",
+  "frame": 1,
+  "git_blob": "db88f1de77f3b1066c31573ac9ce0f2c538e0329",
+  "height": 4744,
+  "id": "seonbong-1932-04-16-1",
+  "image": "reviewed/seonbong-1932-04-16-1.png",
+  "image_sha256": "1b3b0c69542d6cb6e727687cd61fb8bfc5375cfad6d0c4550d72c6cf65dd9bff",
+  "page": 1,
+  "page_note": "",
+  "paper": "seonbong",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        218,
+        201,
+        527,
+        66
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계무산자는단합하라!"
+    },
+    {
+      "bbox": [
+        1155,
+        211,
+        239,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "발행제십년"
+    },
+    {
+      "bbox": [
+        216,
+        273,
+        802,
+        105
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "先 „АВАНГАРД“ 鋒"
+    },
+    {
+      "bbox": [
+        213,
+        405,
+        738,
+        363
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "선봉"
+    },
+    {
+      "bbox": [
+        1054,
+        298,
+        354,
+        114
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№52(737)\n1932년 4월16일"
+    },
+    {
+      "bbox": [
+        1080,
+        422,
+        307,
+        133
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "16 Апреля\n1932 г."
+    },
+    {
+      "bbox": [
+        1060,
+        573,
+        338,
+        194
+      ],
+      "damage": "Heavy ink joins strokes in the two left price heading blocks.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "table",
+      "marks": [
+        {
+          "mark": "⟦신?⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦문?⟧",
+          "offset": 5
+        }
+      ],
+      "text": "⟦신?⟧ ⟦문?⟧ 대 금\n일년.........6원\n반년.........3원\n한달.........50전"
+    },
+    {
+      "bbox": [
+        225,
+        790,
+        594,
+        155
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "imprint",
+      "marks": [],
+      "text": "발 행 기 관\n전동맹공산당원동변강위원회\n와직업동맹원동변강쏘베트"
+    },
+    {
+      "bbox": [
+        840,
+        793,
+        571,
+        153
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Корейская газета\nДАЛЬКРАЙКОМА ВКП(б)\nи ДАЛЬКРАЙСОВПРОФА"
+    },
+    {
+      "bbox": [
+        1482,
+        215,
+        1874,
+        285
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "headline",
+      "marks": [],
+      "text": "원동변강을쎄쎄쎄르의선진변강들대\n렬에세우기\n위하야볼세비끼적으로투쟁하자"
+    },
+    {
+      "bbox": [
+        1495,
+        502,
+        1802,
+        264
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "사회주의적로력방식을더발전시키며생산에서의\n모든불합리를영영청산하는기초우에서금년도의산업계획을\n100%만실현할것이아니라보다더넘치어실행하자!"
+    },
+    {
+      "bbox": [
+        380,
+        972,
+        915,
+        102
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "headline",
+      "marks": [],
+      "text": "둘재오년계획을위하야"
+    },
+    {
+      "bbox": [
+        273,
+        1078,
+        1111,
+        88
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "문화기관들아! 변강행진에들어서라"
+    },
+    {
+      "bbox": [
+        190,
+        1169,
+        632,
+        1445
+      ],
+      "damage": "A light folded edge and dark irregular patch cover the middle of lines 10–16, leaving fragments on either side.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦달?⟧",
+          "offset": 139
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 145
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 162
+        },
+        {
+          "mark": "⟦기자?⟧",
+          "offset": 174
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 179
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 187
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 195
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 203
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 217
+        },
+        {
+          "mark": "⟦쁘?⟧",
+          "offset": 234
+        },
+        {
+          "mark": "⟦더?⟧",
+          "offset": 348
+        },
+        {
+          "mark": "⟦본?⟧",
+          "offset": 369
+        },
+        {
+          "mark": "⟦슥?⟧",
+          "offset": 398
+        }
+      ],
+      "text": "우리는 금년에필하는첫—\n오년계획성과의우에 계급없는\n사회주의적사회를 건설하며,\n일반쎄쎄쎄르 국민의물질적생\n활을 현재의수준보다 2—3배\n나 향상시킬두번재 오년계획\n에로향한다 이에대한전제조건\n들은 32년의 산업재정계획을\n실행 또는 넘치어실행하는 성\n과에만⟦달?⟧된것⟦…⟧로 해삼 „보\n로실롭으“ ⟦…⟧수천명로동\n자, ⟦기자?⟧⟦…⟧영웅적창\n⟦…⟧5년계획\n⟦…⟧의 변강행⟦…⟧하고 그에\n대하야 „⟦…⟧“ 편집부와\n원동에있는 „⟦쁘?⟧라브다“의 대\n표는 이를선언하엿다。\n그러므로 이행진의 철저\n한의의는 우리변강에전체 둘\n재오년계획을 영접하는 견실\n한 기초를 작성함에있으며,\n이기초가 금년도생산계획을실\n행함에절대관련된것을 명백하\n게 ⟦더?⟧—설명하는것이다그러므\n로 벌서 ⟦본?⟧행진에 큰—기업\n소: 원동농업기계공장,하바롭\n⟦슥?⟧크 인쇄소, „광동꼼문나“\n꼴호즈 및기타 생산기관들이\n이행진에 들어섯으며 이들을"
+    },
+    {
+      "bbox": [
+        180,
+        2614,
+        635,
+        837
+      ],
+      "damage": "Fine sloping scratches cross the first words and the left edge of several lower lines.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦갖?⟧",
+          "offset": 175
+        }
+      ],
+      "text": "뒤따라 변강의전폭에서 행진\n의대렬에 들어설준비의고함소\n리는 점々높아간다。\n이와같이 두번재오년계획\n을 향하야나서는 변강행진에\n서 아직까지 문화기관들로써\n의 볼세비끼적 공작은 다만\n„광동꼼문나“안에 있는문화\n기관들을 제하고서는 전반적\n으로 움즉이는것을 볼수없다\n이에대하야 참을수없는 관계\n로써 문화기관들의 정치적감\n을⟦갖?⟧움즉여야할것이니 각개농\n촌및도시에있는 문화일군들은\n아래에지적하는 과업들을 갖\n이고 사업을 전개하며, 행진\n의군중속에 들어서야할것이다"
+    },
+    {
+      "bbox": [
+        153,
+        3451,
+        652,
+        1105
+      ],
+      "damage": "Pale printing at the end of the 엠떼에쓰 line and over the number 17.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "첫재—금년도 산업재정계\n획을 넘처실행할 투쟁에로 로\n력자군중을 조직, 동원하는일\n을 전개하며, 생산설계를 군\n중화식히고 항응계획을작성하\n며, 낫은경험을 그들에게전하\n고 또그들의 좋은실제적경험\n들을 신문에반영할것이며, 로\n력조직, 통계사업을 원만히지\n도할것이다。\n둘재—로력자들의 문명을\n위한 투쟁을 전개하여야 할것\n이니 자긔가배속된기업소, 또\n는 쏩호즈, 꼴호즈, 엠떼에쓰\n에서기술전취를 위하야 여러\n가지 크루소크, 강담, 토론,\n실습등을 지도할것이며 정치\n문제, 문자지식의 수준을높이\n는일, 당면되는각개깜빠니야의\n의의를 통속화식이며, 17차당\n꼰페렌찌야의결정급 둘재오년"
+    },
+    {
+      "bbox": [
+        825,
+        1173,
+        632,
+        1682
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "계획의 근본과업을군중이 모\n도 알수있도록 해석하는 사업\n을 절대적으로 도달하여야할\n것이다。 그리고 특히 꼴호즈\n니크, 쏩호즈로동자들의 농학\n상무식을 퇴치하는일에 각—\n농청학교학생,교원종람소는선\n전부대로 나서며 이로붙어 우\n리의 농업을 과학적으로 개조\n할수있는 가능을창설할것이다\n이—문명적농작의요구는 둘재\n오년계획에 들어서는과정, 또\n는 둘재오년계획에가서 언제\n보다 더높을것이니 변강행진\n의 주위에서 문화기관들의 사\n업은 이방면에서 책임이더무\n거운것이다。\n셋재—문화기관들은 자기\n의여유시간을 파종에공헌하여\n야할것이다 금년파종의성과를\n위한투쟁은 언제보다더원동의\n각생산부문, 및 원동의사회주\n의건설을 위한투쟁이다。 전반\n적기계의힘으로 완전히보장되\n지못한 오흘—문화기관들의실\n지적방조는 이와같은 큰 목적\n을위한 실지적투쟁일것이다。\n그런중 특히우승한방식, 또는\n쓰딸린동무의 6개훈시를 완전\n히실시함으로써 로력자들에게\n모범이되어야할것이다。"
+    },
+    {
+      "bbox": [
+        818,
+        2855,
+        635,
+        437
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦끌?⟧",
+          "offset": 32
+        }
+      ],
+      "text": "넷재—각—기업소,꼴호즈\n쏩호즈, 엠떼에쓰들을 변강행\n진에 ⟦끌?⟧이여세우며, 사회주의\n승리의 책에기입되는 영예스\n럽은 일을위하야 경쟁적으로\n조직, 지도할것이다。 이사업\n을위한 문화기관들의 선동적\n대책이 지금까지 전무없다。"
+    },
+    {
+      "bbox": [
+        801,
+        3292,
+        640,
+        423
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "그러므로 속히 선진생산기관\n을 따라가는 일에 원만히동원\n되어야 할것이다。 특히행진에\n들어서는과정에서—곳 금년생\n산계획을 위하야 사회주의비\n기, 주력대운동을 언제보담도\n더 최고형식에까지 전개할것\n이다。"
+    },
+    {
+      "bbox": [
+        789,
+        3715,
+        644,
+        403
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "다슷재—각개 문화기관들\n은 행진을위한 주위에서 그생\n산기관의 사회사업을 원만히\n하여야 할것이니 국방사업을\n위하야 사격, 화학문맹을 퇴\n치하며, 모쁘르,무신동맹사업\n을전개하며, 특히계급없는 사"
+    },
+    {
+      "bbox": [
+        782,
+        4118,
+        627,
+        164
+      ],
+      "damage": "The pale diagonal strip cuts off the right side near 로, 하 and 소.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦로?⟧",
+          "offset": 13
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 17
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 34
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 50
+        }
+      ],
+      "text": "회주의적사회에로 들어설 ⟦로?⟧⟦…⟧\n력자들의 지식소유를 위하⟦…⟧\n문맹을전수히 퇴치하며소⟦…⟧"
+    },
+    {
+      "bbox": [
+        782,
+        4282,
+        541,
+        113
+      ],
+      "damage": "The pale diagonal strip cuts off the right side near 지 and the fragment after 과.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦기녀?⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦지?⟧",
+          "offset": 14
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 18
+        },
+        {
+          "mark": "⟦로?⟧",
+          "offset": 33
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 37
+        }
+      ],
+      "text": "⟦기녀?⟧꼰쓰를 백방으로 ⟦지?⟧⟦…⟧\n며, 볼세비끼적 성과⟦로?⟧⟦…⟧"
+    },
+    {
+      "bbox": [
+        782,
+        4393,
+        468,
+        170
+      ],
+      "damage": "The pale diagonal strip cuts off the right side near 이, 앞에서 and 총.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 11
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 24
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 37
+        }
+      ],
+      "text": "하여야 할것이다。 이⟦…⟧\n문화기관들앞에서 ⟦…⟧\n강행진에들어설 총⟦…⟧"
+    },
+    {
+      "bbox": [
+        1440,
+        3757,
+        169,
+        159
+      ],
+      "damage": "The pale diagonal strip cuts off the right side near 되, 무 and 한.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦되?⟧",
+          "offset": 3
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 7
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 12
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 18
+        }
+      ],
+      "text": "으로 ⟦되?⟧⟦…⟧\n무⟦…⟧\n적한⟦…⟧"
+    },
+    {
+      "bbox": [
+        1438,
+        3916,
+        108,
+        142
+      ],
+      "damage": "The pale diagonal strip cuts off the right side near 성 and the isolated strokes below.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 1
+        },
+        {
+          "mark": "⟦군?⟧",
+          "offset": 5
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 9
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 13
+        }
+      ],
+      "text": "성⟦…⟧\n⟦군?⟧⟦…⟧\n⟦…⟧"
+    },
+    {
+      "bbox": [
+        1397,
+        4169,
+        101,
+        167
+      ],
+      "damage": "The diagonal edge clips the left side at the triangular trace above 야.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦스?⟧",
+          "offset": 3
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 8
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 13
+        },
+        {
+          "mark": "⟦식?⟧",
+          "offset": 16
+        }
+      ],
+      "text": "⟦…⟧⟦스?⟧\n⟦…⟧야\n⟦…⟧⟦식?⟧자"
+    },
+    {
+      "bbox": [
+        1329,
+        4336,
+        173,
+        111
+      ],
+      "damage": "The diagonal edge clips the left side at 개하 and 전취.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 6
+        }
+      ],
+      "text": "⟦…⟧개하\n⟦…⟧전취"
+    },
+    {
+      "bbox": [
+        1254,
+        4447,
+        246,
+        167
+      ],
+      "damage": "The diagonal edge clips the left side at 사업들은 and the start of the last line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦사?⟧",
+          "offset": 3
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 11
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 19
+        },
+        {
+          "mark": "⟦속?⟧",
+          "offset": 22
+        }
+      ],
+      "text": "⟦…⟧⟦사?⟧업들은\n⟦…⟧듯이 변\n⟦…⟧⟦속?⟧화된강령"
+    },
+    {
+      "bbox": [
+        1609,
+        3777,
+        518,
+        118
+      ],
+      "damage": "The diagonal edge clips the left side at 어야 and 화기관들아.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 11
+        }
+      ],
+      "text": "⟦…⟧어야할것이다。\n⟦…⟧화기관들아! 이상에지"
+    },
+    {
+      "bbox": [
+        1547,
+        3890,
+        585,
+        166
+      ],
+      "damage": "The diagonal edge clips the left side at 과업들은 and the block before 있게.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 16
+        },
+        {
+          "mark": "⟦사?⟧",
+          "offset": 19
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 36
+        }
+      ],
+      "text": "⟦…⟧과업들은 둘재오년계획을\n⟦…⟧⟦사?⟧있게 영접하려는 우리의\n⟦…⟧원이다。 이것을실행하는 과"
+    },
+    {
+      "bbox": [
+        1496,
+        4056,
+        644,
+        552
+      ],
+      "damage": "The diagonal edge clips the left side at 업 and 방 above the reappearing column rule.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦업?⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦방?⟧",
+          "offset": 19
+        }
+      ],
+      "text": "⟦업?⟧에서 우리의로력, 지도적,\n⟦방?⟧조적힘이 각 생산기관과 련\n결되지안코서는 변강행진의큰\n함성을 울리지못할것이다。 그\n러므로 둘재오년계획을 위하\n야, 변강행진의 의의와진행을\n위하야, 사회주의승리의 책에\n첫차례로 기입되며, 또는후보\n되는 영예스럽은 권리를위하\n야 경쟁적으로행진에들어서라"
+    },
+    {
+      "bbox": [
+        1639,
+        783,
+        919,
+        220
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "headline",
+      "marks": [],
+      "text": "둘재오년계획의변강적\n행진에들어서면서"
+    },
+    {
+      "bbox": [
+        1615,
+        1006,
+        915,
+        166
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "headline",
+      "marks": [],
+      "text": "„보로실로브“ 원동공장로동자\n들에게대답을준다"
+    },
+    {
+      "bbox": [
+        1470,
+        1177,
+        613,
+        202
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "byline",
+      "marks": [],
+      "text": "해삼시국립재봉공장로\n동자및사무원 일동으로\n붙어"
+    },
+    {
+      "bbox": [
+        1460,
+        1380,
+        642,
+        1650
+      ],
+      "damage": "The middle digit in the count before 명 is almost white.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦0?⟧",
+          "offset": 31
+        },
+        {
+          "mark": "⟦ㅣ?⟧",
+          "offset": 164
+        },
+        {
+          "mark": "⟦굽?⟧",
+          "offset": 168
+        }
+      ],
+      "text": "해삼시내에있는 국립재봉\n공장의 로동자 및 사무원일\n동—2⟦0?⟧0명—은 둘재오년계획\n의 변강적행진에 용감스럽게\n들어서면서 원동공장로동자들\n의불음에 볼세비끼적 대답을\n준다。\n국립재봉공장의 로동자들\n과 사무원인—일동은 레닌\n당의 힘있는 지도아래에서당\n의총방향에서 어긋나는자 즉\n„좌경“ 우경분자들과⟦ㅣ?⟧⟦굽?⟧세게\n투쟁하겟으며 그와마치한가지\n로 우리변강을쎄쎄쎄르의 힘\n있는 공업적부문의하나으로\n전환시키는일에 우리의모든\n힘, 열성을 집중하겟다。\n우리는 사회주의적 로력\n방식을 가장 높은한도까지전\n개하므로써 우리의 산업재정\n계획의 100%를실행 할것뿐만\n아니라 넘치도록실행하겟다。\n우리는이맹세를 완전히 실현\n하며 또는그리하므로써 우리\n공장을 변강내 선진기업소들\n의 대렬에 세우기위하야 우\n리재봉공장 로동자 및 사무원\n일동은 아래와같은 과업들을\n어김없이 실행할것을 당과쏘\n베트앞에서맹세한다。"
+    },
+    {
+      "bbox": [
+        1441,
+        3030,
+        678,
+        708
+      ],
+      "damage": "A pale diagonal strip interrupts the percentages and the lines of items 2 and 3.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦대?⟧",
+          "offset": 26
+        },
+        {
+          "mark": "⟦기?⟧",
+          "offset": 86
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 99
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 118
+        },
+        {
+          "mark": "⟦0?⟧",
+          "offset": 122
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 141
+        },
+        {
+          "mark": "⟦는?⟧",
+          "offset": 159
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 164
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 182
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 191
+        },
+        {
+          "mark": "⟦것?⟧",
+          "offset": 208
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 212
+        }
+      ],
+      "text": "1. 우리200여명의로동자와\n사무원들중에는 주력⟦대?⟧원이아\n닌사람이 없을것이며 사회주\n의적 비기의밖에는 한사람도\n서지아닐것이다。\n2. 생산을 더 합리화시⟦기?⟧\n므로써 매월계획⟦…⟧의 70%를실\n행하던대신에 1⟦…⟧0⟦0?⟧%를 실행할\n것이며 산물의 ⟦…⟧품질을 70%까\n지 (작년에⟦는?⟧ ⟦…⟧50% 향상) 향\n상시킬것이⟦…⟧。\n3. 생⟦…⟧품의원가를 7%까\n지 낫을⟦것?⟧⟦…⟧이며 또는 소용없는"
+    },
+    {
+      "bbox": [
+        2101,
+        1187,
+        625,
+        1271
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦굴?⟧",
+          "offset": 100
+        }
+      ],
+      "text": "소비를 백방으로 축소하겟으\n되 특히 지금있는 일군들중\n에서 소용없는사무원을쭈리므\n로써 매월1555원의 재정을 절\n약할것이다。\n4. 오월1일전에 각쩨흐와\n부리가다들을 경제자립으로\n넘⟦굴?⟧것이며 각개의 재봉침에\n일정한 책임자가 있도록로동\n자들을 배속시키며 불합리적\n로력조직의 길으텍이와임금계\n통의 옳지못한 잔재를영영없\n이하며 각쩨흐들을 전기화식\n힘으로써 생산력을 22%까지\n향상시킬것이다。\n5. 우리공장에 요구되는\n모든주문을 오월1일전에 필할\n것이며 각쩨흐, 부리가다, 로\n동자들사이에서끄여주는 운동\n을 힘있게 전개할것이다。"
+    },
+    {
+      "bbox": [
+        2757,
+        807,
+        566,
+        79
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "headline",
+      "marks": [],
+      "text": "이것은사업의수치"
+    },
+    {
+      "bbox": [
+        2737,
+        887,
+        627,
+        1512
+      ],
+      "damage": "A small stain abuts 358 and the beginning of 107 is faint.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r39",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦꼰?⟧",
+          "offset": 11
+        }
+      ],
+      "text": "미하일롭쓰크구역 꼰쓰⟦꼰?⟧\n사위도납양촌 소비공리사는재\n정모집에 매우등한하다: 이공\n리사는 첫크와르따르에 교\n본금으로600원, 장사기금으로\n140원, 건축기금으로 390원,\n사무근경리기금으로 250원,선\n금으로 400원,저금으로 150원\n을모집하여야될것이엿으나3월\n말에오아서 겨우 358원의교본\n금, 95원의장사기금, 115원의\n건축기금, 107원의사무근경리\n기금, 20원의선금, 0원의저금\n액만을 모집하엿으니 첫크와\n르따르계획의 36%를 실현하\n엿다。\n그뿐만아니라,공리사의총\n사업도 역시그러하다。 그러나\n지방의사회단체들은 공리사의\n사업을 등한시한다。까닭에공\n리사의 주의에는 군중이결속되\n지못하엿다。 지방당,공청회단\n체들과 쏘베트기관들은 이공\n리사의사업을 상시적으로지도\n하여야할것이며 특히재정모집\n에서의 첫크와르따르의수치를\n결정적으로 없어여야 될것\n이다。"
+    },
+    {
+      "bbox": [
+        2782,
+        2400,
+        538,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r40",
+      "kind": "byline",
+      "marks": [],
+      "text": "공산대학특파원-윤재복"
+    },
+    {
+      "bbox": [
+        2195,
+        2481,
+        1089,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "headline",
+      "marks": [],
+      "text": "두구역제일긔고기잡이성적"
+    },
+    {
+      "bbox": [
+        2210,
+        2589,
+        1048,
+        176
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r42",
+      "kind": "headline",
+      "marks": [],
+      "text": "수청구역은 27%, 뽀씨예트구역은\n103%를실행하엿다"
+    },
+    {
+      "bbox": [
+        2106,
+        2770,
+        645,
+        970
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r43",
+      "kind": "body",
+      "marks": [],
+      "text": "뽀씨예트구역과 수청구역\n은원동변강의 중요한어업구역\n이다。 그런데지금 뽀씨예트구\n역은 고기잡이의높은자리에앉\n엇고그와반대로 수청구역은아\n조낮은자리에앉어있다。\n뽀씨예트구역내의 모든어\n업기관들은 공산당중앙간부의\n결정과 그의수령—쓰딸린동무\n의여섯가지훈시대로 사업과지\n도를 새롭게개조하며또는어업\n꼴호즈들을 조직—경제적으로\n튼튼히하며 그기초에서어부—\n꼴호즈니크들을 주력대운동과\n사회주의적비기에 힘있게조직\n하고있으나수청구역내의 어업\n기관들은 이투쟁적과업들을아\n조약하게실행하고있다。"
+    },
+    {
+      "bbox": [
+        2129,
+        3740,
+        643,
+        864
+      ],
+      "damage": "The block before 으나 and part of the cooperative name below are faded.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r44",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦엿?⟧",
+          "offset": 119
+        },
+        {
+          "mark": "⟦꼴?⟧",
+          "offset": 148
+        },
+        {
+          "mark": "⟦떽?⟧",
+          "offset": 152
+        }
+      ],
+      "text": "그리하야 수청구역은 겨\n우첫크와르따르의 계획27%를\n실현하엿다。 그러나 뽀씨예트\n구역은 103%나 실현하엿으\n니: 수청구역은 붓구럽지아닐\n수없다。 더욱히 수청구역내의\n어업기관들은 그 전부가 고\n기잡이에서 수치를가지⟦엿?⟧으나\n뽀씨예트구역내의 어업기관들\n중—제일호어업⟦꼴?⟧⟦떽?⟧찌브는 첫\n크와르따르의 계획을 206%나\n실현하엿으며 또는일년계획의\n86%를 실현하엿다。\n첫크와르따르에서 수치를\n가진 수청구역은 고기잡이에\n서 볼세비끼적전환이있어야할"
+    },
+    {
+      "bbox": [
+        2749,
+        2766,
+        667,
+        1162
+      ],
+      "damage": "A slanting white break splits the right ends of lines 16–20.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r45",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 233
+        },
+        {
+          "mark": "⟦살?⟧",
+          "offset": 236
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 253
+        },
+        {
+          "mark": "⟦서?⟧",
+          "offset": 256
+        },
+        {
+          "mark": "⟦강?⟧",
+          "offset": 273
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 277
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 295
+        },
+        {
+          "mark": "⟦…⟧",
+          "offset": 315
+        }
+      ],
+      "text": "것이다。 그리하므로써 첫크와\n르따르의수치를 두번재크와르\n따르에는 꼭벗어야하며 또는\n뽀씨예트구역을 달아가며앞서\n가야할것이니: 위선 어업기관\n지도측으로붙어 사업과 지도\n를 새롭게하며 특히어업꼴호\n즈들을조직—경제적으로 튼튼\n히하는일에 고기잡이군—꼴호\n즈니크들을 튼々히조직하여야\n할것이다。\n그리고 어부군중을 부리\n가다식고기잡이와 24시간을계\n속하야 덤장직히는일에 동원\n함으로써 태업, 또는 „낫이면\n고기가없다“는 기변주의적 ⟦…⟧⟦살?⟧\n공부에 굳센타격을주어야⟦…⟧⟦서?⟧며\n특히둘재오년계획의 변⟦강?⟧⟦…⟧적행\n진에 어업기관, 부리가⟦…⟧다, 어\n부들을 볼세비끼적으로 ⟦…⟧내어\n세우어야할것이다。"
+    },
+    {
+      "bbox": [
+        2764,
+        3928,
+        652,
+        607
+      ],
+      "damage": "The same break crosses the first four lines from 행 down to the punctuation after 끼.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r46",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦행?⟧",
+          "offset": 7
+        },
+        {
+          "mark": "⟦비?⟧",
+          "offset": 24
+        },
+        {
+          "mark": "⟦야?⟧",
+          "offset": 42
+        }
+      ],
+      "text": "이과업들을 실⟦행?⟧함과 함\n께녀름고기잡이준⟦비?⟧에 특별한\n성적을 나타내어⟦야?⟧할것이니:\n군가스 까와싸끼, 머또르들과\n또는그물및기타부속품들을 제\n때에 수선,준비하므로써 녀름\n고기철을 승리롭게맞이하여야\n하며특히 군중을부리가다에조\n직하며 또는부리가지르들의책\n임을 높이는일에 상당히주목\n하여야할것이다。"
+    },
+    {
+      "bbox": [
+        2980,
+        4536,
+        259,
+        62
+      ],
+      "damage": "Heavy ink fills the name between the dashes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r47",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦한?⟧",
+          "offset": 3
+        }
+      ],
+      "text": "긔자—⟦한?⟧—"
+    }
+  ],
+  "sha256": "12c2c99d2e19105774ac6b47eead4200394b47709ef881330f7b2272ace5d50d",
+  "source": "seonbong/1932.04.16-1.jpg",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3575
+}
