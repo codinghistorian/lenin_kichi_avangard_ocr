@@ -1,0 +1,631 @@
+{
+  "counts": {
+    "a": 41,
+    "b": 41,
+    "disputed": 9,
+    "final": 41,
+    "nontext": 0,
+    "paired": 41,
+    "spans": 1,
+    "tentative": 3,
+    "text": 41
+  },
+  "date": "1952-02-03",
+  "frame": 1,
+  "git_blob": "01bf94cccce7c6c0cb80ee5ba9544c2fa82bfd1e",
+  "height": 4548,
+  "id": "lenin_kichi-1952-02-03-4",
+  "image": "reviewed/lenin_kichi-1952-02-03-4.png",
+  "image_sha256": "994d2f0347532acfbc9672ef052991997f7688747d33ea0445e7dca0bc0417fb",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        140,
+        62,
+        165,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1230,
+        73,
+        235,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2004,
+        80,
+        257,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 25(1977)"
+    },
+    {
+      "bbox": [
+        2716,
+        82,
+        389,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 이월 3일"
+    },
+    {
+      "bbox": [
+        155,
+        174,
+        1675,
+        122
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "축산업자들의 문화—풍습상 개선을 위하여"
+    },
+    {
+      "bbox": [
+        10,
+        335,
+        640,
+        2600
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "body",
+      "marks": [],
+      "text": "공유축산업을 성과적으로\n발전시키려면 지금 가축과동\n을 성과있게 진행하여야 할\n것이다. 때문에 꼴호스 집행\n부, 축산업 전문가들, 농업기\n관, 당 및 쏘베트 기관들은\n방목장 축산업자들의 문화—\n풍습상 수응을 개선함에 최대\n주목을 가하여야 할것이다.\n아랄 구역당위원회는 가\n축 과동에 대한 지도사업을\n자못 개선하엿다. 구역당위원\n회 뷰로는 과동초부터 이\n때까지 오는동안 십여종의 축\n산업 문제를 심의하엿는바,\n아울쏘베트와 꼴호스 회\n장, 초급당단체 비서들의 보\n고를 수차 청취하고 상당한\n방책들을 정하엿으며 실무적\n방조를 주엇다.\n구역당위원회는 방목장에\n서 가축과동 진행을 실무적\n으로 지도하며 또는 축산업\n자들에게 방조를 주기 위하\n여, 미리 작성된 그라피크에\n의하여 구역당위원회 뷰로 위\n원, 구역쏘베트 집행위원회\n위원 및 기타 구역일꾼 35명\n을 정기적으로 파송하엿다.\n이와같은 방책들을 실시함으\n로써 왕년에 비하여 가축과\n동에서의 지도와 검열사업을\n현저히 개선하엿다.\n위선 구역내 축산업자들\n은 초급당단체들의 직접 지도\n하에서 확고한 사료바사를\n창설하엿다. 사료준비에 있어\n서 새로 조직된 엠세쓰가 적\n지않은 방조를 주엇다. 엠세\n쓰의 힘으로써 250가의 새를\n치엿으며 새 운반시기에 10채\n의 자동차, 10채의 자동예초\n기 및 13채의 뜨락또르가 일\n하엿다. 결과에 사료준비 계\n획을 초과실행하엿으며 전체\n사료의 97%를 가축과동처에\n루 운반하엿다. 그리고 1951\n년 제사 사분기와 금년 정월"
+    },
+    {
+      "bbox": [
+        650,
+        341,
+        638,
+        2605
+      ],
+      "damage": "Line 8 has only a short raised dash in the space between 3 and 0.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦-?⟧",
+          "offset": 118
+        }
+      ],
+      "text": "간에 국가로부터 380똔의 여\n물을 받앗다.\n축사문제 해결에 있어\n역시 량호한 표시점을 도득하\n엿다. 1951년도에 구역적으로\n16좌의 오양칸, 93좌의 양사,\n8좌의 마구간, 10좌의 약대간\n을 신축하엿으며 3⟦-?⟧0좌의 축\n사를 수선하엿다. 이렇게함으\n로써 가축들에게 온화한 축\n사를 보장하엿다. 만일 작년\n도에 다수 축사들이 니엉이\n없엇다면 금년도에는 이러한\n축사는 한좌도 없다. 이에 있\n어 깔 맑쓰와 아바이 이름가\n진 꼴호스들이 특수하다. 이\n꼴호스 지도자들은 꼴호스내\n자원과 온갖 가능성을 완전\n히 리용하여 축사준비 문제\n를 제때에 성과있게 해결하\n엿다. 때문에 상기 꼴호스들\n에서는 가축과동이 모범적으\n로 진행된다.\n과동기에 가축들에게 물\n을 만족하게 공급하는것은\n큰 의의를 가지엿다. 금년도\n에 가축과동처에 130개의 움\n물을 신축하엿으며 356개의\n움물을 수선하엿다.\n작년도에 방목장 리용에\n서 용랍하엿던 결점들을 금\n년도에는 퇴치하엿으며 각 페\n르마에 동기방목장들을 고착\n시키엿다. 가축전염병과의 꾸\n준히 투쟁한다.\n구역내 9개소의 꼴호스\n들중에서 8개소의 꼴호스들이\n가축과동에 완전히 준비되엿\n다는 증서를 받앗다. 현하 전\n체 페르마와 브리가다들에서\n는 예정된 계획에 의하여 사\n료를 소비한다. 축산업자들은\n가축간호와 사료절약에 주목\n한다.\n가축과동상 성과들이 있\n는 반면에 결점들도 적지않\n다. 아직 8000똔의 사초를 과\n동처루 채 운반하지못하엿다."
+    },
+    {
+      "bbox": [
+        1289,
+        356,
+        636,
+        2474
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "구역적으로 비육정도가 낮은\n가축이 많앗다. 그 가축들을\n특별히 사양하기 시작하엿던\n것이다.\n오르드소니끼드세, 스다\n노브 이름가진 꼴호스들에서\n는 페르마에 인재들을 보충\n하지못하엿다. 오르드소니끼\n드세 꼴호스 (회장 꾸아또\n브, 초급당단체 비서 베르마\n감베또브)는 가축과동 준비\n가 불만족하엿기때문에 과동\n준비에 대한 증서를 받지못\n하엿다.\n금년도 가축과동의 성과\n적 진행은 축산업자들에게\n전적으로 달리엿다. 때문에\n국가는 그들에게 일상 주의\n한다. 구역내 방목장 축산업\n자들을 위하여 솜저고리 940\n건, 소바지—1350건, 왈렌끼\n—639컬, 털모자—130개, 장\n화—621컬, 사탕—4똔 및 천\n루블리치의 면직물을 실어\n보내엿다.\n당, 쏘베트 및 농업기관\n들과 꼴호스들 앞에는 1951\n—1952년도 가축과동을 성과\n있게 완수할 중대한 과업이\n제기되엿다. 이와함께 방목장\n축산업자들의 문화—풍습상\n수응을 개선하여야 할것이다.\n어려운 동기조건에서 차반,\n목자, 쩌분시크들이 능률있게\n로력하려면 동복과 식료품을\n원만히 보장하여야 할것이다.\n그리고 축산업자들 속에서 정\n치—문화사업을 강화하여야\n할것이다.\n아울쏘베트, 꼴호스 집행\n부, 초급당단체들은 축산업,\n특히 가축과동 문제들을 체\n계적으로 심의하며 그의 개\n선책을 취함으로 가축과동\n의 성과적 진행을 보장할것\n이다."
+    },
+    {
+      "bbox": [
+        1378,
+        2833,
+        521,
+        123
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "byline",
+      "marks": [],
+      "text": "아랄 구역당위원회 비서\n비싸리예브"
+    },
+    {
+      "bbox": [
+        418,
+        3052,
+        1007,
+        86
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "headline",
+      "marks": [],
+      "text": "가축과동을 성과적으로 진행"
+    },
+    {
+      "bbox": [
+        7,
+        3154,
+        617,
+        564
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "딸듸꾸르간주 까라딸구역\n워로실로브 꼴호스는 특히\n동기방목장에서의 가축과동\n준비를 성과있게 진행하엿다.\n지난 가을에 동기방목장\n에 축사 12좌를 신축하엿고\n이전에 있던 축사도 잘 수리\n하엿으며 축산업자들이 유숙\n할 주택 6좌를 건축하엿다.\n새를 제때에 운반하엿기"
+    },
+    {
+      "bbox": [
+        646,
+        3167,
+        618,
+        566
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "때문에 지난 초동에 비가 많\n이 오앗음에도 불구하고 사\n초의 품질이 아조 양호하다.\n축산업에 관한 꼴호스 부\n회장 리 알렉쎄이 동무와 양\n페르마 주임 깰렘바예브 누\n룰바이 동무의 지도하에서\n50여낄로메뜨르되는 방목장에\n움물 여러개를 팟으며 또한\n지금 가축들을 사초가 많은"
+    },
+    {
+      "bbox": [
+        1282,
+        3177,
+        618,
+        500
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "방목장에서 잘 사양하기 때\n문에 가축의 비육정도가 양\n호하다.\n축산업자들을 위하여 꼴\n호스는 붉은구석을 시설하엿\n는데 그에는 신문, 잡지 및\n기타 서적들과 오락기구들을\n풍부하게 갖후어 놓앗다."
+    },
+    {
+      "bbox": [
+        1499,
+        3686,
+        304,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "byline",
+      "marks": [],
+      "text": "—리 와씰리—"
+    },
+    {
+      "bbox": [
+        540,
+        3837,
+        872,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "headline",
+      "marks": [],
+      "text": "가축과동 진행"
+    },
+    {
+      "bbox": [
+        0,
+        3928,
+        616,
+        438
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "쩨렌우샤크구역 „제 18차\n당대회“ 꼴호스의 축산업자들\n은 작년도 가축과동의 실수\n를 경륜삼아 금년도 가축과\n동 준비에 최대주목을 돌리\n엿던바, 축사와 사료문제를\n제때에 해결하엿다. 움물까지\n계획대로 완전히 시설하엿다."
+    },
+    {
+      "bbox": [
+        640,
+        3930,
+        612,
+        438
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "축산업자들은 수척한 소\n아지 35수, 아양 180수, 말\n10필, 약대 3수를 특별히 따\n로 사양하는바, 지금 그것들\n의 비육정도가 대단 낫아지\n엿다. 수척한 가축들을 먹일\n150쩬뜨네르의 여물을 가축\n바사에 다 운반하엿다. 꼴호"
+    },
+    {
+      "bbox": [
+        1274,
+        3943,
+        616,
+        376
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "스 집행부는 사료분배량을\n정하엿는바, 사료의 절약에\n대하여 상시적으로 감시한다.\n꼴호스는 축산업자들의\n물질풍습상 개선에 주심하\n여 그들에게 식료와 동복을\n제때에 내여주엇다."
+    },
+    {
+      "bbox": [
+        1541,
+        4321,
+        233,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "byline",
+      "marks": [],
+      "text": "—고병호—"
+    },
+    {
+      "bbox": [
+        2358,
+        195,
+        390,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "header",
+      "marks": [],
+      "text": "외국에서"
+    },
+    {
+      "bbox": [
+        2024,
+        343,
+        1114,
+        100
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군 총사령부 보도"
+    },
+    {
+      "bbox": [
+        1945,
+        484,
+        613,
+        434
+      ],
+      "damage": "Dark ink fills much of the second block of 오늘 on line 4.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 이월 1일발 따\n쓰통신). 조선 민주주의 인\n민공화국 인민군 총사령부는\n오늘 보도하기를 인민군 련\n합부대들은 중국 인민지원병\n부대들과의 긴밀한 협동작전\n하에서 전선의 일부 우차쓰크\n들에서 방어전을 행하엿다"
+    },
+    {
+      "bbox": [
+        2582,
+        489,
+        620,
+        436
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "고 하엿다.\n오늘 인민군 고사포병\n대들과 적군 비행기 산영꾼\n편조들은 원산, 문천, 남포\n및 강서등지에 래습하여 평\n민들을 폭격하며 기관총으로\n사격하던 적의 비행기들중\n5대를 추락시키엿다."
+    },
+    {
+      "bbox": [
+        2102,
+        1049,
+        929,
+        170
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 중앙 전보통신사는 조선에서의\n미국 무력간섭군의 새 만행에 대하여"
+    },
+    {
+      "bbox": [
+        1929,
+        1264,
+        622,
+        1461
+      ],
+      "damage": "Two isolated patches of incomplete type before (평양 on the first line have missing interiors and lower strokes.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 0
+        }
+      ],
+      "text": "⟦…⟧(평양, 정월 31일발 따\n쓰통신). 조선 중앙 전보통\n신사는, 미군 비행기들이 유\n독물을 채운 파열탄으로 조\n선 평민들을 사격하는 조선\n에서의 미국 무력간섭군들의\n만행에 대하여 보도한다. 보\n도에는 말하기를, 정월 9일\n약 16시에 미군 비행기들\n은 유독물을 채운 기관총탄으\n로써 강원도 문천군 운림면\n평민거주지들을 사격하엿다고\n하엿다. 이 거주지에는 군용\n대상물이 없음에도 불구하고\n그를 무자비하게 사격하엿\n다. 미군 비행사들의 공습결\n과에 다숫사람이 중상되엿으\n며 83명은 중독되엿고 몇좌\n의 농민 가옥이 불에 탓다.\n이 미국 무력간섭군들의\n새 만행을 목격한 농민들은\n이야기하기를, 흙과 짚으로\n지은 농민들의 가옥들은 탄\n환에 맞은후 인차 타게되\n엿다고 하엿다. 처음에는 불\n과함께 백색 연기가 솟아오르\n더니 그는 점점 암흑색으로"
+    },
+    {
+      "bbox": [
+        2566,
+        1270,
+        633,
+        1460
+      ],
+      "damage": "Broken vertical in the third block on line 6. Several rightmost letters are thin or chipped, especially the lower right of 있 on line 8. A curved edge mark runs beside 혈.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦깃?⟧",
+          "offset": 78
+        }
+      ],
+      "text": "화하다가 내종에는 토색으로\n변하엿다. 불속에서는 입쌀이\n썩는 냄새와 같은 그런 독\n한 냄새가 낫다. 누구던지\n연기를 호흡한 그 사람들은\n기츰⟦깃?⟧기를 시작하며 그들에\n게서는 코피와 코물이 흐르게\n되엿다. 화재일어난 곤에 있\n던 전체 사람들은 그다음날에\n잠자리에서 일지못하엿으며\n식미를 잃엇으며 두통이 심\n하엿으며 잠을 이루ㄹ수 없엇\n으며 수다한 사람들이 토혈\n하며 코피를 흘리게되엿다.\n농촌 피해민들이 응급\n치료를 받앗다. 의사 여허동\n은 조선 중앙 전보통신사\n의 기자에게 이야기하기를 피\n해자들을 진단한 결과에 그\n들은 독물탄환으로부터 나오\n는 독가스의 중독이란 한가\n지 병증세를 판정하엿다고\n하엿다. 피해자들의 다수는\n기도의 급성염으로 앓앗는\n바, 수다한 자가 좋지못한 피\n를 토하엿다."
+    },
+    {
+      "bbox": [
+        2285,
+        2872,
+        545,
+        79
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "headline",
+      "marks": [],
+      "text": "뚜니쓰 사변"
+    },
+    {
+      "bbox": [
+        1917,
+        2983,
+        633,
+        713
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "(빠리스, 이월 1일발 따\n쓰통신). 오늘 뚜니쓰 인민\n은 불란서 식민지 략탈정책\n을 반대하여, 불란서 군대가\n수행하는 야수적 탄압과 떼\n로르를 반대하여 전반적 파\n업을 수행한다.\n„유마니떼“지는 보도하기\n를, 뚜니쓰 근로자 총동맹,\n뚜니쓰 직업동맹 총련합, 뚜\n니쓰 농민 총동맹 및 뚜니\n쓰 수공업자 동맹은, 뚜니쓰\n인민의 민족적 독립요구를"
+    },
+    {
+      "bbox": [
+        2554,
+        2995,
+        630,
+        706
+      ],
+      "damage": "A wavy edge mark meets the foot of 발 on line 1. The right side of 치 on line 4 is faint.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦.?⟧",
+          "offset": 117
+        }
+      ],
+      "text": "지지한 공동적 경고문을 발\n포하엿다고 하엿다.\n„프란—찌레르“지는 보도\n하기를, 뚜니쓰 인민을 대치\n한 불란서 군대의 토벌은\n계속된다고 하엿다. 경찰대는\n뚜니쓰 애국자들의 가택들\n을 폭발시키고 불에 태워버리\n며⟦.?⟧ 수다한 사람들을 검거한\n다. 경찰대가 시위운동자들을\n습격한 결과에 부상자들이\n있엇는데 그중에는 녀자들도\n있다."
+    },
+    {
+      "bbox": [
+        2245,
+        3833,
+        573,
+        83
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국 상의원에서"
+    },
+    {
+      "bbox": [
+        1910,
+        3947,
+        613,
+        331
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "body",
+      "marks": [],
+      "text": "(뉴욕, 정월 31일발 따\n쓰통신). 정월 29일에 미국\n상의원은 오직 6명의 상의\n원 의원들 (총합 96명중에\n서)의 참석하에서 북대서양\n동맹에 그레치야와 뚜르치야"
+    },
+    {
+      "bbox": [
+        2550,
+        3957,
+        619,
+        343
+      ],
+      "damage": "The right ends of the lines are lightly printed, with only fragments of the closing parenthesis on line 6.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "를 받을데 대한, 북대서양\n조약에 첨부되는 결정에 비\n준함을 승인하엿다. (비준에\n관한 결정 채결은 거수시에\n참가한 상의원 의원들의 삼\n분지이의 가결이 요구된다)."
+    },
+    {
+      "bbox": [
+        2046,
+        4331,
+        350,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "byline",
+      "marks": [],
+      "text": "주필 남해룡"
+    },
+    {
+      "bbox": [
+        2678,
+        4344,
+        422,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "byline",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        244,
+        4382,
+        1300,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства: г. Кзыл-Орда, ул. Дзержинского, 8."
+    },
+    {
+      "bbox": [
+        1578,
+        4393,
+        186,
+        48
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Телефоны:"
+    },
+    {
+      "bbox": [
+        1778,
+        4404,
+        764,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "imprint",
+      "marks": [],
+      "text": "ответредактор—0-84; издательства—0-89."
+    },
+    {
+      "bbox": [
+        82,
+        4429,
+        192,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01425"
+    },
+    {
+      "bbox": [
+        442,
+        4435,
+        1334,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        2025,
+        4454,
+        283,
+        46
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ №305"
+    },
+    {
+      "bbox": [
+        2529,
+        4460,
+        279,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 5150"
+    }
+  ],
+  "sha256": "f11dcbd16fbca817a29ff952535eeb952b80c63f4cde0e0a63a73f8a1b527da1",
+  "source": "lenin_kichi/1952/1952-02-03-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3228
+}

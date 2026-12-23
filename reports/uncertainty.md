@@ -5730,6 +5730,25 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r18** A branching mark cuts through 다 on line 16. A darker streak crosses 아 in line 36 and trails into 쏘 below. Another horizontal smear reaches 약 on line 39.
 
 
+## Lenin Kichi · 1952-02-03 · file page 4
+
+**r07** Line 8 has only a short raised dash in the space between 3 and 0.
+
+- [r07 · line 8 · ⟦-?⟧](../viewer/index.html#lenin_kichi-1952-02-03-4/r07/1) `을 신축하엿으며 3⟦-?⟧0좌의 축`
+**r22** Dark ink fills much of the second block of 오늘 on line 4.
+
+**r25** Two isolated patches of incomplete type before (평양 on the first line have missing interiors and lower strokes.
+
+- [r25 · line 1 · ⟦…⟧](../viewer/index.html#lenin_kichi-1952-02-03-4/r25/1) `⟦…⟧(평양, 정월 31일발 따`
+**r26** Broken vertical in the third block on line 6. Several rightmost letters are thin or chipped, especially the lower right of 있 on line 8. A curved edge mark runs beside 혈.
+
+- [r26 · line 6 · ⟦깃?⟧](../viewer/index.html#lenin_kichi-1952-02-03-4/r26/1) `기츰⟦깃?⟧기를 시작하며 그들에`
+**r29** A wavy edge mark meets the foot of 발 on line 1. The right side of 치 on line 4 is faint.
+
+- [r29 · line 9 · ⟦.?⟧](../viewer/index.html#lenin_kichi-1952-02-03-4/r29/1) `며⟦.?⟧ 수다한 사람들을 검거한`
+**r32** The right ends of the lines are lightly printed, with only fragments of the closing parenthesis on line 6.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
