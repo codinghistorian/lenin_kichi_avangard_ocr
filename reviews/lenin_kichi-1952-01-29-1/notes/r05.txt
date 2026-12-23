@@ -1,0 +1,1 @@
+Year and day digits end 24 to 30 pixels before 년 and 일, comparable to weekday gaps.

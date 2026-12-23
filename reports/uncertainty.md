@@ -5483,6 +5483,19 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r33 · line 7 · ⟦서?⟧](../viewer/index.html#lenin_kichi-1952-01-27-4/r33/1) `⟦서?⟧라오는 동맹국들로하여금`
 
+## Lenin Kichi · 1952-01-29 · file page 1
+
+**r12** The first syllable of the name on line 7 has intersecting horizontal strokes on both sides of the upright.
+
+- [r12 · line 7 · ⟦써?⟧](../viewer/index.html#lenin_kichi-1952-01-29-1/r12/1) `⟦써?⟧쎄께예브——직관적 선동을 꾸`
+**r13** Ink breaks up at the right edge in 게 on line 3 and 건 on line 5. Short horizontal ink traces lie below 건 and 설.
+
+- [r13 · line 3 · ⟦게?⟧](../viewer/index.html#lenin_kichi-1952-01-29-1/r13/1) `아. 바세노와——강연을 어떻⟦게?⟧`
+**r19** A short stray horizontal impression lies under the opening 몽고 above 대.
+
+**r29** Thin broken strokes in the rightmost 함 and in 략 near the start of line 7.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
