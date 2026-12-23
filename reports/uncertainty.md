@@ -5256,6 +5256,35 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r14 · line 18 · ⟦투?⟧](../viewer/index.html#lenin_kichi-1952-01-24-3/r14/1) `주의 사상의 ⟦투?⟧전장의 보물`
 
+## Lenin Kichi · 1952-01-24 · file page 4
+
+**r06** The left arc of 에 in 체계에서는 is broken into separate upper and lower marks.
+
+**r10** An extra horizontal impression runs through the vowel area just before 엿다 on line 7.
+
+- [r10 · line 7 · ⟦몽?⟧](../viewer/index.html#lenin_kichi-1952-01-24-4/r10/1) `구운동 선수들이 ⟦몽?⟧엿다.`
+**r20** Patchy ink interrupts the lower loop in 산영군 and several verticals across the last three lines.
+
+**r21** The second 정 in the title and the final 서 are much fainter than the left half.
+
+**r22** The outer upright in the first 뻬 of the ambassador's name survives as disconnected dots.
+
+**r23** Thin broken strokes across the opening quote and line 4. Ink runs together after 그 on line 14.
+
+- [r23 · line 14 · ⟦저?⟧](../viewer/index.html#lenin_kichi-1952-01-24-4/r23/1) `측에 부당한 그⟦저?⟧위 조약들`
+**r27** Almost all ink is missing in one block after 더욱 on line 13. The upper strokes of 화 in 제화공장 are also interrupted.
+
+- [r27 · line 13 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-24-4/r27/1) `판하엿다. 더욱⟦?⟧ 시공청동`
+**r28** 히 in 특히 is reduced to short fragments. The right half of 삐 is patchy.
+
+**r29** A curved dark edge trace reaches the top of the line-final 업 on line 4. Several rightmost vertical strokes are faint.
+
+**r31** An irregular dark patch cuts into the margin just beyond the closing dash and interrupts the rule below.
+
+**r32** The vowel strokes in the last name block are compressed into the upper cluster.
+
+- [r32 · line 1 · ⟦룡?⟧](../viewer/index.html#lenin_kichi-1952-01-24-4/r32/1) `주 필 남 해 ⟦룡?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

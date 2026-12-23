@@ -1,0 +1,1 @@
+The gaps after 선, 군 and 부 are wider than the regular tracking within 조선, 인민군, 총사령부 and 보도.

@@ -1,0 +1,1 @@
+L10 and L20 show the extra cross stroke in ㅋ followed by an uncapped ㅅ. Both occurrences read 카사흐쓰딴, also visible in r07.

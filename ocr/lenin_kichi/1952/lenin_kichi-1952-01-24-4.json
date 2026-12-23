@@ -1,0 +1,594 @@
+{
+  "counts": {
+    "a": 38,
+    "b": 38,
+    "disputed": 16,
+    "final": 38,
+    "nontext": 0,
+    "paired": 38,
+    "tentative": 3,
+    "text": 38,
+    "unreadable": 1
+  },
+  "date": "1952-01-24",
+  "frame": 1,
+  "git_blob": "d0220d8f7271e504981ffd27e29dd5f18eb3b11b",
+  "height": 4518,
+  "id": "lenin_kichi-1952-01-24-4",
+  "image": "reviewed/lenin_kichi-1952-01-24-4.png",
+  "image_sha256": "29761cab9e519e828ff908972b6362722644fdb4e52a49fa92b54b4a7499ec67",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        130,
+        30,
+        163,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1218,
+        38,
+        232,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        1989,
+        42,
+        262,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 18(1970)"
+    },
+    {
+      "bbox": [
+        2728,
+        35,
+        386,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 24일"
+    },
+    {
+      "bbox": [
+        137,
+        143,
+        1057,
+        212
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "상업기관들의 검열사업을\n강 화 하 라"
+    },
+    {
+      "bbox": [
+        15,
+        369,
+        633,
+        1830
+      ],
+      "damage": "The left arc of 에 in 체계에서는 is broken into separate upper and lower marks.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "body",
+      "marks": [],
+      "text": "주내 당, 쏘베트 기관과\n상업기관들은 국가재정과 공\n유재정 랑비 및 횡령하는자\n들과의 투쟁에서 적지아니한\n사업을 수행하엿다.\n주내 일부 당단체들은\n상업기관 사업에 대한 보고\n를 자조 청취하고 그 사\n업에 구체적 지도를 준\n다. 결과에 일부 상업기관들\n은 검사 꼬미씨야들의 역할\n을 높이엿으며 상업인재들과\n의 사업을 자못 개선하엿다.\n례하면 쩨렌우샤크구역\n까라우샤크 농촌 소비조합은\n지난두해 동안에 공금횡령을\n전혀 용납치않엇으며 치일리\n구역„선봉“ 꼴호스내 농촌 소\n비조합, 씨르다리야구역 쏠로\n쭈베 농촌 소비조합들은 횡\n령한 공금을 거이 전부 받아\n들이엿다.\n그러나 본주 여러 상업기\n관들은 공금횡령, 랑비하는자\n들과의 투쟁을 약하게 조직\n하엿다. 이에 있어 주소비동\n맹의 사업을 례거할수있다.\n이 체계에서는 소비조합 공\n유를 랑비, 절취하는 사실을\n영영 퇴치하지 못하엿으며\n이미 랑비, 횡령된 금액을 받\n아들이기 위한 결정적 대책을\n취하지않는다. 결과에 횡령된\n금액이 막대하다."
+    },
+    {
+      "bbox": [
+        667,
+        375,
+        616,
+        1765
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "이런 사실은 주내 구\n역 소비동맹과 농촌 소비조\n합들에서 흔히 볼수있다.\n주소비동맹 체계에서는\n검열에 대한 자기의 의무를\n감당치못한다. 1951년도에 전\n상업망 검열계획의 55,5%\n를 겨우 실행하엿다. 뿐만아\n니라 구역소비동맹, 농촌소\n비조합 검사 꼬미씨야들은\n거이 전부 일하지않는다.\n공금횡령 및 랑비자들과\n의 투쟁에 있어 심사기관들\n의 역할이 크여야한다.\n그러나 아랄구역 검사국\n은 공유재정 횡령자들에게\n대한 재료심사를 한없이 연\n체시킨다. 이와 상사한 실\n례는 씨르다리야구역 및 기\n타 구역 검사기관들의 사업\n에도 역시 있다.\n주내 상업기관들의 과\n업은 카사흐쓰딴 볼쉐위크 공\n산당 제V차 대회의 결정에\n준하여 상업인재 선발, 배정\n및 교양사업을 결정적으로\n개선하며 상업기관 부기사업\n을 정돈하며 검사꼬미씨야들\n의 역할을 가일층 높이어\n공금횡령자들과의 투쟁을 강\n화함으로써 쏘베트 상업 원\n측을 절대 준수할 그것이다."
+    },
+    {
+      "bbox": [
+        945,
+        2144,
+        333,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "byline",
+      "marks": [],
+      "text": "—도쓰사노브—"
+    },
+    {
+      "bbox": [
+        317,
+        2246,
+        691,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "headline",
+      "marks": [],
+      "text": "동 기 롱 구 운 동 시 합"
+    },
+    {
+      "bbox": [
+        25,
+        2338,
+        616,
+        491
+      ],
+      "damage": "An extra horizontal impression runs through the vowel area just before 엿다 on line 7.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦몽?⟧",
+          "offset": 86
+        }
+      ],
+      "text": "크슬오르다 시 운동생활\n에 있어 처음으로 칩은 동\n기조건에서 롱구운동을 실\n습하엿다.\n지난 일요일에 „쓰빠르\n따크“ 운동장에는 수다한 롱\n구운동 선수들이 ⟦몽?⟧엿다.\n처음으로 레닌 남중학교\n내 „지나모“운동단과 워로실"
+    },
+    {
+      "bbox": [
+        661,
+        2340,
+        617,
+        434
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "로브 남중학교내 „쓰빠르따\n크“ 소년 롱구운동단 선수\n들이 시합하엿는바 „쓰빠르\n따크“ 운동단 선수들이 승\n리하엿다.\n이날에 로꼬모찌브“ 운동\n단과 „이쓰크라“ 운동단도\n시합하엿는바 11 : 11점으로"
+    },
+    {
+      "bbox": [
+        664,
+        2774,
+        169,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "비엿다."
+    },
+    {
+      "bbox": [
+        906,
+        2775,
+        369,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "byline",
+      "marks": [],
+      "text": "—이브라기모브—"
+    },
+    {
+      "bbox": [
+        1986,
+        158,
+        542,
+        98
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "header",
+      "marks": [],
+      "text": "외 국 에 서"
+    },
+    {
+      "bbox": [
+        1364,
+        298,
+        505,
+        147
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "headline",
+      "marks": [],
+      "text": "뚜니쓰에서 류혈적\n사 변"
+    },
+    {
+      "bbox": [
+        1295,
+        463,
+        624,
+        2369
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "(빠리스, 정월 22일발\n따쓰통신). 빠리스 출판물\n은 뚜니쓰에서 일어난 사변\n들에 큰 주목을 돌리고있\n다. 조간 신문들은 보도하기\n를, 작일에 불란서 총주찰관\n궁전 앞에서 뚜니쓰 청년들의\n시위행렬이 지나가는때에 경\n찰대가 시위운동자들을 사격\n한 결과 시위운동자 두명이\n죽엇다고 하엿다. 네벨리시\n에서도 경찰대가 도지사관\n앞에 모힌 시위운동자들을\n역시 사격하엿다. 3명이 살\n해되엿으며 20명이 부상되엿\n는바 그중 5명은 아주 어\n려운 상태에 처하여 있다고\n한다.\n„유마니떼“지는 보도하\n기를, 쓰팍쓰에서 불란서 군\n대가 소위 „유로빠 도시“ (유\n로빠인들이 거주하는 쓰팍쓰\n구역)루 아라비야 주민들이\n들어오지 못하게하기 위하여\n도로들을 죄다 점령하엿다고\n하엿다. 어제낮에 아라비야\n관할내 도시부분으로부터 천\n여명의 시민들이 나와 장애\n물과 보초선들을 깨여서 도\n지사관으로 향하여 갓는바,\n거기에 가서 뚜니쓰에 독립\n을 달라는 강요가 서술된 탄\n원서를 전교하엿다.\n„유마니떼“지는, 독립을\n위한 뚜니쓰인민의 투쟁은\n불란서와 알지르의 민주주의\n단체들과 근로자들의 지지를\n받는다는것을 지적하엿다."
+    },
+    {
+      "bbox": [
+        2005,
+        296,
+        1118,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군 총사령부 보도"
+    },
+    {
+      "bbox": [
+        1939,
+        421,
+        623,
+        1312
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 정월 21일발 따쓰\n통신). 오늘 보도하기를 인민\n군 련합부대들은 중국 인민\n지원병 부대들과의 긴밀한\n협동작전하에서 이전 경계들\n에서 방어전을 계속하엿다고\n하엿다.\n어제 동부전선에서는 특\n별한 변동이 없엇다. 일부\n우차쓰크들에서 지방적 의의\n를 가진 전투가 진행되엿\n고 치열한 호상 대포사격이\n있엇다. 인민군 부대들은 적\n군의 두번공격을 성과있게\n물리치면서 그에 신중한 손\n실을 끼치엿다.\n중부전선 화천북쪽에서와\n금화구역에서 적군은 중요\n한 고지들을 점령하려고\n시도하면서 딴크와 대포의\n응원하에서 수차 치열한 공격\n을 행하엿다. 적군은 큰 손실\n을 당하고서 퇴각하엿다. 이\n전투에서 인민군 부대들은"
+    },
+    {
+      "bbox": [
+        2583,
+        420,
+        620,
+        523
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "적의 장병 400여명을 살상\n하고 포로하엿으며 딴크 3대\n와 자동차 10대를 소탕하\n엿다.\n오늘 인민군 고사포 부\n대들과 적의 비행기 산영군\n편조들은 원산,함흥,안주구역\n평민들을 폭격하려고 시도한\n적의 비행기중 5대를 추락시\n키엿다."
+    },
+    {
+      "bbox": [
+        2580,
+        943,
+        624,
+        791
+      ],
+      "damage": "Patchy ink interrupts the lower loop in 산영군 and several verticals across the last three lines.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 정월 22일발 따쓰\n통신). 조선 인민군 련합부\n대들은 중국 인민지원병 부\n대들과의 긴밀한 협동작전\n하에서 각 전선을 통하여\n미영 무력간섭자들과 리승\n만 군대와 더브러 방어전\n을 행하면서 그들의 인명과\n기재에 손실을 끼친다고 하\n엿다.\n금일 인민군 고사포 부\n대들과 적의 비행기 산영군\n들은 남포, 원산 및 함흥 습\n격에 참전한 적군의 비행기\n3대를 추락시키엿다."
+    },
+    {
+      "bbox": [
+        2045,
+        1818,
+        1017,
+        81
+      ],
+      "damage": "The second 정 in the title and the final 서 are much fainter than the left half.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "headline",
+      "marks": [],
+      "text": "영국 정부에 보내는 이란 정부의 각서"
+    },
+    {
+      "bbox": [
+        1934,
+        1911,
+        620,
+        924
+      ],
+      "damage": "The outer upright in the first 뻬 of the ambassador's name survives as disconnected dots.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "(떼게란, 정월 22일발\n따쓰통신). 이란에서 전체 영\n국 령사관들을 폐쇄하라는\n이란정부의 강요를 반대하는\n영국대사 세뻬르드의 항의에\n대답하여 이란 외무상 까세\n미가 정월 20일에 세뻬르에\n게 전교한 각서의 내용이 발\n표되엿다. 이란 정부는 그 각\n서에 영국 항의의 론증과 인\n증들을 거부하엿으며 „령사\n관 폐쇄에 대한 결정을 정\n월 21일에 실행하여야 할것\n이다“라고 론거하엿다.\n각서에는, 이 방책이 현\n존한 조약들과 국제공법에\n위반되지 않는다는것이 강"
+    },
+    {
+      "bbox": [
+        2570,
+        1915,
+        634,
+        925
+      ],
+      "damage": "Thin broken strokes across the opening quote and line 4. Ink runs together after 그 on line 14.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦저?⟧",
+          "offset": 210
+        }
+      ],
+      "text": "조되엿다. 영국항의에 쓰인\n1857년 조약에 대한 인증에\n관련하여 각서에는, „아주 애\n석해할만한 사변들의 결과에\n이란 정부와 인민에게 압부\n한 이 조약에 관하여서는 현\n재 어떠한 변경이던지 수행\n할 필요도 없으니 웨그러냐\n하면 백년간에 전 세계에는\n큰 변천들이 생기엿는바, 국\n제련합기구가 조직되엿으며\n100년전에 체결되엿고 따라\n서 현시 국제관계의 제반 원\n측에 부당한 그⟦저?⟧위 조약들\n을 적용할 곧을 남겨두지않\n는 새 조약들이 체결되엿기\n때문이다“라고 하엿다."
+    },
+    {
+      "bbox": [
+        133,
+        2883,
+        1039,
+        216
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "공청동맹단체 사업수준을\n제 고 하 라"
+    },
+    {
+      "bbox": [
+        16,
+        3108,
+        623,
+        1246
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "레닌—쓰딸린적 공청동\n맹은 볼쉐위크당의 진실한\n보조자이다. 당은 공청동맹을\n꾸준히 결속시키엿으며 사상\n적으로 든든히 교양시키엿\n으며 또한 그를 몸소 보살\n인다. 이런까닭에 공청동맹\n은 레닌—쓰딸린당 주위에\n더욱더 빽빽히 결속된 전투\n적 단체로 장성, 공고하여지\n엿고, 이런까닭에 공청동맹은\n자기의 전투적 기치를 수정\n같이 보전하면서 쏘베트 청\n년들의 솔선적 역할을 행\n한다.\n공청동맹은 우리 당의 지\n시를 실생활에 성실히 실천\n할 사명을 가지엿다. 공청동\n맹원들의 특성은, 국가 및 인\n민경제 사업에서의 창발성,\n건설성을 발휘함에 있다.\n쏘베트 인민이 공산주의\n건설의 대 과업을 해결하는"
+    },
+    {
+      "bbox": [
+        654,
+        3108,
+        621,
+        1243
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "현모멘트에 있어 청소후진들\n의 공산주의적 교양은 공청\n동맹 단체들의 중추적 사업\n이다.\n주내 구역공청동맹 위원\n회와 초급 공청동맹 단체들\n은 당단체들의 지도하에서 사\n상적 사업에 관한 전련맹 볼\n쉐위크 공산당 중앙위원회,\n카사흐쓰딴 볼쉐위크 공산당\n중앙위원회 및 전련맹 레닌\n공청동맹 중앙위원회의 결정\n을 실행하면서 청년들속에서\n의 사상적 사업, 정치 및 군\n중문화 사업상 약간의 개선\n을 달성하엿다.\n그러나 공청동맹 단체들\n의 사업에는 아직 신중한 결\n점이 있다.\n카사흐쓰딴 공청동맹 중\n앙위원회 제II차 쁠레눔에\n서 발로한, 공청동맹 단체들\n의 사업상 신중한 결점은 본"
+    },
+    {
+      "bbox": [
+        1292,
+        2887,
+        619,
+        1464
+      ],
+      "damage": "Almost all ink is missing in one block after 더욱 on line 13. The upper strokes of 화 in 제화공장 are also interrupted.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 181
+        }
+      ],
+      "text": "주 공청동맹 단체들의 사업\n에 직접 관계된다. 특히 맹\n원들의 정치교양사업, 공청\n동맹 대렬장성문제, 비맹원\n들과의 사업상 신중한 결점\n이 있음을 당연히 지적하여\n야 할것이다.\n근자에 소집되엿던 시공\n청동맹 열성자들의 회의에\n서는, 시공청동맹 위원회 및\n초급 공청동맹 단체들의 불만\n족한 사업을 무자비하게 비\n판하엿다. 더욱⟦?⟧ 시공청동\n맹 위원회가 청년들의 사상\n—정치적 교양에 표면적으로\n관계하며 그의 실정을 잘알\n지못하며 또한 초급단체들\n에 대한 그의 지도가 아직\n약함을 말하지않을수없다.\n이와같은 사업의 결과에\n시내 일부 초급공청동맹 단체\n들의 사업은 잘되여가지못한\n다. 례거하면, 시내 제화공장\n내 공청동맹 단체의 정치교\n양사업이 대단 불만족하다.\n위선 정치학교와 크루소크의\n공과가 정상적으로 진행되지"
+    },
+    {
+      "bbox": [
+        1930,
+        2886,
+        612,
+        1383
+      ],
+      "damage": "히 in 특히 is reduced to short fragments. The right half of 삐 is patchy.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "못하며 또한 그의 사상적\n수준이 낮다. 뿐만아니라 여\n기에서는 회의가 준비없이,\n낮은 수준에서 진행되며 사\n업상 비판과 자기 비판이 없\n다. 그러나 시공청동맹 위\n원회는 초급 공청동맹 단체\n의 중요사업인 이에 상당한\n조방를 주지않는다.\n특히 지적하여야할것은\n공청동맹 단체들이 삐오네르\n단체사업을 약하게 지도하는\n그것이다. 이것은 시내 „오월\n1일“, 레닌 및 워로실로브\n학교들내 공청동맹 단체들의\n사업에서 볼수있다.\n주내 구역들에서는, 카\n사흐쓰딴 공청동맹 중앙위원\n회 제II차 쁠레눔의 총화를\n토의하는 구역공청동맹 열성\n자들의 회의가 진행되엿다.\n그에서는 공청동맹 사업수준\n제고, 청년들의 사상—정치\n적 교양사업 개선에 대한 구\n체적 방침을 정하엿다. 물론\n구역공청동맹 단체들은 이것"
+    },
+    {
+      "bbox": [
+        2561,
+        2893,
+        630,
+        1325
+      ],
+      "damage": "A curved dark edge trace reaches the top of the line-final 업 on line 4. Several rightmost vertical strokes are faint.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "의 성과적 실행에 대한 사\n업을 반드시 조직하여야 할\n것이다.\n공청동맹 단체들의 사업\n에 대한 당적 지도는 중대\n한 문제이다. 이런 지도가 없\n이는 공청동맹이 자기의 주\n요사업—청년들을 공산주의\n적 정신으로 교양하기가 어\n렵을것이다.\n당단체들은 공청동맹 단\n체의 사업을 일상적으로 지\n도하며 공청동맹 인재들에게\n볼쉐위크적 사업방식을 가르\n치어주며 공청동맹 단체들\n의 조직, 사상—정치적 수준\n을 반드시 제고하여야할것\n이다.\n쏘베트 청년들을 레닌—\n쓰딸린당에 대한 무한한 충\n성의 정신으로 교양하는 이\n것은 당사업상 중대한 일이\n다. 그러므로 그의 사업수준\n을 제고하려면 위선 공청동\n맹에 대한 당적 지도를 더"
+    },
+    {
+      "bbox": [
+        2561,
+        4218,
+        395,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "높이어야할것이다."
+    },
+    {
+      "bbox": [
+        3028,
+        4221,
+        146,
+        48
+      ],
+      "damage": "An irregular dark patch cuts into the margin just beyond the closing dash and interrupts the rule below.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "byline",
+      "marks": [],
+      "text": "—렴—"
+    },
+    {
+      "bbox": [
+        2066,
+        4293,
+        346,
+        59
+      ],
+      "damage": "The vowel strokes in the last name block are compressed into the upper cluster.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦룡?⟧",
+          "offset": 8
+        }
+      ],
+      "text": "주 필 남 해 ⟦룡?⟧"
+    },
+    {
+      "bbox": [
+        2691,
+        4298,
+        428,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "byline",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        475,
+        4375,
+        2304,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства: г. Кзыл-Орда, ул. Дзержинского, 8. Телефоны: ответредактор—0-84; издательства—0-89."
+    },
+    {
+      "bbox": [
+        101,
+        4422,
+        194,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01418"
+    },
+    {
+      "bbox": [
+        482,
+        4428,
+        1337,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        1976,
+        4428,
+        306,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 177"
+    },
+    {
+      "bbox": [
+        2554,
+        4430,
+        276,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 4650"
+    }
+  ],
+  "sha256": "b9542bf90920129d3496091849d6d0b5975d015578fa9ea28ac95c20d49b23f7",
+  "source": "lenin_kichi/1952/1952-01-24-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3204
+}
