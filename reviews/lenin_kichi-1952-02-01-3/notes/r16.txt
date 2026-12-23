@@ -1,0 +1,1 @@
+Two box shapes above a long baseline give 쁘 between unequal rules.

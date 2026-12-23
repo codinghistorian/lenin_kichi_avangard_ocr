@@ -5653,6 +5653,20 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r28 · line 1 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-30-4/r28/1) `빠리스⟦?⟧시민 : „차라리 집으로 돌아갑시다. 나는 저런`
 
+## Lenin Kichi · 1952-02-01 · file page 3
+
+**r07** Heavy speckling at the left edge. A black star-shaped blot crosses the opening sorts of lines 14 and 15. Thin diagonal streaks run through the starts of lines 30 and 50, with another dark intrusion near line 72. Broken ink affects the sort after 사료 on line 74.
+
+- [r07 · line 14 · ⟦전?⟧](../viewer/index.html#lenin_kichi-1952-02-01-3/r07/1) `⟦전?⟧체 농작물의 높은 수확을`
+- [r07 · line 15 · ⟦얻?⟧](../viewer/index.html#lenin_kichi-1952-02-01-3/r07/2) `⟦얻?⟧도록 보장할것등 문제를`
+- [r07 · line 74 · ⟦바?⟧](../viewer/index.html#lenin_kichi-1952-02-01-3/r07/3) `사료⟦바?⟧사를 조성함에 거대한`
+**r10** A broken box-like impression with a detached dot appears just before 높은 on line 17.
+
+- [r10 · line 17 · ⟦『?⟧](../viewer/index.html#lenin_kichi-1952-02-01-3/r10/1) `전체 농작물의 ⟦『?⟧높은 수확`
+**r14** The bottom stroke under the double initial immediately after 와서 on line 7 is uneven and the central projection is faint.
+
+- [r14 · line 7 · ⟦쏘?⟧](../viewer/index.html#lenin_kichi-1952-02-01-3/r14/1) `와서 ⟦쏘?⟧따하노브적 속도를`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

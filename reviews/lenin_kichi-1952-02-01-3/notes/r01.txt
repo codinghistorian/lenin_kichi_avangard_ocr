@@ -1,0 +1,1 @@
+The date has 이월 in type between the Arabic year and day.
