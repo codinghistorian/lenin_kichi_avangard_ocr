@@ -5472,6 +5472,17 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r17 · line 2 · ⟦이?⟧](../viewer/index.html#lenin_kichi-1952-01-27-3/r17/1) `한 ⟦이?⟧완`
 
+## Lenin Kichi · 1952-01-27 · file page 4
+
+**r10** Line 15 has a nearly erased type block immediately after 도착한. Two narrow broken columns of ink remain before 이후로.
+
+- [r10 · line 15 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-27-4/r10/1) `이 이 섬에 도착한⟦?⟧이후로`
+**r16** There are scattered marks after 전차와 and a short dark horizontal streak below the gap before 무.
+
+**r33** The outside edge has dark intrusions beside 재무 and 결정에 and near 강화시. Several line ends have thin or interrupted verticals. A cross stroke obscures the first block before 라오는.
+
+- [r33 · line 7 · ⟦서?⟧](../viewer/index.html#lenin_kichi-1952-01-27-4/r33/1) `⟦서?⟧라오는 동맹국들로하여금`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
