@@ -5794,6 +5794,19 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r26** The right parenthesis below the rule is much fainter than the left and broken near the middle.
 
 
+## Lenin Kichi · 1952-02-05 · file page 3
+
+**r08** Heavy black streak down the first character position, most pronounced across lines 8 and 9. Broken and doubled ink also affects the left ends of the school names below.
+
+- [r08 · line 8 · ⟦로?⟧](../viewer/index.html#lenin_kichi-1952-02-05-3/r08/1) `⟦로?⟧동자와 사무원들의 수효는`
+- [r08 · line 9 · ⟦일?⟧](../viewer/index.html#lenin_kichi-1952-02-05-3/r08/2) `⟦일?⟧년간에 한밀리온 량백오십`
+**r21** Diagonal drag between the first blocks of lines 5 and 6. A second vertical smear joins the left ends of lines 27 and 28.
+
+**r25** Irregular left diagonal through the first syllable on line 1. The outer vertical in the final block of line 4 breaks into segments. A bar crosses the lower part of the second block on line 54.
+
+- [r25 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-05-3/r25/1) `⟦따?⟧스께ㄴ트주 중칠칙구역`
+- [r25 · line 54 · ⟦짛?⟧](../viewer/index.html#lenin_kichi-1952-02-05-3/r25/2) `을 ⟦짛?⟧엇다.`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

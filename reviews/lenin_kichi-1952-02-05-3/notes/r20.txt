@@ -1,0 +1,1 @@
+Both parentheses stand away from the adjacent type by roughly half a character.

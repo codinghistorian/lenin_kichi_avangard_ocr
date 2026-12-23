@@ -1,0 +1,1 @@
+The heading leaves a wider interval after 국민 than between 주민 and 수입.
