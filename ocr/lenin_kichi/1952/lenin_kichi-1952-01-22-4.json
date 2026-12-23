@@ -1,0 +1,587 @@
+{
+  "counts": {
+    "a": 37,
+    "b": 37,
+    "disputed": 12,
+    "final": 37,
+    "nontext": 0,
+    "paired": 37,
+    "tentative": 4,
+    "text": 37,
+    "unreadable": 1
+  },
+  "date": "1952-01-22",
+  "frame": 1,
+  "git_blob": "0747616838fe76fe5a8f4f00f6ed5f3945635de3",
+  "height": 6033,
+  "id": "lenin_kichi-1952-01-22-4",
+  "image": "reviewed/lenin_kichi-1952-01-22-4.png",
+  "image_sha256": "7c73367bd8847eb87503f2590fe30943bba50ba9a6aa7c1751211e487b3cdc15",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        162,
+        70,
+        214,
+        69
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1615,
+        75,
+        305,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2644,
+        78,
+        346,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 17(1969)"
+    },
+    {
+      "bbox": [
+        3632,
+        77,
+        506,
+        69
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 22일"
+    },
+    {
+      "bbox": [
+        702,
+        220,
+        1289,
+        139
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "남 조 선 에 서"
+    },
+    {
+      "bbox": [
+        188,
+        409,
+        478,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "( 제삼면의 계속 )"
+    },
+    {
+      "bbox": [
+        15,
+        501,
+        838,
+        4215
+      ],
+      "damage": "Narrow full-height broken impression between 선 and 인 on line 24. Heavy ink fills the second block of line 37.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 354
+        }
+      ],
+      "text": "미국 강점자들은 남조선\n에서 민용생산을 페지하엿나\n니 이것은 대중적 실업을 초\n래하엿다. 남조선에서는 1950\n년 륙월까지 일년에 구백천\n똔 이상의 석탄을 채굴하엿\n다. 현하 남조선에서는 일년\n동안에 다만 오십천 똔을 주\n는 세개소의 탄광만이 작업\n할뿐이다.\n전쟁전에 남조선에 있은\n4개소의 수력발전소와 3개소\n의 내연발전소들중에서 지금\n에 와서는 다만 일개소의 내\n연발전소만 작업할뿐이다.\n기타 6개소의 발전소의 기\n계장치는 미국놈들이, 소위\n그를 „보유“한다는 구실하에\n서 조선에서 실어가 버렷다.\n1950년 륙월까지 서울에\n서 근 일천개소의 대소 생\n산기업소들이 일하엿다. 그\n중 785개소는 미국놈들이\n1950년 십이월에 조선⟦?⟧인민군\n의 타격으로 인하여 퇴진할때\n에 파괴하엿으며 불태워 버리\n엿다. 현금 서울에서는 한개소\n의 생산기업소도 일하지못한\n다. 광주, 대구 도시들에서도\n생산기업소들이 작업하지못한\n다. 미국놈들이 그 생산기\n업소들의 기계장치 전부를\n일본 공업회사들에 판매하\n엿다.\n이 도시들의 수백천의\n로동자들은 떼를 짛어 혹은\n독립적으로 일자리와 백미와\n주택을 구하려고 도와 군으\n로 떠다니면서 거지의 생활\n을 하여간다.\n남조선은 미증유한 통화\n팽창을 체험하고있다. 1950년\n륙월부터 1952년 정월까지\n류통되는 화페가 9배 가량\n배가되엿다. 다만 작년동안\n에만하여도 남조선에서 식료\n품 가격이 세배나 증가되엿\n는바, 백미값은 네배나 등귀\n되엿다. 공업품 가격도 몇배\n올라갓다. 례하면, 시장에서\n모직물 양복을 구매하려면\n오백천원을 주어야한다. 세\n탁비누 한덩이에는 삼천원식\n이며 식염 한근에는 구백원\n식이다.\n남조선에서 과중한 세납\n과 상품의 높은값과 대중적\n실업은 전염병을 창궐시키엿\n다. 서울에서만하여도 백여"
+    },
+    {
+      "bbox": [
+        871,
+        409,
+        840,
+        4303
+      ],
+      "damage": "Small stray impression before 어 and merging upper strokes in the third block of the phrase after 로소가 on line 15.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦덜?⟧",
+          "offset": 210
+        }
+      ],
+      "text": "천명이 굶주린다. 전라북도\n와 전라남도 및 경상북도에\n서는 온질이 몹시 류행된\n다. 수십천명 사람들이 페병\n으로 신음하고있다.\n특히 1950년 가을에 북\n조선에서 무력간섭자들이 강\n제로 몰아간 조선인들이 어\n려운 형편에 처하여있다. 그\n들은 양천개소의 수용소들\n에서 고통을 당하고 있다.\n철사로 둘러막은 이 수용소\n들내 보잘것없는 오막사리\n들에서 루밀리온명의 남녀\n로소가 어녀⟦덜?⟧고 있다. 사망\n률이 증가된다. 초난시 구역\n에 있는 두개의 수용소들에\n서 수십천명의 조선인들이\n신음하고 있는바, 매월에 수\n백명의 쇠약한자들이 사망\n한다.\n주민들의 재란을 기회삼\n아 투기업하면서 미국 영업\n가들은 리주에이 사령부의\n방조하에서 하등품 상품으로\n써 남조선에 드려쌓고 그를\n고가로 판매하여 높은 리윤\n을 뽑아낸다.\n조선은행, 대한 광산업\n회사, 조선 석탄채취업회사,\n월프람산지 전체를 자기의\n수중에 끌어넣은 미국 공업\n계 및 상업계 영업가들만 남\n조선 밀매 시장에서 투기업\n을 행하는것이 아니다. 한\n주일에 세번식 시장으로 다\n니라는 공식적 허가를 받은\n미국 장병들도 돈벌이하려\n는 욕망의 정신으로 물들\n엇다.\n제팔 미국군단의 장병들\n은 1951년 삼월부터 구월까\n지—륙개월간에 밀매 시장에\n서 열여숫 밀리온 돌라르치의\n낡아빠진 신던 단화, 닙던 저\n구리, 비누, 씨가레트, 발화\n기, 통조림, 이불 및 기타\n물품을 허무한 값으로 팔아\n먹엇다. 조선인들이 제팔 미\n국군단을 강점자들과 도살자\n들의 군대라고만하지않고 상\n업가들과 투기업자들의 군대\n라고 일카르는것이 이상한\n일이 아니다.\n리승만 군대의 상급 직\n위를 찻이한자들도 역시 자\n기의 해외 주인들의 본을 받\n어 음특한 행사, 투기업, 도\n적질, 뇌물받어먹는 짓을 행\n한다. 리승만 도당의 군대 상"
+    },
+    {
+      "bbox": [
+        1715,
+        412,
+        843,
+        4136
+      ],
+      "damage": "Speckled loss at the left of 리 in 관리국 on line 11.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "층 장교들이 국가재정 절취,\n도적질 및 투기업하는 그\n범위는 아주 넓어지엇나니,\n그것은 소위 남조선 „민족회\n의“가 얼마전에, 제이 군단\n사령관 김융근을 수반으로\n한 국가 재정절취자 무리를\n공판한데 대한 보고서를 부\n득이 발표하게 하엿다. 군단\n재무부 부장 온익훈, 남조선\n민족방어성 제삼관리국 제삼\n부장 강숙한 및 기타가 가\n입된 이 도당은 2572밀리온\n원을 국가 금고에서 절취하\n엿으며 군인들의 식료품 130\n똔을 절취하여 밀매 시장에\n서 팔아먹엇다.\n리승만 정부의 재정상\n백가란자가 역시 국가 재정\n절취 범죄에 걸리엿는바,\n그는 금고에서 남선돈 32밀\n리아르드원을 훔치여 그것을\n돌라르로 밖구어 미국은행에\n저금하엿다.\n이렇게 미국 강점자들과\n그들의 사슬에 든 리승만 주\n구들은 조선 인민을 고통에\n밀어넣음으로써 리윤을 얻고\n있다.\n남조선 주민들이 일즉\n들어보지못한 온갓 란고를\n당하고 있는 이때에, 미국독\n점자들이 1950년도 한해동안\n만하더라도 22,4밀리아르드\n돌라르의 순리윤, 환언하면\n제이차 세계전쟁의 일대 „수\n입“ 년도보다 두배이상의\n리윤을 얻엇다는데 대하여\n미국 출판물들이 자랑삼아\n보도하는것은 특히 밉살스러\n운 일이다.\n미국 식민지 략탈자들은\n남조선을 파산의 지경에 이\n르게하엿다. 그들의 목적은\n투쟁에 정향된 조선인들의\n의지를 끊어버리려는것이다.\n그러나 원쑤의 시도는 무익\n한 일이다. 무력간섭자들의\n류혈적 떼로르와 다른 추악\n한 범죄들은 조선 인민의\n분노와 증오심을 강화하며\n조국의 자유와 독립을 위한\n투쟁에서 그들의 용감성을\n굳게한다. 이에 대하여 인\n민군 투사들이 전선에서 분\n발한 수다한 전공이 증시하\n며 이에 대하여 남조선에서\n의 치열한 빨찌산 운동이 증\n시한다."
+    },
+    {
+      "bbox": [
+        1931,
+        4549,
+        449,
+        85
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "byline",
+      "marks": [],
+      "text": "아. 뜨까첸꼬"
+    },
+    {
+      "bbox": [
+        1960,
+        4635,
+        340,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "dateline",
+      "marks": [],
+      "text": "평양, 정월."
+    },
+    {
+      "bbox": [
+        341,
+        4844,
+        1870,
+        100
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국 비행기들은 조선 및 중국 대표단 수송대를 습격"
+    },
+    {
+      "bbox": [
+        13,
+        4984,
+        828,
+        877
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "( 북경, 정월 19일발 ᄯᅡ\n쓰통신). 신화사 특파기자는\n개성으로부터 다음과 같이\n보도하엿다 :\n어제 미국 비행기들은\n우리 대표단의 자동차들을\n폭격사격하엿다. 이것은, 정\n월 17일에 미국 비행기들이\n개성 중립지대를 폭격한 그\n것을 반대하여 우리측이 항\n의를 제출한 그 일혼날에\n또 있은 새 위법행사이다."
+    },
+    {
+      "bbox": [
+        862,
+        4980,
+        826,
+        857
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "정월 18일 16시 40분에\n한보교 다리 근처에서 미국\n비행기들은 평양으로부터 개\n성으로 향하여가는 조선 및\n중국 대표단의, 세대의 자동\n차로 편성된 수송대를 습\n격하엿다. 쌍방의 합의로 달\n성된 협정에 의하여 이 수\n송대는 아침 6시에 평양으\n로부터 출발한것인데 이미\n약정한바에 의하여 이 자동"
+    },
+    {
+      "bbox": [
+        1714,
+        4975,
+        825,
+        857
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "차들의 거ㅊ웅에는 붉은 헌\n거ㅊ으로 씨웟으며 앞에는\n붉은기가 꽂기엇섯다. 미국\n레악찌브 비행기들은 이 수\n송대를 보고서 그우으로 몇\n고패 돌다가 기관총으로와\n라께뜨들로 사격을 행하엿\n다. 그다음에 그들은 맨 앞\n에선 자동차에 폭탄을 나려\n뿌렷다. 조선 및 중국 대표\n단원 두사람이 부상되엿다."
+    },
+    {
+      "bbox": [
+        2987,
+        229,
+        867,
+        96
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "인도에서 국제영화 축전"
+    },
+    {
+      "bbox": [
+        2581,
+        372,
+        821,
+        1244
+      ],
+      "damage": "Second character of line 7 lacks its middle band of ink.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦국?⟧",
+          "offset": 79
+        }
+      ],
+      "text": "인도에서는 인도 정보\n—라지오 통신성에서 조직하\n는 국제 영화축전이 정월\n24일부터 이월 27일까지 진\n행될것이다.\n이 영화축전의 목적은—\n각⟦국?⟧ 민족의 문화, 예술 및 기\n술의 발전과 그것이 영화에\n반영됨과 또는 그 민족의\n생활상 영화 역할의 의의를\n표시하기 위한 무대를 축전\n참가국들에 제공하자는것이다\n이 영화축전에,쏘베트 영\n화계로부터는 쏘련 영화성\n부상 느. 쎄묘노브를 수반으\n로한 영화일꾼 대표단이 참\n가한다.\n쏘베트 영화중으로 인도"
+    },
+    {
+      "bbox": [
+        3428,
+        375,
+        828,
+        1172
+      ],
+      "damage": "Right ends of multiple lines are faint or broken, especially the vowel after 우크라. A dark diagonal streak crosses 출 on the last line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦야?⟧",
+          "offset": 151
+        }
+      ],
+      "text": "영화축전에 제출하게될 필림\n들은 : 예술영화로——„베를린\n함락“, „돈바쓰 탄부들“, „금\n별 훈장 소유자“, 기록영화\n로——„해방된 중국“, „1951\n년 오월 1일“, „쏘베트 ᄯᅡ\n드시끼쓰딴, „모쓰크와 건축\n소들에서“, „쏘베트 우스베\n끼쓰딴“, „번창하는 우크라⟦야?⟧\n나“, „쏘베트 아세르바이드\n산“, „광대 경기장에서“ 및\n기타이다.\n쏘베트 영화일꾼 대표단\n은 영화축전에 참가하기 위\n하여 지난 정월 16일에 비\n행기에 앉아 인도에루 출"
+    },
+    {
+      "bbox": [
+        3430,
+        1547,
+        282,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "발하엿다."
+    },
+    {
+      "bbox": [
+        3893,
+        1547,
+        215,
+        69
+      ],
+      "damage": "The lower part of the right parenthesis is interrupted.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "byline",
+      "marks": [],
+      "text": "( ᄯᅡ쓰 )"
+    },
+    {
+      "bbox": [
+        2900,
+        1718,
+        1005,
+        91
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "headline",
+      "marks": [],
+      "text": "인도 공산당 비서장의 성명"
+    },
+    {
+      "bbox": [
+        2568,
+        1861,
+        825,
+        1366
+      ],
+      "damage": "Small hooks and streaks at the left of the dateline and between the first three lines.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "( 봄베이, 따쓰통신). „네\n이시넬 쓰딴다르드“지 보도에\n의하면 인도 공산당 비서장\n아조이 그호스는 마드라쓰\n에서 출연하면서 성명하기\n를, 진보적 정당들은 뜨라완\n꼬르—꼬친, 마드라쓰, 하이\n데라바드 및 서벤갈리야 주\n등에서의 련립정부를 조직할\n다대한 가능성을 가지고있다\n고하엿다. 공산당은 합의된\n강령에 근거하여, 전체 진보\n적 정당들과 또는 각주 립\n법회의들에서 선거된 개체적\n인사들의 통일전선을 조직하\n기 위하여 반드시 투쟁할것\n이라고하엿다. 그호스는 계속\n하여 다음과 같이 말하엿\n다 : „우리는, 선거에 참가하"
+    },
+    {
+      "bbox": [
+        3416,
+        1862,
+        838,
+        1360
+      ],
+      "damage": "Rightmost stems fade along the outer edge. A dark curved mark runs below 놓.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "는 각 정당들이 다음과 같\n은 조건들로된 최저강령에\n합의하리라고 확신한다 : 즉\n전체 공민자유들을 원만히\n복구시킬것 ; 토지개혁을 실시\n할것 ; 이런 혹은 저런 민족\n어들이 보급된 지역에 근거\n하여 행정구역들을 조직할\n것 ; 로동자들에게 지불하는\n최저임금을 규정할것 ; 직업\n동맹의 권리를 보장하여놓\n을것“.\n그호스는 결론에 말하기\n를, 인도 국민의회당의 여러\n지도자들이 선거에서 실패를\n당한것은 인민이 이 당에서\n실시하는 정책과 방식에 동\n의치않는다는것을 증명하여\n주는것이라고 하엿다."
+    },
+    {
+      "bbox": [
+        2752,
+        3342,
+        1308,
+        99
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "영국 정부에 보낸 예기뻬트 정부의 각서"
+    },
+    {
+      "bbox": [
+        2563,
+        3490,
+        827,
+        920
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "( 까이르, 정월 20일발\n따쓰통신). 정월 19일에 예\n기뻬트 외상은 까이르 주재\n영국 대사관에 각서를 보내\n엇는데 그에 지적하기를 쑤\n에쯔 운하지대내 영국 군대\n는, 예기뻬트 애국자들—주\n로 인민 항쟁 운동 참가자들\n즉 그중 일부는 영국 군대와\n의 무장적 충돌이 생겻을때\n에, 또 그밖의 일부는 그러\n한 충돌에 아모 관계도 없\n이 검거된 여러 애국자들을"
+    },
+    {
+      "bbox": [
+        3410,
+        3489,
+        846,
+        921
+      ],
+      "damage": "Faint punctuation after 지적하기를 and a horizontal streak through the right end of the next line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦,?⟧",
+          "offset": 102
+        }
+      ],
+      "text": "수금하여 두엇다고 하엿다.\n그리고 각서에 또 언급되기\n를 이 수금된자들은, 파시쓰\n트 점령군 수용소들에서 보\n던바와 같은 비인간적 대우\n와 고문을 당한다고 하엿다.\n각서에는 지적하기를⟦,?⟧ 예\n기뻬트 정부는, 이 문제에\n관한 상세한 해설을 기다리\n면서 이러한 강제행동을 반\n대하여 결단적 항의를 제출\n한다고 하엿다."
+    },
+    {
+      "bbox": [
+        2736,
+        4552,
+        1334,
+        98
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "headline",
+      "marks": [],
+      "text": "리완에서 외국 회사 국유화를 위한 운동"
+    },
+    {
+      "bbox": [
+        2565,
+        4695,
+        819,
+        1018
+      ],
+      "damage": "Partial impressions in the gaps after 화함에 and 물지않은.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "(쁘라가, 따쓰통신). 쩰\n레쁘레쓰 통신사는 보도하는\n바 국내 외국회사들을 국유\n화함에 대한 반대파의 제안\n이 국회의 심의에 제출되엿\n다. „아스—사르크“지의 보\n도에 의하면 미국 „뜨란쓰아\n라비엔 빠일라인 꼼빠니“,\n„이라크 뻬뜨롤레움 꼼빠니“,\n베이루트 전기회사 및 기타\n회사들 즉 리완 전체 투자\n액의 93%를 감시하며 또\n따라서 최근 7년간에 세금을\n물지않은 그 회사들을 국유"
+    },
+    {
+      "bbox": [
+        3409,
+        4694,
+        834,
+        1014
+      ],
+      "damage": "Outer edge of the upper lines is faint. Dark notch and trailing line beside the last two lines.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "화하자고 제의하엿다.\n이 회사들을 국유화함에\n대한 제의는 얼마전에 국회\n에서 리완의 재정 및 경제\n형편문제에 관한 분주한 토\n론이 있은후 국회의 심의에\n제출된것이다. 이 토론이 있\n을때에 수다한 대의원들은,\n외국회사들은 세금을 물지않\n어도 그냥 바려두고 백성들\n에게 부과하는 간접세납으\n로 예산안 소비의 80%를\n보상한다고 정부를 비판하\n엿다."
+    },
+    {
+      "bbox": [
+        2748,
+        5752,
+        457,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "byline",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        3580,
+        5750,
+        563,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "byline",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        635,
+        5866,
+        809,
+        65
+      ],
+      "damage": "Broken strokes along the tops of АДРЕС.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства:"
+    },
+    {
+      "bbox": [
+        1450,
+        5851,
+        2251,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "imprint",
+      "marks": [],
+      "text": "г. Кзыл-Орда, ул. Дзержинского, 8. Телефоны: ответредактор—0-84; издательства—0-89."
+    },
+    {
+      "bbox": [
+        131,
+        5942,
+        256,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01417"
+    },
+    {
+      "bbox": [
+        641,
+        5926,
+        1784,
+        72
+      ],
+      "damage": "Some thin strokes in the printing credit are faint and the ф in Казполиграфиздата is ink-filled.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        2639,
+        5920,
+        402,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 174"
+    },
+    {
+      "bbox": [
+        3395,
+        5916,
+        372,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 4650"
+    }
+  ],
+  "sha256": "d129c981e586cda46713a9b3a080ec2e985c07a46df71f617aa9a99ec6343d0a",
+  "source": "lenin_kichi/1952/1952-01-22-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 4271
+}

@@ -1,0 +1,1 @@
+Line 1 has a narrow gap between 신 and the closing curve, much smaller than the word gap after the comma. Line 8 has an angular open ㄴ across the base of 벤.

@@ -4910,6 +4910,40 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r21 · line 50 · ⟦탈?⟧](../viewer/index.html#lenin_kichi-1952-01-22-3/r21/1) `⟦탈?⟧취하는 남조선 농민들의`
 
+## Lenin Kichi · 1952-01-22 · file page 4
+
+**r07** Narrow full-height broken impression between 선 and 인 on line 24. Heavy ink fills the second block of line 37.
+
+- [r07 · line 24 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-22-4/r07/1) `1950년 십이월에 조선⟦?⟧인민군`
+**r08** Small stray impression before 어 and merging upper strokes in the third block of the phrase after 로소가 on line 15.
+
+- [r08 · line 15 · ⟦덜?⟧](../viewer/index.html#lenin_kichi-1952-01-22-4/r08/1) `로소가 어녀⟦덜?⟧고 있다. 사망`
+**r09** Speckled loss at the left of 리 in 관리국 on line 11.
+
+**r17** Second character of line 7 lacks its middle band of ink.
+
+- [r17 · line 7 · ⟦국?⟧](../viewer/index.html#lenin_kichi-1952-01-22-4/r17/1) `각⟦국?⟧ 민족의 문화, 예술 및 기`
+**r18** Right ends of multiple lines are faint or broken, especially the vowel after 우크라. A dark diagonal streak crosses 출 on the last line.
+
+- [r18 · line 9 · ⟦야?⟧](../viewer/index.html#lenin_kichi-1952-01-22-4/r18/1) `끼쓰딴“, „번창하는 우크라⟦야?⟧`
+**r20** The lower part of the right parenthesis is interrupted.
+
+**r22** Small hooks and streaks at the left of the dateline and between the first three lines.
+
+**r23** Rightmost stems fade along the outer edge. A dark curved mark runs below 놓.
+
+**r26** Faint punctuation after 지적하기를 and a horizontal streak through the right end of the next line.
+
+- [r26 · line 7 · ⟦,?⟧](../viewer/index.html#lenin_kichi-1952-01-22-4/r26/1) `각서에는 지적하기를⟦,?⟧ 예`
+**r28** Partial impressions in the gaps after 화함에 and 물지않은.
+
+**r29** Outer edge of the upper lines is faint. Dark notch and trailing line beside the last two lines.
+
+**r32** Broken strokes along the tops of АДРЕС.
+
+**r35** Some thin strokes in the printing credit are faint and the ф in Казполиграфиздата is ink-filled.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

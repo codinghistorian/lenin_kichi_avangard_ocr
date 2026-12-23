@@ -1,0 +1,1 @@
+Line 1 has only a narrow typographic gap before the closing parenthesis. On line 4 the thin ragged vertical patch between 에 and 대 occupies a word space. On line 14 a shallow rectangular impression trails off above the baseline between 은 and 그. Neither has a discernible syllable structure, so both gaps are retained as spaces.
