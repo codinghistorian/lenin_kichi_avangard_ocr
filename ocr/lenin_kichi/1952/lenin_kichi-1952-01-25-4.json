@@ -1,0 +1,911 @@
+{
+  "counts": {
+    "a": 61,
+    "b": 61,
+    "disputed": 17,
+    "final": 61,
+    "nontext": 0,
+    "paired": 61,
+    "tentative": 4,
+    "text": 61
+  },
+  "date": "1952-01-25",
+  "frame": 1,
+  "git_blob": "beb73d78c72f8f8fbf5879cd47414e861560ca8d",
+  "height": 6017,
+  "id": "lenin_kichi-1952-01-25-4",
+  "image": "reviewed/lenin_kichi-1952-01-25-4.png",
+  "image_sha256": "60eda07e6230668d1fe58facabc2917e9da51842ae9d6974aec465ed47241a8d",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        169,
+        77,
+        219,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1618,
+        50,
+        312,
+        81
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2648,
+        38,
+        348,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 19(1971)"
+    },
+    {
+      "bbox": [
+        3605,
+        24,
+        511,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 25일"
+    },
+    {
+      "bbox": [
+        121,
+        231,
+        668,
+        194
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "예기뻬트에서 영국\n군대의 침략적 행위"
+    },
+    {
+      "bbox": [
+        48,
+        433,
+        834,
+        2253
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "body",
+      "marks": [],
+      "text": "(까이르, 정월 22일발\n따쓰통신). 작일에 이쓰마일\n리야 도시 정외에서 예기뻬\n트 주민들과 영국 군대 사이\n에 일어난 그 전투가 그냥\n계속된다.\n어제밤에 발표된 내무\n성의 공보에는, 영국인들이\n미루 수행한 작전행정에서\n영국 군대는 이쓰마일리야에\n서 재판소를 점령하고 전체\n관리들을 그집에서 축출하엿\n다는것이 언급되엿다.\n„알—아흐람“, „알—므쓰\n리“ 신문기자들은 이쓰마일\n리야에서 전하기를, 아라베\n야인들이 거주하는 시구 (市\n區)에 있는 절당으로 십명\n의 영국 병정들이 들어와서\n기도하는자들을 쫓아던젓다\n고 하엿다.\n쑤에쯔운하 지대의 다른\n구역들에서 영국군대가 개시\n한 떼로르 사건을 지적하면\n서 신문들은 쓰기를, 영국인\n들은 이렇게함으로써 쑤에쯔\n운하 지대의 주민들이 떠나\n도록하면서 쑤에쯔운하 지대\n를 점령하고 그를 전부 고\n립시키려고 시도한다고 하\n엿다."
+    },
+    {
+      "bbox": [
+        195,
+        2857,
+        544,
+        211
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "headline",
+      "marks": [],
+      "text": "예기뻬트 인민을\n지 지 하 여"
+    },
+    {
+      "bbox": [
+        59,
+        3089,
+        840,
+        1345
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "(베이루트, 정월 22일발\n따쓰통신). 씨리야의 „알리—\n바“지는 보도하기를,수일전에\n홈쓰 (씨리야)도시에서 시민\n들의 큰 시위운동이 있엇다\n고 하엿다. 시위운동에는 대\n학생들도 역시 많이 참가하\n엿다. 시위운동은, 예기뻬트\n에서 영국인들이 감행하는\n야수적 행위를 반대하는 예\n기뻬트 인민의 투쟁에서 그\n를 지지하는 기호하에서 조\n직되엿덧다. 소집된 연설회에\n서 연사가들은 영국 제국주의\n자들을 반대하는 투쟁에 참\n가하기 위하여 예기뻬트루\n지원병들을 파송할것을 강요\n하엿다."
+    },
+    {
+      "bbox": [
+        86,
+        4572,
+        815,
+        194
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "headline",
+      "marks": [],
+      "text": "이란 정부는 영국대사\n후보를 불승인"
+    },
+    {
+      "bbox": [
+        82,
+        4789,
+        843,
+        1038
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "(쩨게란, 정월 23일발 따\n쓰통신). „에뗄라아트“지 보\n도에 의하면 이란정부는, 세\n뻬르드를 소환하는 그 자리에\n이란주재 영국대사로 로베르\n드 헨끼를 임명함에 대하여\n승인하지 않엇다. 헨끼는 현\n재 부다뻬스트에 있는 영국\n대표이다.\n„에뗄라아트“ 지는 특히\n지적하기를, „이것은 이란정\n부가 지휘적 구라파 국가 대\n사후보를 반대한 첫 일이라“\n고 하엿다."
+    },
+    {
+      "bbox": [
+        1591,
+        184,
+        1964,
+        160
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "일 본 에 서 얀 끼 — 점 령 자 들"
+    },
+    {
+      "bbox": [
+        932,
+        425,
+        1307,
+        943
+      ],
+      "damage": "Uneven ink breaks up the initial after the isolated ㄴ in the first line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦따?⟧",
+          "offset": 2
+        }
+      ],
+      "text": "뻬ㄴ⟦따?⟧곤 전략가들의 침략적 계획에서 일\n본이 어떠한 의의를 가지고 있는가? 일본신문\n„산교 게이자이“지는 이 문제에 대하여 아주\n로골적으로 대답하엿다. 얼마전에 이 신문\n은 쓰기를„일본은 미국 군대공급의 중첨소로\n만될뿐 아니라 작전계획 실시와 군기의 제조\n및 수선을 위한 가장 효과있게 리용되는\n기지들중 하나가 된다“고 하엿다.\n우리가 중국 신문 „제판시바오“에서 취\n해온 일본내 미국 군사거지 배치도는 얀끼\n—점령자들의 손에서 이 나라가 어떻게 침략\n의 쁠라츠다름으로 전환되엿다는것을 직관적으\n로 보여준다."
+    },
+    {
+      "bbox": [
+        3112,
+        490,
+        77,
+        87
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "label",
+      "marks": [],
+      "text": "북"
+    },
+    {
+      "bbox": [
+        2980,
+        567,
+        95,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "label",
+      "marks": [],
+      "text": "해"
+    },
+    {
+      "bbox": [
+        2861,
+        669,
+        85,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "label",
+      "marks": [],
+      "text": "도"
+    },
+    {
+      "bbox": [
+        2667,
+        1237,
+        125,
+        141
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "label",
+      "marks": [],
+      "text": "일"
+    },
+    {
+      "bbox": [
+        2464,
+        1655,
+        92,
+        92
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "label",
+      "marks": [],
+      "text": "본"
+    },
+    {
+      "bbox": [
+        2265,
+        1834,
+        95,
+        86
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "label",
+      "marks": [],
+      "text": "주"
+    },
+    {
+      "bbox": [
+        2565,
+        1877,
+        87,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "label",
+      "marks": [],
+      "text": "동경"
+    },
+    {
+      "bbox": [
+        1770,
+        2240,
+        84,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "label",
+      "marks": [],
+      "text": "사"
+    },
+    {
+      "bbox": [
+        1581,
+        2337,
+        87,
+        90
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "label",
+      "marks": [],
+      "text": "국"
+    },
+    {
+      "bbox": [
+        1356,
+        2394,
+        91,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "label",
+      "marks": [],
+      "text": "구"
+    },
+    {
+      "bbox": [
+        1312,
+        2500,
+        90,
+        87
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "label",
+      "marks": [],
+      "text": "주"
+    },
+    {
+      "bbox": [
+        1829,
+        1578,
+        87,
+        110
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "label",
+      "marks": [],
+      "text": "일"
+    },
+    {
+      "bbox": [
+        1541,
+        1727,
+        119,
+        98
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "label",
+      "marks": [],
+      "text": "본"
+    },
+    {
+      "bbox": [
+        1374,
+        1908,
+        112,
+        94
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "label",
+      "marks": [],
+      "text": "해"
+    },
+    {
+      "bbox": [
+        978,
+        1624,
+        96,
+        290
+      ],
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r27",
+      "kind": "label",
+      "marks": [],
+      "text": "조\n선"
+    },
+    {
+      "bbox": [
+        1127,
+        2095,
+        108,
+        143
+      ],
+      "damage": "The top of the island label runs into the dark grid intersection and parallel sea strokes.",
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r28",
+      "kind": "label",
+      "marks": [
+        {
+          "mark": "⟦대?⟧",
+          "offset": 0
+        }
+      ],
+      "text": "⟦대?⟧\n마\n도"
+    },
+    {
+      "bbox": [
+        3050,
+        1424,
+        101,
+        87
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "label",
+      "marks": [],
+      "text": "태"
+    },
+    {
+      "bbox": [
+        2934,
+        1920,
+        99,
+        103
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "label",
+      "marks": [],
+      "text": "평"
+    },
+    {
+      "bbox": [
+        2470,
+        2350,
+        110,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "label",
+      "marks": [],
+      "text": "양"
+    },
+    {
+      "bbox": [
+        1800,
+        2412,
+        149,
+        121
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "label",
+      "marks": [],
+      "text": "본"
+    },
+    {
+      "bbox": [
+        2886,
+        2067,
+        187,
+        79
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "headline",
+      "marks": [],
+      "text": "범례"
+    },
+    {
+      "bbox": [
+        2862,
+        2148,
+        393,
+        458
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "legend",
+      "marks": [],
+      "text": "주요해군거지\n„경찰후비대“\n주요공군기지\n군사 훈련소\n대 군기제조창\n대 조선창\n대 기유고"
+    },
+    {
+      "bbox": [
+        2778,
+        2648,
+        411,
+        107
+      ],
+      "damage": "Small broken figures in the ratio sit almost against the lower map rule.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "scale",
+      "marks": [
+        {
+          "mark": "⟦9?⟧",
+          "offset": 22
+        }
+      ],
+      "text": "0 50 100 150 200\n1 : 5⟦9?⟧00000"
+    },
+    {
+      "bbox": [
+        1062,
+        2799,
+        2177,
+        165
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "caption",
+      "marks": [],
+      "text": "중국신문 „제판시바오“지에 게재된, 미제국주의자들이 일본을 무장시킴을\n표한 지도."
+    },
+    {
+      "bbox": [
+        916,
+        3107,
+        824,
+        1247
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "body",
+      "marks": [],
+      "text": "지도상에는 힌점라이곤\n거이 없다. 그의 전부가 표기\n와 부호로 가득 찻다. 이 표\n기와 부호는 건축 또는 확\n장되는 비행장과 항구, 조선\n소와 대군용 공장, 병기고와\n군사 훈련소에 대하여 말하\n여준다. 이 표기와 부호는\n미제국주의자들이 일본 싸\n무라이 (무사)들과 동맹하여\n가지고 일본 인민으로하여금\n자주권을 상실케하고 그를\n미국의 육탄으로 변하게하\n며 그의 조국은 우올—쓰뜨\n리트의 군사화된 식민지로\n전환시키려고 도모한다는것\n을 말하여준다."
+    },
+    {
+      "bbox": [
+        925,
+        4359,
+        846,
+        1447
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r38",
+      "kind": "body",
+      "marks": [],
+      "text": "지도의 오른편구석 축척\n위에 부호 목록이 써있다.\n„미제국주의자의 일본 무장\n화“라고 쓴 표기의 아래에는\n주요 군사 목표 소재지들을\n표시하는 부호를 열거하엿는\n데 그 군사 목표는 다음과\n같다 : 주요 해군기지, 경찰\n후비대, 주요 공군기지, 군사\n훈련소, 대군기 제조창, 대조\n선창, 대기유고 (대휘발유 저\n장고).\n일본 지도상에 쓰인 표\n기—이는 미국 점령과 일본\n군국주의 재생과 관련된 도\n시와 주민거류지의 명칭이\n니, 그 도시들과 주민거류지\n들은 동경, 이오꼬쑤까, 오싸\n까, 꼬베, 나가싸끼,나고야,\n하꼬다떼, 야마가따, 오까야"
+    },
+    {
+      "bbox": [
+        1760,
+        3095,
+        815,
+        369
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "body",
+      "marks": [],
+      "text": "마, 싸쎄보 및 기타이다.\n이 지도에서 우리는 외\n국 점령으로 인하여 불행을\n당한 일본 인민의 고통을\n본다."
+    },
+    {
+      "bbox": [
+        2006,
+        3475,
+        309,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "separator",
+      "marks": [],
+      "text": "× × ×"
+    },
+    {
+      "bbox": [
+        1768,
+        3553,
+        824,
+        718
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r41",
+      "kind": "body",
+      "marks": [],
+      "text": "우리가 발표한 지도를\n리용하여 간단히 일본에 려\n행한다고 상상해보자. 군함\n을 표시한 부호가 지도에 나\n타나는것은 드문 일이 아니\n라는것을 쉽게 알수있다. 끼\n오도 쭈씬 통신사의 재료에\n의하면 정부는 일본 대항구\n40개소중에서 오직 5개소만\n을 무역항의 등급에 붙쳣다."
+    },
+    {
+      "bbox": [
+        1780,
+        4271,
+        842,
+        1530
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r42",
+      "kind": "body",
+      "marks": [],
+      "text": "항구중 다수와 그 주위 전\n체 지역은 미국이 차지한것\n이다. 미국 잠수정 대 련합\n대들과 해군 비행대 부대들\n은 일본 대항구 이오꼬쑤까\n에 주둔하고있다. 조선으로\n발송될 군용품은 꼬베에 배\n치되엿다. 미국 제7함대 군\n함들은 싸쎄보에 주둔하고\n있다. 그리고 군함을 표시한\n부호를 일본 지도에 쓴 곧마\n다 미국 기사들은 군사 건물\n을 열성있게 건축하고있다.\n조선소들에서도 역시 작\n업이 끓고있다. 일본 해군이\n재생된다. 건조되는 군함중\n에는 항공모함 두척, 순양함\n두척, 구축함 세척, 잠수정\n여섯척이 있다.\n비행기를 표시한 부호가\n군함표와 성과있게 경쟁하고"
+    },
+    {
+      "bbox": [
+        2605,
+        3088,
+        829,
+        1098
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r43",
+      "kind": "body",
+      "marks": [],
+      "text": "있다. 평화적 주민들게는 일\n본내에 공지가 적게 남는다.\n얀끼들은 례의도 차리지않\n는다. 그들은 벌서 400밀리\n온 평방메뜨르의 지면을 군\n사상 목적으로 증발하엿으며\n3월 31일에 가서는 2억 215밀\n리온 평방메뜨르를 더 증발\n할 작정이다. 북해도 일부\n주민거류지들은 완전히 미국\n공군 기지로 변하엿다. „미\n국은 자기 군대를 일본으로\n부터 철거하지 않을것이다“라\n고 미군 참모장 꼴린쓰 장\n관은 아주 확정히 성명하\n엿다."
+    },
+    {
+      "bbox": [
+        2622,
+        4187,
+        837,
+        887
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r44",
+      "kind": "body",
+      "marks": [],
+      "text": "얀끼—점령자들의 모험\n을 위한 탄육 사태는 어\n떻게 되여가는가? 그에 대하\n여는 지도에 국내 여러 지\n역에서 알룩이는, 경찰 후비\n대를 표시하는 일본 국기와\n군사 훈련소를 표시하는 총\n멘 병사의 체형이 말하여\n준다.\n경찰 후비대는 재생하는\n군대의 핵심이다. 그의 수효\n는 150천명에까지 달한다.\n그는 대포, 땅크 및 기타 군"
+    },
+    {
+      "bbox": [
+        3425,
+        351,
+        850,
+        1932
+      ],
+      "damage": "A diagonal black streak crosses 일본 at the end of line 17. Several rightmost characters below have thin or missing strokes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r45",
+      "kind": "body",
+      "marks": [],
+      "text": "기로 무장되엿다. 일본의 경\n제 독재자인 미국 점령군 고\n문 도드즈는 1952년에 가서\n이 경찰 후비대의 유지비로\n120밀리온원을 지불하라고 명\n령하엿다. 후비대의 „경관“들\n은 무엇에 종사하는가? 거리\n통행 규측 연구에 종사하는것\n은 결코 아니다.\n일본 대 군용공장을 견\n식할것이 남앗는데 알아본즉\n그들은 벌서 항공탄과 자동\n차와 라다르 생산에 착수한\n것이다. 미국 륙군성 이전\n차상 쓰쮸아르트가 지도하는\n미국 „두글라쓰“ 회사의 „조\n사 위원회“가 최근에 일본\n을 방문하엿다. 일본 산업가\n들의 의견에 의하면 속히\n비행기 제조에도 착수할수\n있다한다. 일본 산업에서의\n주요한 지위는 얀끼—점령자\n들이 차지하엿다. 우올—쓰뜨\n리트의 대자본가들은 통례로\n일본 회사의 주권 (株券) 감\n독표를 소유하엿다. „빤—아\n메리껜 에어르 라이쓰“까지\n포함한 여러 주식회사들은\n100%의 주권을 차지하엿다."
+    },
+    {
+      "bbox": [
+        3448,
+        2284,
+        852,
+        1959
+      ],
+      "damage": "Horizontal streaks obscure part of 붙이려는자는 and cross the end of 평화조약 체. The last blocks at the right edge are patchy.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r46",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦자?⟧",
+          "offset": 68
+        }
+      ],
+      "text": "이렇게 려행은 끝난것\n같지만 아직 끝나지않엇다.\n얀끼—점령자들의 압박을 받\n는 일본 인민의 생활에 대\n하여 취미를 붙이려는⟦자?⟧는\n도시와 농촌 거리에 가보아야\n할것이며 평화옹호자들 군중\n대회에 가보아야 할것이다.\n거기에서는 자기 조국의 부\n활과 독립을 위하여 투쟁하\n는 일본 로동계급과 농민과\n인쩰리겐치야의 목소리가 들\n린다. 평화를 위한 투쟁에\n가입되는 정직한 일본 사람\n들의 수효는 점점 증가된\n다. 미국인들이 점령한 도시\n이오꼬쑤까에서 얼마전에 일\n본 진보적 미술가 또씨꼬 아\n까마쭈의 작품 전람회가 열\n리엿섯다. 화가의 작품에는\n미국 제국주의자들의 원자탄\n폭격을 당한 도시 히로씨마\n가 묘사되엿다. 전람회를 방\n문한 사람 3천명은 미국 점\n령자들의 위혁을 불구하고 일\n본과의 전면적 평화조약 체\n결을 요구하며 나라의 재군\n국주의화를 반대하는 격문\n에 서명하엿다."
+    },
+    {
+      "bbox": [
+        3470,
+        4243,
+        840,
+        748
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r47",
+      "kind": "body",
+      "marks": [],
+      "text": "보조금과 직업과 주택을\n요구하는 불구자들이 동경\n한 거리에서 조직한 시위운\n동과 마찬가지로 이오꼬쑤까\n에서 수집된 3천명의 서명\n도 역시 한 에피소드이다. 그\n런데 이러한 에피소드의 수\n는 날이 가면 갈수록 증가\n된다. 평화유지를 위한 투쟁\n에서 일본의 민주력량은 반\n다시 승리를 쟁취할것이다."
+    },
+    {
+      "bbox": [
+        3620,
+        4992,
+        667,
+        77
+      ],
+      "damage": "The closing parenthesis and right side of 재 are faint and interrupted.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r48",
+      "kind": "credit",
+      "marks": [],
+      "text": "(„문예신문“에서 역재)"
+    },
+    {
+      "bbox": [
+        3066,
+        5109,
+        777,
+        97
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r49",
+      "kind": "headline",
+      "marks": [],
+      "text": "쑤 단 에 서 총 파 업"
+    },
+    {
+      "bbox": [
+        2640,
+        5211,
+        828,
+        472
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r50",
+      "kind": "body",
+      "marks": [],
+      "text": "(까이르, 정월 22일발\n따쓰통신). „알—아흐람“신문\n기자는 하르뚜ㅁ에서 전하기\n를, 쑤단 근로자 직업동맹\n련합단체가 조직한, 쑤단 근\n로자들의 삼일간 총파업이\n정월 20일에 시작되엿다고"
+    },
+    {
+      "bbox": [
+        3493,
+        5210,
+        830,
+        471
+      ],
+      "damage": "A dark wedge below 들 in 빠르크들의 trails down toward the last line. Rightmost vertical strokes are faint.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r51",
+      "kind": "body",
+      "marks": [],
+      "text": "하엿다. 파업자들은 임금 인\n상 및 로동주일기간 국한을\n강요한다.\n신문기자가 전하는바에\n의하면 각종 통신, 철도· 자\n동차 및 전차 빠르크들의\n작업을 중지하엿다고 한다."
+    },
+    {
+      "bbox": [
+        2841,
+        5723,
+        460,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r52",
+      "kind": "byline",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        3676,
+        5722,
+        565,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r53",
+      "kind": "byline",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        452,
+        5828,
+        808,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r54",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства:"
+    },
+    {
+      "bbox": [
+        1264,
+        5828,
+        913,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r55",
+      "kind": "imprint",
+      "marks": [],
+      "text": "г. Кзыл-Орда, ул. Дзержинского, 8."
+    },
+    {
+      "bbox": [
+        2225,
+        5824,
+        1290,
+        67
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r56",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Телефоны: ответредактор—0-84; издательства—0-89."
+    },
+    {
+      "bbox": [
+        215,
+        5910,
+        267,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r57",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01419"
+    },
+    {
+      "bbox": [
+        711,
+        5902,
+        541,
+        65
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r58",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10."
+    },
+    {
+      "bbox": [
+        1265,
+        5893,
+        1233,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r59",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Казполиграфиздата при Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        2707,
+        5884,
+        441,
+        65
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r60",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 197"
+    },
+    {
+      "bbox": [
+        3482,
+        5886,
+        378,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r61",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 4650"
+    }
+  ],
+  "sha256": "8f3c8b2bbefe30d90c8c1108b4c3f6df097ef84beb1b8fdeef5e55a7f70e276e",
+  "source": "lenin_kichi/1952/1952-01-25-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 4327
+}

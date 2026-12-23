@@ -1,0 +1,1 @@
+The headline has open spacing between individual blocks and on both sides of the long rule. The widest interval follows 서.

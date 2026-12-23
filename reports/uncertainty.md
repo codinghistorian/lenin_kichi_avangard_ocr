@@ -5355,6 +5355,27 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r30 · line 1 · ⟦수?⟧](../viewer/index.html#lenin_kichi-1952-01-25-3/r30/1) `느. ⟦수?⟧보브`
 
+## Lenin Kichi · 1952-01-25 · file page 4
+
+**r12** Uneven ink breaks up the initial after the isolated ㄴ in the first line.
+
+- [r12 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-01-25-4/r12/1) `뻬ㄴ⟦따?⟧곤 전략가들의 침략적 계획에서 일`
+**r28** The top of the island label runs into the dark grid intersection and parallel sea strokes.
+
+- [r28 · line 1 · ⟦대?⟧](../viewer/index.html#lenin_kichi-1952-01-25-4/r28/1) `⟦대?⟧`
+**r35** Small broken figures in the ratio sit almost against the lower map rule.
+
+- [r35 · line 2 · ⟦9?⟧](../viewer/index.html#lenin_kichi-1952-01-25-4/r35/1) `1 : 5⟦9?⟧00000`
+**r45** A diagonal black streak crosses 일본 at the end of line 17. Several rightmost characters below have thin or missing strokes.
+
+**r46** Horizontal streaks obscure part of 붙이려는자는 and cross the end of 평화조약 체. The last blocks at the right edge are patchy.
+
+- [r46 · line 5 · ⟦자?⟧](../viewer/index.html#lenin_kichi-1952-01-25-4/r46/1) `하여 취미를 붙이려는⟦자?⟧는`
+**r48** The closing parenthesis and right side of 재 are faint and interrupted.
+
+**r51** A dark wedge below 들 in 빠르크들의 trails down toward the last line. Rightmost vertical strokes are faint.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
