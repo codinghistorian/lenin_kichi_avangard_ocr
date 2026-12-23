@@ -1,0 +1,1 @@
+Both date intervals are wider than a digit, especially after 년. Kept two spaces each.

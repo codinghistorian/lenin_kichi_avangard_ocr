@@ -1,0 +1,1 @@
+The underlined words have a full character of white between 원 and 연. Kept two spaces.

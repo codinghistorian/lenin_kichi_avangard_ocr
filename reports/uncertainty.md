@@ -5517,6 +5517,21 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 **r15** Parallel streaks cross 정월분 생산과제를 and a thin line touches 카스공화국.
 
 
+## Lenin Kichi · 1952-01-29 · file page 3
+
+**r01** Dense speckling crosses the first digits of 1952 and thins toward the month.
+
+**r04** Heavy ink merges strokes in the last block after 3.
+
+- [r04 · line 1 · ⟦면?⟧](../viewer/index.html#lenin_kichi-1952-01-29-3/r04/1) `제 3 ⟦면?⟧`
+**r07** Left-edge stippling enters the first several lines. A dark diagonal mark crosses the second block of line 14. A fine diagonal trace crosses 체득 on line 49 and another reaches the area above 외 on line 71.
+
+- [r07 · line 14 · ⟦품?⟧](../viewer/index.html#lenin_kichi-1952-01-29-3/r07/1) `작⟦품?⟧들을 연구하는 우리 인`
+**r08** The central vowel stroke in the first block of the repeated magazine name is indistinct on lines 55 and 56.
+
+- [r08 · line 55 · ⟦볼?⟧](../viewer/index.html#lenin_kichi-1952-01-29-3/r08/1) `판물, 일례로 „⟦볼?⟧세위크“,`
+- [r08 · line 56 · ⟦볼?⟧](../viewer/index.html#lenin_kichi-1952-01-29-3/r08/2) `„젊은 ⟦볼?⟧세위크“등 잡지를 참`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

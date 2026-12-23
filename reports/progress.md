@@ -2,14 +2,14 @@
 
 329 tracked scans across 103 issue dates. 6 scans are in the pilot.
 
-329 source files have released images. 149 of 329 released frames have a current coverage check.
+329 source files have released images. 150 of 329 released frames have a current coverage check.
 
 ## Source coverage
 
 | Newspaper | Year | Files | OCR reviewed | Dates | Dates with page gaps |
 |---|---|---:|---:|---:|---:|
 | Seonbong | 1932 | 68 | 68 | 17 | 0 |
-| Lenin Kichi | 1952 | 235 | 80 | 71 | 30 |
+| Lenin Kichi | 1952 | 235 | 81 | 71 | 30 |
 | Lenin Kichi | 1953 | 26 | 1 | 15 | 13 |
 
 Gaps describe numbers absent from filenames between page 1 and the greater of 4 or the highest supplied page. Actual issue lengths are unverified.
@@ -165,7 +165,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1952-01-27-4 | reviewed | 34 | 34 | 34 | 34 | 12 / 34 | 1 | 1 | 0 |
 | lenin_kichi-1952-01-29-1 | reviewed | 30 | 30 | 30 | 30 | 9 / 30 | 2 | 0 | 0 |
 | lenin_kichi-1952-01-29-2 | reviewed | 26 | 26 | 26 | 26 | 15 / 26 | 4 | 0 | 0 |
-| lenin_kichi-1952-01-29-3 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
+| lenin_kichi-1952-01-29-3 | reviewed | 15 | 15 | 15 | 15 | 10 / 15 | 4 | 0 | 0 |
 | lenin_kichi-1952-01-29-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-01-30-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-01-30-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
@@ -347,7 +347,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1953-07-19-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-09-23-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-11-07-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
-| Total | — | 4653 | 4653 | 4653 | 4653 | 2506 / 4653 | 2053 | 116 | 216 |
+| Total | — | 4668 | 4668 | 4668 | 4668 | 2516 / 4668 | 2057 | 116 | 216 |
 
 Readings differ on 53.9% of paired regions. This measures disagreement, not transcription accuracy.
 
