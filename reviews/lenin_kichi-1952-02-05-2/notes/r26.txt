@@ -1,0 +1,1 @@
+Below the short rule the thin closing parenthesis survives to the right of 속.

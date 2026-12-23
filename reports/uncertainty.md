@@ -5763,6 +5763,37 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r24** Scattered ink between 공 and 아 in column 9 and faint fragments in the gap following 새해를 in column 5. The upright of 와 in 모쓰크와 is broken.
 
 
+## Lenin Kichi · 1952-02-05 · file page 2
+
+**r07** Two fine slanting lines cross the upper and middle strokes of the attribution.
+
+**r09** A horizontal streak cuts the lower parts of 축에 관한 and continues across the gutter. Ink breaks up in the small lower strokes of the machinery names on line 20.
+
+- [r09 · line 20 · ⟦흡?⟧](../viewer/index.html#lenin_kichi-1952-02-05-2/r09/1) `로⟦흡?⟧취기, ⟦뭉?⟧설기, 공률높은`
+- [r09 · line 20 · ⟦뭉?⟧](../viewer/index.html#lenin_kichi-1952-02-05-2/r09/2) `로⟦흡?⟧취기, ⟦뭉?⟧설기, 공률높은`
+**r10** A fine line cuts across 장하엿는바 and runs under 그후. The numeral 1 in 1,2 has a broken stem.
+
+- [r10 · line 15 · ⟦텐?⟧](../viewer/index.html#lenin_kichi-1952-02-05-2/r10/1) `를 열도조절을 자동화한 말⟦텐?⟧`
+- [r10 · line 22 · ⟦침?⟧](../viewer/index.html#lenin_kichi-1952-02-05-2/r10/2) `석, 정선광 및 ⟦침?⟧사의 완성`
+- [r12 · line 8 · ⟦시?⟧](../viewer/index.html#lenin_kichi-1952-02-05-2/r12/1) `의하면 뽀월⟦시?⟧예, 서부 씨베`
+**r14** Thin lines cross the planting and tractor figures, especially 29천대 and 59천 on the same line.
+
+- [r14 · line 2 · ⟦불?⟧](../viewer/index.html#lenin_kichi-1952-02-05-2/r14/1) `해자⟦불?⟧ 및 기타 공예작물`
+- [r14 · line 4 · ⟦피?⟧](../viewer/index.html#lenin_kichi-1952-02-05-2/r14/2) `생초와 당년생초, 사료, ⟦피?⟧근`
+- [r14 · line 63 · ⟦뿔?⟧](../viewer/index.html#lenin_kichi-1952-02-05-2/r14/3) `이나 ⟦뿔?⟧엇다.`
+**r15** Only two small clusters of ink survive between the comma after 쓰 and 호전림. Their identity is unclear.
+
+- [r15 · line 5 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-05-2/r15/1) `쓰, ⟦?⟧호전림조립—기계정유장`
+**r18** A sloping streak intersects the base of 하물취인 and another passes through the fuel comparison ending 3%.
+
+**r19** A thin transverse line touches the top of 1951 in the river transport paragraph.
+
+**r25** The upper right contour of the digit following 4 in the vegetable oil figure is interrupted.
+
+- [r25 · line 1 · ⟦0?⟧](../viewer/index.html#lenin_kichi-1952-02-05-2/r25/1) `10%, 식물성 기름—4⟦0?⟧%, 우`
+**r26** The right parenthesis below the rule is much fainter than the left and broken near the middle.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

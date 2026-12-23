@@ -1,0 +1,2 @@
+The comma in 100,6 is low. L10 shows 화 with the extra vowel below ㅎ.
+Lines 2, 5, 7, 9, 11, 14 show a single fork below the vowel in the past ending (엿, 하엿, 되엿, 하엿, 되엿, 되엿). The paired bottom strokes in 있 are distinct.
