@@ -1,0 +1,587 @@
+{
+  "counts": {
+    "a": 38,
+    "b": 38,
+    "disputed": 18,
+    "final": 38,
+    "nontext": 0,
+    "paired": 38,
+    "spans": 1,
+    "tentative": 3,
+    "text": 38
+  },
+  "date": "1952-01-29",
+  "frame": 1,
+  "git_blob": "549120409656393d85b8f4d738f7e78482c945e7",
+  "height": 4566,
+  "id": "lenin_kichi-1952-01-29-4",
+  "image": "reviewed/lenin_kichi-1952-01-29-4.png",
+  "image_sha256": "e6af1a2d42ef4e5c5e7cedd2c9c826e74889fa77f52d9bd08976358d71b05d63",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        122,
+        57,
+        164,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1210,
+        52,
+        230,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        1980,
+        49,
+        255,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 22(1974)"
+    },
+    {
+      "bbox": [
+        2692,
+        43,
+        388,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 정월 29일"
+    },
+    {
+      "bbox": [
+        1235,
+        166,
+        765,
+        98
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "외 국 에 서"
+    },
+    {
+      "bbox": [
+        105,
+        329,
+        1107,
+        108
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군 총사령부 보도"
+    },
+    {
+      "bbox": [
+        24,
+        492,
+        617,
+        706
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 정월 27일발 따\n쓰통신). 조선 민주주의 인\n민공화국 인민군 총사령부는\n오늘 보도하기를, 인민군 련\n합부대들은 중국 인민지원병\n부대들과의 긴밀한 협동작\n전하에서 각전선을 통하여\n미영 무력간섭자들과 리승만\n군대를 대치하여 방어전을\n행하면서 그들의 인명과 기\n재에 손실을 끼치엿다고 하\n엿다."
+    },
+    {
+      "bbox": [
+        659,
+        484,
+        612,
+        704
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "어제 동부전선 일부 우\n차쓰크들에서 적군은 공중으\n로부터 치열하게 폭격하며\n또는 인민군 방어진지 제일\n선을 포격하면서 공격을 행\n하려고 시도하엿다. 인민\n군 부대들은 적군을 물리치\n면서 그에게 손실을 끼치\n엿다.\n어제 인민군 부대들은\n서해안에서, 해안 거주지를\n포격하려고 시도한 적군의 소\n해선 한척을 침몰시키엿다."
+    },
+    {
+      "bbox": [
+        126,
+        1305,
+        1050,
+        109
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "headline",
+      "marks": [],
+      "text": "예기뻬트에서 게엄령 포고"
+    },
+    {
+      "bbox": [
+        23,
+        1449,
+        621,
+        1269
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "(까이로, 정월 27일발\n따쓰통신). „알—므쓰리“ 및\n„알—아흐람“ 신문들은 대제\n목하에, 국내에 게엄령을 포\n고함에 대하여 예기뻬트의\n총리대신 나하쓰—빠사를 예\n기뻬트의 군사 총독으로 임\n명함에 대하여 보도하엿다.\n출판물의 보도에 의하\n면, 나하쓰—빠사는 어제 저\n녁에 정부의 특별 회의를 소\n집하엿는데 3시동안 계속되엿\n다고 한다. 정부는 전국에 게\n엄령을 포고함에 대한, 나하\n쓰 빠사를 예기뻬트의 군사\n총독으로 임명함에 대한 전\n체 종합대학들과 학교들에\n서 학업을 부정기간 중지할\n데 대한 결정을 채결하엿다.\n내각 회의가 있은후 인\n차 군사 총독 나하쓰—빠사\n는 사회사업상 하썬—빠사를"
+    },
+    {
+      "bbox": [
+        663,
+        1440,
+        615,
+        1273
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "총검열관으로 임명함에 대한\n명령서와 또한 무지르 (도지\n사)들을 군사 도지사로 임명\n할데 대한 명령서 및 까이\n로에서와 그의 부근 가사에\n서. 정월 27일부터 시작하여\n저녁 6시로부터 아츰 6시까\n지 경무시간을 실시할데 대\n한 명령서를 광포하엿다.\n신문들의 보도에 의하면\n알렉싼드리야 도지사는 벌서\n군사 도지사의 책임을 리행\n하면서 시내에서 정월 26일\n부터 게엄상태를 공포함에\n대한, 시위행렬 금지와 회의\n들에 대한 명령서를 광포하\n엿다고 한다.\n신문들은 까이로와 쑤에\n쯔운하 지대에 있은 어제 사\n변들에 대하여 전부 보도하\n지않는다. 수다한 신문들이\n금일 발간되지않엇다. 도시\n는 혼란상태에 처하엿다."
+    },
+    {
+      "bbox": [
+        1356,
+        320,
+        493,
+        194
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "headline",
+      "marks": [],
+      "text": "폴란지야에서\n전세계 평화리사회\n격문 서명수집"
+    },
+    {
+      "bbox": [
+        1294,
+        534,
+        614,
+        330
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "(가아가, 정월 26일발\n따쓰통신). 폴란지야에서, 오\n대강국간 평화조약 체결에\n대한 전세계 평화 리사회의\n격문에 348.541명이 서명\n하엿다."
+    },
+    {
+      "bbox": [
+        1294,
+        963,
+        617,
+        282
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국 주권당국과 서부\n독일 주권당국은 서부\n독일과 독일 민주공화\n국간 상업을 마비시킨다"
+    },
+    {
+      "bbox": [
+        1295,
+        1263,
+        622,
+        1456
+      ],
+      "damage": "Small compressed type between 루 and 보낼 in line 7 has broken strokes at two heights.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦…⟧",
+          "offset": 96
+        }
+      ],
+      "text": "(베를린, 정월 26일발\n따쓰통신). 아데엔 통신사는\n다음과 같이 보도하엿다:\n미국인들의 명령에 의하\n여 서부독일 주권당국은 1952\n년 정월 1일부터 독일 민주\n공화국에루⟦…⟧보낼 상품 허가증\n을 내여주기를 거절하엿다.\n그렇기때문에 독일 민주공화\n국으로부터 서부독일 및 서\n부 베를린에루의 상품용달이\n역시 중지되엿다. 만일 1951\n년 십이월에 독일 민주공화\n국과 서부 독일간 통상의 범\n위가 약 8밀리온 마르크에\n달하엿다면 정월에 와서는\n독일내부 무역이 전부 침체\n상태에 처하엿다. 이 사정은\n서부독일과 서부 베를린에서\n의 실업을 더욱 장성시키\n엿다.\n경험에 의하면 독일내부\n무역의 약 삼분지일이 베를\n린에 배당되는바 독일 내부\n상업중지는 위선 서부 베를\n린에 더욱 영향을 준다."
+    },
+    {
+      "bbox": [
+        504,
+        2757,
+        932,
+        97
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "꼴호스 문화 건설"
+    },
+    {
+      "bbox": [
+        31,
+        2882,
+        618,
+        1526
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "당과 정부의 일상적 련\n념하에서 꼴호스 농촌의 면\n모는 해마다 변하여간다.\n카살리구역 „카사흐쓰딴\n30주년“ 꼴호스는 경리 및\n문화방면에서 해마다 새 성\n과를 건운다. 특히 꼴호스원\n들의 문화수준이 급속히 높\n아간다.\n몇해전까지도 번번하던 이\n곳에는 새 꼴호스 경리중앙\n이 자라낫다. 꼴호스 촌락중\n앙에는 꼴호스 구락부가 번\n듯하게 서있다. 이 구락부는\n꼴호스원들의 자랑거리다.\n구락부는 수령들의 사진\n과, 표어, 그림들로 장식되\n엿다. 구락부 부장 공청동맹원\n뚜르사노브는 꼴호스내 칠년\n제학교 학생들의 힘으로 음\n악연주와 연극을 체계적으\n로 흥행한다.\n구락부내에는 정치, 문예\n및 기타 서적 2000부수가 있\n는 도서실이 있다. 도서실은\n원만하게 설비되엿다. 도서\n실에는 늦은 밤까지 일리츠\n전등이 빛의고 있다."
+    },
+    {
+      "bbox": [
+        669,
+        2877,
+        616,
+        1522
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "꼴호스 도서실은 꼴호스\n원들을 잘 수응한다. 도서실\n주임 수씨뽀브는 서적 선\n택에 대한 꼴호스원들의 요\n구에 주심하며 필요한 책을\n내여주며 또한 여러가지 문\n제에 대하여 그들을 방조\n한다.\n도서실은 독자 근 200명\n을 망라하엿는데 그들중\n공산당원 예르마노브, 예림베\n또브, 세르니야소와 및 기타\n동무들은 열성독자들이다.\n이들은 정치서적만 읽는것이\n아니라 문예서적에 또한 큰\n취미를 부친다. 실례를 들면\n이들은 몇달간에 아우에소\n브의 장편소설 „아바이“, 파\n제예브의 장편소설 „젊은 근\n위대“ 및 여러가지 문예작품\n들을 읽엇다.\n꼴호스원들의 물질적 조\n건이 또한 개선되엿다. 꼴호\n스원 100가호가 새로 건축한\n집에서 산다. 발전소는 꼴호\n스원 가옥에 전기를 주며 또\n제분소는 전력으로 일한다.\n이것은 꼴호스원 녀자들의"
+    },
+    {
+      "bbox": [
+        1304,
+        2880,
+        615,
+        1466
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "가정로력을 수이케하게한다.\n꼴호스의 건축사업을 전\n개하기 위하여 지난해에 꼴\n호스는 벽돌공장을 건축하엿\n다. 지난해에 이 벽돌공장\n에서 벽돌 수백천장을 굽어내\n엿다. 금년도에 꼴호스는 세\n칸짜리 집 50좌를 더 건축\n하기로 한다.\n지난해에 꼴호스는 각종\n작물의 높은수확을 받엇다.\n꼴호스는 곡물납부계획을 기\n한전에 완수하고 계획이상\n곡물 1000여뿌드를 더 납부\n하고 꼴호스원들의 로력일에\n곡물 몇 낄로그람식 분배하\n엿다.\n꼴호스는 세가지 기본\n가축에 관한 축산업 발전계\n획을 실행하엿다.\n지금 꼴호스내에서는 춘\n기파종 준비사업이 활발히\n진행된다. 가닥이 35개, 수\n레 21채, 예초기 28대를 수\n선하엿으며 지방비료 200똔\n과 광물비료 35똔을 운반하"
+    },
+    {
+      "bbox": [
+        1310,
+        4346,
+        124,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "엿다."
+    },
+    {
+      "bbox": [
+        1638,
+        4346,
+        280,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "byline",
+      "marks": [],
+      "text": "—산사꼬브—"
+    },
+    {
+      "bbox": [
+        1998,
+        322,
+        1102,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "뽈샤 인민공화국 헌법초안의 전인민적 심의"
+    },
+    {
+      "bbox": [
+        1928,
+        423,
+        615,
+        810
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "(와르샤와, 정월 27일발\n따쓰통신). 금일 뽈샤 전체\n신문들은 뽈샤 인민공화국\n헌법 초안, 정월 23일에 헌\n법 꼬미씨야 회의에서 진술\n한 대통령 볼레쓸라브 베루\n트의 연설 및 뽈샤 인민공\n화국 헌법초안의 전인민적\n심의에 대한 헌법꼬미씨야\n의 결정을 발표하엿다.\n헌법 꼬미씨야는 헌법초\n안 심의에 열성적으로 참가\n하라고 뽈샤 인민을 호소\n한다.\n결정에는 헌법초안이 발"
+    },
+    {
+      "bbox": [
+        2564,
+        422,
+        626,
+        812
+      ],
+      "damage": "A dark branching mark extends into 참 at the right of line 13.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "포된 그때부터 즉 1952년\n정월 27일부터 사월 6일까지\n에 심의가 계속되리라는것\n이 지적되엿다. 전체 이 기간\n에 공민들은 헌법초안에 관\n한 자기들의 교정 및 의견\n을 제출할수 있다. 헌법꼬미\n씨야 결정의 결론에는, 수다\n한 근로대중은 인민의 의향\n의 진실한 표현으로 되며 뽈\n샤 인민공화국의 기본법으로\n되는 뽈샤 인민공화국 헌법\n초안 심의에 열성적으로 참\n가하리라는 깊은 신념이 표\n현되엿다."
+    },
+    {
+      "bbox": [
+        2194,
+        1299,
+        715,
+        67
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "headline",
+      "marks": [],
+      "text": "볼가리야 근로자들의 성과"
+    },
+    {
+      "bbox": [
+        1954,
+        1358,
+        59,
+        34
+      ],
+      "damage": "The small isolated impression above the Sofia dateline is discontinuous, especially on the right.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "marginal",
+      "marks": [
+        {
+          "mark": "⟦C2?⟧",
+          "offset": 0
+        }
+      ],
+      "text": "⟦C2?⟧"
+    },
+    {
+      "bbox": [
+        1933,
+        1385,
+        616,
+        565
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "(쏘피야, 정월 27일발 따\n통신). 1952년도에 첫재 오년\n계획을 완수하기 위한 투쟁\n은 볼가리야의 전체 공장과\n제조소, 새 건축소들과 농작\n경리—로동조합 및 엠떼쓰들\n에서 광범히 전개된다.\n쁠로브지브시 녀직공들\n은 여러개의 기대를 수응하\n는 작업방식에루 성과있게"
+    },
+    {
+      "bbox": [
+        2569,
+        1380,
+        625,
+        576
+      ],
+      "damage": "The right ends of several lines are lightly printed. A curved streak crosses the last syllable and stop on the bottom line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "넘어간다. 쁠로브지브시 „마리\n짜“ 공장에서는 현재에 88%\n의 직공이 여러개의 기대를\n수응한다. 그들중에서 수다한\n자들이 자기의 오개년 계획\n을 완수하엿다.\n가브릅쓰크 „와씰리 레브\n쓰끼“ 제혁 꼼비나트 꼴렉찌\n브는 정월 생산강령을 기한\n전에 실행하엿으며 재료와\n원료를 수다히 절약하엿다."
+    },
+    {
+      "bbox": [
+        2241,
+        2027,
+        691,
+        98
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "headline",
+      "marks": [],
+      "text": "뚜 니 쓰 사 변"
+    },
+    {
+      "bbox": [
+        1934,
+        2141,
+        621,
+        2165
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "(빠리스, 정월 26일발\n따쓰통신). 신문들은 보도하\n기를, 뚜니쓰내 정세가 계속\n긴장되여간다고 하엿다. 불\n란서 군대, 경찰대 및 헌병\n대는 뚜니쓰 애국자들을 반\n대하는 작전을 강화한다.\n„유마니떼“지는, 매일 뚜\n니쓰로부터 점점 더 드물게\n보도가 온다는것을 강조한\n다. 허지만, 엄격한 검열이\n있음에도 불구하고 새어단니\n는 간단한 재료들은 나라가\n전과같이 게엄령 상태에 처\n하여 있다는것을 확인할 가\n능을 징여준다. 폰두크—드시\n지드 (뚜니쓰시로부터 남쪽으\n루 20낄로메뜨르 허에 놓인)\n시에서 작일 주민들과 경찰대\n사이에 충돌이 있엇다. 많은\n사건들과 시위운동들은 떼불\n바 및 싸할라에서도 역시 일\n어나게 되엿다.\n(빠리스, 정월 27일발\n따쓰통신). „유마니떼—지만\n스“지는 보도하기를, 불란서\n대신의회는 정월 25—26일간\n밤에 소집된 자기의 회의에\n서, 정세가 계속 첨예화하여\n가는 뚜니쓰에서 새 군사방\n책들을 미루 취할것을 채결\n하엿다. 이러한 목적으로 불\n란서 정부는 뚜니쓰루 새 군\n사응원대를 계속 파송한다.\n작일 뚜니쓰 주재 불란\n서 총주찰관 데 오르끌로크가\n베이에게, 뚜니쓰 정부가 국\n제련합기구에 보낸 자기의\n고소문을 도루 찾으라는것을\n강조한 불란서 정부의 각서"
+    },
+    {
+      "bbox": [
+        2575,
+        2141,
+        620,
+        2166
+      ],
+      "damage": "A fine diagonal line from below 쥬아말 crosses the type at the end of line 17. Near the bottom a heavier blot and diagonal streak touch the last block after 레약 and the line below.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦활?⟧",
+          "offset": 241
+        },
+        {
+          "mark": "⟦지?⟧",
+          "offset": 578
+        }
+      ],
+      "text": "를 전교하엿다.\n„유마니떼—지만스“ 지는\n뚜니쓰에서 경찰대의 떼르르\n와 탄압의 희생에 관한 공\n식적 재료들을 렬거하엿다.\n이 재료에 의하면 정월 18일\n부터 24일까지의 기간에 수\n백명의 부상자들을 제외하\n고도 68명의 뚜니쓰 애국자\n가 피살되엿다고 한다. 신문\n들은, 이 공식적 수짜들은\n물론 현저히 인하시킨것이라\n고 지적한다.\n„수르날리—쥬 지만스“지\n는 보도하기를, 작일 불란서\n내각수상실 부총장 쥬아말\n리 및 외무성 총관리 ⟦활?⟧로\n어가 뚜니쓰에 도착하엿는\n바, 그들은 오리올리 및 포\n르가 보낸 서한들을 오뜨끌\n로크에게 전교하엿다고 한\n다. 이 서한들에는, 국내에\n안정을 확립하며 빠리스로부\n터 두명의 뚜니쓰 대신을 소\n환하며 국제련합기구에 보낸\n고소문을 도루 찾는것은 뚜\n쓰니와 불란서 정부들간 협\n상 갱신의 필수조건으로 된다\n는것이 언급되엿다고 한다.\n프란쓰 쁘레쓰 통신사는\n보도하기를, 뚜니쓰의 어떤\n도시들과 촌락들에는 딴크\n들이 집중되엿으며 기계화한\n경찰대와 해군보병대가 순찰\n하며 제사 아우스 련대 (불란\n서 군대내 알시르 부대) 및\n세팔 근위병 련대의 부대들이\n역시 순찰한다고 하엿다.\n„와ㅁ뻬르“란 불란서 레약⟦지?⟧\n브 비행기들은 껠리베 촌락\n을 계속 습격한다."
+    },
+    {
+      "bbox": [
+        2080,
+        4347,
+        346,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "imprint",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        2709,
+        4350,
+        421,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        279,
+        4419,
+        2300,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства: г. Кзыл-Орда, ул. Дзержинского, 8. Телефоны: ответредактор—0-84; издательства—0-89."
+    },
+    {
+      "bbox": [
+        130,
+        4473,
+        192,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01422"
+    },
+    {
+      "bbox": [
+        489,
+        4470,
+        1338,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № .10. Казполиграфиздата при Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        1985,
+        4472,
+        326,
+        47
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 223"
+    },
+    {
+      "bbox": [
+        2567,
+        4472,
+        280,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 4650"
+    }
+  ],
+  "sha256": "1044e9d5ba8db5746d59f5ff7136eed97d6806508b4b07b9732c3ad8df8affd4",
+  "source": "lenin_kichi/1952/1952-01-29-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3210
+}

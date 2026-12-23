@@ -1,0 +1,1 @@
+There is a discrete low dot in the gap between № and the foot of 1, as well as the period after 0. Retained both.

@@ -5532,6 +5532,23 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 - [r08 · line 55 · ⟦볼?⟧](../viewer/index.html#lenin_kichi-1952-01-29-3/r08/1) `판물, 일례로 „⟦볼?⟧세위크“,`
 - [r08 · line 56 · ⟦볼?⟧](../viewer/index.html#lenin_kichi-1952-01-29-3/r08/2) `„젊은 ⟦볼?⟧세위크“등 잡지를 참`
 
+## Lenin Kichi · 1952-01-29 · file page 4
+
+**r15** Small compressed type between 루 and 보낼 in line 7 has broken strokes at two heights.
+
+- [r15 · line 7 · ⟦…⟧](../viewer/index.html#lenin_kichi-1952-01-29-4/r15/1) `공화국에루⟦…⟧보낼 상품 허가증`
+**r24** A dark branching mark extends into 참 at the right of line 13.
+
+**r26** The small isolated impression above the Sofia dateline is discontinuous, especially on the right.
+
+- [r26 · line 1 · ⟦C2?⟧](../viewer/index.html#lenin_kichi-1952-01-29-4/r26/1) `⟦C2?⟧`
+**r28** The right ends of several lines are lightly printed. A curved streak crosses the last syllable and stop on the bottom line.
+
+**r31** A fine diagonal line from below 쥬아말 crosses the type at the end of line 17. Near the bottom a heavier blot and diagonal streak touch the last block after 레약 and the line below.
+
+- [r31 · line 17 · ⟦활?⟧](../viewer/index.html#lenin_kichi-1952-01-29-4/r31/1) `리 및 외무성 총관리 ⟦활?⟧로`
+- [r31 · line 39 · ⟦지?⟧](../viewer/index.html#lenin_kichi-1952-01-29-4/r31/2) `„와ㅁ뻬르“란 불란서 레약⟦지?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
