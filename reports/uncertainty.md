@@ -5636,6 +5636,23 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r20 · line 11 · ⟦1?⟧](../viewer/index.html#lenin_kichi-1952-01-30-3/r20/1) `⟦1?⟧273명, 농민 632명, 상업계`
 
+## Lenin Kichi · 1952-01-30 · file page 4
+
+Irregular dark contours enter from the right below the top rule, beside the divider below the staff byline and beside the lower byline.
+
+**r17** A diagonal black streak crosses the last syllable of 공청동맹 on line 14. Rightmost vertical strokes are intermittently pale, including those in the line below.
+
+**r18** The outer edge of the column has broken ink, particularly on the last syllables of lines 1 and 2 and around the name at the end of line 16.
+
+**r21** The right upright at the end of line 1 is stippled and the right side of the last letter on line 4 is nearly blank. The lower strokes of the syllable after 새 near the end of line 3 are uneven.
+
+- [r21 · line 1 · ⟦듸?⟧](../viewer/index.html#lenin_kichi-1952-01-30-4/r21/1) `쩨렌우샤크구역 아만겔⟦듸?⟧`
+- [r21 · line 3 · ⟦밭?⟧](../viewer/index.html#lenin_kichi-1952-01-30-4/r21/2) `쑤제트바예브 떼센을 새⟦밭?⟧에`
+- [r21 · line 4 · ⟦지?⟧](../viewer/index.html#lenin_kichi-1952-01-30-4/r21/3) `있는 새가리 수직원으로 ⟦지?⟧`
+**r28** One type position after 빠리스 retains a dark upper fragment and a few dots at the foot, with most of the middle missing.
+
+- [r28 · line 1 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-01-30-4/r28/1) `빠리스⟦?⟧시민 : „차라리 집으로 돌아갑시다. 나는 저런`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

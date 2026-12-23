@@ -1,0 +1,7 @@
+sha256 c56d92f530ec5a210178056214d1bea48544a3ca962f89d012c8ad56e1f42e17
+lenin_kichi-1952-01-30-4
+I checked the full page and the uncovered mask at 1800 pixels, then checked the right-edge contours and bottom margin against full-resolution crops. The mask leaves column rules, a waved divider, the short line between the right-column articles, horizontal rules, edge marks and scattered specks. I found no separate marginal type, seal or missing text region.
+
+I checked the four running heads, the spaced headline, and the four columns of the statement in overlapping sections. The first two columns end above the waved rule separating them from the cartoon. The statement continues from 강화조약을 to 체결한때로부터, from 중국인민은 to 지금, and from 정부가 to 세계. I checked both right-column headlines, bodies and dashed bylines. The cartoon contains three US cap inscriptions, one on the upper row and two in the foreground. I checked the cartoon heading, both caption lines, drawing and press credits, Korean and Cyrillic editor lines and the bottom address, telephones, print code, printer, order and circulation.
+
+I compared single and doubled final consonants side by side in 되여있엇다, checked the repeated 월 in 최월룡 and examined the worn right ends of the lower article. Three tentative readings remain in r21. The damaged position between 빠리스 and 시민 in r28 is unreadable. All 37 textual regions are represented. Only the drawing r24 is classified as nontext.
