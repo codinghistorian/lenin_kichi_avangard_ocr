@@ -1,0 +1,4 @@
+11,17,31,35 Single angled final under 여 throughout. On 31 다 runs up to the rule without a stop, unlike 35.
+13 Box over ㄴ in 만, capped angle beside ㅣ in 치 and open ㄴ beside ㅏ in 나.
+15 White interval after 은 exceeds ordinary intraword spacing though smaller than the gap after 그.
+41 Low ㄱ under 바 and a capped circle over ㅟ give 박휘.

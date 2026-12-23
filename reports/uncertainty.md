@@ -5177,6 +5177,25 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r15 · line 13 · ⟦이?⟧](../viewer/index.html#lenin_kichi-1952-01-24-2/r15/1) `는 필수물로되며 자각성⟦이?⟧`
 
+## Lenin Kichi · 1952-01-24 · file page 3
+
+**r08** Dark streaks enter from the left near lines 27–28 and 47–48. A larger granular blot crosses the low quote before 전쟁 on 69 and touches 리 on 70. The first syllables on 73–74 have horizontal smears.
+
+- [r08 · line 7 · ⟦씨?⟧](../viewer/index.html#lenin_kichi-1952-01-24-3/r08/1) `동, 그의 선봉에 서서 로⟦씨?⟧`
+- [r08 · line 39 · ⟦중?⟧](../viewer/index.html#lenin_kichi-1952-01-24-3/r08/2) `의 인육포식적 호소, „⟦중?⟧글`
+- [r08 · line 40 · ⟦“?⟧](../viewer/index.html#lenin_kichi-1952-01-24-3/r08/3) `리(열대지방 삼림속 ⟦“?⟧즌철밭—`
+- [r08 · line 63 · ⟦제?⟧](../viewer/index.html#lenin_kichi-1952-01-24-3/r08/4) `일전⟦제?⟧ 미국 지방신문`
+- [r08 · line 69 · ⟦„?⟧](../viewer/index.html#lenin_kichi-1952-01-24-3/r08/5) `⟦„?⟧전쟁——이것은 미국의 영`
+**r09** The final block of line 2 has joined strokes on the left of the vowel. The rightward tick of 싸 on 57 is detached.
+
+- [r09 · line 2 · ⟦세?⟧](../viewer/index.html#lenin_kichi-1952-01-24-3/r09/1) `리의 경제구조는 하르동안⟦세?⟧`
+**r13** Ink bridges the circle and vowel in the syllable following 끓 on line 3.
+
+- [r13 · line 3 · ⟦여?⟧](../viewer/index.html#lenin_kichi-1952-01-24-3/r13/1) `있으니 이것은 그의 끓⟦여?⟧넘`
+**r14** The right side of 딸 and 페 in the citation on lines 4–5 is faint and fragmented. The first block before 전장 on line 18 has gaps on the right.
+
+- [r14 · line 18 · ⟦투?⟧](../viewer/index.html#lenin_kichi-1952-01-24-3/r14/1) `주의 사상의 ⟦투?⟧전장의 보물`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
