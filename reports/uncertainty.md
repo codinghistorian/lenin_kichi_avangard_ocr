@@ -5297,6 +5297,42 @@ The horizontal streaks extend across gutters and margins. The page is slightly t
 
 - [r20 · line 30 · ⟦형?⟧](../viewer/index.html#lenin_kichi-1952-01-25-1/r20/1) `게 지도하며 그의 사업⟦형?⟧`
 
+## Lenin Kichi · 1952-01-25 · file page 2
+
+**r05** Horizontal streaks cross the upper strokes of the second headline line.
+
+**r07** Several bands cross the left column, especially the baseline of 개선하엿다 and the upper half of the phrase following 결점들을 on line 37.
+
+- [r07 · line 37 · ⟦적나라?⟧](../viewer/index.html#lenin_kichi-1952-01-25-2/r07/1) `업상 결점들을 ⟦적나라?⟧하게`
+**r08** A dense group of lines crosses the tops of 르마 and the following block on line 5. A second band cuts through 같이 near the bottom.
+
+- [r08 · line 5 · ⟦들?⟧](../viewer/index.html#lenin_kichi-1952-01-25-2/r08/1) `르마⟦들?⟧과 전원에서 수행되는`
+**r09** Fine horizontal lines touch the bottom of the title and run through the lower part of the signature.
+
+**r11** Streaks run through the opening place and farm names and through 지난가을에. Ink merges in the seed name before 종자 on line 20.
+
+- [r11 · line 20 · ⟦볍?⟧](../viewer/index.html#lenin_kichi-1952-01-25-2/r11/1) `네르, ⟦볍?⟧종자 154쩬뜨네르,`
+**r14** A band cuts across the sale line containing 19천루블리.
+
+**r15** A thin broken line crosses the signature at the height of the flanking dashes.
+
+**r17** The second digit after 정월 on line 21 is broken into two vertical fragments. Horizontal bands cross the lower part of 과제를 실행하지만.
+
+- [r17 · line 21 · ⟦1?⟧](../viewer/index.html#lenin_kichi-1952-01-25-2/r17/1) `실행하엿으며 정월 2⟦1?⟧일에`
+**r18** Streaks touch the top of 부속품을 and the lower strokes of 자동꼼바 and 상당히 준비.
+
+- [r18 · line 14 · ⟦꿀?⟧](../viewer/index.html#lenin_kichi-1952-01-25-2/r18/1) `인, ⟦꿀?⟧착기, 복잡한 —예초기`
+**r19** A fine line crosses the top of the job title and a broken one runs through the name.
+
+**r20** Two horizontal streaks run through the large geometric headline, including the lower consonants.
+
+**r24** Horizontal scratches run along the base of the first line beginning 1812년.
+
+**r25** A fine streak cuts through the feet of the opening line.
+
+**r26** The first line is crossed by a thin streak. Several rightmost blocks have patchy ink, especially 계 on line 16 and 때 on line 28.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
