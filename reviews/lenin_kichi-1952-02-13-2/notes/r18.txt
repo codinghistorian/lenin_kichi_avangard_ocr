@@ -1,0 +1,1 @@
+The percentages have decimal commas at 70,6 and 70,4. The first range breaks after 2— and the later 2—3번식 stays together.

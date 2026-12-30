@@ -1,0 +1,1 @@
+The headline has a larger interval between 의 and 열 under the short rule.

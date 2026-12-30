@@ -1,0 +1,462 @@
+{
+  "counts": {
+    "a": 28,
+    "b": 28,
+    "disputed": 14,
+    "final": 28,
+    "nontext": 0,
+    "paired": 28,
+    "tentative": 4,
+    "text": 28,
+    "unreadable": 1
+  },
+  "date": "1952-02-13",
+  "frame": 1,
+  "git_blob": "3c28304d0f18a54bde66f6a7ce450ba706a6ccc5",
+  "height": 4518,
+  "id": "lenin_kichi-1952-02-13-2",
+  "image": "reviewed/lenin_kichi-1952-02-13-2.png",
+  "image_sha256": "07a1d131cb4d3d932a94a6a2ac6c8476c8e6636654aef2936dc45ed2515c2e2b",
+  "page": 2,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        160,
+        20,
+        160,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 2 면"
+    },
+    {
+      "bbox": [
+        1170,
+        38,
+        230,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2050,
+        31,
+        256,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 32(1984)"
+    },
+    {
+      "bbox": [
+        2760,
+        27,
+        375,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 이월 13일"
+    },
+    {
+      "bbox": [
+        250,
+        140,
+        940,
+        105
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "파종준비에서 선동원들"
+    },
+    {
+      "bbox": [
+        22,
+        277,
+        646,
+        3221
+      ],
+      "damage": "Heavy ink fills much of the zero in 30. Horizontal bands cut across 세정 and the lower part of 사이메노브.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "body",
+      "marks": [],
+      "text": "카살리구역 „카사흐쓰딴\n30주년“ 꼴호스는 주내 선진\n꼴호스들중 하나이다. 이 꼴\n호스내 꼴호스원들은 파종면\n적을 확대하며 수확고를 높\n이는 일에서 해마다 새 성\n과를 도득한다.\n초급당단체 (비서 오마로\n브 동무)는 춘기파종 깜빠\n너야 준비사업에 꼴호스원\n들을 동원하기 위하여 정치\n적 선동의 각종 형식과 수단\n을 리용한다. 현하 꼴호스에\n서 17명의 선동원들이 사업\n한다. 전체 그들은 공산당원\n및 공청동맹원들중에서의 선\n동사업에 있어 상당한 경험\n을 가지엇고 정치적으로 준\n비된자들로 선발되엿다.\n꼴호스 초급당단체는 새\n농업년도를 성과적으로 진행\n하기 위하여 농구수선, 종자\n세정, 관개망수선 및 기타\n문제에 주목을 돌린다. 꼴호\n스 선동원들은 최근에 대사\n업을 수행하엿다. 선동단 지\n도자는 선동원들의 쎄미나르\n를 자조 소집하며 선동원들\n의 사업을 개별적으로 주심\n히 감시하며 그들의 사업을\n정기적으로 총결하며 담화의\n제재에 대하여 토의한다.\n이 아르쩰리 꼴호스원들\n은 새로 생기는 사변의 경\n과를 항상 밝힌다. 선동원들\n은 꼴호스원들속에서 매일\n담화하며 신문을 랑독하며\n시국형편을 알리어준다. 선\n동원 사이메노브 동무의 담\n화의 제재중에는 조선사변\n에 대한 문제가 있엇다. 그\n는 근자에 조선인민의 영웅\n적 투쟁, 조선 인민의 수령\n김일성 장군, 개성 정전담판\n의 진행 및 그의 연체 원인\n에 대하여 이야기하엿다. 그\n는 이 담화에서 자기 브리\n가다 대원들의 과업에 대하\n여 철저히 말하엿다.\n——쏘베트 국가의 위력\n을 공고히함에 정향된 우리\n각개명의 정직한 로력은 전\n쟁 도발자들에게 타격을 주\n는것이며 전세계상 평화를 보\n전하기 위한 담보로된다——\n이렇게 선동원은 말하엿다.\n최근 2개월간에 선동원\n들은 70여번의 담화를 진\n행 하엿는바, 담화제재중에는"
+    },
+    {
+      "bbox": [
+        663,
+        280,
+        645,
+        3164
+      ],
+      "damage": "Thin parallel streaks cross the wall newspaper passage and the line beginning 치야를.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "„카사흐쓰딴 볼쉐위크 공산\n당 제V차 대회의 결정은 공\n화국내 로력자들의 전투적\n행동강령“, „브. 이. 레닌의\n생애와 혁명사업“, „브. 이.\n레닌은 로력에 대한 공산주\n의적 관계에 대하여“등 문제\n가 있엇다.\n꼴호스 선동원들은 군중\n속에서 비단 정치사업만 수\n행하는것이 아니라 로력에서\n실제로 자체의 모범을 보임\n으로써 전체 꼴호스원들을\n로력적 업적에 궐기시킨다.\n선동원 오라사메여와 (사회\n주의 로력영웅), 예르마하노\n브, 까라바뜨로브 및 기타\n동무들은 항상 일과를 초과\n실행한다.\n선동원들은 정치적 선동\n에서 중요 수단으로되는 벽\n신문을 익숙하게 리용한다.\n벽신문과 „전투삐라“는 미술\n적으로 잘 장식되엿는바,\n그에는 꼴호스원들의 구체적\n과업, 사회주의 경쟁진행 및\n총화, 선진 꼴호스원들의 경\n험, 비판재료들이 상당히 반\n영된다. 최근 이개월간에 5호\n의 벽신문과 8호의 „전투삐\n라“를 발간하엿다.\n선동사업 수준을 제고함\n에 꼴호스내 종람소가 거\n대한 방조를 준다. 그에는\n1000여부의 문예서적과 정치\n서적이 있다. 그는 12종의\n신문과 잡지를 받으며 지난\n십이월부터 지금까지 5차의\n문예야회와 독자들의 꼰페렌\n치야를 진행하엿다.\n경리사업에 정치사업을\n정당히 부합시킨 이것은 당\n단체로하여금 꼴호스 파종준\n비의 성과를 확보하는것이\n엇다. 꼴호스는 정월 20일전\n에 농구들을 완전히 수선하엿\n으며 전체 종자들을 요구되는\n수량대로 세정하여 파종조건\n에 합격시켯다.\n현하 꼴호스원들속에서\n는 관개망 수선에서의 일과\n를 실행 및 초과실행하기 위\n한 사회주의 경쟁이 광범히\n전개된다.\n꼴호스 당단체와 선동단\n은 이 일을 신속히 완수함\n에 전체 꼴호스원들을 동원\n하며 그들의 사회주의 경쟁\n을 전개한다."
+    },
+    {
+      "bbox": [
+        832,
+        3445,
+        330,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "byline",
+      "marks": [],
+      "text": "—따쏘께예브—"
+    },
+    {
+      "bbox": [
+        1645,
+        145,
+        1215,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "headline",
+      "marks": [],
+      "text": "대학 사회과학 교수들의 회의"
+    },
+    {
+      "bbox": [
+        1308,
+        269,
+        634,
+        1712
+      ],
+      "damage": "A horizontal band touches the tops of the blocks in 건설과업 및 실제사업.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "카사흐쓰딴 볼쉐위크 공\n산당 중앙위원회는 공화국\n내 대학 사회과학 교수들\n의 삼개일간 회의를 진행하\n엿다.\n„공화국내 대학들에서의\n사회—경제학 교수 상태 및\n개선책에 대하여“란 문제로\n카사흐쓰딴 볼쉐위크 공산당\n중앙위원회 비서 쑤시꼬브\n므. 아. 동무가 보고하엿다.\n쑤시꼬브 동무는, 공화국\n내 대학들에서의 사회과학 교\n수상태는 일반적으로 원만하\n다고 시인할수없는것이며 이\n에는 아직 신중한 결점들이\n많다고 지적하엿다. 수다한\n대학들에서 강연과 쎄미나르\n의 사상—리론적 수준이 아\n직 낮으며 강연에서 맑쓰—\n레닌주의 리론을 깊이 해석\n치않는 페단이 있다. 맑쓰—\n레닌주의 교수가 공산주의\n건설과업 및 실제사업과 련\n쇄됨이 없이 진행됨을 종종\n볼수있다. 일부 대학들에서\n는 리론상으로 원만히 준비\n되지못한 교수들에게 가장\n중요한 연제에 대한 강연을\n맡긴다.\n대학생들로하여금 맑쓰\n—레닌주의 과학을 학습함"
+    },
+    {
+      "bbox": [
+        1950,
+        257,
+        631,
+        1729
+      ],
+      "damage": "Streaks cross the third and sixth lines and the lower lines about supervision of the chairs.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "에 있어 강연과 함께 쎄미\n나르가 거대한 역할을 리행\n한다. 그렇지만 공화국내 수\n다한 대학들에서 쎄미나르\n진행에 상당한 주목을 돌리\n지않는 결과에 그는 낮은\n사상—리론적 수준에서 종종\n진행된다.\n사회과학 교수의 불원만\n한 상태는 강좌들의 불원만\n한 사업으로도 역시 해석되\n는것이니, 그들은 전련맹 볼\n쉐위크 공산당 력사, 정치경\n제학 및 철학 교수의 수준\n을 향상시키기 위하여 아직\n약하게 투쟁한다. 교수들의\n강연에 참석하며 그다음에\n강좌들에서 그들의 강연에\n대하여 창작적으로 토의하\n는 일을 드물게 실시한다.\n수다한 강좌들이 연제의 예\n비적 토의를 실시치않는다.\n사회과학 교수설정이 불만족\n한 상태에 있는 기본 원인중\n하나는 당단체 및 대학 지도\n자들측으로부터 강좌들의 사\n업을 약하게 감시하는것이다.\n보고에 의하여 20명이\n출연하엿다. 카사흐 의학대\n학 정치경제학 강좌장 말리\n세브 동무는 학위론문을 준\n비하는 사회과학 교수들에"
+    },
+    {
+      "bbox": [
+        2590,
+        255,
+        634,
+        1680
+      ],
+      "damage": "Broken fine strokes in the college name on line 4 and patchy printing at the right of the column.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦침?⟧",
+          "offset": 51
+        }
+      ],
+      "text": "게 방조를 주기 위하여 시내\n에 상담소를 반드시 조직할\n필요에 대하여 의견을 제\n의하엿다. ⟦침?⟧께ㄴ트 공예대학\n맑쓰—레닌주의 강좌장 아부\n바끼로브 동무는 사회과학\n교수인재들의 선발상 부족점\n들에 대하여 말하엿다. 알마\n아따 외국어 연구대학 맑\n쓰—레닌주의 강좌장 빠흐무\n르늬 동무는, 사회과학 강좌\n들은 사회—경제학 새 서적\n들을 잘 보장치못하며 시\n및 주당위원회는 이 문제에\n주목을 약하게 돌린다고 지\n적하엿다. 법률대학 정치경\n제학 강좌장 바람따를로 동\n무, 광산—야금학 연구대학\n맑쓰—레닌주의 강좌장 이싸\n예브 동무 및 기타는 자기\n의 출연에서 강연 및 쎄미\n나르의 질을 향상시킬데 대\n하여 말하엿다.\n회의 참석자들은 사회과\n학 발전상 이. 위. 쓰딸린의\n로작 „맑쓰주의와 어학문제“\n의의, 사회과학 교수방법,\n카사흐쓰딴 볼쉐위크 공산당\n력사의 기본단계, 현계단에\n서의 자본주의 총공황의 첨\n예화와 심각화 및 기타 연\n제에 대한 강연들을 청취하"
+    },
+    {
+      "bbox": [
+        2593,
+        1935,
+        127,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "엿다."
+    },
+    {
+      "bbox": [
+        2905,
+        1935,
+        241,
+        55
+      ],
+      "damage": "The character after 스 has an incomplete left side and detached lower stroke.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦딱?⟧",
+          "offset": 3
+        }
+      ],
+      "text": "(카스⟦딱?⟧그)"
+    },
+    {
+      "bbox": [
+        1718,
+        2040,
+        1025,
+        97
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "headline",
+      "marks": [],
+      "text": "영화일꾼들의 과업"
+    },
+    {
+      "bbox": [
+        1284,
+        2160,
+        638,
+        1672
+      ],
+      "damage": "A fine horizontal line runs through the parenthesized name and 야늬꾸 near the foot.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "쏘베트 영화술은 세계에\n서 가장 선진적이다.\n쏘베트 영화는 자기의 본\n질로 보아 사상이 고상하고\n아주 현실주의적인 예술이다.\n그는 관중들에게 사회주의\n건설의 제재, 쏘련인들의 업\n적 및 공산주의를 위한 그들\n의 헌신적 투쟁을 보여준다.\n쏘베트 영화는 근로대중\n과 청소후진들을 공산주의적\n정신으로 교양하는 중대한\n과업을 수행한다.\n영화일꾼들은 영화에 대\n한 당과 정부의 지시를 실\n행하면서 1951년도에 자기의\n사업을 자못 개선하엿다. 수\n차 소집되엿던, 선진 영화기\n계사들과 구역 영화관리부\n주임들의 협의회에서는 영\n화망 사업개선책을 채택하고\n사회주의 경쟁을 넓이 전개\n한 결과에 1950년도에 비하\n여 량호한 표시점을 도득하\n엿다.\n주내 수다한 구역과 농\n촌 영화일꾼들이 경영계획을\n성과적으로 실행하엿다. 이에\n있어 까르막치구역 영화관리\n부 (주임 알파노브), 야늬꾸\n르간구역 영화관리부 (주임"
+    },
+    {
+      "bbox": [
+        1923,
+        2160,
+        639,
+        1681
+      ],
+      "damage": "Horizontal streaks cross the 12천 line and the line containing 5명이.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "옐찌야로브)의 사업이 우수\n하다. 야늬꾸르간 영화관리\n부는 1951년도에 자기의 사\n업을 정당히 조직한 결과에\n12천 루블리의 순리득을 내\n엇다. 까르막치구역에서는 영\n화기계사 강알문, 네씨쁘바예\n브 및 아기세브 동무들이 경\n영계획을 모범적으로 완수하\n엿다. 상기 구역들에서는 방\n목장 축산업자들을 잘 수응\n하엿다.\n야늬꾸르간구역에서는 방\n목장에서 영화 60번이상을 상\n영하엿는바, 상영전에 전광신\n문, 강연 및 담화들을 조직\n진행함으로써 선진 축산업\n자들의 경험을 넓이 전파하는\n일을 조장하엿다.\n1951년도에 경영계획을\n성과적으로 실행한 선진적\n영화일꾼 5명이 카스공화국\n최고쏘베트의 표상장을 받엇\n으며 야늬—꾸르간구역 영화\n기계사 우라스바예브 동무는\n쏘련 최고쏘베트 상임위원\n회의 정령에 의하여 „로력\n영용“ 메달리를 받엇다. 이외\n에도 두개소의 농촌 영화관\n과 본주 3명의 영화기계사\n가 쏘련 영화성과 전련맹 직"
+    },
+    {
+      "bbox": [
+        2563,
+        2160,
+        641,
+        1580
+      ],
+      "damage": "Several rightmost syllables have thin fragmented strokes. A horizontal line crosses the monthly screening range.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "업동맹 중앙직업동맹 쏘베\n트의 영예표상장을 받엇다.\n그러나 전주를 통하여\n영화 상영계획을 실행하지\n못하엿으며 장성되는 관중의\n요구를 만족시키지못한다. 즉\n총수입계획 70,6%, 상영계\n획 70,4%를 실행하엿다.\n특히 아랄, 잘라가스,\n쩨렌—우샤크, 씨르—다리야,\n치일리 구역들에서 영화상\n영이 아주 불만족하게 진행\n된다.\n아랄구역 영화관리부 (주\n임 사릭바쏘브)는 벌서 2—\n3년채 경영계획을 실행하지\n못한다. 결과에 작년에만하\n여도 국가에 64천루블리의\n빚을 지엇다.\n본주 영화일꾼들은 영화\n로서의 수입을 증가시킴에 대\n한 당과 정부의 결정을 실행\n하면서 주민들을 위한 영화\n수응을 가일층 개선하며 각\n촌락을 매월에 2—3번식 문\n명적으로 수응함으로써 카사\n흐쓰딴 볼쉐위크 공산당 제\n5차 당대회가 영화일꾼들\n앞에 제기한 과업을 성과적\n으로 실행할것이다."
+    },
+    {
+      "bbox": [
+        2744,
+        3740,
+        438,
+        110
+      ],
+      "damage": "The upper line of the credit is crossed by a thin rule and the lower name has patchy verticals.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "byline",
+      "marks": [],
+      "text": "주영화관리국 국장\n누레께세브"
+    },
+    {
+      "bbox": [
+        360,
+        3620,
+        591,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "잘라가스 도서관"
+    },
+    {
+      "bbox": [
+        6,
+        3729,
+        624,
+        766
+      ],
+      "damage": "A hairline crosses the opening line at 잘라가스.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "잘라가스 구역중심처에\n있는 도서관에는 각종 서\n류들이 구비하다.\n도서관 주임 오르마하노\n와 동무는 독자들과 더브러\n군중사업을 넓이 전개한다.\n작년도에 독자회의를 12번\n진행하엿는바 쓰딸린상 계관\n인 작가들의 작품들에 대한\n자미있는 담화가 있엇다.\n년년이 독자수효가 증가\n되는바, 만일 1951년도에 414\n명이엇다면 1952년에 와서는"
+    },
+    {
+      "bbox": [
+        645,
+        3729,
+        620,
+        700
+      ],
+      "damage": "One block between 는 and 마즈막 survives only as fragments. A horizontal line crosses 550명.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 66
+        }
+      ],
+      "text": "550명에 달한다. 또한 서적\n부수가 보충된다.\n독자들중에서 다수가 각\n종 책들을 열독한다. 례하면\n안다꾸로브 동무는 ⟦?⟧마즈막\n량년간에 186권의 각종 서적\n을 읽엇다. „새 생활“ 아르\n쩰리 일꾼 김영순 동무는\n5개월동안에 책 54권을 읽\n엇다.\n이 도서관은 실로 구역\n내에서 문화사업의 중심처로\n되엿다."
+    },
+    {
+      "bbox": [
+        820,
+        4430,
+        410,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "byline",
+      "marks": [],
+      "text": "—브르마감베또브—"
+    },
+    {
+      "bbox": [
+        1794,
+        3867,
+        815,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "대학생들의 열성"
+    },
+    {
+      "bbox": [
+        1277,
+        3946,
+        622,
+        544
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "우리 나라 각처 각종 대\n학에서 공부하는, 딸듸꾸르\n간주 까라딸구역 „원동“ 꼴호\n스원들의 자녀들인 대학생\n들은 금년 동기방학을 기회\n로 삼아 자기들의 향촌 꼴호\n스들에 돌아왓다. 그들은 각\n기 사범대학, 의학대학, 법률\n대학, 카스 국립종합 대학\n및 기타 각종 전문학교에서"
+    },
+    {
+      "bbox": [
+        1916,
+        3948,
+        625,
+        546
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "성력을 다하여 공부하는 유\n망한 장래 인재들이다.\n그들은 향촌에 돌아오던\n첫날부터 꼴호스내 공청동맹\n초급단체와 연예부 사업을\n방조하여 문예야회를 조직하\n고 꼴호스 청년들에게 시\n국형편에 대한것을 소개하\n엿다."
+    },
+    {
+      "bbox": [
+        2558,
+        3965,
+        629,
+        498
+      ],
+      "damage": "Ink drops out around the name before 박 and through the upper right lines about school staff.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦고?⟧",
+          "offset": 22
+        }
+      ],
+      "text": "그들중 법률대학에서 우\n수하게 공부하는 ⟦고?⟧아 박\n알랙싼드라의 처지를 보삺히\n는 꼴호스내 중학교 (교장 박\n미론) 교원일동은 그에게 물\n질적 후원을 주엇다.\n일반 꼴호스원들은 대학\n생들의 열성에 대하여 대단\n히 칭찬하엿다."
+    },
+    {
+      "bbox": [
+        2687,
+        4464,
+        423,
+        54
+      ],
+      "damage": "The last syllable at the bottom of the scan has breaks in its vowel and final consonant.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "byline",
+      "marks": [
+        {
+          "mark": "⟦설?⟧",
+          "offset": 8
+        }
+      ],
+      "text": "우스또베서 정우⟦설?⟧"
+    }
+  ],
+  "sha256": "c68ce124979e2b86286d95aa36813d24f813a71fb4c652cb2db6b6f1a9b3c2ec",
+  "source": "lenin_kichi/1952/1952-02-13-02.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3240
+}

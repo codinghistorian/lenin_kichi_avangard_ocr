@@ -1,0 +1,1 @@
+L5 one open ㄷ precedes ㅏ after 안. Between 는 and 마 a character-width patch has an upper corner and a detached base but no legible middle.

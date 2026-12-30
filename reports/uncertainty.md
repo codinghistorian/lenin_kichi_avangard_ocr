@@ -6136,6 +6136,42 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r32** Thin broken strokes along the right edge affect the ends of lines 9 and 10, especially 배.
 
 
+## Lenin Kichi · 1952-02-13 · file page 2
+
+**r06** Heavy ink fills much of the zero in 30. Horizontal bands cut across 세정 and the lower part of 사이메노브.
+
+**r07** Thin parallel streaks cross the wall newspaper passage and the line beginning 치야를.
+
+**r10** A horizontal band touches the tops of the blocks in 건설과업 및 실제사업.
+
+**r11** Streaks cross the third and sixth lines and the lower lines about supervision of the chairs.
+
+**r12** Broken fine strokes in the college name on line 4 and patchy printing at the right of the column.
+
+- [r12 · line 4 · ⟦침?⟧](../viewer/index.html#lenin_kichi-1952-02-13-2/r12/1) `의하엿다. ⟦침?⟧께ㄴ트 공예대학`
+**r14** The character after 스 has an incomplete left side and detached lower stroke.
+
+- [r14 · line 1 · ⟦딱?⟧](../viewer/index.html#lenin_kichi-1952-02-13-2/r14/1) `(카스⟦딱?⟧그)`
+**r16** A fine horizontal line runs through the parenthesized name and 야늬꾸 near the foot.
+
+**r17** Horizontal streaks cross the 12천 line and the line containing 5명이.
+
+**r18** Several rightmost syllables have thin fragmented strokes. A horizontal line crosses the monthly screening range.
+
+**r19** The upper line of the credit is crossed by a thin rule and the lower name has patchy verticals.
+
+**r21** A hairline crosses the opening line at 잘라가스.
+
+**r22** One block between 는 and 마즈막 survives only as fragments. A horizontal line crosses 550명.
+
+- [r22 · line 5 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-13-2/r22/1) `안다꾸로브 동무는 ⟦?⟧마즈막`
+**r27** Ink drops out around the name before 박 and through the upper right lines about school staff.
+
+- [r27 · line 2 · ⟦고?⟧](../viewer/index.html#lenin_kichi-1952-02-13-2/r27/1) `수하게 공부하는 ⟦고?⟧아 박`
+**r28** The last syllable at the bottom of the scan has breaks in its vowel and final consonant.
+
+- [r28 · line 1 · ⟦설?⟧](../viewer/index.html#lenin_kichi-1952-02-13-2/r28/1) `우스또베서 정우⟦설?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

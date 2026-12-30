@@ -2,14 +2,14 @@
 
 329 tracked scans across 103 issue dates. 6 scans are in the pilot.
 
-329 source files have released images. 183 of 329 released frames have a current coverage check.
+329 source files have released images. 184 of 329 released frames have a current coverage check.
 
 ## Source coverage
 
 | Newspaper | Year | Files | OCR reviewed | Dates | Dates with page gaps |
 |---|---|---:|---:|---:|---:|
 | Seonbong | 1932 | 68 | 68 | 17 | 0 |
-| Lenin Kichi | 1952 | 235 | 114 | 71 | 30 |
+| Lenin Kichi | 1952 | 235 | 115 | 71 | 30 |
 | Lenin Kichi | 1953 | 26 | 1 | 15 | 13 |
 
 Gaps describe numbers absent from filenames between page 1 and the greater of 4 or the highest supplied page. Actual issue lengths are unverified.
@@ -199,7 +199,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1952-02-12-3 | reviewed | 22 | 22 | 22 | 22 | 8 / 22 | 4 | 0 | 0 |
 | lenin_kichi-1952-02-12-4 | reviewed | 32 | 32 | 32 | 32 | 14 / 32 | 6 | 0 | 0 |
 | lenin_kichi-1952-02-13-1 | reviewed | 32 | 32 | 32 | 32 | 16 / 32 | 3 | 1 | 0 |
-| lenin_kichi-1952-02-13-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
+| lenin_kichi-1952-02-13-2 | reviewed | 28 | 28 | 28 | 28 | 14 / 28 | 4 | 1 | 0 |
 | lenin_kichi-1952-02-13-3 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-02-13-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-02-15-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
@@ -347,7 +347,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1953-07-19-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-09-23-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-11-07-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
-| Total | — | 5626 | 5626 | 5626 | 5626 | 2910 / 5626 | 2174 | 126 | 218 |
+| Total | — | 5654 | 5654 | 5654 | 5654 | 2924 / 5654 | 2178 | 127 | 218 |
 
 Readings differ on 51.7% of paired regions. This measures disagreement, not transcription accuracy.
 
