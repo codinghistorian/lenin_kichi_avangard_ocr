@@ -1,0 +1,1 @@
+Date strip has a dot after г and a gap to воскресенье.

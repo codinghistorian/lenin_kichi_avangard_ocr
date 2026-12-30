@@ -1,0 +1,1 @@
+Spaced heading ends with two stacked dots.

@@ -5986,6 +5986,24 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r06** A dark triangular mark reaches into the left of 리 on line 18. A second wedge trails into 년 on line 78. A thin curved streak runs below the first syllable of line 54. The type remains legible.
 
 
+## Lenin Kichi · 1952-02-10 · file page 1
+
+**r15** Dark edge stain beside 기본이다 and thin diagonal streak between 당단체들에서 and 실생활에. A second streak enters beside 주내.
+
+- [r15 · line 33 · ⟦임?⟧](../viewer/index.html#lenin_kichi-1952-02-10-1/r15/1) `의 ⟦임?⟧무는,대중에게 당정책을`
+**r19** A partial upper curve and a few dots survive between 쏘련 and 과학 in the first line. The initial before 찌아나 is unevenly inked.
+
+- [r19 · line 1 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-10-1/r19/1) `사진에는 : 쏘련⟦?⟧ 과학`
+- [r19 · line 5 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-10-1/r19/2) `며 쓰딸린상 계관인 ⟦따?⟧`
+**r20** The first block has a broken slanting left outline beside a square stroke.
+
+- [r20 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-10-1/r20/1) `⟦따?⟧쓰 쁘레쓰클리세.`
+**r25** On the 52명은 line, strokes in the next block are fused above a separated vertical fragment.
+
+- [r25 · line 30 · ⟦석?⟧](../viewer/index.html#lenin_kichi-1952-02-10-1/r25/1) `명은 목자로, 52명은 ⟦석?⟧분씨`
+**r26** Punctuation after 조직원들 is broken. The digits 250 and 40 near the right edge have patchy outlines.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
