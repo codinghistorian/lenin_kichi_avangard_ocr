@@ -6642,6 +6642,24 @@ The baselines slope down to the right. The left margin shows scattered specks an
 
 - [r31 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-23-1/r31/1) `와르샤와 (⟦따?⟧쓰통신). 뽈`
 
+## Lenin Kichi · 1952-02-23 · file page 2
+
+**r06** Parallel horizontal streaks cross 우리 인민은 and the lower strokes of 성과있게. Another pair cuts through the line ending 미래.
+
+**r09** Streaks cross 광범히 and the 공급지 line. Ink is broken in 그렇지만 and 않앗으며 below the opening of the quotation.
+
+**r12** Multiple black lines across 개조되엿으며 touch the vowel and final strokes. Fainter streaks run across 선진 and 국방력.
+
+**r14** A pair of lines intersects 적극적 역할. The last block of 그러나 has a displaced lower vertical. Ink drops out in 략상 near the left edge.
+
+- [r14 · line 14 · ⟦나?⟧](../viewer/index.html#lenin_kichi-1952-02-23-2/r14/1) `그러⟦나?⟧ 제국주의자들의`
+**r15** Several thin lines run through 10차 쓰딸린적 and the lower halves of 파시쓰트 예속으로부터.
+
+**r18** Horizontal lines cross the opening line, 서있다 and 하지않는다. Some right-edge type is faint, especially 혁 in 십월혁.
+
+**r19** The lower box of 꼽 and the right strokes of 서 in the credit are speckled and thin.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
