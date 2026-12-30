@@ -1,0 +1,636 @@
+{
+  "counts": {
+    "a": 41,
+    "b": 41,
+    "disputed": 20,
+    "final": 41,
+    "nontext": 1,
+    "paired": 41,
+    "tentative": 6,
+    "text": 41
+  },
+  "date": "1952-02-22",
+  "frame": 1,
+  "git_blob": "9cc7efa37fa104b51e4e39f2d034a8f0d5dd42b5",
+  "height": 4608,
+  "id": "lenin_kichi-1952-02-22-1",
+  "image": "reviewed/lenin_kichi-1952-02-22-1.png",
+  "image_sha256": "c89397247cc887d765c89ba76067c3d69a64002f8e5b5c02dfc70e213d76c359",
+  "page": 1,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        391,
+        86,
+        771,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계 쁘롤레따리들은 단합하라!"
+    },
+    {
+      "bbox": [
+        74,
+        155,
+        1104,
+        326
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌기치"
+    },
+    {
+      "bbox": [
+        288,
+        485,
+        709,
+        78
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "ЛЕНИН КИЧИ"
+    },
+    {
+      "bbox": [
+        1280,
+        97,
+        265,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "발행 제 15년"
+    },
+    {
+      "bbox": [
+        1264,
+        190,
+        286,
+        350
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 38(1990)\n1952년\n이월 22 일\n금 요 일"
+    },
+    {
+      "bbox": [
+        111,
+        579,
+        663,
+        172
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "imprint",
+      "marks": [],
+      "text": "까사흐쓰딴 공산당(볼) 크슬오\n르다 주위원회 및 시위원회, 로\n력자 대의원 주쏘베트 기관지"
+    },
+    {
+      "bbox": [
+        841,
+        597,
+        705,
+        166
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Орган Кзыл-Ординского обкома,\nгоркома КП(б)К и облсовета депутатов\nтрудящихся"
+    },
+    {
+      "bbox": [
+        101,
+        751,
+        305,
+        46
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "header",
+      "marks": [],
+      "text": "15-й год издания"
+    },
+    {
+      "bbox": [
+        600,
+        763,
+        515,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "header",
+      "marks": [],
+      "text": "22 февраля 1952 г пятница"
+    },
+    {
+      "bbox": [
+        1312,
+        782,
+        226,
+        42
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "header",
+      "marks": [],
+      "text": "цена 20 коп."
+    },
+    {
+      "bbox": [
+        2100,
+        151,
+        650,
+        95
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "오 늘 호 에 는:"
+    },
+    {
+      "bbox": [
+        1655,
+        288,
+        774,
+        382
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "파종을 시작 ; 아크몰린—빠블\n로다르 철도선 부설에서의 가장\n우수한 자들에게 카스공화국 최고쏘\n베트 포상장을 수여 ; 브. 규고 탄생\n150주년에 제하여 (제일면).\n공화국내 관개수 자원을 농업에"
+    },
+    {
+      "bbox": [
+        2447,
+        297,
+        769,
+        378
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "복역케하자 (제이—삼면).\n마하노브,김 크. ——감자 웃부우\n리를 어떻게 준비할가 (제삼면).\n사이긴——확고한 사료바사 창설\n을 위하여 ; 조선 인민군 총사령부\n보도 (제사면)."
+    },
+    {
+      "bbox": [
+        193,
+        870,
+        992,
+        208
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "비료장만 및 운반 속도를\n더 높 이 라"
+    },
+    {
+      "bbox": [
+        38,
+        1080,
+        632,
+        3477
+      ],
+      "damage": "The first block of line 20 below the line ending in 기 has overlapping dark strokes at the base, obscuring the final consonant.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦간?⟧",
+          "offset": 276
+        }
+      ],
+      "text": "주농업 선진자들의 격문\n에 호응궐기된 일반 농업근\n로자들은 금년도 농업의 새\n향상을 위한 사회주의 경쟁\n에 한결같이 가입하면서 완\n전한 준비로써 파종에 나서\n기에 전힘을 다 하고있다.\n일반이 공지하는바, 전파\n종지면에서의 고수확을 위한\n투쟁은 파종준비로부터 시작\n된다. 선진 꼴호스들의 경험\n은, 농작물의 고수확 달성은\n파종과 작물간호에만 달린것\n이 아니라 수확고 향상의 중\n요 요소로되는 비료를 많이\n장만하여 제때에 밭에 충분\n히 시비하는데 달리엿음을 증\n시하엿다.\n지난해에 치일리구역 „기\n⟦간?⟧트“ 꼴호스가 벼의 전 파종\n지면에서 평균 42쎈뜨네르식\n수확하엿고 동 꼴호스의 공\n청동맹—청년브리가다는 벼\n70가의 매가에서 평균 78쎈\n뜨네르식 수확한것이 우연한\n일이 아니다. 이것은, 그들이\n위선 비료의 의의를 깊이 인\n식하고 그것을 충분히 작만\n하여 밭에 실효있게 시비한\n결과에 달성한것이다.\n비료를 실효있게 리용하\n는 꼴호스들의 선진 경험은\n다른 꼴호스들에 있어 반드\n시 큰 교훈으로 되어야할것\n이다.\n그러나 사태는 그러하지\n못하다. 춘기파종 시기가 림\n박하엿음에도 불구하고 주내\n꼴호스들은 비료준비와 그 운\n반에 매우 등한하다. 전 주를\n통하여 본월 20일 현재 지방\n비료준비 계획의 오분지일을\n겨우 실행하엿다. 더욱히 참\n을수없는것은 주내 구역들의\n정거장역에는 천여똔의 광물\n비료가 쌓이어 있으나 꼴\n호스들은 그것을 전혀 실어\n가지않은 그것이다.\n춘기전원작업에 선참 나\n선 야니꾸르간구역에서는 지\n방비료 14천똔 대신에 겨우\n6천똔을 장만하엿다. 그러나\n그것도 아직 전원에 다 운\n반하지못하엿다. 그뿐만 아니\n라 현재 구역 정거장역에는\n250똔의 광물비료가 쌓이어\n있으나 꼴호스들은 운반력이\n불족하다는 구실하에서 광물\n비료 한똔도 실어가지않엇다.\n그렇지만 구역농업부 지도자\n들은 이것을 도외시하고있다.\n잘라가스구역도 이런 형편\n에 있다. 구역농업부(부장 베\n르다울레또브, 농업기사장 김\n알렉싼드르 동무)가 구역내\n꼴호스들의 비료장만과 운반"
+    },
+    {
+      "bbox": [
+        678,
+        1089,
+        626,
+        3468
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "에 전혀 무관심한 태도를 취\n한 때문에 이 구역은 주내\n에서 제일 뒤떠러지고 있다.\n구역내 꼴호스들은 광물비료\n를 구매하기 위하여 국가에\n서 대차를 받엇으나 그것을\n리용치않는다.\n춘기파종전에 비료장만과\n그 운반을 완수하라는 상부\n기관의 지시가 수차 있엇음\n에도 불구하고 주내 일부 구\n역 꼴호스 지도자들은 아직\n앞날이 있으니 그일을 천천\n히 하여도 무방하다는 해롭은\n경향을 가지고있다. 이것은\n야니꾸르간구역 „붉은 별“ 꼴\n호스, 치일리구역 „선봉“ 꼴\n호스, 잘라가스구역 깔리닌\n꼴호스들에서 볼수있는것이\n다. 상기 꼴호스들에서는 상\n금까지도 비료장만 계획을\n실행치못하엿을뿐더러 전원에\n비료를 운반하는 일을 대단\n나쁘게 조직하엿다.\n농작물의 수확고 향상을\n위한 투쟁은 비료를 각방으\n로 리용할것을 요한다. 꼴호\n스 집행부들은 구역농업부\n농업기사와 엠떼쓰들의 방조\n하에서 파종지단에 시비할 지\n방비료와 광물비료 운반 수\n량을 할흐밧비 정하는동시\n에 농작브리가다들로 하여금\n어느 지단에 어떤 비료 얼\n마가량을 시비하여야 할것을\n정확히 알게할것이다.\n값진 비료를 많이 준비\n하는것만 중요한것이 아니라\n그것을 제때에 밭으로 실어\n내는것이 중요하다. 이에 있\n어 선진 꼴호스들의 사업조\n직을 본받아야 할것이다. 각\n개 꼴호스 농작브리가다에서\n비료운반을 위한 고정적 꼴\n호스원 그루빠를 지정하고\n그들에게 역축과 운반수단을\n고착시킴으로써 비료운반을\n할흐밧비 완수하여야 할것\n이다.\n춘기전원작업 시기는 수\n확고 향상을 위한 투쟁에서\n의 결정적 시기다. 그러므로\n지방 당단체, 쏘베트 및 농업\n기관들은 일상적 감시와 지\n도를 높임으로써 꼴호스들의\n비료장만과 운반과제 실행을\n절대 보장할것이다.\n목하 꼴호스 농촌에서는\n춘기파종의 성과적 준비를\n위한, 금년도 농작물의 고수\n확을 위한 사회주의 경쟁이\n날로 넓어진다. 고수확 달성\n의 요소로되는 비료를 많이\n장만하여 리용함은 농작물의\n고수확을 의미하는것이다. 비\n료리용에 대한 선진 경험은\n반드시 꼴호스들의 자금으로\n되어야 할것이다."
+    },
+    {
+      "bbox": [
+        1385,
+        893,
+        520,
+        113
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "파종을 시작"
+    },
+    {
+      "bbox": [
+        1330,
+        1016,
+        615,
+        523
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "야니꾸르간구역 산지구역\n꼴호스들에서는 조기작물 파\n종을 시작하엿다.\n„베르릭크“, „께네쓰“,워\n로실로브등 꼴호스들이 선참\n파종을 시작하엿다.\n„께네쓰“ 꼴호스의 싸\n듸ㄴ듸꼬브 브리가다는 벌서\n채밀 200겍따르를 심엇다."
+    },
+    {
+      "bbox": [
+        1424,
+        1539,
+        500,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "byline",
+      "marks": [],
+      "text": "(본사기자의 전화통신)"
+    },
+    {
+      "bbox": [
+        1325,
+        1707,
+        615,
+        363
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "아크몰린—빠블로다\n르 철도선 부설에서의\n가장 우수한 자들에게\n카스공화국 최고쏘베트\n포상장을 수여"
+    },
+    {
+      "bbox": [
+        1318,
+        2094,
+        617,
+        1560
+      ],
+      "damage": "The vowel strokes in the penultimate block of 알렉⟦쎄?⟧이 on line 19 are interrupted by white gaps.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦쎄?⟧",
+          "offset": 288
+        }
+      ],
+      "text": "아크몰린쓰크—빠블로다\n르 철도선 부설이 준공됨과\n련쇄하여 카스공화국 최고쏘\n베트 상임위원회는 철도선 부\n설공사에서 고상한 생산적 표\n시점을 달성한 가장 우수한\n자 여러 사람들에게 최고쏘베\n트의 포상장을 수여하엿다.\n포상장을 받은자들중에\n는: 기관차 운전수 아야스바\n예브 달리지, 제137호 복구렬\n차 궤도부설대 타정수 보이\n친쓰끼 레브 미하일로위츠,\n제삼호 건축우차쓰크 기사장\n가시소브 야꾸브 이스마일로\n위츠, 제1/7호 궤도 부설렬차\n정치부장 수마따예브 누르께\n이, 제9—А호 기계공대 자동\n차 운전수 꼬뜨낀 알렉⟦쎄?⟧이\n구쓰따로위츠, 제137호 복구\n렬차 궤도선 로동자 싸를리\n바예브 꾸르반 아브둘라호위\n츠, 림시개통 제이부 굴착기\n브리가지르—쏘꾸르 야꼬브\n미하일로위츠 및 기타 여러\n사람들이 있다.\n포상장 받은 사람들은 모"
+    },
+    {
+      "bbox": [
+        1318,
+        3654,
+        302,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "도 98명이다."
+    },
+    {
+      "bbox": [
+        1664,
+        3654,
+        250,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "byline",
+      "marks": [],
+      "text": "(카스따그)"
+    },
+    {
+      "bbox": [
+        2156,
+        905,
+        842,
+        80
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "브. 규고 탄생 150주년에 제하여"
+    },
+    {
+      "bbox": [
+        1965,
+        991,
+        617,
+        758
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "(트빌리씨, 이월 19일발\n따쓰통신). 그루시야 사회계\n는 불란서의 위대한 문사 윅\n또르 규고 탄생 150주년 기념\n을 광범히 준비하고 있다.\n쏘베트 주권이 수립된 이\n후로 그루시야에서 윅또르\n규고의 작품들이 대량적 부\n수로 출판되엿다. 그 작품들\n중 몇가지는 벌서 여러 판\n채 발행되엿다.\n윅또르 규고 탄생 150주\n년을 기념하기 위하여 트빌"
+    },
+    {
+      "bbox": [
+        2596,
+        995,
+        620,
+        755
+      ],
+      "damage": "Ink thins toward the right ends of the lines, especially in 세계문화에 and 의의에.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "리씨 시내 이. 위. 쓰딸린 국\n립대학에서는 문학부 외국문\n학 강좌 회집이 있을것이며\n거기에서, 문사의 생애 및 창\n작에 대하여와 세계문화에\n공헌한 그의 유전의 의의에\n대한 보고를 청취하게 될것\n이다. 대학내에는 그루시야\n어, 로어 및 불란서어로 출\n판된 규고의 작품 전람회가\n조직된다. 트빌리씨 외국어\n사범대학에서는 위대한 문사\n를 기념하는 학자의회 회의\n가 진행된다."
+    },
+    {
+      "bbox": [
+        2304,
+        1771,
+        576,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "headline",
+      "marks": [],
+      "text": "제화공들의 성과"
+    },
+    {
+      "bbox": [
+        1959,
+        1853,
+        616,
+        611
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "크슬오르다 제화공장 꼴\n렉찌브는 1952년 정월 생\n산과제 105%를 실행하엿는\n바 수천 루블리치의 원료와\n재정을 절약하엿다.\n재봉쩨흐는 일개월 재정\n계획을 현저히 초과실행하엿\n는바 수십천 루블리치의 재\n료를 절약하엿다. 제화공 꾸\n하르추크 동무는 과제 250컬\n대신에 700여컬의 신발을 제"
+    },
+    {
+      "bbox": [
+        2595,
+        1856,
+        621,
+        555
+      ],
+      "damage": "Extra ink crosses the middle digit of 200 after 189— and the last oval is broken along its sides.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "조한다. 공청동맹원 유나세브\n유리, 르세이낀 아나똘리등\n동무들은 월간 과제 189—200\n%식 실행한다.\n준비 쩨흐는 그라피크\n대로 작업한다. 준비쩨흐의\n로동자 강 따찌야나, 시까예\n와 끌라와 동무들은 매일 과\n제 300—350%식 실행한다.\n재단쩨흐도 훌륭한 표시\n점을 도득하엿다."
+    },
+    {
+      "bbox": [
+        2789,
+        2411,
+        376,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "byline",
+      "marks": [],
+      "text": "—쁘. 이와노브—"
+    },
+    {
+      "bbox": [
+        2192,
+        2518,
+        744,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "headline",
+      "marks": [],
+      "text": "춘기 전원작업에 준비되엿다"
+    },
+    {
+      "bbox": [
+        1953,
+        2599,
+        617,
+        602
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "까라께트께ㄴ 엠떼쓰내\n카사흐 공화국 최고쏘베트 대\n의원 싸히바이 깔리바예브가\n지도하는 뜨락또르 브리가다\n는 춘기전원작업에 완전히\n준비되엿다.\n지난해에 년간 뜨락또르\n작업계획 190—200%식 실행\n한 브리가다내 우수한 뜨락\n또리쓰트 아흐메또브, 김태선\n및 압둘라예브 동무들은 다"
+    },
+    {
+      "bbox": [
+        2588,
+        2602,
+        628,
+        540
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "년간 경험에 의하여 위선\n뜨락또르들을 질적으로 수선\n하고야만 전원작업을 질적으\n로 행할수있음을 타산하여\n각종 기계들을 수선한후 그의\n부분들을 자세히 검열한다.\n브리가다는 뜨락또르 5\n대, 가닥이, 파종기, 끌쩌와\n또르 및 기타 농기들을 다\n수선하엿다."
+    },
+    {
+      "bbox": [
+        2714,
+        3142,
+        418,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "byline",
+      "marks": [],
+      "text": "—쁘르마감베또브—"
+    },
+    {
+      "bbox": [
+        2213,
+        3253,
+        657,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "headline",
+      "marks": [],
+      "text": "구역 농업선진자들의 회의"
+    },
+    {
+      "bbox": [
+        1952,
+        3327,
+        614,
+        383
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "body",
+      "marks": [],
+      "text": "1952년 이월 20일에 치\n일리구역에서 농업선진자들의\n회의가 진행되엿다.\n농업 선진자 회의에서는\n„1951년 농업년도 총화와\n1952년도 농업계획 실행 과\n업“에 대한 문제를 토의하"
+    },
+    {
+      "bbox": [
+        2584,
+        3327,
+        616,
+        329
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "body",
+      "marks": [],
+      "text": "엿다.\n회의에서 농업선진자들\n은 새 의무를 자담하고 구\n역내 꼴호스원들과 엠떼쓰\n일군들에게 보내는 경고문을\n통과한후 쓰딸린 동무에게 봉\n정하는 편지를 만장일치로 통"
+    },
+    {
+      "bbox": [
+        2584,
+        3656,
+        216,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r38",
+      "kind": "body",
+      "marks": [],
+      "text": "과하엿다."
+    },
+    {
+      "bbox": [
+        2870,
+        3656,
+        284,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "byline",
+      "marks": [],
+      "text": "—본사기자—"
+    },
+    {
+      "bbox": [
+        2532,
+        3783,
+        655,
+        776
+      ],
+      "damage": "Broken strokes affect the third block after 내에는, both occurrences of the surname after 리지야 and the middle vowel of the name at the foot of column nine.",
+      "direction": "vertical-rl",
+      "disputed": true,
+      "id": "r41",
+      "kind": "caption",
+      "marks": [
+        {
+          "mark": "⟦란?⟧",
+          "offset": 26
+        },
+        {
+          "mark": "⟦찌?⟧",
+          "offset": 55
+        },
+        {
+          "mark": "⟦려?⟧",
+          "offset": 157
+        },
+        {
+          "mark": "⟦찌?⟧",
+          "offset": 175
+        }
+      ],
+      "text": "레닌그라드. 방적—직조공장\n《로동자》내에는 푸르⟦란?⟧ 방적—직조\n공장 제二호의 쓰따하늡까 리지야\n⟦찌?⟧갈름쓰까야의 방식이 넓이 전파된\n다. 제이호 쩨흐내 녀직공 七二명\n은 유명한 혁신자의 방식으로 일하\n여 갈구리로 실감는 작업시간을 퍽\n축소시키엿다.\n사진에는—쩨흐 교관 브. 그⟦려?⟧우\n세와가 혁신자 리지야 ⟦찌?⟧갈름쓰까야\n의 방식을 젊은 로동녀자들에게 이야\n기하여주는 광경."
+    },
+    {
+      "bbox": [
+        2477,
+        3835,
+        54,
+        532
+      ],
+      "direction": "vertical-rl",
+      "disputed": false,
+      "id": "r42",
+      "kind": "byline",
+      "marks": [],
+      "text": "사진수 쁘. 페도또브."
+    }
+  ],
+  "sha256": "ff4ccfe2995f51454b817c049302b540d8b05adc5fd14b1e87afeaedbaf2092c",
+  "source": "lenin_kichi/1952/1952-02-22-01.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3216
+}

@@ -6543,6 +6543,25 @@ The baselines slope down to the right. The left margin shows scattered specks an
 
 - [r27 · line 8 · ⟦쎈?⟧](../viewer/index.html#lenin_kichi-1952-02-20-3/r27/1) `점 판매원 싸르⟦쎈?⟧바예브 동`
 
+## Lenin Kichi · 1952-02-22 · file page 1
+
+**r15** The first block of line 20 below the line ending in 기 has overlapping dark strokes at the base, obscuring the final consonant.
+
+- [r15 · line 20 · ⟦간?⟧](../viewer/index.html#lenin_kichi-1952-02-22-1/r15/1) `⟦간?⟧트“ 꼴호스가 벼의 전 파종`
+**r21** The vowel strokes in the penultimate block of 알렉⟦쎄?⟧이 on line 19 are interrupted by white gaps.
+
+- [r21 · line 19 · ⟦쎄?⟧](../viewer/index.html#lenin_kichi-1952-02-22-1/r21/1) `차 운전수 꼬뜨낀 알렉⟦쎄?⟧이`
+**r26** Ink thins toward the right ends of the lines, especially in 세계문화에 and 의의에.
+
+**r29** Extra ink crosses the middle digit of 200 after 189— and the last oval is broken along its sides.
+
+**r41** Broken strokes affect the third block after 내에는, both occurrences of the surname after 리지야 and the middle vowel of the name at the foot of column nine.
+
+- [r41 · line 2 · ⟦란?⟧](../viewer/index.html#lenin_kichi-1952-02-22-1/r41/1) `《로동자》내에는 푸르⟦란?⟧ 방적—직조`
+- [r41 · line 4 · ⟦찌?⟧](../viewer/index.html#lenin_kichi-1952-02-22-1/r41/2) `⟦찌?⟧갈름쓰까야의 방식이 넓이 전파된`
+- [r41 · line 9 · ⟦려?⟧](../viewer/index.html#lenin_kichi-1952-02-22-1/r41/3) `사진에는—쩨흐 교관 브. 그⟦려?⟧우`
+- [r41 · line 10 · ⟦찌?⟧](../viewer/index.html#lenin_kichi-1952-02-22-1/r41/4) `세와가 혁신자 리지야 ⟦찌?⟧갈름쓰까야`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
