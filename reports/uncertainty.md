@@ -6172,6 +6172,23 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r28 · line 1 · ⟦설?⟧](../viewer/index.html#lenin_kichi-1952-02-13-2/r28/1) `우스또베서 정우⟦설?⟧`
 
+## Lenin Kichi · 1952-02-13 · file page 3
+
+**r06** Speckling along the left edge intensifies into a black wedge across the start of line 16 and the top of 불 on 17. A thin diagonal streak crosses the first two blocks of line 32. Smaller scratches touch 148 and 아있다 near the bottom.
+
+- [r06 · line 2 · ⟦려?⟧](../viewer/index.html#lenin_kichi-1952-02-13-3/r06/1) `올라가는 오⟦려?⟧조리 꼬부러진`
+- [r06 · line 16 · ⟦로?⟧](../viewer/index.html#lenin_kichi-1952-02-13-3/r06/2) `⟦로?⟧메뜨르나되는데서 엄청난`
+- [r06 · line 32 · ⟦빛여?⟧](../viewer/index.html#lenin_kichi-1952-02-13-3/r06/3) `⟦빛여?⟧준다.`
+- [r06 · line 34 · ⟦아?⟧](../viewer/index.html#lenin_kichi-1952-02-13-3/r06/4) `람들⟦아?⟧ 잠드려있는때에 홍동`
+- [r06 · line 60 · ⟦벼발?⟧](../viewer/index.html#lenin_kichi-1952-02-13-3/r06/5) `둥지둥 ⟦벼발?⟧사이로 오는 한`
+**r07** A mottled vertical patch interrupts the gap before 자녀 on line 38.
+
+- [r07 · line 23 · ⟦문?⟧](../viewer/index.html#lenin_kichi-1952-02-13-3/r07/1) `땅에 파놓은 ⟦문?⟧엄곁에 서고`
+- [r11 · line 16 · ⟦비?⟧](../viewer/index.html#lenin_kichi-1952-02-13-3/r11/1) `화강석 바위를 들⟦비?⟧여만든 통`
+- [r11 · line 25 · ⟦프?⟧](../viewer/index.html#lenin_kichi-1952-02-13-3/r11/2) `나무서⟦프?⟧을 걷어깔고 크다란`
+**r12** A fine horizontal trace extends from 딱 toward 명 on line 25. Some rightmost strokes are faint, including the end of line 68.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
