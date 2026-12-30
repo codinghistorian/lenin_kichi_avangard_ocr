@@ -6756,6 +6756,24 @@ The baselines slope down to the right. The left margin shows scattered specks an
 **r24** A thin dark streak trails from the right edge of 대 on line 13 to the page edge.
 
 
+## Lenin Kichi · 1952-02-26 · file page 3
+
+**r06** A black wedge from the left edge crosses the opening block of line 17. Another streak crosses the start of 소지식을 on line 33.
+
+- [r06 · line 17 · ⟦결?⟧](../viewer/index.html#lenin_kichi-1952-02-26-3/r06/1) `⟦결?⟧될것이며 동시에 봉건—바`
+**r07** The right stem of the block before 무실행 on line 12 breaks into short disconnected patches.
+
+- [r07 · line 12 · ⟦의?⟧](../viewer/index.html#lenin_kichi-1952-02-26-3/r07/1) `의에서는 사회주의 ⟦의?⟧무실행`
+**r11** A dark streak cuts through 화 before 와 1952년도. A second pointed mark reaches the space between 계획 and 제혁공장 near the foot.
+
+**r16** One type-sized patch between 과 and the low opening quotation marks on line 1 has only scattered horizontal traces.
+
+- [r16 · line 1 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-26-3/r16/1) `꼬쓰뜨로마 농업대학의 대학생들과⟦?⟧ „까라와예`
+**r19** Ink joins the vowel and final of the block following 몇 on line 10. The last initial on line 24 is open at the sides.
+
+- [r19 · line 10 · ⟦훌?⟧](../viewer/index.html#lenin_kichi-1952-02-26-3/r19/1) `제 몇⟦훌?⟧후이면 춘기전원 작`
+- [r19 · line 24 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-02-26-3/r19/2) `꼴호스의 농기들을 제때⟦에?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
