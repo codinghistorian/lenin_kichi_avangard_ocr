@@ -5891,6 +5891,20 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r40** The penultimate digit has a broken diagonal.
 
 
+## Lenin Kichi · 1952-02-08 · file page 1
+
+**r13** Ink breaks up at the right ends of lines 2 and 5, especially the outer strokes of 제 and 폐.
+
+**r16** A thin diagonal streak crosses the left edge of 정 in 정수입계획도.
+
+**r17** A dark speckled wedge and trailing diagonal stroke reach into the left margin beside 가 부족되나 and 민활한.
+
+**r28** At the right edge the vertical strokes of 체 in 전체 and 재 in 원료와 재 are fragmented.
+
+**r29** The first two rightmost cells have pooled ink. On line 10 the final cell after 백방수단을 has a narrow hanging loop merged into the upright.
+
+- [r29 · line 10 · ⟦당?⟧](../viewer/index.html#lenin_kichi-1952-02-08-1/r29/1) `하기 위하여 백방수단을 ⟦당?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
