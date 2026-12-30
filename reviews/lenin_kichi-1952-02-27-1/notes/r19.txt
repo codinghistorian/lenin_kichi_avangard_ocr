@@ -1,0 +1,2 @@
+L7 the circle after 달한다 is separated from 크슬 by about a character width. L12, L20 and L47 also show clear blanks from the stops to 이것은, 즉 and 이 respectively.
+L46 at triple size the first block has two rings separated by a plain bar with no paired risers. Kept 응을 after the preceding line's 수.

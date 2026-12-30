@@ -6774,6 +6774,22 @@ The baselines slope down to the right. The left margin shows scattered specks an
 - [r19 · line 10 · ⟦훌?⟧](../viewer/index.html#lenin_kichi-1952-02-26-3/r19/1) `제 몇⟦훌?⟧후이면 춘기전원 작`
 - [r19 · line 24 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-02-26-3/r19/2) `꼴호스의 농기들을 제때⟦에?⟧`
 
+## Lenin Kichi · 1952-02-27 · file page 1
+
+**r03** White streaks interrupt the broad black strokes of 레 and the last long upright of 치.
+
+**r14** The bottom enclosure of the block after 께 has a very weak left side.
+
+- [r14 · line 1 · ⟦림?⟧](../viewer/index.html#lenin_kichi-1952-02-27-1/r14/1) `카스공화국 최고쏘베트 상임위원회 의장 드。 께⟦림?⟧바예브`
+**r18** A slanting edge mark passes below V on line 16. A second mark touches 획 on line 35.
+
+**r22** The vowel upright in 지 before 단 on line 20 breaks near the bottom.
+
+**r24** Ink falls away along the right ends of several lines, especially the final 및 on line 4, 엠 on line 45 and the bottom right of the character after 사료바사를 on line 53.
+
+- [r24 · line 9 · ⟦징?⟧](../viewer/index.html#lenin_kichi-1952-02-27-1/r24/1) `며 사업상 필요조건을 ⟦징?⟧여`
+- [r24 · line 53 · ⟦창?⟧](../viewer/index.html#lenin_kichi-1952-02-27-1/r24/2) `업의 확고한 사료바사를 ⟦창?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

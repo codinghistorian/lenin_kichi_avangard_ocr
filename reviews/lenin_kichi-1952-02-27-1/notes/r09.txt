@@ -1,0 +1,1 @@
+The blank after г. spans about 90 pixels before среда, several times the ordinary date spacing. Retained four spaces.

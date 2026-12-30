@@ -1,0 +1,5 @@
+L5 the block after 리 has a flat ㄷ, a separate horizontal stroke and a closed ㅁ below, hence 듬.
+L18, 31, 37 and 61 show open space after the low round stop before 시내, 례, 시내 and 실례 respectively (roughly 28 to 37 pixels each).
+L24 two adjacent hooked strokes after 원 give 까.
+L45 the narrow question mark is followed after a gap by 위 with a separate right upright. 선 starts the next line.
+L49 a conspicuous blank separates 그 from 라. The inked stair shape left of the projecting vowel arm supports 라 before 피크.
