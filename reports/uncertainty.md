@@ -6395,6 +6395,45 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 - [r25 · line 11 · ⟦경?⟧](../viewer/index.html#lenin_kichi-1952-02-19-1/r25/1) `정모물매수 계획 실행에 ⟦경?⟧`
 - [r25 · line 14 · ⟦,?⟧](../viewer/index.html#lenin_kichi-1952-02-19-1/r25/2) `카스공화국 대신의회는⟦,?⟧`
 
+## Lenin Kichi · 1952-02-19 · file page 2
+
+**r06** Two thin horizontal streaks cross the lower half of the title.
+
+**r08** Dark bands run through the planting plan on line 13 and grain losses on 23.
+
+**r09** Ink fills the second block after 가축의 on line 3. Paired streaks cut across lines 13 and 23.
+
+- [r09 · line 3 · ⟦비?⟧](../viewer/index.html#lenin_kichi-1952-02-19-2/r09/1) `가축의 증⟦비?⟧사육에 현념`
+**r10** Line through 인 on line 4, broken initial after 제때 on 17 and isolated fragments after 은 on 20.
+
+- [r10 · line 17 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-02-19-2/r10/1) `을 제때⟦에?⟧ 준비하지 않엇기`
+- [r10 · line 20 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-19-2/r10/2) `있은⟦?⟧사실들이 있엇으며 엠`
+- [r12 · line 1 · ⟦운?⟧](../viewer/index.html#lenin_kichi-1952-02-19-2/r12/1) `—⟦운?⟧학—`
+**r15** Bands cut across the figures 440 and 330 on line 39 and the lower parts of 농작업 on 41. A vertical remnant precedes 박천일 in the last line.
+
+- [r15 · line 41 · ⟦압?⟧](../viewer/index.html#lenin_kichi-1952-02-19-2/r15/1) `농작⟦압?⟧의 수확고 향상에 있`
+**r16** Dark triangular marks at the right edge beside lines 10 and 45. A band crosses the base of the syllable before 지 on 41. Overlapping outlines before 소 on 59.
+
+- [r16 · line 41 · ⟦악?⟧](../viewer/index.html#lenin_kichi-1952-02-19-2/r16/1) `남⟦악?⟧지 360가에서는 35쩬뜨네`
+- [r16 · line 52 · ⟦헤?⟧](../viewer/index.html#lenin_kichi-1952-02-19-2/r16/2) `서 120천 루블리, 부업경리⟦헤?⟧`
+- [r16 · line 59 · ⟦앙?⟧](../viewer/index.html#lenin_kichi-1952-02-19-2/r16/3) `90필식 받으며 ⟦앙?⟧소 매머리에`
+**r17** Broken vertical stroke below the first vowel.
+
+- [r17 · line 1 · ⟦랴?⟧](../viewer/index.html#lenin_kichi-1952-02-19-2/r17/1) `—⟦랴?⟧드닌—`
+**r18** Double rule touches the top of the initial and crosses the taller stems toward the right.
+
+- [r18 · line 1 · ⟦꼴?⟧](../viewer/index.html#lenin_kichi-1952-02-19-2/r18/1) `⟦꼴?⟧호스 사업을 결정적으로 개선하라`
+**r19** Horizontal streak through the top of the subtitle.
+
+**r20** Parallel lines across the name on line 3. Very pale rectangular traces before 리용 on 29.
+
+- [r20 · line 29 · ⟦합?⟧](../viewer/index.html#lenin_kichi-1952-02-19-2/r20/1) `이 재정을 ⟦합?⟧리용하지못하엿`
+**r21** Multiple lines cross the upper part of the third row of type.
+
+**r22** Band of lines obscures upper strokes on line 3. Broken punctuation after 안드레이 on 28.
+
+- [r22 · line 28 · ⟦,?⟧](../viewer/index.html#lenin_kichi-1952-02-19-2/r22/1) `고 그대신에 김 안드레이⟦,?⟧동무`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

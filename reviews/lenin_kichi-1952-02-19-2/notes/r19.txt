@@ -1,0 +1,1 @@
+Low double opening quote before 붉은 and high closing quote after 별 despite the thin crossing line.

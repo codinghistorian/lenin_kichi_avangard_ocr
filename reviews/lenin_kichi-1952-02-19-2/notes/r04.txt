@@ -1,0 +1,1 @@
+Month is printed in Hangul 이월 between the Arabic year and day.
