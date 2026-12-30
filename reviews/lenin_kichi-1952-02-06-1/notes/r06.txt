@@ -1,0 +1,1 @@
+Even gaps separate all three weekday blocks. There is also white space from 2 to 년 and from 6 to 일.

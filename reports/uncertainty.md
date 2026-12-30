@@ -5825,6 +5825,23 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r24 · line 17 · ⟦불?⟧](../viewer/index.html#lenin_kichi-1952-02-05-4/r24/1) `그 버금으로 또 ⟦불?⟧렴치`
 
+## Lenin Kichi · 1952-02-06 · file page 1
+
+**r02** A triangular ink mark and scatter approach the upper left brush stroke of 레. White pinholes run through the heavy black type.
+
+**r13** The closing mark after 제일면 is reduced to a short thin vertical fragment. Ink joins the lower strokes in the name on line 3.
+
+- [r13 · line 2 · ⟦)?⟧](../viewer/index.html#lenin_kichi-1952-02-06-1/r13/1) `주의경쟁 총화에 대하여 (제일면⟦)?⟧.`
+- [r13 · line 3 · ⟦고?⟧](../viewer/index.html#lenin_kichi-1952-02-06-1/r13/2) `⟦고?⟧리노브——군중문화 사업을 광`
+**r14** The right side of 제 at the end of the third line is faint and broken.
+
+**r16** Dark marks extend inward from the left edge above 들의 and across the start of 하엿다 near the bottom. A fine diagonal streak runs through 과업은.
+
+**r17** The block after 4명이 has a broken, very short right stem. Ink bridges the initial and vowel before 상적 near the foot.
+
+- [r17 · line 33 · ⟦었?⟧](../viewer/index.html#lenin_kichi-1952-02-06-1/r17/1) `후보당원 4명이 ⟦었?⟧다. 이것`
+- [r17 · line 57 · ⟦사?⟧](../viewer/index.html#lenin_kichi-1952-02-06-1/r17/2) `양, 그들의 ⟦사?⟧상적 시련에`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

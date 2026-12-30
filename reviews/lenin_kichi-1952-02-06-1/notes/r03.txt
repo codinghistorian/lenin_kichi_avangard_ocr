@@ -1,0 +1,1 @@
+Italic Cyrillic has a larger break after Н in ЛЕНИН.

@@ -1,0 +1,1 @@
+Lowercase цена and a period after коп are visible.
