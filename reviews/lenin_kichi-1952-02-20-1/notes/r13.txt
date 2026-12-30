@@ -1,0 +1,1 @@
+Lines 1 and 4 both show a gap of about 30 pixels before the semicolon after 여 and 민. Both also have a gap following it.

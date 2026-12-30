@@ -6485,6 +6485,22 @@ Irregular dark trace in the upper left margin below the double rule. Several ver
 **r38** Outer column ends are abraded, especially at 북대서 and 근거. One short vowel stroke in 료 is interrupted.
 
 
+## Lenin Kichi · 1952-02-20 · file page 1
+
+**r02** Small white breaks pepper the broad black strokes of the brush masthead.
+
+**r09** The leading 2 of 20 has a broken curved stroke.
+
+**r15** Dense ink fills the last syllable of the name beginning 서국 and the middle of the block after 직 in line 34. A diagonal mark reaches in from the left beside 직.
+
+- [r15 · line 27 · ⟦렬?⟧](../viewer/index.html#lenin_kichi-1952-02-20-1/r15/1) `서국⟦렬?⟧ 동무에게 부담시키`
+- [r15 · line 34 · ⟦된?⟧](../viewer/index.html#lenin_kichi-1952-02-20-1/r15/2) `직⟦된?⟧ 연예부도 정상적으로`
+**r21** The rightmost letters have patchy loss of ink, especially at the ends of 관개체계 and 경쟁. The second block of 광범히 has unevenly filled strokes.
+
+- [r21 · line 19 · ⟦범?⟧](../viewer/index.html#lenin_kichi-1952-02-20-1/r21/1) `을 광⟦범?⟧히 전개할것입니다.`
+**r27** The right edge is faint and speckled around 베 in line 2 and 쟁 in line 8.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

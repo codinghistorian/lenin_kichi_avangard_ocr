@@ -1,0 +1,511 @@
+{
+  "counts": {
+    "a": 33,
+    "b": 33,
+    "disputed": 11,
+    "final": 33,
+    "nontext": 0,
+    "paired": 33,
+    "tentative": 3,
+    "text": 33
+  },
+  "date": "1952-02-20",
+  "frame": 1,
+  "git_blob": "f56d36499b32f63a3a9bbc487449c137b7b65786",
+  "height": 6073,
+  "id": "lenin_kichi-1952-02-20-1",
+  "image": "reviewed/lenin_kichi-1952-02-20-1.png",
+  "image_sha256": "dddbc4ef1a52063519edd1c563eb15a651ce0a5eeb9e7c9c3d74a66f199e065b",
+  "page": 1,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        444,
+        117,
+        1011,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계 쁘롤레따리들은 단합하라 !"
+    },
+    {
+      "bbox": [
+        26,
+        201,
+        1471,
+        429
+      ],
+      "damage": "Small white breaks pepper the broad black strokes of the brush masthead.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌기치"
+    },
+    {
+      "bbox": [
+        315,
+        641,
+        943,
+        103
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "ЛЕНИН КИЧИ"
+    },
+    {
+      "bbox": [
+        1629,
+        116,
+        351,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "발행 제 15년"
+    },
+    {
+      "bbox": [
+        1625,
+        240,
+        368,
+        456
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 37(1989)\n1952년\n이월 20 일\n수 요 일"
+    },
+    {
+      "bbox": [
+        80,
+        774,
+        889,
+        222
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "imprint",
+      "marks": [],
+      "text": "카사흐쓰딴 공산당(볼) 크슬오\n르다 주위원회 및 시위원회, 로\n력자 대의원 주쏘베트 기관지"
+    },
+    {
+      "bbox": [
+        1059,
+        783,
+        943,
+        218
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Орган Кзыл-Ординского обкома,\nгоркома КП(б)К и облсовета депутатов\nтрудящихся"
+    },
+    {
+      "bbox": [
+        71,
+        999,
+        403,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "header",
+      "marks": [],
+      "text": "15-й год издания"
+    },
+    {
+      "bbox": [
+        736,
+        1010,
+        695,
+        62
+      ],
+      "damage": "The leading 2 of 20 has a broken curved stroke.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "header",
+      "marks": [],
+      "text": "20 февраля 1952 г.    среда"
+    },
+    {
+      "bbox": [
+        1688,
+        1021,
+        305,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "header",
+      "marks": [],
+      "text": "цена 20 коп."
+    },
+    {
+      "bbox": [
+        2738,
+        183,
+        860,
+        122
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "오 늘 호 에 는:"
+    },
+    {
+      "bbox": [
+        2148,
+        363,
+        1020,
+        414
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "이. 위. 쓰딸린 동무 전 (제\n일면).\n공화국내 관개수 자원을 농업에\n복역케하자 (제이면).\n골젠베르그——당교육망에서 학"
+    },
+    {
+      "bbox": [
+        3195,
+        362,
+        1029,
+        412
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "과의 질을 위하여 ; 김 왈렌찐——일\n식을 어떻게 관찰할가 (제삼면).\n이. 라뻬츠끼——평화를 위한 투\n쟁에서의 미국 평민 ; 조선 인민군\n총사령부 보도 (제사면)."
+    },
+    {
+      "bbox": [
+        333,
+        1157,
+        1063,
+        296
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "농촌 구락부 사업을\n개 선 하 라"
+    },
+    {
+      "bbox": [
+        12,
+        1533,
+        830,
+        3927
+      ],
+      "damage": "Dense ink fills the last syllable of the name beginning 서국 and the middle of the block after 직 in line 34. A diagonal mark reaches in from the left beside 직.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦렬?⟧",
+          "offset": 358
+        },
+        {
+          "mark": "⟦된?⟧",
+          "offset": 452
+        }
+      ],
+      "text": "농촌 구락부는 꼴호스원\n들과의 정치—군중, 문화—\n계몽사업의 유력한 중심처로\n되어있다.\n농촌 문화중심처인 꼴호\n스 구락부들의 과업은 정치\n—군중사업을 대중적으로 진\n행함으로써 농촌 근로대중의\n공산주의적 의식을 높임에\n있다.\n주내 수다한 꼴호스의\n초급 당단체들은 구락부 사\n업을 현저히 개선함으로써\n농업 근로자들의 공산주의적\n교양사업을 강화한다.\n잘라가스구역 깔리닌 꼴\n호스 구락부는 최근에 와서\n사업상 전환의 길에 들어섯\n다. 꼴호스 집행부와 초급\n당단체가 구락부 사업과 그\n설비에 주목 하엿던바, 그\n에는 전기와 라지오가 가\n설되엿으며 음악기구와 오락\n기구들을 가추어놓앗다. 초급\n당단체는 구락부 사업개선을\n위하여 그 사업을 공산당원\n서국⟦렬?⟧ 동무에게 부담시키\n엇다.\n구락부는 왕년에 비하여\n정치—사회학상, 과학상 및\n문예상 제재로 강연과 보고\n를 종종 진행하며 영화를 정\n기적으로 상영하며 이미 조\n직⟦된?⟧ 연예부도 정상적으로\n사업한다.\n그러나 구락부 사업에는\n약간의 성과가 있는 반면에\n아직 심중한 결점들이 있다.\n위선 꼴호스 구락부는\n자기 사업의 일부분으로 되\n는 영농—축산술 강습에 주\n심하지않는다. 이러한 결과에\n그 학업이 정상적으로 진행\n되지못하며 학과강령을 실행\n하지못한다. 뿐만아니라 정치\n—문화사업과 군중—해석사업\n을 가축 과동과 춘기파종준\n비의 성과적 진행에 종속시\n키지못하엿다. 때문에 이 꼴\n호스의 파종준비와 가축과\n동이 불만족한 상태에 처하\n엿다."
+    },
+    {
+      "bbox": [
+        870,
+        1538,
+        820,
+        3906
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "씨르—다리야구역 „꼼쏘\n몰“ 꼴호스의 구락부는 자기\n과업을 알지못하고 있다. 현\n재 보는바 구락부에서는 아모\n러한 군중사업도 수행치않을\n뿐더러 그의 설비조차 보잘것\n없다. 구락부 부장 오마로브\n동무는 구락부사업을 자연생\n장에 방임하엿다. 그러나 꼴\n호스의 당단체는 구락부 사\n업개선책을 취하지않는다.\n현하 쏘베트 농촌에서의\n사회주의적 문화가 발흥되는\n이때,농촌 근로자들의 문화상\n요구정도 점점 더 높아간다.\n꼴호스 초급 당단체들은 일\n부일 장성되는 꼴호스원들\n의 요구에 맞후어 구락부 사\n업을 개조하여야 할것이다.\n이 과업을 빛나게 실행\n하려할진대, 위선 그 조직사\n업에 대한 초급 당단체들의\n방조가 있어야할것이다. 당원\n및 공청동맹원들과 농촌 인\n쩰리겐찌야들을 구락부 사업\n에 광범히 인입함으로써 구\n락부에서 정치—군중사업과\n문화—계몽사업을 가일층 강\n화할것이다.\n꼴호스 당단체들은 구락\n부의 설비와 독서실에 각종\n서적 보장에 착념하며 구\n락부 사업을 실무적으로 지\n도할것이다.\n구락부들에서 영농—축산술\n강습, 연예부 및 각부 사업\n을 추어세우어야 할것이다.\n정치—사회학상 및 자연\n과학상 제재로 강연, 보고\n및 담화를 높은 사상적 수\n준에서 진행하며 영화 상영\n과 벽신문 사업을 개선할\n것이다.\n농촌 구락부들에서는 당\n면한 춘기전원작업과 가축분\n만깜빠니야에 맞후어 전체\n사업을 조직함으로써 꼴호스\n원들의 정치적 열성을 높이\n며 증산의욕을 분발시킴에\n서 꼴호스를 방조할 사명을\n깊이 인식할것이다."
+    },
+    {
+      "bbox": [
+        2287,
+        1177,
+        684,
+        97
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "모쓰크와, 크레믈리"
+    },
+    {
+      "bbox": [
+        2035,
+        1306,
+        1874,
+        180
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "이. 위. 쓰 딸 린 동 무 전"
+    },
+    {
+      "bbox": [
+        1719,
+        1531,
+        820,
+        3089
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "존귀하는 이오씨프 위싸\n리오노위츠 !\n수리경리 발전 문제에\n관한 전 공화국적 회의 참\n석자들인 우리는 카사흐쓰\n딴 수리 및 농업 로동자,\n사무원, 기술자들의 명의\n로서 우리의 영명한 수령이\n며 선생인 당신께, 공산주의\n승리의 영재적 고무자이며\n조직자인 당신께 우리의 열\n정적 축하를 들입니다. 존귀\n하신 이오씨프 위싸리오노\n위츠, 당신은 우리의 조국\n인민들과 전 진보적 인류의\n복리를 위하여 만수무강하시\n기를 우리는 성심을 다하여\n바랍니다.\n볼쉐위크당의 지도하에\n서, 당신의 영명한 령도하에\n서 쏘베트 인민은 공산주의\n의 위대한 건물을 건축하며\n자연개조의 굉대한 강령을\n성과있게 실현하며 호전림을\n조성하며 소택,저수지를 설비\n하며 새 관개체계를 실시합\n니다.\n당과 정부, 친히 당신의\n현념으로 말미아마 관개체계\n시설,새 관개방식에루 넘어가\n며 관개체계 개선 및 물원천\n리용에 관한 현저한 사업이\n카사흐쓰딴에서 진행되엿습\n니다.\n그렇지만 아직도 공화국\n내 수리경리는 농산업과 축산\n업의 요구를 만족시키지못합\n니다. 사료바사 발전은 가\n축두수 장성보다 매우 락후되\n어 있는것입니다. 농작물 파\n종에 관개수 보장이 극히\n불만족합니다.\n카사흐쓰딴내 반사막 한"
+    },
+    {
+      "bbox": [
+        2565,
+        1530,
+        821,
+        3087
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "재지대와 사막지대에 관개하\n기 위하여, 관개 토대우에\n서 전체 농작물 수확을 높\n이며 꼴호스 및 쏩호스들의\n생산성 높은 공유축산업을\n거익 발전시킬 사료바사의\n확장을 위하여 우리는 전힘\n을 다할것을 당신에게 맹서\n합니다. 우리가 자인하는바\n는, 카스공화국에서의 축산업\n과 농산업의 거익발전은 공화\n국내 수리경리 상태에 거반\n달리엿다는 그것입니다.\n농업방면에서 주요과업을\n성과있게 실행하려면 농작물\n수확고를 백방으로 높이며\n공유가축 두수를 증식시키며\n또는 가축의 생산성을 높이\n어야할것입니다. 전 공화국적\n회의 참석자들인 우리는 다음\n과 같은 의무를 자담합니다 :\n1952년도에 제방, 동뚝,\n장벽등 건축을 꼴호스와 쏩호\n스들에서 대중적으로 조직하\n며 범람수 리용 관개를 위하\n여 홍수를 최고한도로 리용\n하도록 수리경리 설비건축을\n진행할것이며 ;\n새밭과 목장 1밀리온\n400천가에 눈녹은 물을 막\n잡아놓는 사업을 진행할것\n이며 ;\n대건축을 확장시킴으로써\n관개지면 30천가를 더 확대\n시킬것이며 ;\n400천가 지면을 새 관개\n체계에 넘길것이며 ;\n1951년도에 관개하지못\n한 토지 237천가에 관개할\n것이며 ;\n관개체계의 능률 10%를\n증가시킬것이며 ;\n귀틀식 움물 및 수도관"
+    },
+    {
+      "bbox": [
+        3409,
+        1533,
+        828,
+        3084
+      ],
+      "damage": "The rightmost letters have patchy loss of ink, especially at the ends of 관개체계 and 경쟁. The second block of 광범히 has unevenly filled strokes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦범?⟧",
+          "offset": 243
+        }
+      ],
+      "text": "식 움물,소택 및 저수지들을\n시설함으로써 목장 3밀리온\n가에 물을 대일것이며 ;\n관개 및 범람수를 리용\n관개하여 새판에서 일등\n품 새 3밀리온똔을 걷을것\n이며 ;\n수리경리 건축에 새 기\n술을 보급시킬것이며 ;\n힘겨운 로력의 기계화를\n위하여 현존한 모든 굴착기\n와 건축기들을 죄다 리용할\n것입니다.\n자담한 의무를 성과있게\n실행하려고 우리는 관개체계\n시설과 작업에서 높은 성적\n을 위한 물 원천의 최고한도\n리용을 위한 사회주의 경쟁\n을 광⟦범?⟧히 전개할것입니다.\n존귀하신 쓰딸린 동무,\n우리는 자담한 의무를 실행\n할뿐아니라 초과실행하기 위\n하여서는 힘과 로력을 앗기\n지않겟다는것을 당신에게 알\n외입니다. 우리는 공화국내\n수리 경리의 거익 개선 및\n발전을 위한 제반 필요조건\n들을 조성할것이며 전체 농\n작물 수확고 향상을 달성하\n되, 제일착으로 면화와 기타\n공예작물 수확고를 향상시\n키며 축산업 사료바사를 확\n장하며 가축두수와 그의 생\n산성을 증가시킬것입니다.\n쏘베트 인민 승리의 고\n무자요 조직자인 위대한\n볼쉐위크당, 레닌—쓰딸린당\n만세 !\n우리의 친애하는 쏘베트\n정부 만세 !\n우리의 총애하는 수령이\n며 선생인 위대한 쓰딸린\n만세 !"
+    },
+    {
+      "bbox": [
+        1756,
+        4690,
+        708,
+        180
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "„꼬르찬두스“ 방목지\n붉은 유르따"
+    },
+    {
+      "bbox": [
+        1722,
+        4875,
+        819,
+        1053
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "„꼬르찬두스“ 방목지에\n있는 붉은 유르따에는 정치\n서류와 문예서류 1000부 이\n상이 있다. 붉은 유르따 주\n임 공청동맹원 싸기나예브\n동무는 자기의 사업에 심중\n한 관계를 취하는바 방목지\n축산업자들과 더브러 자조\n담화하며 신문을 랑독한다.\n이 붉은 유르따는 실로\n군중—문화사업의 중심처로\n되어있다. 거기에서는 매일\n문화 휴식을 조직한다. 라\n지오를 설치하엿으며 유희기\n구를 갖후엇다."
+    },
+    {
+      "bbox": [
+        1987,
+        5932,
+        438,
+        69
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "byline",
+      "marks": [],
+      "text": "—아흐메도브—"
+    },
+    {
+      "bbox": [
+        2802,
+        4689,
+        1172,
+        98
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "headline",
+      "marks": [],
+      "text": "쏘베트군대 창립기념을 맞이하여"
+    },
+    {
+      "bbox": [
+        2566,
+        4790,
+        824,
+        650
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "주내 기업소, 기관 및 꼴\n호스들에서는 쏘베트군대 및\n해군대 창립 34주년 기념을\n준비한다.\n주내 구락부, 문화회관,\n종람소들에서는 대 조국전에\n서의 쏘베트 군대의 찬연한\n승리를 이야기하여주는 사진\n전람회를 열엇다."
+    },
+    {
+      "bbox": [
+        3416,
+        4790,
+        821,
+        658
+      ],
+      "damage": "The right edge is faint and speckled around 베 in line 2 and 쟁 in line 8.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "막씸 고르끼 일홈가진 주\n도 서관과 박물관에서는 쏘베\n트 군대 및 해군대 창립 34주\n년 기념에 제한 서적, 사진\n전람회를 연다.\n쏘베트군대 후원회 주쏘\n베트에서는 쏘베트군대 창립\n주년을 경축하여 사격경쟁\n을 진행한다."
+    },
+    {
+      "bbox": [
+        200,
+        5593,
+        1307,
+        236
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "headline",
+      "marks": [],
+      "text": "로력자 대의원 주쏘베트 대의원들에게\n통 지 함"
+    },
+    {
+      "bbox": [
+        27,
+        5875,
+        817,
+        168
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "notice",
+      "marks": [],
+      "text": "1952년 삼월 5일 12시에\n주쏘베트 집행위원회 회의실"
+    },
+    {
+      "bbox": [
+        879,
+        5860,
+        816,
+        163
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "notice",
+      "marks": [],
+      "text": "에 서로력자 대의원 주쏘베트\n제삼차 쎄씨야를 소집한다."
+    },
+    {
+      "bbox": [
+        3002,
+        5500,
+        814,
+        96
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "headline",
+      "marks": [],
+      "text": "춘기전원 작업에 나섯다"
+    },
+    {
+      "bbox": [
+        2568,
+        5600,
+        821,
+        400
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "야늬꾸르간구역 일부 꼴\n호스들은 작년보다 일개월\n앞서 춘기전원작업에 나섯\n다.\n이월 18일 이른아츰에\n구역내 „께네쓰“,„붉은 기“ 꼴"
+    },
+    {
+      "bbox": [
+        3417,
+        5600,
+        822,
+        386
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "호스원들은 조직적으로 전원\n작업에 출동하엿다. 뜨락또\n리쓰트 아르깐바예브 동무는\n당일 기경작업량을 실행하\n엿다."
+    }
+  ],
+  "sha256": "a159fce860df3227dd52c715fe963841eb26843479f5c7ed39e81dfeb8f125d4",
+  "source": "lenin_kichi/1952/1952-02-20-01.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 4287
+}
