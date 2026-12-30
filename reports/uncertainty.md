@@ -6278,6 +6278,26 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r19 · line 32 · ⟦트?⟧](../viewer/index.html#lenin_kichi-1952-02-16-2/r19/1) `또리쓰뜨들은 밭을 여⟦트?⟧게`
 
+## Lenin Kichi · 1952-02-16 · file page 3
+
+**r07** Speckling and horizontal drag affect the starts of lines 32–34. A dark diagonal crosses 금 on 52 and a blot reaches 직 on 74.
+
+**r10** The upright after 관 on line 36 breaks into several segments. The currency type on line 30 is faint.
+
+- [r10 · line 36 · ⟦려?⟧](../viewer/index.html#lenin_kichi-1952-02-16-3/r10/1) `서 관⟦려?⟧하게 된다.`
+**r11** The vowel stem after 되 on line 17 is interrupted and the ㄱ at the bottom of 똑 on 14 is thin.
+
+**r13** Most of the lower strokes of 략 in 침략 on line 2 are faint.
+
+**r14** The vowel bar touches the lower ring before 발 on line 24. Ink drops out after 네 on 72.
+
+- [r14 · line 24 · ⟦증?⟧](../viewer/index.html#lenin_kichi-1952-02-16-3/r14/1) `기 위하여 미경지들을 ⟦증?⟧발`
+- [r14 · line 72 · ⟦샤?⟧](../viewer/index.html#lenin_kichi-1952-02-16-3/r14/2) `르마, 인도네⟦샤?⟧, 월남, 이`
+**r16** The upper strokes in 번 on 65 and two blocks in the last sentence of the paragraph on 70 are broken.
+
+- [r16 · line 70 · ⟦비?⟧](../viewer/index.html#lenin_kichi-1952-02-16-3/r16/1) `층은 ⟦비?⟧렬하게 ⟦변?⟧절하엿다.`
+- [r16 · line 70 · ⟦변?⟧](../viewer/index.html#lenin_kichi-1952-02-16-3/r16/2) `층은 ⟦비?⟧렬하게 ⟦변?⟧절하엿다.`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
