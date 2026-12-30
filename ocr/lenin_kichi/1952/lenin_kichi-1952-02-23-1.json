@@ -1,0 +1,460 @@
+{
+  "counts": {
+    "a": 30,
+    "b": 30,
+    "disputed": 11,
+    "final": 30,
+    "nontext": 1,
+    "paired": 30,
+    "tentative": 1,
+    "text": 30
+  },
+  "date": "1952-02-23",
+  "frame": 1,
+  "git_blob": "a85d525b67dd8062e79671451759822359cbd31e",
+  "height": 4560,
+  "id": "lenin_kichi-1952-02-23-1",
+  "image": "reviewed/lenin_kichi-1952-02-23-1.png",
+  "image_sha256": "90b5b37f7fcc168da7f803055289c9eec750c2c3a4c226bde93194e97136c7e1",
+  "page": 1,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        335,
+        49,
+        771,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계 쁘롤레따리들은 단합하라!"
+    },
+    {
+      "bbox": [
+        21,
+        118,
+        1102,
+        323
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌기치"
+    },
+    {
+      "bbox": [
+        239,
+        450,
+        708,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "ЛЕНИН КИЧИ"
+    },
+    {
+      "bbox": [
+        1221,
+        47,
+        264,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "발행 제 15년"
+    },
+    {
+      "bbox": [
+        1218,
+        141,
+        274,
+        341
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 39(1991)\n1952년\n이월 23 일\n토 요 일"
+    },
+    {
+      "bbox": [
+        64,
+        548,
+        660,
+        165
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "imprint",
+      "marks": [],
+      "text": "까사흐쓰딴 공산당(볼) 크슬오\n르다 주위원회 및 시위원회, 로\n력자 대의원 주쏘베트 기관지"
+    },
+    {
+      "bbox": [
+        796,
+        551,
+        705,
+        163
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Орган Кзыл-Ординского обкома,\nгоркома КП(б)К и облсовета депутатов\nтрудящихся"
+    },
+    {
+      "bbox": [
+        54,
+        721,
+        305,
+        39
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "header",
+      "marks": [],
+      "text": "15-й год издания"
+    },
+    {
+      "bbox": [
+        554,
+        723,
+        528,
+        46
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "header",
+      "marks": [],
+      "text": "23 февраля 1952 г. суббота"
+    },
+    {
+      "bbox": [
+        1275,
+        729,
+        224,
+        37
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "header",
+      "marks": [],
+      "text": "цена 20 коп."
+    },
+    {
+      "bbox": [
+        1708,
+        122,
+        1327,
+        218
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "오늘은 쏘베트 군대 창립 34주년\n기 념 일 이 다."
+    },
+    {
+      "bbox": [
+        1621,
+        376,
+        1511,
+        232
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "headline",
+      "marks": [],
+      "text": "우리 조국의 평화안전의 튼튼한\n성새—백전 백승의 쏘베트 군대 만세!"
+    },
+    {
+      "bbox": [
+        139,
+        835,
+        1017,
+        103
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "쏘베트 군대 창립 34주년"
+    },
+    {
+      "bbox": [
+        18,
+        976,
+        647,
+        3526
+      ],
+      "damage": "Small patch of scattered ink above 인 in 국가 인민이. The adjacent column rule breaks in several places.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "오늘 쏘련 인민들은 영\n예로운 쏘베트 륙해군 창립\n34주년 기념을 맞이한다.\n레닌—쓰딸린당이 창립한\n쏘베트 군대는, 사회주의 조\n국을 정복하려고 함부로 시\n도하던 수다한 원쑤들과의\n용감한 싸홈에서 출생하엿고\n장성공고 되엿다.\n볼쉐위크당과 쓰딸린 동\n무의 영명한 지도하에서 우\n리 사회주의 국가 제도가 완\n전한 승리를 달성한 결과에\n쏘베트 군대는 최신군사 기\n술로 장비되엿으며 쓰딸린\n적 군사과학을 소유하엿다.\n즉 프롤레따리아트 독재의\n백전백승의 군대로 되엿다.\n쏘베트 군대는 우리 나\n라에서의 인종 및 민족차별\n을 알지못하는 다민족간 친\n선적 군대이며 민족들의 자\n유 독립을 옹호하는 충실한\n전 인민적 군대이다. 그는 쏘\n베트 애국심과 프롤레따리\n아트의 국제주의적 정신으\n로 교양받은 막능당의 군대\n이다.\n쏘베트 인민은, 레닌—\n쓰딸린당의 지도와 친히 쓰\n딸린 동무의 령도하에서 전\n취한 쏘베트 군대의 영예로\n운 력사적 승리들을 당당한\n자부심을 품고 회고한다. 대\n십월혁명이 승리한 직후 아\n직 청소한 쏘베트 군대가\n볼쉐위크당과 레닌, 쓰딸린의\n지도하에서 국내의 반동세력\n과 외국 무장침범자들을 세\n차게 격파하고 어린 사회주\n의 조국을 구원하여낸 력사\n적 대승리세 대하여는 지어\n우리의 원쑤들도 시인하는\n바이다.\n위대한 사회주의 쏘베트\n국가 인민이 세계 반동의\n중심인 파쇼 독일과 일본제\n국주의를 격파하는 판가리\n싸홈——대조국전에서 쏘베트\n군대가 달성한 찬연한 승리\n는, 다만 우리 사회주의 조\n국을 악독한 원쑤에게서 구\n원한것으로써만 위대한것이\n아니라, 그는 예브로빠와 동\n아세아의 인민들을 원쑤\n의 속박에서 구원하여 민\n주주의와 사회주의 진영을\n확장 공고히 하엿으며 제국\n주의의 반민주주의적 진영에\n치명적 타격을 준것으로써\n도 또한 위대한것이다."
+    },
+    {
+      "bbox": [
+        667,
+        989,
+        630,
+        3506
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "쏘베트 인민은, 제국주의\n자들이 도발하는 새 전쟁위\n험을 무장으로 방어함이 없\n이는 공산주의 건설이 불가\n능하다는것을 깊이 인식하기\n때문에 자기 군대를 강대케\n하는 사업에 항상 헌신하고\n있다. 우리의 평화적 로력은\n일부일 성과를 달성하고 있\n다. 사회주의 제도의 무한한\n력량에 대하여는 월가와 드\n네쁘르, 돈과 아무다리아에서\n건축되는 대규모적 수력발전\n소들과 운하건축 공사의 거대\n한 성과들이 명시한다.쏘베트\n인민들은 열성이 북받히는 창\n조적 로력으로써 당과 정부\n의 주위에 또는 위대한 수\n령 쓰딸린 동무의 주위에\n더욱 더 빽빽히 결속하면서\n공산주의루 향하여 믿음있게\n나아간다.\n모든 민족의 자유 독립\n을 존중시하는 쏘련의 꾸준\n한 평화정책은 세계 전정한\n사람들의 지지를 받는다. 평\n화옹호의 위업은 믿음있는자\n들——쏘련 인민들의 손에 튼\n튼히 장액되엿다. 쏘련은 언\n제던지 전쟁을 원치않엇으며\n또 원치않음으로 그를 예방함\n에 필요되는 제반 수단을 다\n취하고 있다.\n쏘베트 군대는 진실한\n해방자이며 평화안전의 믿음\n있는 수호자이며 세계 문명\n한 사람들의 친절한 벗이다.\n쏘베트 군대는 우리 인민들\n이 전취한 평화와 창조적 로\n력을 고수하는 동시에 전 세\n계상 평화를 보장하는 영예\n로운 책임적 초소에 명민하\n게 튼튼히 서있다.\n미국 제국주의자들을 수\n반으로한 제국주의 열국은\n새 전쟁을 열광적으로 준비\n하며 평화안전을 유린함에\n가즌 책동을 다 취하고 있\n다. 만일 저들이 새 전쟁을\n도발한다면 력사적 교훈이\n확증한바와같이 그 전쟁에서\n전쟁방화자들은 불피코 큰\n치명적 타격을 받으리라는것\n을 기억하여야할것이다.\n조국의 번영을 위하여,\n쏘베트 군대의 공고를 위하여\n공산주의 건설에 헌신적으로\n로력함은 쏘베트 인들의 영\n예로운 의무이다."
+    },
+    {
+      "bbox": [
+        1729,
+        2423,
+        389,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "caption",
+      "marks": [],
+      "text": "이. 위. 쓰딸린"
+    },
+    {
+      "bbox": [
+        1434,
+        2527,
+        975,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "축산 페르마에서 대의원"
+    },
+    {
+      "bbox": [
+        1303,
+        2637,
+        617,
+        969
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "아랄구역 아바이 꼴호스\n의 우유—상품페르마는 까라\n꿈 초원 „쌀란디바스“ 지방\n에 놓이어 있다.\n페르마에는 축사와 사료\n가 충분히 보장되엿다. 모\n축과 유축간호에 신중한 주\n목을 돌린다. 유축과 모축을\n갈라내여 딴무리를 짛엇는데,\n그것들을 가장 경험많은 축\n산업자들에게 배속시키엇다.\n카사흐 공화국 최고쏘베\n트 대의원인 페르마 주임 오\n라살리예와 아야르는 페르\n마내 로력을 옳게 조직하\n엿다. 그는 날마다 소무리\n를 다 돌아보며 적으만한 불\n족점이라도 직장에서 퇴치한\n다. 수척한 가축과 유축을 먹"
+    },
+    {
+      "bbox": [
+        1940,
+        2630,
+        613,
+        915
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "이기 위하여 립곡사료와 농후\n사료 근 50똔을 준비하엿다.\n페르마내 축산업자들은\n카사흐쓰딴 볼쉐위크 공산당\n제Ⅴ차 대회의 결정을 토의\n하고 고상한 의무를 자담하\n엿다. 암소 100수에게서 소아\n지 100머리식 받어 사양하\n며 젖짜는 암소 한머리에게서\n일년간에 우유 800리뜨르식\n짜내기로 하엿다.\n페르마 일군들은 자기의\n자담한 의무를 성실히 실행\n하기 위하여 가축과동을 성\n과있게 진행하는데, 그에 전\n체 주목을 돌림으로써 가축\n한머리도 손실하지 않엇다."
+    },
+    {
+      "bbox": [
+        2143,
+        3546,
+        328,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "byline",
+      "marks": [],
+      "text": "—아흐메또브—"
+    },
+    {
+      "bbox": [
+        1569,
+        3646,
+        742,
+        99
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "기계공들의 작업열"
+    },
+    {
+      "bbox": [
+        1314,
+        3753,
+        615,
+        737
+      ],
+      "damage": "Bottom horizontal of 트 immediately before 께리 breaks near the middle.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "씨르다리야 엠떼쓰 기계\n공들은 춘기전원작업을 완전\n히 준비하기 위하여 모든 힘\n을 다하고있다. 엠떼쓰는 뜨\n락또르와 기타 련접농기들을\n기한전에 다 수선하엿는바,\n국정 꼬미씨야는 수선의 질\n을 검열하고 상등평가를 주\n엇다.\n수선작업에 있어서 선반\n공 김 예브게니, 기계수 주\n마질로브, 뜨락또리쓰트 께리\n모브 및 기타 동무들이 특\n수하게 작업하엿다."
+    },
+    {
+      "bbox": [
+        1952,
+        3749,
+        613,
+        680
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "근자에 진행된 회의에서\n기계공들은 농업선진자들의\n주협의회 호소문을 토의하고\n각종 뜨락또르 작업에 관한\n구체적 방책을 강구하엿으\n며 기계공들사이에 사회주의\n경쟁이 체결되엿다.\n우께울리예브의 뜨락또\n르 브리가다는 1952년도 뜨\n락또르 작업계획 150%를 실\n행하여 연료 1000낄로그람\n을 절약할 새 의무를 자담\n하엿다."
+    },
+    {
+      "bbox": [
+        2134,
+        4430,
+        324,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "byline",
+      "marks": [],
+      "text": "—예르사노브—"
+    },
+    {
+      "bbox": [
+        2605,
+        822,
+        501,
+        132
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "몽고—쏘련 친선의\n월간 깜빠니야"
+    },
+    {
+      "bbox": [
+        2558,
+        955,
+        625,
+        1824
+      ],
+      "damage": "The outer edge is lightly inked, especially 헤 in 수헤 and the ends of the exhibition lines. A diagonal streak crosses 리 in 엘리데브.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "(울란바또르, 이월 21일\n발 따쓰통신). 몽고 인민공화\n국내에서는 몽고—쏘련 친선\n월간 깜빠니야가 주민들의 거\n대한 정치적 열성중에서 진\n행된다. 국내 전체 아이마크\n와 산업중심지, 기업소, 군\n대에서는 월간 깜빠니야 개시\n와 련쇄한 회의가 진행된다.\n공화국 수부는 경절답게\n장식되엿다. 각 거리에는 몽\n고국기와 쏘베트 국기가 교\n차되여 펄펄 날리며 몽고인\n민과 쏘베트 인민간 공고한\n친선을 반영하는 표어 및 투\n화들이 걸리엿다. 많은 건물\n들의 정면에는 전세계 근로\n자들의 위대한 수령들—브.\n이. 레닌과 이. 위. 쓰딸린·\n몽고 인민의 수령들——수헤\n—바또르와 초이발산의 초상\n들이 걸리여있다.\n엘리데브 오치브의 이름\n가진 중앙 영화관내에는 쏘\n베트 인민이 공산주의 건\n설에서 달성한 모든 사실을\n반영하는 큰 전람회가 개최되\n엿다.\n오늘 울란바또르에서는\n쏘베트 서적 전람회가 개최\n되엿다. 초이발산 원수의 이\n름가진 산업꼼비나트에는 축\n산업 발전에서의 쏘련의 성\n과들을 표시하는 전람회가\n조직되엿다."
+    },
+    {
+      "bbox": [
+        2599,
+        2811,
+        556,
+        132
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "headline",
+      "marks": [],
+      "text": "루미니야에서 쏘베트\n륙해군절에 제하여"
+    },
+    {
+      "bbox": [
+        2573,
+        2944,
+        621,
+        885
+      ],
+      "damage": "Heavy ink joins strokes in 와 after the second 부하레쓰트. Some rightmost strokes in the cinema lines are faint.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "(부하레쓰트, 이월 21일\n발 따쓰통신). 루미니야 인\n민은 파시쓰트 예속으로부\n터 루미니야를 해방시킨 쏘\n베트 군대창립 34주년 기념\n을 준비한다. 부하레쓰트와\n또 기타 도시들에서 쏘베트\n륙해군에 대한 보고와 강연\n들이 진행된다. 이즈음에 루\n미니야 수부와 기타 도시\n영화관들에서는 영웅적 쏘베\n트 군대에 대한 영화축전이\n진행된다.\n오늘 루미니야 라지오\n는, „쏘베트 군대는——평화\n의 군대“라는 제재로의 문학\n—음악연주를 방송하엿다."
+    },
+    {
+      "bbox": [
+        2608,
+        3868,
+        556,
+        130
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "headline",
+      "marks": [],
+      "text": "자동차 뜨락또르 공업\n발 전"
+    },
+    {
+      "bbox": [
+        2585,
+        4000,
+        615,
+        482
+      ],
+      "damage": "Irregular broken and joined strokes affect the first syllable inside the parentheses in the Warsaw dateline.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦따?⟧",
+          "offset": 6
+        }
+      ],
+      "text": "와르샤와 (⟦따?⟧쓰통신). 뽈\n사 공업의 중요한 새 부문\n중 하나인 자동차 뜨락또르\n공업은 년년히 거대한 성과\n를 달성한다.\n„우르쑤쓰“ 뜨락또르 공\n장은 금년에 왕년에 비하여\n뜨락또르 40%이상 더 생산\n할것이다."
+    }
+  ],
+  "sha256": "9e8df45dc5e24bc79dce27194e1662bd3ffabea001cfb96efbf5a08622d37fab",
+  "source": "lenin_kichi/1952/1952-02-23-01.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3210
+}

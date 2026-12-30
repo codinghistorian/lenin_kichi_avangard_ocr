@@ -1,0 +1,1 @@
+L4 카 has one descending diagonal crossed by a short stroke as in r19 L12. L5 the V-shaped serif type between 제 and 차 denotes the fifth congress. I encoded it as Roman numeral Ⅴ since the ink alone cannot distinguish the two code points.

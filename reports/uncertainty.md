@@ -6628,6 +6628,20 @@ The baselines slope down to the right. The left margin shows scattered specks an
 
 - [r29 · line 1 · ⟦룡?⟧](../viewer/index.html#lenin_kichi-1952-02-22-4/r29/1) `주 필 남 해 ⟦룡?⟧`
 
+## Lenin Kichi · 1952-02-23 · file page 1
+
+**r14** Small patch of scattered ink above 인 in 국가 인민이. The adjacent column rule breaks in several places.
+
+**r23** Bottom horizontal of 트 immediately before 께리 breaks near the middle.
+
+**r27** The outer edge is lightly inked, especially 헤 in 수헤 and the ends of the exhibition lines. A diagonal streak crosses 리 in 엘리데브.
+
+**r29** Heavy ink joins strokes in 와 after the second 부하레쓰트. Some rightmost strokes in the cinema lines are faint.
+
+**r31** Irregular broken and joined strokes affect the first syllable inside the parentheses in the Warsaw dateline.
+
+- [r31 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-23-1/r31/1) `와르샤와 (⟦따?⟧쓰통신). 뽈`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

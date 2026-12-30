@@ -1,0 +1,1 @@
+L2 has nearly a full character of white space between successive syllables, substantially wider than the tracking within 오늘은 above. The point stays close to 다.

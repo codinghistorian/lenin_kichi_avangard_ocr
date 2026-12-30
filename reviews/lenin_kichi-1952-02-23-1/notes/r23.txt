@@ -1,0 +1,1 @@
+L12 after 쓰 there are three stacked horizontals with a single lower left return above a broken baseline, matching 트 in r29. Compare the two side-by-side ㄷ shapes in 뜨 at the start of 뜨락.

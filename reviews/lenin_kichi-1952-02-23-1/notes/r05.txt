@@ -1,0 +1,1 @@
+The box has four rows with 39 immediately before the parenthesized 1991. The weekday is evenly tracked. L3 the gap after 23 is about as wide as the gap before it. L4 the three weekday blocks have roughly 25 pixels of white space between them, comparable to those gaps. Both separations are retained.
