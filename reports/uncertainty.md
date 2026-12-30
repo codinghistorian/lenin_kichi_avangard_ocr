@@ -6096,6 +6096,27 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r22 · line 1 · ⟦쁠?⟧](../viewer/index.html#lenin_kichi-1952-02-12-3/r22/1) `브. ⟦쁠?⟧랴꼬브`
 
+## Lenin Kichi · 1952-02-12 · file page 4
+
+- [r08 · line 28 · ⟦받?⟧](../viewer/index.html#lenin_kichi-1952-02-12-4/r08/1) `에 화환들을 ⟦받?⟧히는 일이 계`
+**r11** Right ends thin out vertically, especially the 2 after 비행기중 and 격 in the penultimate line.
+
+**r14** A dark branching mark meets the top right at 하. Another crosses below 의 in 민주주의. Several rightmost verticals are broken.
+
+- [r18 · line 9 · ⟦헌녑?⟧](../viewer/index.html#lenin_kichi-1952-02-12-4/r18/1) `구를 충족시킴에 ⟦헌녑?⟧한다.`
+**r21** Right ends are pale and speckled. A curved dark streak extends into the margin under 군수. The last block of 몬뻴 is heavily mottled.
+
+- [r21 · line 13 · ⟦뚤?⟧](../viewer/index.html#lenin_kichi-1952-02-12-4/r21/1) `엿다. ⟦뚤?⟧론항의 부두로동자`
+- [r21 · line 16 · ⟦뚤?⟧](../viewer/index.html#lenin_kichi-1952-02-12-4/r21/2) `하엿다. 이월 6일에 ⟦뚤?⟧루스`
+**r23** Lower left type fades, particularly the first block of 체육 on the last line.
+
+- [r24 · line 22 · ⟦셔?⟧](../viewer/index.html#lenin_kichi-1952-02-12-4/r24/1) `원들의 운동단체 „꼴호스 ⟦셔?⟧„`
+- [r24 · line 24 · ⟦셔?⟧](../viewer/index.html#lenin_kichi-1952-02-12-4/r24/2) `의 „꼴호스 ⟦셔?⟧“가 조직되엿는`
+**r29** Rightmost types including 현 and 증 have patchy strokes above the double rule.
+
+**r32** The isolated УП01431 at lower left has broken, light verticals.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
