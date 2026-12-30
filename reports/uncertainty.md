@@ -6057,6 +6057,22 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 - [r48 · line 11 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-02-10-4/r48/1) `산당 지도자 두 사람 즉 ⟦에?⟧`
 - [r48 · line 12 · ⟦닥?⟧](../viewer/index.html#lenin_kichi-1952-02-10-4/r48/2) `르라⟦닥?⟧와 메쓰싸우드가 마리`
 
+## Lenin Kichi · 1952-02-12 · file page 1
+
+**r13** A thin irregular ink trace runs in from the divider before 리. The far right strokes of 직 and 업 are patchy.
+
+**r15** Heavy ink joins the initial and vowel before 부적 on line 11 and fills the narrow vowel area after 과 on line 23. A slanting stray mark reaches the left edge of 엿다 on line 39.
+
+- [r15 · line 11 · ⟦친?⟧](../viewer/index.html#lenin_kichi-1952-02-12-1/r15/1) `의 ⟦친?⟧부적 현념과 주의를 일`
+**r16** The first zero of 100수 on line 13 lacks much of its lower and right outline.
+
+**r17** The top of the last block on line 3 is uneven. Small breaks cross 지 and the following 다 near the closing quote on line 58.
+
+- [r17 · line 3 · ⟦곤?⟧](../viewer/index.html#lenin_kichi-1952-02-12-1/r17/1) `으로 넘어감과 련쇄된 땅⟦곤?⟧`
+**r22** Ink loss near the right edge breaks up 에 on line 11 and especially the end of 도야지새끼 on line 17. The last block of 양새끼 on line 52 also has faint vertical strokes.
+
+- [r22 · line 17 · ⟦끼?⟧](../viewer/index.html#lenin_kichi-1952-02-12-1/r22/1) `에서는 47머리 ; 도야지새⟦끼?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
