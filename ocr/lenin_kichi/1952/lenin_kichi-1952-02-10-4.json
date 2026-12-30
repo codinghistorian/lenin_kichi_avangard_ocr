@@ -1,0 +1,826 @@
+{
+  "counts": {
+    "a": 55,
+    "b": 55,
+    "disputed": 23,
+    "final": 55,
+    "nontext": 0,
+    "paired": 55,
+    "tentative": 4,
+    "text": 55
+  },
+  "date": "1952-02-10",
+  "frame": 1,
+  "git_blob": "51dbfb3d146709f8b59ee38f3e1c666042d3d9b4",
+  "height": 4554,
+  "id": "lenin_kichi-1952-02-10-4",
+  "image": "reviewed/lenin_kichi-1952-02-10-4.png",
+  "image_sha256": "7fd8e47271010c7c53f27edd800f996677a110b5dbaad4c61f3e159556251580",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        119,
+        92,
+        167,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1208,
+        85,
+        236,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        1980,
+        84,
+        262,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 30(1982)"
+    },
+    {
+      "bbox": [
+        2700,
+        79,
+        386,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 이월 10일"
+    },
+    {
+      "bbox": [
+        1230,
+        208,
+        770,
+        99
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "외 국 에 서"
+    },
+    {
+      "bbox": [
+        95,
+        372,
+        1119,
+        108
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군 총사령부 보도"
+    },
+    {
+      "bbox": [
+        23,
+        495,
+        621,
+        542
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 이월 8일발 따쓰\n통신). 조선 민주주의 인민\n공화국 인민군 총사령부는 오\n늘 다음과 같이 보도하엿다.\n인민군 련합부대는 중국\n인민지원병 부대들과의 긴밀\n한 협동작전하에서 각전선에\n서 방어전을 계속하엿다.\n어제 전선에서는 아모러\n한 특별 변동이 없엇다. 전"
+    },
+    {
+      "bbox": [
+        663,
+        487,
+        616,
+        543
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "선의 일부 우차쓰크에서는\n지방적 의의를 가진 전투가\n계속되엿다.\n어제 인민군 부대는 서\n해안 초도구역에서 적군의 운\n수선 한척을 침몰시키엿다.\n오늘 적군의 비행기 산\n엽군 편조들은 동해안 및 서\n해안에 래습한 적군의 비행기\n중에서 3대를 격추하엿다."
+    },
+    {
+      "bbox": [
+        398,
+        1071,
+        494,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "headline",
+      "marks": [],
+      "text": "평양에서 기념회의"
+    },
+    {
+      "bbox": [
+        23,
+        1150,
+        621,
+        455
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦·?⟧",
+          "offset": 105
+        }
+      ],
+      "text": "(평양, 이월 8일발 따쓰\n통신). 어제 평양에서 조선\n인민군 창립 4주년에 제한 기\n념회의가 진행되엿다.\n조선 인민군에 대한 연\n제로써 조선 민주주의 인민\n공화국 민족 보위상 최용건\n이 ⟦·?⟧ 보고하엿다."
+    },
+    {
+      "bbox": [
+        663,
+        1143,
+        617,
+        200
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "회의 참석자들은 대성황\n리에서 어. 위. 쓰딸린, 김일\n성 및 마오쩨—둥에게 축하문\n을 보내엿다."
+    },
+    {
+      "bbox": [
+        838,
+        1346,
+        232,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "× × ×"
+    },
+    {
+      "bbox": [
+        663,
+        1397,
+        617,
+        201
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "조선 신문들은 조선 인\n민군창립 사주년에 제한 조선\n인민군 총사령관 김일성의\n명령서를 게재하엿다."
+    },
+    {
+      "bbox": [
+        81,
+        1646,
+        1147,
+        85
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "김일성에게 제일급„자유와 독립“훈장을 수여"
+    },
+    {
+      "bbox": [
+        22,
+        1740,
+        624,
+        540
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 이월 8일발 따쓰\n통신). 신문들은 조선 인민\n군 창립 사주년에 제하여\n조선 인민군 창립자이며 총\n사령관인 김일성에게, 조선\n인민군을 공고히 하엿으며 미\n제국주의자들과 그들의 사환\n군들을 반대한 조선 인민\n의 조국해방 정의전에서 전\n투적 성과를 확보한 공으로"
+    },
+    {
+      "bbox": [
+        664,
+        1732,
+        617,
+        539
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "제일급 „자유와 독립“ 훈장\n을 수여함에 대한 조선 최\n고인민회 상임위원회의 정\n령을 게재하엿다.\n신문들은 조선 민주주의\n인민공화국 내각 부수상 겸\n외무상 박헌영에게 제일급\n„자유와 독립“ 훈장을 수여\n함에 대한 정령도 역시 게\n재하엿다."
+    },
+    {
+      "bbox": [
+        376,
+        2308,
+        554,
+        79
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "뚜니쓰 사변에 관하여"
+    },
+    {
+      "bbox": [
+        22,
+        2399,
+        624,
+        979
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "(빠리스, 이월 7일발 따\n쓰통신). 빠리스 석간 신문들\n은 보도하는바, 뚜니쓰 정세\n는 계속 긴장상태에 처하여\n있다.\n„쎄 쑤아르“지는 지적하\n기를 불란서 군대는 뚜니쓰\n해안지방에서 토벌을 계속\n하고 있다고 하엿다. 이 신문\n은 뚜니쓰 주재 불란서 대\n사 서무국의 공식보도를 게\n재하엿는데 최근 일흘동안 검\n거된 뚜니쓰 애국자가 97명이\n라고 하엿다.\n프란쓰 쁘레쓰 통신사의\n오늘 통신에 의거하여 „쎄 쑤\n아르“지는 지적하기를 본압"
+    },
+    {
+      "bbox": [
+        663,
+        2389,
+        618,
+        979
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "(岬)에서의 토벌당시에 불란\n서 군대들과 경찰대가 4700명\n을 검거하엿는데 그중 1587명\n은 군사공판에 넘기엿고 „충\n동자들“이란 죄목을 씨운자\n350명은 국내 남방으로 벌서\n압송되엿다.\n„프란 쑤아르“지는, 어제\n뚜니쓰 시에서는 몇백명 시\n민들의 시위행렬이 있엇다고\n보도하엿다. 경찰대는 시위운\n동자들을 해산시킴에 최루가\n스 폭탄들을 사용하엿다. 쓰\n팍쓰 및 가베쓰 도시들에서\n는 상점들과 시장이 닫히엿\n다. 쓰팍쓰시에서는 조선업\n로동자들의 파공이 계속되고\n있다."
+    },
+    {
+      "bbox": [
+        204,
+        3410,
+        868,
+        84
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "이스라일에서의 경제형편의 악화"
+    },
+    {
+      "bbox": [
+        33,
+        3496,
+        619,
+        545
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "(쁘라가, 이월 8일발 따\n쓰통신). 쩰레쁘레쓰 통신사\n는 쩰리—아위브에서 다음과\n같이 전하엿다 :\n„가아레츠“지가 보도하는\n바에 의하면 이스라일에서의\n직조공업은 20—50%가 축소\n되엿다. 얼마후이면 원료불족\n으로 인하여 직조공장들이\n완전히 폐업할것을 기다리고"
+    },
+    {
+      "bbox": [
+        669,
+        3481,
+        617,
+        544
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "있다. 이스라일 중앙통계국의\n보도에 의하면 1950년도에\n비하여 1951년도 원유품 생산\n이 11%가 축소되엿으며 마\n르가린은 30%, 제분업은 34\n파센트가 축소되엿다.\n국내에서 계속적으로 악\n화되는 경제형편을 토의하기\n위하여 이스라일 정부의 „비\n상“ 회의가 매일 진행된다."
+    },
+    {
+      "bbox": [
+        306,
+        4071,
+        687,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "평화조약을 위하여!"
+    },
+    {
+      "bbox": [
+        390,
+        4149,
+        545,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "이스라일에서의 서명수집"
+    },
+    {
+      "bbox": [
+        40,
+        4209,
+        617,
+        213
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "(쩰리—아위브, 이월 8일\n발 따쓰통신). „꼴 가암“ 및\n„알 가미스마르“ 신문들은 보\n도하는바 이스라일에서는 오"
+    },
+    {
+      "bbox": [
+        673,
+        4207,
+        619,
+        192
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "대강국간 평화조약 체결에\n관한 세계 평화리사회의 격문\n에 385.327명이 서명하엿다."
+    },
+    {
+      "bbox": [
+        1389,
+        361,
+        447,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "headline",
+      "marks": [],
+      "text": "본에서 시위운동"
+    },
+    {
+      "bbox": [
+        1299,
+        460,
+        615,
+        2531
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦벡?⟧",
+          "offset": 427
+        }
+      ],
+      "text": "(베를린, 이월 8일발 따\n쓰통신). 어제 본국회에서\n는 소위 „방위에 드리는 독\n일의 공헌“즉 미국 방화자\n들의 요구에 의하여 독일\n군력 창설과 전체 서부독일\n경제를 동원할데 대한 토론\n이 시작되엿다. 본의 수상\n아데나우에르가 국회에서 정\n부의 명의로 성명하엿다.\n독일군대 형성을 변명하려고\n시도하면서 아데나우에르는\n쏘련과 인민민주주의 국가들\n을 반대한 여러가지의 비방\n적 성명을 용인하엿다.\n민주주의적 출판물이 보도\n하는바와 같이 이월 7일 즉\n국회 토론을 개시하는날에\n수천명은 유력한 항의의 시\n위행렬을 징어가지고 본국회\n실루 향하여갓다.\n경찰대의 보초선이 있엇\n음에도 불구하고 수천명의 시\n위운동자들은 국회실 있는데\n루 빠져들어갓다. 그들은\n병역법령을 반대하는 항의의\n표어들을 들고 나갓다.\n경찰대는 곤봉으로 시위\n운동자들을 밀어내엿다.\n뮤ㄴ쓰쩰쁠라츠거리 ⟦벡?⟧또\n웬 동상곁과 카이세르쁠라츠\n거리에서는 아데나우에르의\n정부가 실시하는 새 전쟁 준\n비 정책을 반대하는 항의의\n미찡그가 진행되엿다. „병역\n법령을 취소하라“는 소리가\n곧곧에서 들렷다. 경찰들은\n시위운동자들을 구축하려고\n효과없이 시도하엿다.\n본국회에서 재군국화에\n대한 문제를 토의할때에 본\n국회실앞 레인강역에서 서부\n독일 평화옹호자들은 평화—\n„프리젠“이라는 말을 표증하\n는 수다한 모닥불을 피워놓\n앗다."
+    },
+    {
+      "bbox": [
+        1302,
+        3086,
+        614,
+        217
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "headline",
+      "marks": [],
+      "text": "루르 로력자들은\n서부독일의 재군국화를\n반대하여 항의"
+    },
+    {
+      "bbox": [
+        1301,
+        3312,
+        619,
+        1087
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "(가아가, 이월 7일발 따\n쓰통신). 오늘 아침에 „데폴\n크쓰크란트“지 기자가 본에\n서 전하는바 루르 탄부들은\n서부 독일의 재군국화와 소위\n구라파군대라는데 독일군대\n가 참가함을 반대하는 표증\n으로 파공을 선포하엿다.\n다음으로 기자는 이렇게\n보도하엿다 : „구라파 군대에\n서부독일의 참가를 반대하는\n항의를 제출할 목적으로 갑\n부르그, 쥬쎌도르프 및 기타\n도시들에서 승객자동차를 타\n고 본으로가는 수다한 시위\n운동자들은 그들을 본에 드\n려놓지않으려고 온갖 대책을\n취하는 큰 경찰대들과 맞띠\n웟다."
+    },
+    {
+      "bbox": [
+        2222,
+        367,
+        653,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "headline",
+      "marks": [],
+      "text": "불란서 로동자들의 파업"
+    },
+    {
+      "bbox": [
+        1934,
+        474,
+        613,
+        649
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "(빠리스, 이월 8일발 따\n쓰통신). 군비확장으로 인하\n여 프란치야에서 물품가격\n이 등귀됨과 련쇄하여 수천\n명의 불란서 로동자들은 임\n금향상을 위하여 파업투쟁을\n진행한다.\n„유마니쩨“지의 재료에\n의하면 가르현 탄부들의 파\n업에 8.500명이 참가하엿다.\n모셀리현에서는 탄부 1500명"
+    },
+    {
+      "bbox": [
+        2567,
+        477,
+        628,
+        646
+      ],
+      "damage": "The outermost strokes of 직, 레 and 위 are broken and pale at the right margin.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "이 파업하엿다. 뮤ㄴ일리시(까\n르와도쓰현)에서는 이 신문의\n재료에 의하면 불란서 총직\n업련맹 „포까드“, „폴쑤브레\n예르“ 회원과 직업련맹에 가\n입하지않은 로동자 4천명이\n파업하엿다. 그들은 매시간\n임금 20프랑크를 높일것을\n강요한다. 깐항구 조선소 로\n동자들과 기중기수들은 룬위\n야 야금공들을 동정하는 파\n업을 광포하엿다."
+    },
+    {
+      "bbox": [
+        2155,
+        1234,
+        796,
+        73
+      ],
+      "damage": "A vertical scatter of ink fragments is visible immediately before 불, without a clear character outline.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "headline",
+      "marks": [],
+      "text": "불란서에서 통화팽창의 격증"
+    },
+    {
+      "bbox": [
+        1935,
+        1344,
+        617,
+        256
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "(빠리스, 이월 8일발 따\n쓰통신). 프란치야에서는 통\n화팽창이 부단적으로 계속된\n다. „꼼바“지가 보도하는바와\n같이 정월 마즈막 주일간에"
+    },
+    {
+      "bbox": [
+        2573,
+        1344,
+        625,
+        256
+      ],
+      "damage": "The right side of 밀 and parts of 693 fade into the white margin.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "body",
+      "marks": [],
+      "text": "순환하는 화페수량을 근 54밀\n리아르드 프랑크에까지 증가\n시키엿는데 총액이 1.866.693\n밀리온에 달한다."
+    },
+    {
+      "bbox": [
+        2265,
+        1692,
+        576,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "headline",
+      "marks": [],
+      "text": "영국의 군비 증가"
+    },
+    {
+      "bbox": [
+        1939,
+        1803,
+        618,
+        370
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r38",
+      "kind": "body",
+      "marks": [],
+      "text": "(론돈, 이월 7일발 따쓰\n통신). 이월 5일에 수상 체\n칠리는 국회에서 성명하기를\n정부에서 취한 재무장 강령\n은 4밀리아르드 700밀리온\n푼트 쓰쩨를링그이엿는데 „보"
+    },
+    {
+      "bbox": [
+        2577,
+        1801,
+        621,
+        371
+      ],
+      "damage": "A dark wedge from the right edge runs below 것 toward the last block of 구매.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r39",
+      "kind": "body",
+      "marks": [],
+      "text": "건대 현하에는 대략 5밀리아\n르드 200밀리온 푼트 쓰쩨를\n링그를 소비해야할 모양“ 이\n라고하엿다. 체르칠리는 이것\n을„푼트 쓰쩨를링그의 구매\n력이 계속락하된다“ 는것으로\n서 설명하엿다."
+    },
+    {
+      "bbox": [
+        2263,
+        2282,
+        604,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "headline",
+      "marks": [],
+      "text": "예기뻬트에서 취체 검거"
+    },
+    {
+      "bbox": [
+        1942,
+        2394,
+        616,
+        332
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "body",
+      "marks": [],
+      "text": "(론돈, 이월 7일발 따쓰\n통신). 레이떼르 통신사 보\n도에서 알리여지는바 예기뻬\n트 경찰대는 쑤에쯔 운하지대\n와 닐강 삼각주구역에서 최\n근 삼일간에 500여명을 검거"
+    },
+    {
+      "bbox": [
+        2578,
+        2393,
+        620,
+        332
+      ],
+      "damage": "The zero in 150 has a thin, interrupted right contour.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r42",
+      "kind": "body",
+      "marks": [],
+      "text": "하엿다.\n어제 예기뻬트 경찰대는\n자가지그시를 포위하고 150\n명을 검거하엿다.\n일흘전에 이쓰마일리야\n에서는 39명이 검거되엿다."
+    },
+    {
+      "bbox": [
+        2064,
+        2818,
+        1008,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r43",
+      "kind": "headline",
+      "marks": [],
+      "text": "핀란지야 인민 민주련맹의 성원수 장성"
+    },
+    {
+      "bbox": [
+        1941,
+        2927,
+        616,
+        335
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r44",
+      "kind": "body",
+      "marks": [],
+      "text": "(헬씬끼, 이월 7일발 따\n쓰통신). 일전에 소집되엿던\n필란지야 인민 민주련맹 회\n의에서는 핀란지야 인민 민\n주련맹의 성원으로 새 초급"
+    },
+    {
+      "bbox": [
+        2578,
+        2923,
+        620,
+        330
+      ],
+      "damage": "A curved black streak touches the base of 인 and reaches the right edge. The upright in 기 above is fragmented.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r45",
+      "kind": "body",
+      "marks": [],
+      "text": "단체 15개를 가맹시키엿다.\n민주주의 출판물은 보도하기\n를 1951년간에 핀란지야 인\n민 민주련맹 대렬에 새로 가\n입한 초급단체가 61개이라고\n하엿다."
+    },
+    {
+      "bbox": [
+        2387,
+        3354,
+        324,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r46",
+      "kind": "headline",
+      "marks": [],
+      "text": "단편시사"
+    },
+    {
+      "bbox": [
+        1941,
+        3465,
+        617,
+        813
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r47",
+      "kind": "body",
+      "marks": [],
+      "text": "○ 아데엔 통신사가 전\n하는바에 의하면 이월 6일에\n뽈사 공화국과 독일 민주공\n화국간에 접경하해(河海)에서\n의 항행에 대한 협약이 조\n인되엿다.\n○ 1951년도에 불가리야\n수부 및 지방 극장들에서 불\n가리야, 쏘베트, 뽈사, 체호\n쓸로와끼야, 조선 및 기타 극\n작가들의 각본 100여종을 상\n연시키엿다.\n○ 국제녀성절—— 삼월\n8일 준비에 관한 체호쓸\n로와끼야 민족전선 대표자들"
+    },
+    {
+      "bbox": [
+        2575,
+        3464,
+        623,
+        812
+      ],
+      "damage": "The rightmost type is worn, especially the outer vertical after 즉 and the ends of 리 and 되.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r48",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦에?⟧",
+          "offset": 155
+        },
+        {
+          "mark": "⟦닥?⟧",
+          "offset": 162
+        }
+      ],
+      "text": "의 협의회가 쁘라가에서 소집\n되엿섯다.\n○ 사회보장성의 보도에\n의하면 정월말에 압쓰트리야\n무직업자 수효는 197000명에\n달하엿다. 섯달에 비하여 무\n직업자 45052명 즉 30%가 증\n가되엿다.\n○ „유마니쩨“지는 보도\n하기를 이월 4일에 알시르 공\n산당 지도자 두 사람 즉 ⟦에?⟧\n르라⟦닥?⟧와 메쓰싸우드가 마리\n니야 (알시르) 에서 검거되\n엿다."
+    },
+    {
+      "bbox": [
+        2036,
+        4331,
+        371,
+        63
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r49",
+      "kind": "byline",
+      "marks": [],
+      "text": "부주필 렴 사 일"
+    },
+    {
+      "bbox": [
+        2664,
+        4328,
+        470,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r50",
+      "kind": "byline",
+      "marks": [],
+      "text": "Зам. Редактора ЕМ САИР,"
+    },
+    {
+      "bbox": [
+        288,
+        4420,
+        2303,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r51",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства: г. Кзыл-Орда, ул. Дзержинского, 8. Телефоны: ответредактор—0-84; издательства—0-89."
+    },
+    {
+      "bbox": [
+        126,
+        4490,
+        199,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r52",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01430"
+    },
+    {
+      "bbox": [
+        484,
+        4472,
+        1340,
+        62
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r53",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        2064,
+        4465,
+        308,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r54",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 385"
+    },
+    {
+      "bbox": [
+        2565,
+        4461,
+        283,
+        62
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r55",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 5150"
+    }
+  ],
+  "sha256": "a01b352feff967c0b2aa096ced642585be49c1ab4504a5c77d36fc85ef86023c",
+  "source": "lenin_kichi/1952/1952-02-10-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3222
+}

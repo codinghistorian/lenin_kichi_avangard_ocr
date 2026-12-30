@@ -6036,6 +6036,27 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 - [r19 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-10-3/r19/1) `(카스⟦따?⟧그)`
 - [r22 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-10-3/r22/1) `(카스⟦따?⟧그)`
 
+## Lenin Kichi · 1952-02-10 · file page 4
+
+- [r10 · line 8 · ⟦·?⟧](../viewer/index.html#lenin_kichi-1952-02-10-4/r10/1) `이 ⟦·?⟧ 보고하엿다.`
+- [r28 · line 30 · ⟦벡?⟧](../viewer/index.html#lenin_kichi-1952-02-10-4/r28/1) `뮤ㄴ쓰쩰쁠라츠거리 ⟦벡?⟧또`
+**r33** The outermost strokes of 직, 레 and 위 are broken and pale at the right margin.
+
+**r34** A vertical scatter of ink fragments is visible immediately before 불, without a clear character outline.
+
+**r36** The right side of 밀 and parts of 693 fade into the white margin.
+
+**r39** A dark wedge from the right edge runs below 것 toward the last block of 구매.
+
+**r42** The zero in 150 has a thin, interrupted right contour.
+
+**r45** A curved black streak touches the base of 인 and reaches the right edge. The upright in 기 above is fragmented.
+
+**r48** The rightmost type is worn, especially the outer vertical after 즉 and the ends of 리 and 되.
+
+- [r48 · line 11 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-02-10-4/r48/1) `산당 지도자 두 사람 즉 ⟦에?⟧`
+- [r48 · line 12 · ⟦닥?⟧](../viewer/index.html#lenin_kichi-1952-02-10-4/r48/2) `르라⟦닥?⟧와 메쓰싸우드가 마리`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
