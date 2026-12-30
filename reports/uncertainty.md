@@ -6810,6 +6810,19 @@ The baselines slope down to the right. The left margin shows scattered specks an
 **r19** The upper right ends of several lines have broken strokes, especially 감 and 획.
 
 
+## Lenin Kichi · 1952-02-27 · file page 3
+
+**r07** A dark slanting mark runs in from the left margin over the top of 관 in 관개방식을 on line 11.
+
+**r10** Thin streaks cross 에 on line 7 and the base of 탐구 on line 26. A dark wedge reaches the left of 부 on line 48.
+
+**r11** Ink is broken along the right side of the first block before 발과 on line 18.
+
+- [r11 · line 18 · ⟦새?⟧](../viewer/index.html#lenin_kichi-1952-02-27-3/r11/1) `지하수를 리용하며 ⟦새?⟧발과`
+**r14** The opening strokes of the place name on line 21 are merged and uneven.
+
+- [r14 · line 21 · ⟦싸?⟧](../viewer/index.html#lenin_kichi-1952-02-27-3/r14/1) `⟦싸?⟧스께ㄴ트, 아바쓰뚜만등`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
