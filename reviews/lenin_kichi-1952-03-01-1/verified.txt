@@ -1,0 +1,6 @@
+sha256 d292680af41ca800b34512518e9cd31b97eac8c1ad3e2fd7a0d9142708d61abd
+I inspected the full 3210 by 4554 page at the 1800 overview size and compared all 47 regions with full-resolution crops, including overlapping sections of the two long editorial columns. I followed the join from 길이 to 열리엿다, the contents split at 유물 / 론은 and 위한 / 투쟁, and the three-column local reports, including the bottom break 창 / 립 and 사분기 / 간에. The Korean masthead, italic Cyrillic title, issue box, bilingual imprint, Russian date and price strip, district frames and three separate credits are accounted for.
+
+I viewed the actual uncovered mask at max 1800 and checked all four edges and the column gutters. The remnants are rules, parts of frames, speckling and isolated marks. The small dash to the right of the district box and slash above 원 in 전원작업 do not form additional lettering. The left edge has marks crossing into the editorial. No separate marginal type, seals, photos, tables or missing text regions were visible. No box or order changes were needed.
+
+I checked the wide spacing of the headings, the separate ㄴ after 까라께트께, the double initial in 주쏘베트, and the single final ㅅ in 하엿다 against doubled strokes in 있다. The block before 지뿐 in r17 line 55 remains tentative because of its unusual lower stroke. The final files contain 313 printed lines.

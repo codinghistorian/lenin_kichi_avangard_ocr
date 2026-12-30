@@ -1,0 +1,700 @@
+{
+  "counts": {
+    "a": 47,
+    "b": 47,
+    "disputed": 17,
+    "final": 47,
+    "nontext": 0,
+    "paired": 47,
+    "tentative": 1,
+    "text": 47
+  },
+  "date": "1952-03-01",
+  "frame": 1,
+  "git_blob": "1f478bb56c0839667ace3ee5f5aa9ab52da99b5c",
+  "height": 4554,
+  "id": "lenin_kichi-1952-03-01-1",
+  "image": "reviewed/lenin_kichi-1952-03-01-1.png",
+  "image_sha256": "692f7a505258f5a628269b661e2d662b9773713d7dba303af4392f5e74c1954e",
+  "page": 1,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        316,
+        56,
+        756,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계 쁘롤레따리들은 단합하라!"
+    },
+    {
+      "bbox": [
+        0,
+        126,
+        1102,
+        326
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌기치"
+    },
+    {
+      "bbox": [
+        218,
+        459,
+        710,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "ЛЕНИН КИЧИ"
+    },
+    {
+      "bbox": [
+        1196,
+        51,
+        264,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "발행 제 15년"
+    },
+    {
+      "bbox": [
+        1201,
+        146,
+        249,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 44(1996)"
+    },
+    {
+      "bbox": [
+        1188,
+        244,
+        280,
+        247
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년\n삼월 1일\n토 요 일"
+    },
+    {
+      "bbox": [
+        44,
+        557,
+        666,
+        164
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "imprint",
+      "marks": [],
+      "text": "카사흐쓰딴 공산당(볼) 크슬오\n르다 주위원회 및 시위원회, 로\n력자 대의원 주쏘베트 기관지"
+    },
+    {
+      "bbox": [
+        775,
+        559,
+        711,
+        164
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Орган Кзыл-Ординского обкома,\nгоркома КП(б)К и облсовета депутатов\nтрудящихся"
+    },
+    {
+      "bbox": [
+        36,
+        728,
+        309,
+        39
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "header",
+      "marks": [],
+      "text": "15-й год издания"
+    },
+    {
+      "bbox": [
+        591,
+        736,
+        492,
+        39
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "header",
+      "marks": [],
+      "text": "1 марта 1952 г. суббота"
+    },
+    {
+      "bbox": [
+        1250,
+        739,
+        230,
+        36
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "header",
+      "marks": [],
+      "text": "цена 20 коп."
+    },
+    {
+      "bbox": [
+        2042,
+        160,
+        646,
+        96
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "headline",
+      "marks": [],
+      "text": "오 늘 호 에 는:"
+    },
+    {
+      "bbox": [
+        1598,
+        301,
+        770,
+        279
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "notice",
+      "marks": [],
+      "text": "변증법적 유물론과 사적 유물\n론은——공산주의의 리론적 기초\n(제이면).\n마춘식——높은 벼수확을 위한"
+    },
+    {
+      "bbox": [
+        2389,
+        300,
+        767,
+        279
+      ],
+      "damage": "The right side of 외 at the end of line 3 has scattered ink and an interrupted vertical.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "notice",
+      "marks": [],
+      "text": "투쟁 (제삼면).\n작별 (이야기) (제삼—사면).\n조선 인민군 총사령부 보도; 외\n국소식 (제사면)."
+    },
+    {
+      "bbox": [
+        207,
+        852,
+        846,
+        103
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "headline",
+      "marks": [],
+      "text": "삼일운동 삼십삼주년"
+    },
+    {
+      "bbox": [
+        0,
+        969,
+        651,
+        3565
+      ],
+      "damage": "A dark smear touches 의 at the left of line 3. Thin oblique marks enter from the left near 1919년 and between 주장하엿 and 고 일본.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "거금 33년전, 1919년 삼\n일운동은 조선인민 력사상\n의미심장한 해방운동이다.\n1910년 일한합병후 일본\n제국주의는 조선인민을 정치\n적으로 가혹하게 압박하엿\n고 경제적으로 여지없이 착\n취하엿다. 조선 농민은 토지\n거의 전부를 일본 지주에게\n빼앗기고 파산당하엿으며 조\n선은 일본의 원료공급지로,\n판매시장으로 변하엿다.\n비운, 고통, 기아속에서\n신음하는 조선민중의 불평,\n격분, 증오심은 일부일 자라\n낫다. 일제에 대한 조선민중\n의 격분과 증오심은 마츰내\n삼일운동을 연출하엿다.\n1919년 삼월 1일에 전\n조선인민은 자유와 독립을\n부르짖으면서 한결같이 시위\n운동에 나섯다. 이날에 이\n백만명이상이 시위운동에 나\n섯다.\n일본 제국주의는 시위운\n동을 가혹하게 진압하엿다.\n사망자 만명, 부상자 5만명,\n투옥 6만명——일대 참극을\n연출하엿다.\n삼일운동은 실패되엿다.\n당시에 운동에서 령도자로의\n로동계급은 아직 약하엿고\n볼셰위크당과 같은 그런 튼\n튼한 정치적 당을 가지지못\n하엿으며 불수아, 친일파,\n친미파와 종교가들은 운동의\n첫날부터 무장폭동을 반대하\n고 평화적 운동을 주장하엿\n고 일본 제국주의를 우호적\n으로 달래며 미제국주의 앞\n에서 머리를 숙이고 독립을\n빌엇다. 미제의 주구, 반역자\n리승만은 조선을 미국에 위\n임하여 통치함을 주장한 조\n선인민의 불공대천의 원쑤\n이엿다.\n이것이 즉 삼일운동 실\n패의 중요 원인으로 된다.\n1917년 십월혁명은 삼일\n운동에 큰 영향을 주엇다.\n십월혁명 승리는 삼일운동\n의 봉화로 되엿고 삼일운동\n은 식민지 민족해방 운동의\n단계로 되엿다.\n삼일운동후 각처에서 봉\n기한 빠르찌산 운동과 로동\n자들의 동맹파업은 일제의\n지반을 흔들어 놓앗다. 김일\n성 장군이 지도하는 만주\n유격대는 일제로 하여곰 항\n상 불안상태에 처하게 하\n엿다.\n일본 제국주의를 격파한\n영용한 쏘베트 군대는 조선\n을 해방시키엇다. 조선 인민\n의 앞에는 새 생활의 길이"
+    },
+    {
+      "bbox": [
+        652,
+        972,
+        636,
+        3550
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦몬?⟧",
+          "offset": 788
+        }
+      ],
+      "text": "열리엿다.\n그러나 남선에 착족한\n미제국주의는 리승만 반역\n도당을 앞잡이로 세우고 통\n일조선, 민주조선 건설을 백\n방으로 방해하엿고 조선에\n서 식민지적 정책을 실시하\n엿다.\n로동당과 김일성 장군의\n영명한 지도하에서 민주주의\n길로 자유롭게 발전되는 북\n조선 인민은 남선의 전체 진\n정한 인민들과 함께 통일,\n독립, 민주 조선을 위하여 꾸\n준히 투쟁해왓다.\n그러나 밋치여 날뛰는 미\n제국주의자들은 조선인민을\n무장적으로 진압하고 조선을\n강점하려고 모험하엿다. 그리\n하여 1950년 륙월 25일에 반\n역자 리승만은 미국의 명령\n에 의하여 북조선을 침범하\n엿다. 미제국주의에 의하여\n발생된 조선전쟁은 지금 20개\n월간 계속된다.\n미제국주의자들은 조선인\n민을 비인간적으로 살해하며\n조선의 평화적 도시와 농촌\n을 폐허로 만든다.\n그렇지만 사십여년간 일\n제의 기반하에 눌리어 진절\n이 나는 생활에서 한없이 고\n통을 당한 조선인민은 또다\n시 어떤 침략가의 발밑에\n들지않을것이다. 영웅적 인민\n군대는 형제적 중국 지원병\n들과 함께 김일성 장군의 영\n명한 지도하에서 미제와 리\n승만 도당을 반대하여 용감\n하게 영웅적으로 투쟁한다.\n이 정의전에서 조선인민\n은 혼자가 아니다. 조선인민\n의 편에는 수백만의 세계 진\n정한 사람들이 서있으며 위\n대한 쏘련을 수반으로한 민주\n국들이 그를 지지하고 있다.\n자유와 독립을 위하여,\n평화를 위하여 투쟁하는 진\n정한 인민은 언제던지 승리\n한다. 이것은 력사적 교훈이\n다. 미제국주의자들은 수다한\n자기 종속국들과 함께 조선\n인민을 반대하여 삼년채 싸\n혼다. 그러나 그들이 조선에\n서 얻을것은 다만 ⟦몬?⟧지뿐\n이다.\n조선인민은 삼일운동 삼\n십삼주년을 미제국주의와 리\n승만 역도들을 반대한 투쟁\n리에서 맞이한다. 삼일운동에\n서 흘린 조선인민의 피는\n조선인민을 자유, 독립, 민주\n주의를 위한 정의전에 고무\n시킨다. 이 정의전에서 승리\n는 조선인민에게 올것이다."
+    },
+    {
+      "bbox": [
+        1946,
+        852,
+        554,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "header",
+      "marks": [],
+      "text": "주 내 소 식"
+    },
+    {
+      "bbox": [
+        2104,
+        996,
+        280,
+        69
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "header",
+      "marks": [],
+      "text": "치일리구역"
+    },
+    {
+      "bbox": [
+        1757,
+        1114,
+        979,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "전원작업의 첫날부터 그라피크를 실행"
+    },
+    {
+      "bbox": [
+        1282,
+        1196,
+        614,
+        515
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "치일리구역 „선봉“ 꼴호\n스원들은 밭에 건기가 들자\n한결같이 전원작업에 나섯다.\n각 브리가다에서는 조기작물\n파종을 단축한 기한내에 질\n적으로 완수하기 위한 사회\n주의 경쟁을 광범히 전개\n한다.\n사회주의 경쟁에서 김 이\n그나찌 동무의 브리가다가"
+    },
+    {
+      "bbox": [
+        1916,
+        1196,
+        614,
+        512
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "앞서 나간다. 브리가다는\n벌서 브리가다에 배정된 조\n기작물 파종계획 40가를 질\n적으로 다 파종하엿다. 김동\n준 동무의 브리가다도 이들\n보다 못하게 일하지않는다.\n전원작업의 속도를 촉진\n함에 있어 뜨락또리쓰트들이\n큰 역할을 행한다. 뜨락또리\n쓰트 김춘설 및 기타 동무"
+    },
+    {
+      "bbox": [
+        2550,
+        1195,
+        617,
+        440
+      ],
+      "damage": "Ink breaks up at the right ends of lines 4 and 6, especially 게 and 대.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "는 매 쓰메나 과제 100—150\n파센트식 실행한다. 농작브리\n가다와 뜨락또르 브리가다가\n호상 합의하여 열성있게\n작업하는 까닭에 꼴호스는\n매일 파종 그라피크 40가대\n신에 45—50가식 파종한다."
+    },
+    {
+      "bbox": [
+        2925,
+        1646,
+        153,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "byline",
+      "marks": [],
+      "text": "—김—"
+    },
+    {
+      "bbox": [
+        1760,
+        1738,
+        881,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "headline",
+      "marks": [],
+      "text": "젊 은 차 반 쎈 베 꼬 브"
+    },
+    {
+      "bbox": [
+        1286,
+        1820,
+        616,
+        870
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "쎈베꼬브 쌀쎈베크는 30\n세되는 젊은 차반이다. 위\n대한 조국전에서 부상되여\n군대에서 제대된후 1943년에\n치일리구역 „볼셰위크“ 꼴호\n스에 입회한 첫날부터 꼴호\n스 양페르마에서 일한다.\n쎈베꼬브는 자기의 책임\n이 중함을 깊이 인식하고\n자기가 맡은 사업에서 좋은\n성적을 도달하기 위하여 꼴\n호스내에서 우수한 차반이오\n경험많은 로인 도슬바예브\n에게서 그의 경험을 배\n호기 시작하엿으며 그보다\n더 우월한 성적을 받으려고"
+    },
+    {
+      "bbox": [
+        1920,
+        1819,
+        619,
+        865
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "억세게 투쟁하엿다.\n1951년도의 사업총화는\n그가 따낸 아름다운 열매를\n보이어준다. 작년에 그의 선\n생 도슬바예브가 매 백머리\n의 암양에게서 양새끼 126\n머리식 받아 자래웟지만 쌀\n쎈베크는 어미양 매 백머리에\n게서 양새끼 137머리식 받\n아 실수없이 자래웟으며 털\n도 더 많이 깎아내엿으며\n아양피 113장을 국가에 납\n부하엿는바 60%이상은 일등\n품이엿다.\n이와같이 차반 쎈베꼬브는\n가축 사양에서 늙은 차반들"
+    },
+    {
+      "bbox": [
+        2557,
+        1815,
+        619,
+        864
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "의 경험만 배호고 연구할\n뿐만 아니라 축산수의학상 기\n술을 배호며 배혼 지식을\n실지에 실용한다. 이것은 그\n로하여금 자기 사업에서 훌\n륭한 성과를 달성하도록 돕\n아주엇다.\n젊은 차반 쎈베꼬브는\n1952년도에 어미양 매 백머\n리에게서 양새끼 140머리식\n받고 매양에게서 털 2,5낄로\n그람식 깎아낼 새 의무를\n자담하엿다. 그는 지금 분만\n깜빠니야를 백방으로 준비한\n다. 그는 물론 자기가 명약\n한 새 의무를 영예롭게 실\n행할것이다."
+    },
+    {
+      "bbox": [
+        1891,
+        2721,
+        724,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "headline",
+      "marks": [],
+      "text": "양 봉 업 에 서 성 과"
+    },
+    {
+      "bbox": [
+        1294,
+        2811,
+        619,
+        413
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "치일리구역 „기간트“ 꼴\n호스내 양봉업 브리가다는\n지난 년도에 양봉업에서 대\n성과를 달성하엿다. 그들은\n1951년도 꿀생산계획 126,8%\n를 실행하엿고 첨부적 로력\n보수로 꿀 604,4낄로그람을\n받앗다."
+    },
+    {
+      "bbox": [
+        1930,
+        2804,
+        615,
+        410
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [],
+      "text": "브리가다원들중 께드낀은\n배정된 꿀통 54개래서 꿀\n생산계획 159,7%, 랴브첸꼬\n는 133%, 꼬이노브는 147%\n를 실행하엿다.\n브리가지르 꼬를레브가\n지도하는 이 브리가다는 금\n년도에 꿀생산계획 130%를"
+    },
+    {
+      "bbox": [
+        2563,
+        2799,
+        614,
+        351
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "실행할 굳은 새의무를 자담\n하엿으며 께드낀과 꼬이노브\n동무는 자기들에게 부담한\n계획 160%를 실행하기로 맹\n약하엿다.\n지난 겨울에 꿀벌들은 아\n모 손실도없이 과동하엿다."
+    },
+    {
+      "bbox": [
+        2853,
+        3151,
+        279,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "byline",
+      "marks": [],
+      "text": "—본사기자—"
+    },
+    {
+      "bbox": [
+        2063,
+        3287,
+        347,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "header",
+      "marks": [],
+      "text": "잘라가스 구역"
+    },
+    {
+      "bbox": [
+        1908,
+        3383,
+        687,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "headline",
+      "marks": [],
+      "text": "뜨락또르가 꼴호스루 출발"
+    },
+    {
+      "bbox": [
+        1303,
+        3470,
+        615,
+        330
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "body",
+      "marks": [],
+      "text": "까라께트께ㄴ 엠떼쓰는 뜨\n락또르 수선공작을 이월 25일\n에와서 완수한후 뜨락또르 브\n리가다를 재편성하여 10개를\n조직하엿는데 그에 뜨락또르\n운전수 70명과 련접기수 92"
+    },
+    {
+      "bbox": [
+        1938,
+        3459,
+        613,
+        333
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "body",
+      "marks": [],
+      "text": "명, 파종군 18명을 배속하\n엿다.\n각 브리가다는 기구일습\n을 완전히 준비하여 가지고\n지정한 꼴호스루 떠낫다. 벌\n서 뜨락또르 42대, 파종기 18"
+    },
+    {
+      "bbox": [
+        2566,
+        3454,
+        620,
+        328
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "body",
+      "marks": [],
+      "text": "대, 꿀찌와또르 11대, 작답기\n9대가 꼴호스루 나갓다.\n브리가다들은 삼월 5일부\n터 지정한 꼴호스에서 조기\n작물 파종을 시작하게 되리라\n고 한다."
+    },
+    {
+      "bbox": [
+        1897,
+        3817,
+        682,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r39",
+      "kind": "headline",
+      "marks": [],
+      "text": "축 산 품 납 부 에 착 수"
+    },
+    {
+      "bbox": [
+        1311,
+        3907,
+        610,
+        225
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "body",
+      "marks": [],
+      "text": "깔리닌 꼴호스는 금년에\n국정 축산품 납부계획을 기\n한전에 실행할 의무를 자담\n하엿다."
+    },
+    {
+      "bbox": [
+        1947,
+        3897,
+        612,
+        224
+      ],
+      "damage": "The double initial after 수육납부 on the bottom line has broken diagonal strokes.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "body",
+      "marks": [],
+      "text": "꼴호스는 자담한 의무실\n행의 첫거름으로 수육납부에\n착수하엿는바, 벌서 금년도\n수육납부쪼로 수육 240뿌드를"
+    },
+    {
+      "bbox": [
+        2578,
+        3893,
+        613,
+        221
+      ],
+      "damage": "The far-right 시 on line 3 has a faint, dotted upright.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r42",
+      "kind": "body",
+      "marks": [],
+      "text": "국가에 납부하엿다.\n꼴호스에서는 수육납부와\n함께 기타 축산품 납부도 시\n작하엿다."
+    },
+    {
+      "bbox": [
+        1916,
+        4149,
+        679,
+        70
+      ],
+      "damage": "The strokes of 계 in the central word are fragmented.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r43",
+      "kind": "headline",
+      "marks": [],
+      "text": "사 개 월 계 획 을 실 행"
+    },
+    {
+      "bbox": [
+        1311,
+        4230,
+        617,
+        287
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r44",
+      "kind": "body",
+      "marks": [],
+      "text": "„신생활“ 산업아르쩰리내\n목공쩨흐 (주임 아라떼지)는\n자담한 사회주의적 의무를\n영예롭게 실행한다. 쩨흐 대\n원들은 지난 쏘베트 군대 창"
+    },
+    {
+      "bbox": [
+        1949,
+        4223,
+        611,
+        279
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r45",
+      "kind": "body",
+      "marks": [],
+      "text": "립 34주년 기념일——이월\n23일에 이르러 벌서 금년도\n사개월 10일치의 생산계획을\n실행하엿다.\n지금 그들은 제1 사분기"
+    },
+    {
+      "bbox": [
+        2584,
+        4210,
+        610,
+        227
+      ],
+      "damage": "Patchy impression across 상반기 and the second line, with part of the percent sign after 250 missing.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r46",
+      "kind": "body",
+      "marks": [],
+      "text": "간에 금년도 상반기 계획을\n실행하기로하면서 전체 목공\n들은 당일과제 200—250%식\n실행한다."
+    },
+    {
+      "bbox": [
+        2824,
+        4438,
+        284,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r47",
+      "kind": "byline",
+      "marks": [],
+      "text": "—본사기자—"
+    }
+  ],
+  "sha256": "f643e4c41918e031003b8663214367dc59e56b762940b712aef501e509f0e696",
+  "source": "lenin_kichi/1952/1952-03-01-01.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3210
+}

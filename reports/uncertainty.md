@@ -6943,6 +6943,24 @@ The baselines slope down to the right. The left margin shows scattered specks an
 - [r37 · line 3 · ⟦발?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r37/1) `년에 불란서에서는 원자폭⟦발?⟧`
 - [r37 · line 12 · ⟦적?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r37/2) `서 녀성동맹의 보도를 ⟦적?⟧재`
 
+## Lenin Kichi · 1952-03-01 · file page 1
+
+**r14** The right side of 외 at the end of line 3 has scattered ink and an interrupted vertical.
+
+**r16** A dark smear touches 의 at the left of line 3. Thin oblique marks enter from the left near 1919년 and between 주장하엿 and 고 일본.
+
+- [r17 · line 55 · ⟦몬?⟧](../viewer/index.html#lenin_kichi-1952-03-01-1/r17/1) `서 얻을것은 다만 ⟦몬?⟧지뿐`
+**r23** Ink breaks up at the right ends of lines 4 and 6, especially 게 and 대.
+
+**r41** The double initial after 수육납부 on the bottom line has broken diagonal strokes.
+
+**r42** The far-right 시 on line 3 has a faint, dotted upright.
+
+**r43** The strokes of 계 in the central word are fragmented.
+
+**r46** Patchy impression across 상반기 and the second line, with part of the percent sign after 250 missing.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

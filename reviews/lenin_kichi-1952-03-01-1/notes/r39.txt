@@ -1,0 +1,1 @@
+Visible half-block gaps separate 축, 산 and 품 as well as 착 and 수. The two word boundaries are wider.

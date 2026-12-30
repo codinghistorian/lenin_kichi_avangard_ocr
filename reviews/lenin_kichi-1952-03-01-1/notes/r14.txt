@@ -1,0 +1,1 @@
+There is a visible gap before the opening parenthesis after both 투쟁 and 작별. The second parenthesis on line 2 follows a wider gap.
