@@ -6852,6 +6852,31 @@ The baselines slope down to the right. The left margin shows scattered specks an
 **r30** Broken fine strokes along the rightmost ends of 경찰, 경찰적 and 충.
 
 
+## Lenin Kichi · 1952-02-29 · file page 1
+
+**r02** Fine white horizontal breaks run through the heavy masthead strokes, strongest on the left.
+
+**r06** The initial doubled consonant of the Korean imprint is ragged and partly filled.
+
+**r17** Ink merges at the start of line 15 and breaks up in the place name before 가스 on the penultimate line.
+
+- [r17 · line 15 · ⟦격?⟧](../viewer/index.html#lenin_kichi-1952-02-29-1/r17/1) `⟦격?⟧기된 주내 농업근로자들은`
+- [r17 · line 62 · ⟦좔락?⟧](../viewer/index.html#lenin_kichi-1952-02-29-1/r17/2) `있어 ⟦좔락?⟧가스, 쩨렌우샤크구`
+**r22** The lower box of the first syllable on line 6 has an uneven interior stroke.
+
+- [r22 · line 6 · ⟦릅?⟧](../viewer/index.html#lenin_kichi-1952-02-29-1/r22/1) `⟦릅?⟧쓰크구역내 뽀베다 엠떼쓰`
+**r30** The lower strokes of the last block on line 5 are compressed into a small irregular box.
+
+- [r30 · line 5 · ⟦음?⟧](../viewer/index.html#lenin_kichi-1952-02-29-1/r30/1) `수십천본의 어린나무들을 ⟦음?⟧`
+**r33** Several line ends along the outside edge have missing ink, especially after 자부심으로.
+
+- [r33 · line 14 · ⟦서?⟧](../viewer/index.html#lenin_kichi-1952-02-29-1/r33/1) `들은 당당한 자부심으로⟦서?⟧`
+**r37** Thin strokes are interrupted in the rightmost blocks of 집 and 당 near the top.
+
+**r41** Patchy loss of ink increases toward the lower right. The syllable before 서 on line 15 is particularly faint.
+
+- [r41 · line 15 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-02-29-1/r41/1) `호 및 기타등 문제하⟦에?⟧서`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
