@@ -5981,6 +5981,11 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 - [r14 · line 9 · ⟦녀?⟧](../viewer/index.html#lenin_kichi-1952-02-09-2/r14/1) `젤⟦녀?⟧눕쓰크 구역내 끼로`
 - [r14 · line 18 · ⟦닥?⟧](../viewer/index.html#lenin_kichi-1952-02-09-2/r14/2) `예산한바와 같이 ⟦닥?⟧섯배가`
 
+## Lenin Kichi · 1952-02-09 · file page 3
+
+**r06** A dark triangular mark reaches into the left of 리 on line 18. A second wedge trails into 년 on line 78. A thin curved streak runs below the first syllable of line 54. The type remains legible.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
