@@ -6906,6 +6906,43 @@ The baselines slope down to the right. The left margin shows scattered specks an
 **r17** Thin horizontal lines cross the second line and the top of 엠떼쓰 농업기수.
 
 
+## Lenin Kichi · 1952-02-29 · file page 4
+
+**r03** The upper part of the opening parenthesis after 43 is almost absent.
+
+- [r03 · line 1 · ⟦(?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r03/1) `№ 43⟦(?⟧1992)`
+**r07** Ink fills parts of the repeated adjective before 물 on lines 11 and 21. The penultimate line has merged strokes after 살.
+
+- [r07 · line 9 · ⟦몰?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r07/1) `⟦몰?⟧골을 보고 탄복하게 되리`
+- [r07 · line 11 · ⟦갑?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r07/2) `⟦갑?⟧은 물이 있으니까! 이야말`
+- [r07 · line 21 · ⟦갑?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r07/3) `기 짝없는 ⟦갑?⟧은 물“이 넓`
+- [r07 · line 43 · ⟦저?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r07/4) `조국의 살⟦저?⟧ 사방에서 여기`
+**r08** The quoted title on line 5 and the initial before 다보고 have joined and broken strokes.
+
+- [r08 · line 5 · ⟦국?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r08/1) `요 영생불사의 „⟦국?⟧위지아니“`
+- [r08 · line 17 · ⟦써?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r08/2) `우크라이나 시인 ⟦써?⟧라쓰`
+- [r08 · line 38 · ⟦넉?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r08/3) `너의 먼 장래를 ⟦넉?⟧다보고`
+**r15** The block before 새낫다 has a thick, blurred upper bar.
+
+- [r15 · line 2 · ⟦통?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r15/1) `다리가 ⟦통?⟧새낫다.`
+**r21** The strokes of 시 in the last line are broken beside the column rule.
+
+**r33** Ink thins along the outer edge, particularly the last blocks of lines 23–27 and 33–34.
+
+**r34** The right upright of 자 at the end of the first line is fragmented.
+
+**r35** The outer ends of lines 3, 6 and 11 are faint. A fine diagonal mark crosses the right margin near line 9.
+
+- [r35 · line 3 · ⟦라?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r35/1) `도에 의하면 어제 가이데르⟦라?⟧`
+- [r35 · line 5 · ⟦벡?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r35/2) `부 지령에 의하여 란드⟦벡?⟧르`
+- [r35 · line 11 · ⟦학?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r35/3) `사람들을 비인간적으로 ⟦학?⟧대`
+**r36** The right edge of 절 is speckled and incomplete.
+
+**r37** The outer one or two blocks fade on multiple lines, especially after 폭 and before 재.
+
+- [r37 · line 3 · ⟦발?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r37/1) `년에 불란서에서는 원자폭⟦발?⟧`
+- [r37 · line 12 · ⟦적?⟧](../viewer/index.html#lenin_kichi-1952-02-29-4/r37/2) `서 녀성동맹의 보도를 ⟦적?⟧재`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

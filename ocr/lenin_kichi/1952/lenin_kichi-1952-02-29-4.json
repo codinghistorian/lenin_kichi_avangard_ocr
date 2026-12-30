@@ -1,0 +1,732 @@
+{
+  "counts": {
+    "a": 45,
+    "b": 45,
+    "disputed": 17,
+    "final": 45,
+    "nontext": 0,
+    "paired": 45,
+    "tentative": 14,
+    "text": 45
+  },
+  "date": "1952-02-29",
+  "frame": 1,
+  "git_blob": "922cb50c3f0b6f671296b25c96a41fe9c4fb5970",
+  "height": 4578,
+  "id": "lenin_kichi-1952-02-29-4",
+  "image": "reviewed/lenin_kichi-1952-02-29-4.png",
+  "image_sha256": "24edca29e3b9238d1a4da747d9ef891c58ed8ffca58c0a4210e234b8e3af5487",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        105,
+        73,
+        165,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1044,
+        60,
+        208,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        1894,
+        52,
+        256,
+        49
+      ],
+      "damage": "The upper part of the opening parenthesis after 43 is almost absent.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r03",
+      "kind": "header",
+      "marks": [
+        {
+          "mark": "⟦(?⟧",
+          "offset": 4
+        }
+      ],
+      "text": "№ 43⟦(?⟧1992)"
+    },
+    {
+      "bbox": [
+        2716,
+        36,
+        358,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 이월 29일"
+    },
+    {
+      "bbox": [
+        312,
+        178,
+        627,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "미 르 고 로 드"
+    },
+    {
+      "bbox": [
+        159,
+        331,
+        363,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "notice",
+      "marks": [],
+      "text": "( 제삼면의 계속 )"
+    },
+    {
+      "bbox": [
+        12,
+        396,
+        629,
+        2438
+      ],
+      "damage": "Ink fills parts of the repeated adjective before 물 on lines 11 and 21. The penultimate line has merged strokes after 살.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦몰?⟧",
+          "offset": 118
+        },
+        {
+          "mark": "⟦갑?⟧",
+          "offset": 151
+        },
+        {
+          "mark": "⟦갑?⟧",
+          "offset": 304
+        },
+        {
+          "mark": "⟦저?⟧",
+          "offset": 622
+        }
+      ],
+      "text": "브는 살집이 많고 빨리 자\n라는 편으로 특점이 있는 훌\n륭한 지방종 도야지 종자를\n발견하게 된것이다.\n„미르고로드란 훌륭한 시\n가지인걸! ·· 만약 당신네 그\n땅에 이르게될것같으면 필\n경은 얼마큼 멈추어서서 그\n⟦몰?⟧골을 보고 탄복하게 되리\n다. 거기엔 놀랍기 짝없는\n⟦갑?⟧은 물이 있으니까! 이야말\n로 당신들만이 맛나보게된\n유일무이한 물이지! 이것은\n땅판 전폭을 거진 다 차지\n한 물이야. 아름다운 물이\n야!“ 이렇게 느. 브. 고골\n리는 이 시가지의 제일가는\n„명승지“에 대하여 글을 쓰\n엇던것이다.\n언적인가 한시절은 „놀랍\n기 짝없는 ⟦갑?⟧은 물“이 넓\n다라케 퍼져있던 그 자리에\n오늘은 현대 미르고로드의\n참으로 명승지인 료양소 지\n대가 펼쳐지엿다. „시장은\n련못이라고 부르는 바로 그\n땅판에 있는 들판쪽으로 고\n추 향한 여듧개 되창문“이\n라고 고골리 묘사한 그 이\n전 군재판소 집은 개건되여\n서 제5호 료양원으로 된것\n이다.\n미르고로드는 쏘베트 주\n권당년에 참다운 료양소로\n되엿섯다. 지금 여기에 있는\n것은 전기치료원, 니욕치료\n원, 광천치료원, 호흡기 치\n료원, 엑쓰광 진찰실 및\n실험실등이다. 각이한 민족의\n수다한 사람들이 혹은 치료\n를 받기 위하여 혹은 휴양\n하기 위하여 막연한 우리\n조국의 살⟦저?⟧ 사방에서 여기\n루 오는것이다."
+    },
+    {
+      "bbox": [
+        648,
+        321,
+        631,
+        2317
+      ],
+      "damage": "The quoted title on line 5 and the initial before 다보고 have joined and broken strokes.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦국?⟧",
+          "offset": 68
+        },
+        {
+          "mark": "⟦써?⟧",
+          "offset": 255
+        },
+        {
+          "mark": "⟦넉?⟧",
+          "offset": 545
+        }
+      ],
+      "text": "니꼴라이 와씰리예위츠\n고골리는 미르고로드에서 탄\n생하엿다. 니웃 마을 수봅까\n에는 그루시야 시단의 걸작가\n요 영생불사의 „⟦국?⟧위지아니“\n작가인 다위드 구라미스윌리\n가 거주하엿섯다. 우크라이나\n인민은 그에 대한 추억을 지\n니고 있다. 수봅까 촌락에는\n추도판을 세우엇고 미르고로\n드 묘지에는 검은 화강암\n기념비를 세우고 거기에 이\n런 어구를 아르사기엿다:\n„형제적 그루시야 인민의 위\n대한 시인 다위드 구라미스\n윌리. 1705—1792“.\n우크라이나 시인 ⟦써?⟧라쓰\n셉첸꼬는 자기 작품의 일부\n를 선진 로씨야 사람들의\n방조하에서 로어로 쓰엿던것\n이다. 그루시야 시인 다위드\n구라미스윌리는 우크라이나\n땅에서 자기의 령감을 얻엇\n다 그는 우크라이나 철학가\n쓰꼬워로다의 벗이엿다. 이것\n은 우리 조국의 인민들간에\n력사적으로 친선이 맺여진\n빛나고 또는 살아있는 실례\n인것이다.\n그래서 쏘련 인민들의\n쓰딸린적 친선의 상증으로\n미르고로드의 넓은 거리들은\n고골리, 다위드 구라미스윌\n리, 셉첸꼬의 존명을 띠\n엿다.\n„루씨! 루씨! 나는 나의\n이상하고 화려한 거기로부터\n너의 먼 장래를 ⟦넉?⟧다보고\n있다“——이렇게 고골리는 예\n언적으로 감탄한것이다. 과\n연 이 시절은 왓다. 이것\n은 우리의 즐거운 쏘베트 시\n절인것이다."
+    },
+    {
+      "bbox": [
+        754,
+        2640,
+        526,
+        108
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "dateline",
+      "marks": [],
+      "text": "1952년 이월 미르고로드\n시에서"
+    },
+    {
+      "bbox": [
+        878,
+        2755,
+        290,
+        67
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "byline",
+      "marks": [],
+      "text": "므. 호멘꼬"
+    },
+    {
+      "bbox": [
+        483,
+        2967,
+        316,
+        100
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "작 별"
+    },
+    {
+      "bbox": [
+        536,
+        3082,
+        212,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "(이야기)"
+    },
+    {
+      "bbox": [
+        181,
+        3195,
+        366,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "notice",
+      "marks": [],
+      "text": "( 제삼면의 계속 )"
+    },
+    {
+      "bbox": [
+        38,
+        3262,
+        617,
+        1174
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "말아졋다. 졸지에 영수는 넘\n어졋다. 그는 일어서려고 애\n썻으나 왼다리를 드디지못\n하엿다.\n—영수군! —하고 오또기\n가 그한테로 갓가히 와서\n소리쳣다. —자네 무슨 일이\n생겻는가? 부상되엿는가? 몇\n쁜가?\n영수는 다리를 만져보고\n무엇인가 찐득—찐득하고 더\n운것을 감촉하엿다. „피다!“\n—투사는 생각하엿다.\n—다리를 극쳣구…—하고\n그는 말하엿다. —대스럽지\n않습니다! ··\n분대장은 야전가방에서\n붕대꾸레미를 끄집어내여 동\n무의 다리를 급히 싸매 주\n엇다.\n영수는 일떠나서 달으려"
+    },
+    {
+      "bbox": [
+        672,
+        3191,
+        620,
+        1174
+      ],
+      "damage": "The block before 새낫다 has a thick, blurred upper bar.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦통?⟧",
+          "offset": 19
+        }
+      ],
+      "text": "고 하엿으나 견디ㄹ수 없이\n다리가 ⟦통?⟧새낫다.\n—분대장 동무! 당신은\n가시오, 내가 당신을 밀어갈\n것입니다, —영수가 청들엇\n다. —나한테 수류탄과 약재\n들만 두고가시오.\n오또기는 영수를 끌어\n안고 동무를 메고 가려고 애\n썻으나 그러나 영수는 오또\n기보담 키도 더 크고 너무나\n무거웟다. 그들은 십보거름\n도 나가지 못하엿다.\n—우리 편한테루 당신이\n빨리 가는것이 낫을것입니\n다…—하고 영수는 강경하게\n요구하엿다.\n부상자를 무성한 수풀속\n에 은신하여놓고 오또기는\n영수를 방조하기 위하여\n투사들을 다려올 목적을 품\n고 앞길을 밟아 급급히 걸"
+    },
+    {
+      "bbox": [
+        685,
+        4366,
+        122,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "엇다."
+    },
+    {
+      "bbox": [
+        1113,
+        4363,
+        171,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "notice",
+      "marks": [],
+      "text": "( 미완 )"
+    },
+    {
+      "bbox": [
+        1942,
+        163,
+        558,
+        101
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "header",
+      "marks": [],
+      "text": "외 국 에 서"
+    },
+    {
+      "bbox": [
+        1361,
+        337,
+        1116,
+        103
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군 총사령부 보도"
+    },
+    {
+      "bbox": [
+        1285,
+        475,
+        616,
+        988
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 이월 26일발 따쓰\n통신). 조선 민주주의 인민공\n화국 인민군 총사령부는 오\n늘 다음과 같이 보도하엿다:\n조선 인민군 련합부대들\n은 중국 인민지원병 부대들\n과의 긴밀한 협동작전으로\n각 전선에서 지방적 의의를\n가진 전투를 행하엿다. 전선\n에서 특별한 변동이 생기지\n않엇다.\n적의 비행기 잡이하는 우\n리의 사격수—사냥꾼들은 사\n리원 구역에서 적의 비행기\n2대를 추락시키엿다.\n( 평양, 이월 27일발 따\n쓰통신). 조선 인민군 총사\n령부의 오늘 보도에는 다음\n과 같이 언급되엿다:"
+    },
+    {
+      "bbox": [
+        1921,
+        465,
+        619,
+        991
+      ],
+      "damage": "The strokes of 시 in the last line are broken beside the column rule.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "전체 전선에서 특별한\n변동이 생기지않앗다. 어제\n서부전선 일부 우차쓰크들에\n서 미영 무력간섭군과 리승\n만 군대는 딴크대와 포병대\n의 지지를 받으면서 인민군\n및 중국 지원병 부대들의 방\n어선을 진격하려고 시도하엿\n으나 손실을 당하면서 배격\n되엿다.\n다른 전선 일부 우차쓰\n크들에서는 량편 포병대들의\n교사산전이 있엇으며 소부대\n들의 접전이 있엇다.\n오늘 인민군 고사포병대\n들과 비행기 사냥꾼—사격\n수들은 적의 비행기 4대를\n추락시키엿다."
+    },
+    {
+      "bbox": [
+        1510,
+        1510,
+        808,
+        148
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국 전범자들은 반드시 엄중한\n징벌을 받으리라"
+    },
+    {
+      "bbox": [
+        1471,
+        1669,
+        897,
+        63
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "subheadline",
+      "marks": [],
+      "text": "평화옹호 조선 전국위원회 비서장의 성명"
+    },
+    {
+      "bbox": [
+        1293,
+        1743,
+        619,
+        596
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "( 북경, 이월 27일발\n따쓰통신). 신화사 평양 기\n자는 이월 26일에 다음과\n같이 보도하엿다:\n이월 25일에 평화옹호\n조선 전국위원회 비서장 안\n형관의 성명에 지적하기를,\n미국인들이 전염병균을 전염\n시킨 곤충들을 조선에 산파\n한것은 그들이 지금까지 감\n행한 모든 죄악들중 가장"
+    },
+    {
+      "bbox": [
+        1930,
+        1740,
+        618,
+        596
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "중대한 사건이라고 하엿다.\n안형관은 말하기를, 미\n국인들이 조선에 대한 자기\n의 무력간섭을 시작할때부터\n국제적 모든 공법을 유린하\n엿으며 또 그들의 새 죄행\n——추마와 홀레라의 병균을\n조선 전선에와 후방에 산파\n한 이것은 가장 야비한짓이\n라고 하엿다."
+    },
+    {
+      "bbox": [
+        1621,
+        2413,
+        599,
+        142
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국인의 만행을 반대한\n중국에서의 항의"
+    },
+    {
+      "bbox": [
+        1301,
+        2577,
+        619,
+        825
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "( 북경, 이월 27일발 따\n쓰통신). 신화사는 다음과 같\n이 보도한다:\n중국 각처에서는 미국\n침략자들이 조선에서 세菌무\n기를 사용한 그 죄행을 반\n대한 분노의 항의가 계속\n된다.\n동북중국내 모든 민중단\n체와 민주주의적 정당 위원\n회들이 발표한 성명들에 지\n적되기를, 미제국주의자들의\n죄행은, 그들이 조선 정전담\n판을 한없이 끄을어가면서\n더욱 광범한 범위로서 전쟁\n을 열광적으로 준비한다는"
+    },
+    {
+      "bbox": [
+        1939,
+        2586,
+        615,
+        809
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "것을 또한번 중시한다. 미제\n국주의자들은 자기들 악행의\n모든 결과에 대한 책임을\n면치못할것이라고 하엿다.\n남경의 학자와 의료일군\n들, 북경의 교육자들, 호북\n성과 중—남중국의 민중단체\n들, 현재 조선에 와있는 중\n국 적십자 협회의 의료부대\n들도 역시 항의를 발표하\n엿다. 그들은 다 한결같이,\n항미원조 ( 抗米援조—미국의\n침략을 대항하고 조선을 후\n원하자는 ) 운동을 더욱 강화\n하겟다고 맹서하엿다."
+    },
+    {
+      "bbox": [
+        1420,
+        3477,
+        1050,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "headline",
+      "marks": [],
+      "text": "영국 광부들이 자기의 권리를 위하여 투쟁"
+    },
+    {
+      "bbox": [
+        1311,
+        3564,
+        616,
+        852
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "(론돈, 이월 26일발 따쓰\n통신). 33천명 탄부들이 련합\n된 전국 광부직업 동맹 데\n르삐시르 지방단체 리사회는\n어제 자기 단체의 일반 성\n원들에게 소개하기를, 정부에\n서 사회 보장금 쪼로서 실시\n할 그 „절약책“을 취소하지\n않는때까지는 토요일마다 일\n하지 말라고 하엿다. 리사회\n는, 전국 광부직업동맹 집행\n위원회가 정부의 상기 대책\n을 취소하도록 백방으로 노\n력하라고 요구하는 결정을\n채택하엿다."
+    },
+    {
+      "bbox": [
+        1948,
+        3561,
+        609,
+        765
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [],
+      "text": "„데일리 워께르“지 보도\n에 의하면 까르베리 ( 쇼틀란\n지야 ) 광부는 정부의 반로동\n자 정책을 반대하는 항의의\n표증으로 토요일마다 일하지\n않기로 결정하엿다. 그들은,\n전국 광부직업동맹의 각 지\n방단체들이 자기 구역에서 협\n동적 동작을 취하라고 호소\n하기로 결정하엿다.\n전국 광부직업동맹의 수\n다한 지방단체들은 정부의\n„절약책“을 반대하는 군중 연\n설회를 조직하기로 결정하\n엿다."
+    },
+    {
+      "bbox": [
+        2580,
+        296,
+        561,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "headline",
+      "marks": [],
+      "text": "일본 반동파의 몰렴치"
+    },
+    {
+      "bbox": [
+        2555,
+        388,
+        637,
+        1906
+      ],
+      "damage": "Ink thins along the outer edge, particularly the last blocks of lines 23–27 and 33–34.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "( 동경, 이월 26일발 따쓰\n통신). „도꾜심분“지 보도에\n의하면 어제 일본 총검사국\n은, 경관들로 하여금 „공산\n주의 폭동자들“을 반대하여\n무기를 사용하라는 지령을 발\n표하기로 결정하엿다. „마이\n니찌“지 보도에 의하면 일본\n사법총국 국장 기무라가 어\n제 자유당 집행위원회 회의\n에서 성명하기를, „공산주의\n자들의 손에 있는 성냥이나\n혹은 외국 씨가레트는 즉 무\n기이다“라고 하엿다. 지어 보\n수당 신문인 이 „마이니찌“지\n도 이에 대하여 다음과 같\n이 비소적으로 서술하엿다:\n„수뢰정같은것은 군사적 잠\n세력이 아니라고 확증하는 정\n부가 성냥이나 혹은 외국 씨\n가레트는 아주 무서운 무기와\n같이 본다“.\n„기오도 쯔신“사 보도에\n의하면 자유당 집행위원회\n는, „무질서한 동작들에 대하\n여 더욱 엄격한 감시“를 행\n하라고 정부에 요구하는 결\n정을 채택하엿다. 자유당원들\n속에서는, 공산당을 금지할\n„필요“에 대한 언론이 더욱\n강화되고 있다.\n지어 부르주아적 일부 출\n판기관들도 정부측의 이 경\n찰 전횡적 정책을 비판하여\n나선다."
+    },
+    {
+      "bbox": [
+        2576,
+        2418,
+        617,
+        144
+      ],
+      "damage": "The right upright of 자 at the end of the first line is fragmented.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국인들은 독일 전범자\n들을 감옥에서 석방"
+    },
+    {
+      "bbox": [
+        2572,
+        2594,
+        637,
+        778
+      ],
+      "damage": "The outer ends of lines 3, 6 and 11 are faint. A fine diagonal mark crosses the right margin near line 9.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦라?⟧",
+          "offset": 46
+        },
+        {
+          "mark": "⟦벡?⟧",
+          "offset": 78
+        },
+        {
+          "mark": "⟦학?⟧",
+          "offset": 173
+        }
+      ],
+      "text": "( 베를린, 이월 27일발\n따쓰통신). 아데엔 통신사 보\n도에 의하면 어제 가이데르⟦라?⟧\n베르그에 있는 미국군 참모\n부 지령에 의하여 란드⟦벡?⟧르\n그 미국 감옥에서 전범자 6명\n이 석방되엿다. 그들중 2명\n은 동맹국 항공대 비행사들\n을 살륙함에 참가하엿섯고\n4명은 포로수용소에 수금된\n사람들을 비인간적으로 ⟦학?⟧대\n한자들이엿다.그리하여 이 자\n들은 장기간 감금 징역에 처\n할 판결을 받은자들이엿다."
+    },
+    {
+      "bbox": [
+        2582,
+        3462,
+        614,
+        139
+      ],
+      "damage": "The right edge of 절 is speckled and incomplete.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "headline",
+      "marks": [],
+      "text": "불란서에서 국제 녀성절\n준 비"
+    },
+    {
+      "bbox": [
+        2581,
+        3624,
+        621,
+        701
+      ],
+      "damage": "The outer one or two blocks fade on multiple lines, especially after 폭 and before 재.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦발?⟧",
+          "offset": 47
+        },
+        {
+          "mark": "⟦적?⟧",
+          "offset": 189
+        }
+      ],
+      "text": "(빠리스, 이월 26일발 따\n쓰통신). „유마니떼“지는, 금\n년에 불란서에서는 원자폭⟦발?⟧\n금지와 또 이 결정 실행에 관\n한 감시를 설정케하기 위한,\n무장과 군비를 축소시키기\n위한, 불란서 가정들의 사람\n다운 생활조건을 위한, 평화\n적 정부를 조성하기 위한 등\n투쟁의 표어하에서 국제 녀\n성절이 진행될것이라는 불란\n서 녀성동맹의 보도를 ⟦적?⟧재\n하엿다."
+    },
+    {
+      "bbox": [
+        2115,
+        4359,
+        387,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "byline",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        2734,
+        4359,
+        408,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "byline",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        268,
+        4442,
+        310,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции"
+    },
+    {
+      "bbox": [
+        579,
+        4434,
+        1981,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "imprint",
+      "marks": [],
+      "text": "и издательства: г. Кзыл- Орда, ул. Дзержинского, 8. Телефоны: ответредактор—0-84; издательства— 0-89."
+    },
+    {
+      "bbox": [
+        129,
+        4500,
+        198,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r42",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01443"
+    },
+    {
+      "bbox": [
+        510,
+        4487,
+        1348,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r43",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        2006,
+        4480,
+        348,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r44",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 613"
+    },
+    {
+      "bbox": [
+        2586,
+        4480,
+        283,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r45",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 5150"
+    }
+  ],
+  "sha256": "8ab2ef6849d7bf14a3b2b3e77c99d291ba5cec99d6cb68fc8f8a678d63f8be82",
+  "source": "lenin_kichi/1952/1952-02-29-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3210
+}
