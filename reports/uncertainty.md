@@ -6606,6 +6606,28 @@ The baselines slope down to the right. The left margin shows scattered specks an
 **r38** Pale broken printing at 많 on line 8, especially the left side.
 
 
+## Lenin Kichi · 1952-02-22 · file page 4
+
+**r06** Ink merges across parts of the names in lines 26 and 48 and below the first block after 조건을 in line 40.
+
+- [r06 · line 26 · ⟦인?⟧](../viewer/index.html#lenin_kichi-1952-02-22-4/r06/1) `철력⟦인?⟧까와 발⟦꼴?⟧다크 물가달`
+- [r06 · line 26 · ⟦꼴?⟧](../viewer/index.html#lenin_kichi-1952-02-22-4/r06/2) `철력⟦인?⟧까와 발⟦꼴?⟧다크 물가달`
+- [r06 · line 40 · ⟦짐?⟧](../viewer/index.html#lenin_kichi-1952-02-22-4/r06/3) `개량할 조건을 ⟦짐?⟧어주는것`
+- [r06 · line 48 · ⟦째?⟧](../viewer/index.html#lenin_kichi-1952-02-22-4/r06/4) `⟦째?⟧렌우샤크구역에서 특히`
+**r17** Patchy right ends of lines, especially 11–14. A dark pointed streak extends below 추락시키.
+
+**r25** The right edge loses fine strokes around 쌀 and a black curved streak runs across the top of the following line near 다는것.
+
+- [r25 · line 11 · ⟦제?⟧](../viewer/index.html#lenin_kichi-1952-02-22-4/r25/1) `을 억지로 시킨다. 쌀⟦제?⟧가`
+**r27** The initial of 빠리스 on line 2 is pale and partly broken.
+
+**r28** A black streak crosses the date on line 9 and the last digit is incomplete. Many final blocks have thin broken right sides.
+
+- [r28 · line 9 · ⟦7?⟧](../viewer/index.html#lenin_kichi-1952-02-22-4/r28/1) `당들의 지도자들은 이월 1⟦7?⟧`
+**r29** Small middle strokes of the last credit block are barely visible.
+
+- [r29 · line 1 · ⟦룡?⟧](../viewer/index.html#lenin_kichi-1952-02-22-4/r29/1) `주 필 남 해 ⟦룡?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
