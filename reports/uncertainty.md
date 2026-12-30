@@ -6719,6 +6719,27 @@ The baselines slope down to the right. The left margin shows scattered specks an
 - [r17 · line 41 · ⟦례?⟧](../viewer/index.html#lenin_kichi-1952-02-24-3/r17/1) `까쓰깔⟦례?⟧ㄴ 강과 그의 지`
 - [r17 · line 55 · ⟦미?⟧](../viewer/index.html#lenin_kichi-1952-02-24-3/r17/2) `민경제적 의의가 있는 ⟦미?⟧래`
 
+## Lenin Kichi · 1952-02-26 · file page 1
+
+**r03** Horizontal white streaks break up the ink inside the large masthead, especially 레.
+
+**r12** The initial after 아나 on line 3 has a diagonal fragment beside a squarish component with a broken top.
+
+- [r12 · line 3 · ⟦똘?⟧](../viewer/index.html#lenin_kichi-1952-02-26-1/r12/1) `윅또르 규고; 신 아나⟦똘?⟧리——학`
+**r15** Thin irregular marks run in from the left edge beside 중 and 계획 and reach the first 스 of 스원들과의.
+
+**r18** The round initial of 에 after 근일 is reduced to scattered flecks on its left side.
+
+**r28** Ink thins toward the right edge, especially in 과 on line 3 and the middle of 까멘놉.
+
+**r30** Several rightmost characters have patchy strokes, especially 떼 and 파.
+
+**r32** The outer vertical title has missing ink across the vowel strokes after 븨 and through 수력발전.
+
+- [r32 · line 1 · ⟦세?⟧](../viewer/index.html#lenin_kichi-1952-02-26-1/r32/1) `꾸이븨⟦세?⟧브 수력발전소 건축.`
+**r43** The baseline beneath the second 쓰 survives as separated dots.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
