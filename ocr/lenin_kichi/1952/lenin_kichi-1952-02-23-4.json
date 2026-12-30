@@ -1,0 +1,557 @@
+{
+  "counts": {
+    "a": 36,
+    "b": 36,
+    "disputed": 14,
+    "final": 36,
+    "nontext": 0,
+    "paired": 36,
+    "tentative": 3,
+    "text": 36
+  },
+  "date": "1952-02-23",
+  "frame": 1,
+  "git_blob": "18cf526482d438ce72343bf0be5ccf32ab216745",
+  "height": 4560,
+  "id": "lenin_kichi-1952-02-23-4",
+  "image": "reviewed/lenin_kichi-1952-02-23-4.png",
+  "image_sha256": "283bdc34a902023e7b35aef520b7ec17a8fe7b768870aef4ed65731fc0a04645",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        162,
+        63,
+        163,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1101,
+        67,
+        205,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        1949,
+        70,
+        254,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 39(1991)"
+    },
+    {
+      "bbox": [
+        2767,
+        68,
+        359,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 이월 23일"
+    },
+    {
+      "bbox": [
+        354,
+        178,
+        1330,
+        102
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "조 선 의 보 통 사 람 들"
+    },
+    {
+      "bbox": [
+        207,
+        301,
+        343,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "notice",
+      "marks": [],
+      "text": "(제삼면의 계속)"
+    },
+    {
+      "bbox": [
+        49,
+        370,
+        630,
+        3235
+      ],
+      "damage": "A thin break runs across the last syllable of 개간함 on line 16. The lower box is compressed.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "이 되엿으니 얼마나 행복스\n러운 일인가! 나는 우리 교\n원의 광명한 장래를 내다보\n고 있소。\n이날 저녁에 순일네 집\n으루 로동당 군위원회 위원\n장이 찾아왓다。 순일네 부처\n는 자기들이 수령과 대면하\n던 사실을 그에게 이야기하\n고 사진을 내여보엿다。\n그 읻흔날에 순일네 부\n처는 고원촌 주민회의에서\n연설하엿다。 그들은 김일성\n이 맡기던 과제들에 대하여\n주민들에게 말하엿다。 그리하\n여 농민들은 생지를 개간함\n에 착수하기로 결정하엿다。\n몇흘이 지나지 아니하여 그\n결정을 실시하는 로력이 끓\n어번지엿다。 리순일은 그 안\n해와 함께 피곤함을 생각지\n않고 부즈런히 일하엿다。 주\n민들은 생지를 다 개간하여\n냇다。\n× × ×\n…세월은 흘럿다。 농민들\n의 생활은 날로 개선되엿다。\n그러나 곤란한 시일이 닥쳐왓\n다。 미국 야만들은 평화롭게\n사는 도시와 촌락들을 폭격\n하기 시작하엿다。 무력간섭군\n들이 순일네 동리를 점령하\n엿을 그때에 순일과 수덕은\n즉시 빨찌산대에루 갓다。\n그후 오래지 아니하여 리\n순일은, 적의 후방에 남아\n있는 큰 양무리를 전선을 께\n어 넘겨오기로 결심하엿다。\n어두운 밤에 빨찌산들은 리\n승만파들을 습격하여 그들에\n게서 많은 양무리를 빼앗아\n내엿다。 읻흔날 아츰에 인민\n군 장병들은 수상한 긴 종\n렬을 놀랍게 살펴보앗다 : 이\n것은 전선으로부터 수ㅅ한\n양무리들이 무장한 사람들의\n호위하에서 움직여오는것이엿\n다。 투사들은, 리순일의 빨찌\n산대가 험한산 오솔길과 또\n길이 없는 그런대로 전선을\n께어 양무리를 몰아온데 대한\n이야기를 주의하여 들엇다。\n순일의 이야기는 정말\n같지 않앗다。 인민군 투사들\n은 그의 말을 의혹하면서 들\n엇다。 „이 사람들이 어떤 사\n람들이며 또 무슨 목적을 가\n지고 양들을 몰아왓는가?“\n——하고, 여러 사람은 속으\n로 생각하엿다。 (이즘에 벌"
+    },
+    {
+      "bbox": [
+        688,
+        302,
+        626,
+        3304
+      ],
+      "damage": "The strokes immediately before 려 on line 30 merge across the middle of the type.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦싸?⟧",
+          "offset": 440
+        }
+      ],
+      "text": "서 소식이 돌기를, 미국놈들\n이 조선지역에 호열자병과\n천연두병의 세균을 뿌려놓앗\n다고 하엿다)。 리순일이 자\n기의 이야기끝에, 새로 들어\n온 빨찌산 세사람에게 주기\n위하여 총 세자루를 요구한\n다고 말하는 그때에 투사들\n의 의혹은 더 심하여졋다。\n투사들의 낯에 의심하는\n기색이 떠오른것을 보고 리\n순일은 자기 품안에서 무엇\n인지 적으마하게 싼것을 끄\n어내엿다。 그는 천천히 비단\n수건을 펼치면서, 자기 부처\n가 김일성과 맛나던 그 행\n복스러운 날을 회상시키는\n사진을 들쳐내엿다。 순일은\n자기의 신분을 증명하는 증\n서처럼 그것을 인민군 부대\n장에게 내여놓앗다。 장교는\n순일의 낯과 사진을 류의하\n여 드려다보고 그 사진을 빨\n찌산에게 돌려준후 그의 손\n을 다정스럽게 들어쥐엿다。\n친목스러운 담화가 있은\n후 서로 작별하면서 리순일\n은 투사들을 향하여 :\n——친애하는 형제들, 원\n쑤를 용감하게 ⟦싸?⟧려부시시\n오! 우리는 적의 후방에서\n활동하여 당신들을 받들어\n주겟습니다——하고, 의미 깊\n게 약속하엿다。\n× × ×\n동지달이 돌아왓다。 먼—\n산꼭대기에는 눈이 하야ㅎ게\n덮엿다。 찬바람이 불어온다。\n의접할곧을 잃어버린 주민들\n은 북쪽을 향하여 간다。 부\n녀들은 어린 애기를 누덕이\n에 싸서 등에 업고 간다。 늙\n은이와 아이들은 마즈막 기\n운을 다 내여 걸어간다。 얼럭\n덜럭한 사람들 무리는 산속\n좁은 오솔길에 느려섯다。\n그런데 이때에 리순일의\n부대는 남쪽으로 께여들어\n갓다。 피살된 어머니 시체곁\n에서 울고있는 어린 아이들\n과 아모 보호없는 늙은이들만\n길은 황폐한 촌락들을 지나\n는 그 길은 과연 어렵고 참\n혹하엿다。\n원쑤에게 향한 증오심은\n인민 복수자들의 심장속에서\n더욱더 북바쳐올랏고 그들의\n손은 무기를 더 단단히 들\n어쥐엿다…\n한번은, 리순일의 부대\n는 미국군 자동차대가 떠나\n온다는 통신을 받앗다。 빨찌"
+    },
+    {
+      "bbox": [
+        1322,
+        307,
+        624,
+        3242
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "산들은 그것을 박멸하려고\n결심하엿다。 리순일은 큰길\n로 나려왓다。 그런데 거기에\n서 그는 면목모를 한 늙은\n이를 보고서 이상스럽게 녀\n기엿다。 리순일은 그에게 얼\n른 달아가서, 다른데루 피하\n여가라고 일러주엇다。\n——가만있게, 젊은이!\n기다리는 재간을 배호라너。\n나도 여기에서 거저 놀러다\n니는것은 아닐세——하고,\n로인은 조용히 말하엿다。\n이때에 구빈돌이에는 첫\n코에 선 자동차가 나타낫다。\n그러자 벌서 어느사이에 로\n인은 그 자동차에 수류탄을\n뿌리엿다。 이것은 빨찌산들에\n게 주는 신호로 되엿다。 전투\n는 매우 신속하엿고 결단적\n이엿다。 적의 자동차 다섯대\n가 박멸되엿다。 전투마당에\n는 80명의 적의 시체가 널\n리엿다。\n전투가 끝난후 빨찌산들\n은 로인에게 향하여, 그가\n후원하여준 공을 감사히 녀\n겨 치하하엿다。 그러나 그는\n대답하기를 :\n——나에게 치하를 할것\n이 아니오 나는 미국놈들의\n흉악한 폭행을 친히 목도햇\n소 그래서 나는 그값으로\n그놈들에게 원쑤를 갚는것이\n오。 그놈들은 우리 땅에서 꼭\n쫓겨가고야 말것이지오——하\n엿다。\n빨찌산들과 서로 작별하\n게될때에 로인은 자기에게\n총두자루를 달라고 간청하면\n서 이렇게 말하엿다 :\n——한자루는 내손자에\n게 주려하고 또 한자루는 딸\n에게 주려고하오。 내딸은 지\n금 열일곱살인데 그 아이도\n역시 저 리수덕이처럼 아주\n담대한 아이오…\n——리순일과 리수덕은\n지금도 대오에 들어있습니다。\n——하는말로 운전수는 자기\n의 이야기를 끝내기 시작한\n다。—그들은 손에 총을 잡고\n조국의 자유와 독립을 사수하\n고 있습니다。 리순일은 중대\n장이오 리수덕은 소대장입니\n다。 그리고 전투가 끝난후\n겨를이 있는때면 그들은 김\n일성과 맛나던 그일을 이야\n기하며 악독한 미국야만들\n이 조선땅에서 다 쫓겨간후에\n얼마나 훌륭한 생활이 돌아\n올것을 환상하고 있습니다。"
+    },
+    {
+      "bbox": [
+        1411,
+        3549,
+        525,
+        63
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "byline",
+      "marks": [],
+      "text": "조선, 이. 꼬르닐로브"
+    },
+    {
+      "bbox": [
+        289,
+        3682,
+        789,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국 점령자들이 이딸리야에서"
+    },
+    {
+      "bbox": [
+        49,
+        3786,
+        618,
+        614
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "(림, 이월 21일발 따쓰\n통신)。 미국 점령자들은 삐\n스 도시부근 해안지대를 점\n취하엿다。 이 지역은, 그\n의 주인인 삐쓰 시청당국의\n의지에 반하여 리워르노에\n있는 미국 근거지 군사주권에\n인계한바되여 거기에 미국\n군용창고를 건축하게될것이다\n안싸 통신사 보도에 의\n하면 미국 군사주권에 이"
+    },
+    {
+      "bbox": [
+        689,
+        3785,
+        616,
+        596
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "지역을 넘겨줌에 관한 소위\n„계약서“는 어제 리워르노에\n서 미국 근거지 지휘관 위쎄\n링 대좌와 삐스 현지사의\n서명으로 체결되엿다。\n(림, 이월 21일발 따쓰\n통신)。 안싸 통신사는, 오늘\n미국 항공모함 „미두에이“호\n가 구축함 4척의 호송하에\n서 게누아에 도착하엿다고\n보도한다。"
+    },
+    {
+      "bbox": [
+        1438,
+        3692,
+        407,
+        148
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "인도에서의 국회\n선 거"
+    },
+    {
+      "bbox": [
+        1326,
+        3864,
+        613,
+        517
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "(데ㄹ리, 이월 21일발 따\n쓰통신)。 뜨리뿌르주 앞으로\n국회 상의원에 대의원들을\n선거할 뜨리뿌르주 선거 꼴\n레기야의 선거가 끝낫다。 꼴\n레기야 성원중 절대 다수는\n30자리중 16자리를 가지게된\n인도 공산당원들이 차지하\n엿다。"
+    },
+    {
+      "bbox": [
+        2385,
+        184,
+        384,
+        66
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "header",
+      "marks": [],
+      "text": "외 국 에 서"
+    },
+    {
+      "bbox": [
+        2034,
+        337,
+        1119,
+        99
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군 총사령부 보도"
+    },
+    {
+      "bbox": [
+        1974,
+        480,
+        612,
+        510
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 이월 21일발 따쓰\n통신)。 조선 민주주의 인민\n공화국 인민군 총사령부의\n오늘 보도에 의하면 인민군\n련합부대들은 중국 인민지원\n병 부대들과 협동하여 각전\n선에서 지방적 의의를 가진\n방어전을 행하엿다。\n동부전선에서 인민군 련"
+    },
+    {
+      "bbox": [
+        2609,
+        479,
+        613,
+        511
+      ],
+      "damage": "Vertical strokes at the far right of lines 2, 5, 7 and 8 break up, especially in 격 and 기.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "합부대들은 적군의 진공을\n격퇴하면서 그들의 인명과 전\n투기재에 손실을 주엇다。\n인민군 고사포병대들과\n적의 비행기 잡이하는 사격\n수—사냥군들은 원산, 문천,\n및 남포등 구역에 래습하던\n적의 전투기 3대와 폭격기\n1대를 추락시키엿다。"
+    },
+    {
+      "bbox": [
+        2082,
+        1089,
+        1030,
+        146
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "모쓰크와에 소집될 국제 경제협의회에\n일본 대표들의 참가 문제에 대하여"
+    },
+    {
+      "bbox": [
+        1965,
+        1292,
+        616,
+        733
+      ],
+      "damage": "The vowel in the third block of the name after 부외무상 on line 12 has a diagonal ink bridge.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦와?⟧",
+          "offset": 173
+        }
+      ],
+      "text": "(동경, 이월 21일발 따쓰\n통신)。 „지지 쯔신“사 보도\n에 의하면 국제 경제협의회\n에 참가하기를 지원하는 일\n본 활동가들에게 쏘련에루\n가는 려행권을 내여주지않기\n로 정부에서 결정하엿다는\n그 보도에 대하여 공산당원\n하야시와 로농당원 구로다가\n어제 일본국회 하의원 외무\n위원단에 질문하엿다。\n국회 부외무상 이시⟦와?⟧라는\n이 질문에 대답하기를, 외무"
+    },
+    {
+      "bbox": [
+        2599,
+        1291,
+        623,
+        734
+      ],
+      "damage": "The second block on line 2 has a broken or absent vowel downstroke. The right ends of lines are pale and speckled, including 회 and 망.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦츨?⟧",
+          "offset": 17
+        }
+      ],
+      "text": "성은 일본 공민들이 쏘련에\n루 ⟦츨?⟧행함에 대한 문제를\n지금 „연구“한다고 하엿다。\n인쇄공 직업동맹 신문\n„인사쯔 슈빤 로도“지 보도\n에 의하면 일본내 인쇄—출\n판업가들은 국제 경제협의회\n에 대하여 많은 흥미를 가\n진다。 그들은 쏘베트의 인쇄\n업 및 제지공업을 알아보려\n고 원하며 또한 쏘련으로부\n터 조히를 수입하려고 지망\n한다。"
+    },
+    {
+      "bbox": [
+        2070,
+        2137,
+        1032,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "인도네시야 내각은 „미국측 원조“를 거부"
+    },
+    {
+      "bbox": [
+        2298,
+        2240,
+        539,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "인도네시야 외무상의 사직"
+    },
+    {
+      "bbox": [
+        1960,
+        2339,
+        619,
+        725
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "(자까르따, 이월 21일발\n따쓰통신)。 „호상 안전보장에\n대한 1951년 법령“에 근거하\n여 인도네시야에 미국의 „원\n조“를 제공할 협정을 반대\n한 인도네시야 사회계의 수\n다한 항의가 있음과 련쇄하\n여 인도네시야 내각회의가\n소집되엿는데 여기에서, 내각\n과 국회의 승인이 없이 미\n국으로 더브러 그 협정을 체\n결한 외무상 쑤바르조의 행"
+    },
+    {
+      "bbox": [
+        2598,
+        2339,
+        621,
+        725
+      ],
+      "damage": "The outermost column of type loses ink on the right, especially in 외, 사, 직 and 것.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "사를 토의하엿다。\n회의가 끝난후 통신상 모\n노누뚜는 기자 대표 회의에서\n성명하기를, 내각은 외무상\n쑤바르조가 실시하는 정책을\n시인치않앗으며 또는 내각의\n이런 결정이 있은 결과로 외\n무상 쑤바르조는 부득이 사\n직하게 되엿다고 하엿다。\n보도하는바에 의하면 수\n상 쑥찌만이 외무상의 직임\n을 림시로 리행하게 될것\n이다。"
+    },
+    {
+      "bbox": [
+        2128,
+        3191,
+        923,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "headline",
+      "marks": [],
+      "text": "뚜니쓰에서 불란서 식민주들의 만행"
+    },
+    {
+      "bbox": [
+        1960,
+        3290,
+        618,
+        962
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "(빠리스, 이월 21일발\n따쓰통신)。 빠리스내 조간신\n문들은 뚜니쓰내 정세가 여\n전히 긴장한 상태에 처하여\n있다고 보도한다。\n„리베라씨온“지는 공식적\n보도에 의거하여 게재하기\n를, 쓰팍쓰와 쑤쓰등 도시에\n서 최근에 „포위탐색“을 행\n하는 그때에 뚜니쓰 애국자\n139명이 검거되엿다고 하\n엿다。\n„유마니떼“지는 뚜니쓰\n보건상 벤 쌀렘의 공식적 꼼\n뮤니께를 게재하엿는데 그에\n는, 따세트크 시내에서 불란\n서 군인들이 야만적으로 살"
+    },
+    {
+      "bbox": [
+        2597,
+        3290,
+        618,
+        962
+      ],
+      "damage": "Thin broken strokes along the right edge affect 의 on lines 1 and 7 and the end of 장화신은. A black spur lies below the last stop.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "육한 뚜니쓰 아이들 네명의\n성명이 게재되엿다。 이 아이\n들은 아직 한살도 차지못한\n어린아이들이다。 꼼뮤니께에\n서술된바와 같이 실례로, 불\n란서 징벌대원들은 다섯달\n짜리 어린아이 하나를 그의\n어머니손에서 빼앗아서 땅바\n닥에 둘러메여쳐 죽이엿다。\n다른 젖먹이 아이 하나는,\n불란서 군인들이 장화신은\n발로 짓밟아 죽이엿다。\n„유마니떼“지는 쓰기를,\n이런 잔인한 악행들은 불란\n서 군대 사령부의 명령과 또\n불란서 정부의 지령을 받아\n실행하는것이라고 하엿다。"
+    },
+    {
+      "bbox": [
+        2124,
+        4323,
+        385,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "imprint",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        2743,
+        4323,
+        405,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        267,
+        4402,
+        2285,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства: г. Кзыл- Орда, ул. Дзержинского, 8. Телефоны: ответредактор—0-84; издательства— 0-89."
+    },
+    {
+      "bbox": [
+        135,
+        4460,
+        193,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01439"
+    },
+    {
+      "bbox": [
+        503,
+        4450,
+        1347,
+        52
+      ],
+      "damage": "The small letters just after the initial Г in Гостипография are faint with gaps in their outlines.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        1999,
+        4447,
+        348,
+        47
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 520"
+    },
+    {
+      "bbox": [
+        2584,
+        4447,
+        280,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 5150"
+    }
+  ],
+  "sha256": "280660456c9268b88fa2fc3442cf0089a22ed2b10fff26940046905cc91de354",
+  "source": "lenin_kichi/1952/1952-02-23-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3222
+}

@@ -6670,6 +6670,28 @@ The baselines slope down to the right. The left margin shows scattered specks an
 **r24** Two small patches of broken ink occupy part of the gap between 같이 and 자유로운 in line 22. They do not form a discernible complete sort.
 
 
+## Lenin Kichi · 1952-02-23 · file page 4
+
+**r07** A thin break runs across the last syllable of 개간함 on line 16. The lower box is compressed.
+
+**r08** The strokes immediately before 려 on line 30 merge across the middle of the type.
+
+- [r08 · line 30 · ⟦싸?⟧](../viewer/index.html#lenin_kichi-1952-02-23-4/r08/1) `쑤를 용감하게 ⟦싸?⟧려부시시`
+**r19** Vertical strokes at the far right of lines 2, 5, 7 and 8 break up, especially in 격 and 기.
+
+**r21** The vowel in the third block of the name after 부외무상 on line 12 has a diagonal ink bridge.
+
+- [r21 · line 12 · ⟦와?⟧](../viewer/index.html#lenin_kichi-1952-02-23-4/r21/1) `국회 부외무상 이시⟦와?⟧라는`
+**r22** The second block on line 2 has a broken or absent vowel downstroke. The right ends of lines are pale and speckled, including 회 and 망.
+
+- [r22 · line 2 · ⟦츨?⟧](../viewer/index.html#lenin_kichi-1952-02-23-4/r22/1) `루 ⟦츨?⟧행함에 대한 문제를`
+**r26** The outermost column of type loses ink on the right, especially in 외, 사, 직 and 것.
+
+**r29** Thin broken strokes along the right edge affect 의 on lines 1 and 7 and the end of 장화신은. A black spur lies below the last stop.
+
+**r34** The small letters just after the initial Г in Гостипография are faint with gaps in their outlines.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
