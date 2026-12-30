@@ -6705,6 +6705,20 @@ The baselines slope down to the right. The left margin shows scattered specks an
 **r18** Thin broken strokes on the right of line 3 in 내 and in the following line near 당년.
 
 
+## Lenin Kichi · 1952-02-24 · file page 3
+
+**r07** Left-edge speckling and black patches merge with the start of line 16, cross lines 31–32 diagonally, touch line 50 and obscure the first block of line 72.
+
+- [r07 · line 16 · ⟦리?⟧](../viewer/index.html#lenin_kichi-1952-02-24-3/r07/1) `⟦리?⟧ 기관들의 과업은, 진실`
+- [r07 · line 72 · ⟦고?⟧](../viewer/index.html#lenin_kichi-1952-02-24-3/r07/2) `⟦고?⟧ 이 토대우에서 꼴호스`
+**r08** Broken ink interrupts the consonant and vertical stem after 관개 on line 15.
+
+- [r08 · line 15 · ⟦시?⟧](../viewer/index.html#lenin_kichi-1952-02-24-3/r08/1) `하면 관개⟦시?⟧기에 남부 및`
+**r17** Ink drops out across the upper part of the two blocks before the right edge on line 55, especially the block before 래.
+
+- [r17 · line 41 · ⟦례?⟧](../viewer/index.html#lenin_kichi-1952-02-24-3/r17/1) `까쓰깔⟦례?⟧ㄴ 강과 그의 지`
+- [r17 · line 55 · ⟦미?⟧](../viewer/index.html#lenin_kichi-1952-02-24-3/r17/2) `민경제적 의의가 있는 ⟦미?⟧래`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

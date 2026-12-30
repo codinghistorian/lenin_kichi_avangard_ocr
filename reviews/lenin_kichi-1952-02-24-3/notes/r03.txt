@@ -1,0 +1,1 @@
+Raised small circle and underline on the number sign, followed by 40 and parenthesized 1992.
