@@ -1,0 +1,649 @@
+{
+  "counts": {
+    "a": 42,
+    "b": 42,
+    "disputed": 14,
+    "final": 42,
+    "nontext": 0,
+    "paired": 42,
+    "tentative": 5,
+    "text": 42
+  },
+  "date": "1952-02-13",
+  "frame": 1,
+  "git_blob": "135d42d73c41ba9419fbfbd79a9350388a2ea7ea",
+  "height": 6065,
+  "id": "lenin_kichi-1952-02-13-4",
+  "image": "reviewed/lenin_kichi-1952-02-13-4.png",
+  "image_sha256": "37f668d32bb49287dead11945883865fab2800c67ae933e54be061d45dfb7192",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        214,
+        84,
+        216,
+        66
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1665,
+        93,
+        309,
+        69
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2698,
+        103,
+        347,
+        69
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 32(1984)"
+    },
+    {
+      "bbox": [
+        3653,
+        105,
+        509,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 이월 13일"
+    },
+    {
+      "bbox": [
+        1688,
+        270,
+        1027,
+        132
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "외 국 에 서"
+    },
+    {
+      "bbox": [
+        172,
+        492,
+        1488,
+        139
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군 총사령부 보도"
+    },
+    {
+      "bbox": [
+        66,
+        658,
+        832,
+        580
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 이월 11일발 따\n쓰통신). 조선 민주주의 인\n민공화국 인민군 총사령부\n의 오늘 전한 보도에 의하\n면 전체 전선을 통하여 인\n민군 련합부대들은 중국 인\n민지원병들과의 긴밀한 협동\n적 작전하에서 미영 무력간"
+    },
+    {
+      "bbox": [
+        925,
+        658,
+        819,
+        582
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "섭군 및 리승만 군대들을\n대처하여 방어전을 계속하면\n서 그들에게 손실을 끼치\n엇다.\n인민군 고사포병 부대들\n은 동해안에서 해안정찰을\n행하려고 시도한 적의 비행\n기 4대를 추락시키엇다."
+    },
+    {
+      "bbox": [
+        211,
+        1321,
+        1383,
+        100
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "headline",
+      "marks": [],
+      "text": "중국 잡지는 쏘—중협약 이주년에 제하여"
+    },
+    {
+      "bbox": [
+        43,
+        1433,
+        829,
+        2148
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦츠?⟧",
+          "offset": 25
+        }
+      ],
+      "text": "(북경, 이월 11일발 따\n쓰통신). „시쯔제⟦츠?⟧시“ 잡지\n는 „쏘련과의 친선을 더욱더\n밀접히 하자“란 제목하에서\n중쏘협약 이주년에 제한 사\n설을 기재하엿다.\n잡지는 이렇게 지적하엿\n다 : „중국과 쏘련인민간 친\n선은 전세계 평화를 위한\n투쟁의 가장 막대한 힘으로\n되여있다. 위대한 우리 두\n인민간 친선은 벌서 1917년\n즉 십월혁명시기에 발생된\n것이다. 이때로부터 쏘련은\n일치하게 중국과 관계하엿으\n며 우리 인민의 해방사업\n을 백방으로 방조하엿던것\n이다“.\n론문에는, 1950년 이월\n15일 류 샤오—치의 연설중\n에서의 인용문을 인용하엿\n는데 그에는 쏘련과 중화인\n민공화국간의 협약 및 협정\n은 중국혁명의 전취물을 공\n고히함에 있어, 파괴된 중국\n인민 경제의 급속 복구 발전\n에 있어, 쏘련이 령솔하는\n평화, 민주주의 및 사회주의\n진영의 위력공고에 있어 막\n대한 의의를 가지엿다는것"
+    },
+    {
+      "bbox": [
+        893,
+        1433,
+        839,
+        2148
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "이 지적되엿다. 론문에 언급\n되기를 : „쏘련의 백방의 후\n원은 우리로하여곰 경제건\n설을 원만히 실시하도록 하\n여준것이다. 쏘베트 전문가\n들은 공업과 농업을 신속히\n복구하도록 방조하여주엇는\n데 그것은 과거에 달성하엿\n던 최고수준을 거의 도달하\n엿다. 운수업, 특히 철도운\n수업이 벌서 완전히 복구되\n엿다“.\n쏘련은 항상 전세계 평\n화애호 인민들과의 일치한\n보조를 취한다. 그는 일본과\n의 단독강화 조약체결을 대처\n하여, 일본을 재무장시킴에\n대한 미국계획을 대처하여\n결정적으로 나서며 일본을\n독립, 평화 및 민주주의의\n길로 인도하기 위하여 로력\n한다.\n„중화 인민공화국과 쏘련\n은 자기의 사상 및 동작에\n서 통일되엿다라고 잡지는\n결론하면서 또 쓰기를 우리\n는 이 친선을 더욱 튼튼히\n할것이며 쏘련의 선진경험을\n더욱 굳세게 학습할것이다“\n라고 하엿다."
+    },
+    {
+      "bbox": [
+        364,
+        3665,
+        1049,
+        134
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "headline",
+      "marks": [],
+      "text": "전투하는 조선에서"
+    },
+    {
+      "bbox": [
+        293,
+        3819,
+        492,
+        80
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "notice",
+      "marks": [],
+      "text": "(제삼면의 계속)"
+    },
+    {
+      "bbox": [
+        19,
+        3928,
+        831,
+        1942
+      ],
+      "damage": "Patchy ink in the last four lines below the three crosses, particularly around 산 and 끝.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "도 있엇다. 그는 미국비행기\n열한대를 추락시키엇다. 그의\n전우인 김유만, 김현보 및\n김영장은 각각 비행기 몇대\n식 추락시키엇다.\n김기우는 자기의 전공으\n로 연하여 전 인민의 총애\n를 받는다. 이 영웅을 축하\n하는 서한에 총사령관 김일\n성은 이렇게 쓰엇다 : „…김\n기우 동무, 미국 강점자들과\n그들의 공모자들을 반대하는\n조국해방 정의전에서의 당신\n의 전공에 대하여 나는 당\n신을 축하하며 당신께 감사\n를 드립니다. 조국의 통일,\n자유 및 독립을 옹호하면서\n당신은 우리의 용감한 인민\n에게 고유한 애국심, 헌신\n성, 용감성을 발휘하엿습니\n다…“.\n× × ×\n미국 항공강도들이 맘대\n로 조선 산위로 날아다니던\n때는 끝낫다. 인민군은 전쟁\n행정에서 성장하엿고 억세어"
+    },
+    {
+      "bbox": [
+        870,
+        3819,
+        830,
+        1795
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "지엿고 경험을 얻엇다. 그의\n기술상 위력이 장성하엿다.\n고사포 부대들과 합작하는\n적의 비행기 사냥꾼—사격수\n들의 부대와 또는 조선 인\n민군 항공전투 부대들은 적\n의 항공대와의 투쟁에서 지\n금 장엄한 힘으로 되엿다. 리\n주에어 참모부는 매일 비행\n기 3—4대, 혹은 7—8대를 계\n산에서 빼어버린다. 지금 항\n공강도들은 고사포수들의 포\n탄이, 사격수—사냥꾼들의 기\n관총 사격이 또 혹은 조선\n전투기 비행사들이 그들을 어\n대서나 따라가는것을 알므로\n맘놓고는 비행하지못한다.\n조선에서의 미국 항공대\n의 손실은 과연 큰것이니\n즉 이미 출판물에 보도된바\n와 같이 십칠개월간 전쟁에\n서 비행기 사냥꾼—사격수\n부대들이 추락시키고 파손시\n킨 미국 비행기가 량천대\n이상에 달한다."
+    },
+    {
+      "bbox": [
+        1050,
+        5617,
+        635,
+        160
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "byline",
+      "marks": [],
+      "text": "„쁘라우다“지 기자\n아. 뜨까첸꼬"
+    },
+    {
+      "bbox": [
+        989,
+        5778,
+        404,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "dateline",
+      "marks": [],
+      "text": "이월, 평양시."
+    },
+    {
+      "bbox": [
+        1785,
+        494,
+        791,
+        280
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "웨트남 민족\n련합전선 대회"
+    },
+    {
+      "bbox": [
+        1745,
+        821,
+        847,
+        1939
+      ],
+      "damage": "A narrow strip of broken ink between 회는 and 평화와 on line 12 occupies less than a syllable and shows no complete additional letter.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦따?⟧",
+          "offset": 13
+        }
+      ],
+      "text": "(상해, 이월 10일발 ⟦따?⟧쓰\n통신). 웨트남 통신사의 보\n도에 의하면 1952년도 정월에\n웨트남 민족 위원회 (웨트남\n민족련합 전선)의 제2차 대\n회가 진행되엿다. 대회는 웨\n트남 민주주의 인민공화국 정\n부가 제출한 1952년도 사업\n강령과 또한 웨트남의 국제\n상 관계 및 국내 정세에 대\n한 문제를 토의하엿다. 대\n회는 평화와 민주주의 진영\n에서 달성한 대 성과와 제\n국주의 진영에서 첨예화되는\n모순에 대하여 지적하엿다.\n대회는 세계 평화리사회 제\n이차 쎄씨야에서 채택한 전\n쟁방지와 민족자결권 옹호에\n관한 구체적 방책들을 예견\n한 웨트남과 동남 아시야 및\n기타 문제에 대한 결정을 환\n영하엿다. 대회 참석자들은,\n이 결정들은 식민지 략탈자\n들을 반대한 더욱 강경한 민\n족—해방투쟁에 웨트남 인민\n들을 고무시키엿다는것을 강\n조하엿다."
+    },
+    {
+      "bbox": [
+        1727,
+        2766,
+        843,
+        1982
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "대회는 공화국앞에 나서\n있는 중요한 과업들중 하나\n는 인민군의 성과적 전투동\n작과 함께 민족련합 전선을\n공고히하며 불란서 군대에\n점령당한 구역주민들사이에서\n선전사업을 강화하며 전선을\n방조하기 위한 운동을 더욱\n전개하며 국정계획을 성과있\n게 실행하며 인민의 물질적\n복리를 제고하며 인민과 군\n대의 수요를 만족시킴에 정\n향된 생산확장과 절약을 위\n한 운동을 전개할것이라고\n지적하엿다.\n대회는 인민들사이에서\n세계 평화리사회 제이차 쎄\n씨야의 결정을 광범히 통속\n화하며 라쓰 및 깜보드서 형\n제적 인민들과 또는 쏘련과\n중화 인민공화국 및 인민 민\n주주의 제 국가들의 친선적\n인민들과의 동맹을 견고케하\n며 전쟁정책을 반대하는 불\n란서 인민들의 운동과 밀접\n하게 련락하여야 할것이 필\n요하다고 인정하엿다."
+    },
+    {
+      "bbox": [
+        1759,
+        4870,
+        751,
+        106
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "headline",
+      "marks": [],
+      "text": "뚜르치야에 홍수범람"
+    },
+    {
+      "bbox": [
+        1715,
+        4996,
+        825,
+        862
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "(볼베아, 이월 11일발\n따쓰통신). 출판물 보도에 의\n하면 몇흘동안 계속하여 큰\n비가 나린 결과로 서부 아\n나똘리의 여러 구역들에서\n많은 지면이 물속에 침몰되\n엿다. 일부 구역들에는 수준\n이 5메뜨르나 더 높아지엿\n다. 몇몇 촌락이 침몰되엿\n다. 일부 주민거주지들사이\n의 련락이 끊어지엿다. 곡식\n밭에 많은 손실을 주엇다."
+    },
+    {
+      "bbox": [
+        2862,
+        507,
+        1153,
+        283
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "마드라쓰(인도)에서\n국제 영화 축전 개최"
+    },
+    {
+      "bbox": [
+        2596,
+        813,
+        837,
+        2002
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦따?⟧",
+          "offset": 14
+        }
+      ],
+      "text": "(마드라쓰, 이월 10발 ⟦따?⟧\n쓰통신). 마드라쓰에서 이월\n8일에 국제 영화축전이 개최\n되엿다. 동시에 마드라쓰 주\n민들의 요구에 응하여 광범\n히 관람시키기 위하여, 인도\n사회계의 다대한 동정을 받\n게된 쏘베트 영화 „베를린 함\n락“의 상영이 시작되엿다.\n이월 8일 저녁에 국제영\n화 축전에 참가한 쏘베트 대\n표단장——쏘련 영화성 부상\n쎄묘노브는 마드라쓰와 남인\n도의 영화관 및 극장 활동\n가들을 위하여 환영회를 조\n직하엿다. 마드라쓰 극장예\n술 아까제미야 총장, 저명한\n극사 샤ㄴ무감은 이 환영회\n석상에서 성명하기를, „우리\n는 쏘련을 볼때에 생활의 각\n방면 즉 그중에는 예술방면\n까지를 포함한 인류생활의\n민족적 번영을 협조하는 사\n회주의 제도의 나라로 본\n다“고 하엿다.\n(마드라쓰, 이월 10일발\n따쓰통신). 마드라쓰에 열린\n국제 영화축전에서 쏘베트"
+    },
+    {
+      "bbox": [
+        3456,
+        816,
+        847,
+        2004
+      ],
+      "damage": "Right ends of the top three lines fade into speckles. A pointed black streak crosses 참 on line 11 and an arc runs over 극 near the foot.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "필림들의 상영이 대성황중에\n서 진행된다. 이월 9일에 시\n내 중앙 영화관에서는 필림\n„돈바쓰 탄부들“과 „무쏘르\n쓰끼“등이 상영되엿다.\n오늘 아침에는 필림 „농\n촌 녀교원“과 „참다운 사람\n에 대한 이야기“등이 상영되\n엿다.\n이월 9일에 마드라쓰 사\n회계는 국제 영화축전에 참\n가한 외국 대표단들을 위하\n여 접대연회를 배설하엿다.\n접대연회에서 쏘베트 대표단\n장 쎄묘노브가 출연하면서\n인도와 쏘련간 문화련락을 공\n고히함에 관한 여러가지 실\n제적 의안을 제출하엿다.\n쎄묘노브는 말하기를, 우\n리 인민은 문학, 과학 및 기\n타 부문들에서 거대한 성취\n를 달성하엿는데 우리는 그\n것이 인도 인민에게도 역시\n소유되기를 지원한다고 하\n엿다.\n쎄묘노브의 성명은 마드\n라쓰 영화계 일군들의 지극\n한 동정을 받앗다."
+    },
+    {
+      "bbox": [
+        2810,
+        2860,
+        1220,
+        199
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국과 프랑꼬 이쓰빠니야간 군사적\n협정에 대하여"
+    },
+    {
+      "bbox": [
+        2588,
+        3068,
+        830,
+        793
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "(론돈, 이월 10일발 따\n쓰통신). „싼지 타임쓰“지 특\n파기자는 쓰기를, 미국 국무\n성은 프랑꼬 이쓰빠니야내\n에 미국의 해군기지와 항공\n기지들을 시설함에 관한 군\n사적 협정이 있음에 대하여\n두번이나 반박하엿으나 이\n월 9일에 마츰내 공식적으\n로 그것을 확증하엿다. 기자\n의 말에 의하면 이 협정이"
+    },
+    {
+      "bbox": [
+        3433,
+        3078,
+        847,
+        794
+      ],
+      "damage": "Rightmost strokes are thin and interrupted, especially on 범 and the final 하 of line 10.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "있음을 비밀에 부치려고한\n그 시도는, 그 군용기지들을\n시설하는 작업의 속도와 범\n위가 매우 현저하게됨에 인\n하여 공연한 일로 되고말앗\n다고 하엿다. 기자는 보도하\n기를, „미국 전문가들은 마\n드리드, 쎄윌리, 바르쎌론과\n또 말리오르크 섬에서 매우\n열중적으로 활동한다“고 하\n엿다."
+    },
+    {
+      "bbox": [
+        3035,
+        3915,
+        855,
+        105
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "headline",
+      "marks": [],
+      "text": "불란서에서 미국의 점령"
+    },
+    {
+      "bbox": [
+        2576,
+        4027,
+        829,
+        791
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦따?⟧",
+          "offset": 14
+        },
+        {
+          "mark": "⟦레?⟧",
+          "offset": 87
+        }
+      ],
+      "text": "(빠리스, 이월 11일발\n⟦따?⟧쓰통신). „유마니떼“지 보\n도에 의하면 상 (上) 마르나\n군에는 미국 비행장들이 시\n설된다. 얼마 오라지아니하\n여 꼴롬보—⟦레?⟧—수아쎌리에\n는 미국의 중폭격기들을 위\n한 항공기지들이 건축될것\n이다.\n신문은 보도하기를, 상마\n르나군내 주민들은 미국의"
+    },
+    {
+      "bbox": [
+        3422,
+        4032,
+        858,
+        798
+      ],
+      "damage": "A curved line crosses the bottom of 으로 at the top right. Ink is intermittent along the right side down to 써부.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [],
+      "text": "점령을 반대하여 결단적으로\n나선다고 하엿다. 불란서 주\n권당국이 농민들에게서 압수\n하여 비행장 건축용으로 미\n국군 지휘부에 넘겨주려고\n예정하는 그 토지를 옹호하\n기 위한 위원회들이 조직된\n다고 하엿다. 어대에서던지\n„미국인들아, 미국으루 돌아\n가거라 !“라는 어구를 써부\n친것들이 보인다."
+    },
+    {
+      "bbox": [
+        2786,
+        4874,
+        1241,
+        197
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "headline",
+      "marks": [],
+      "text": "비르마—중국 국경에 있는 국민당파\n강도단에 대하여"
+    },
+    {
+      "bbox": [
+        2567,
+        5074,
+        827,
+        651
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "(뉴욕, 이월 11일발 따\n쓰통신). 아쏘시에이떼드 쁘\n레쓰 통신사 란군 기자의\n보도에서 확연히 보이는바와\n같이 비르마의 동북국경 근\n처에 있는 국민당파 강도단\n들은 미국무장으로 새로 장\n비되엿다.\n비르마—중국 국경의 사"
+    },
+    {
+      "bbox": [
+        3414,
+        5080,
+        831,
+        650
+      ],
+      "damage": "Faded right edges of 자 and 면 in the opening lines. A forked black mark below 고 extends towards the lower rule.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "정을 잘아는 통신원이 기자\n에게 통지하여준바에 의하면\n비르마 동북국경 근처에 국\n민당파가 10천명이나 있다고\n그 두목들이 자랑하는데 그\n들은 „미국과 영국의 후원\n을 받아가지고“ 중국 운남\n성으로 침입할 예정이라고\n한다."
+    },
+    {
+      "bbox": [
+        2689,
+        5786,
+        606,
+        81
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "byline",
+      "marks": [],
+      "text": "부 주 필 렴 사 일"
+    },
+    {
+      "bbox": [
+        3515,
+        5798,
+        625,
+        76
+      ],
+      "damage": "The final stop after САИР is reduced to a tiny fleck.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "byline",
+      "marks": [],
+      "text": "Зам. Редактора ЕМ САИР."
+    },
+    {
+      "bbox": [
+        355,
+        5887,
+        2036,
+        67
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства: г. Кзыл-Орда, ул. Дзержинского, 8. Телефоны:"
+    },
+    {
+      "bbox": [
+        2392,
+        5895,
+        1028,
+        67
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "imprint",
+      "marks": [],
+      "text": "ответредактор—0-84; издательства—0-89."
+    },
+    {
+      "bbox": [
+        139,
+        5958,
+        259,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01432"
+    },
+    {
+      "bbox": [
+        616,
+        5952,
+        1781,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        2721,
+        5962,
+        415,
+        63
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 419"
+    },
+    {
+      "bbox": [
+        3395,
+        5960,
+        375,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r42",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 5150"
+    }
+  ],
+  "sha256": "67cefaf0bbe12dfc24270d7449a38898b23f3a210113b2af2f22ad8f1d31757e",
+  "source": "lenin_kichi/1952/1952-02-13-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 4303
+}

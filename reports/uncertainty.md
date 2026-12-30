@@ -6189,6 +6189,28 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r12** A fine horizontal trace extends from 딱 toward 명 on line 25. Some rightmost strokes are faint, including the end of line 68.
 
 
+## Lenin Kichi · 1952-02-13 · file page 4
+
+- [r10 · line 2 · ⟦츠?⟧](../viewer/index.html#lenin_kichi-1952-02-13-4/r10/1) `쓰통신). „시쯔제⟦츠?⟧시“ 잡지`
+**r14** Patchy ink in the last four lines below the three crosses, particularly around 산 and 끝.
+
+**r19** A narrow strip of broken ink between 회는 and 평화와 on line 12 occupies less than a syllable and shows no complete additional letter.
+
+- [r19 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-13-4/r19/1) `(상해, 이월 10일발 ⟦따?⟧쓰`
+- [r24 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-13-4/r24/1) `(마드라쓰, 이월 10발 ⟦따?⟧`
+**r25** Right ends of the top three lines fade into speckles. A pointed black streak crosses 참 on line 11 and an arc runs over 극 near the foot.
+
+**r28** Rightmost strokes are thin and interrupted, especially on 범 and the final 하 of line 10.
+
+- [r30 · line 2 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-13-4/r30/1) `⟦따?⟧쓰통신). „유마니떼“지 보`
+- [r30 · line 6 · ⟦레?⟧](../viewer/index.html#lenin_kichi-1952-02-13-4/r30/2) `여 꼴롬보—⟦레?⟧—수아쎌리에`
+**r31** A curved line crosses the bottom of 으로 at the top right. Ink is intermittent along the right side down to 써부.
+
+**r34** Faded right edges of 자 and 면 in the opening lines. A forked black mark below 고 extends towards the lower rule.
+
+**r36** The final stop after САИР is reduced to a tiny fleck.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
