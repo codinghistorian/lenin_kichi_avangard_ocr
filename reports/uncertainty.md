@@ -5842,6 +5842,33 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 - [r17 · line 33 · ⟦었?⟧](../viewer/index.html#lenin_kichi-1952-02-06-1/r17/1) `후보당원 4명이 ⟦었?⟧다. 이것`
 - [r17 · line 57 · ⟦사?⟧](../viewer/index.html#lenin_kichi-1952-02-06-1/r17/2) `양, 그들의 ⟦사?⟧상적 시련에`
 
+## Lenin Kichi · 1952-02-06 · file page 3
+
+**r06** Dark wedge intrudes at the left of 스는 and 부르게. A diagonal scratch runs below 벽돌로.
+
+**r07** Only a narrow broken strip of type remains after 꾼들간에. Isolated corner strokes precede 퇴치하기에. The initials in two names or job terms near the bottom are broken or joined.
+
+- [r07 · line 27 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-06-3/r07/1) `꾼들간에⟦?⟧ 사회주의 경쟁을`
+- [r07 · line 34 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-06-3/r07/2) `로된 결점들을 ⟦?⟧퇴치하기에`
+- [r07 · line 36 · ⟦써?⟧](../viewer/index.html#lenin_kichi-1952-02-06-3/r07/3) `서 ⟦써?⟧분씨크 오 알렉쎄이,`
+- [r07 · line 39 · ⟦관?⟧](../viewer/index.html#lenin_kichi-1952-02-06-3/r07/4) `주⟦관?⟧따예브, 꾸셈바예브, 바`
+**r11** The block after 들중 has lost most of its lower and right strokes.
+
+- [r11 · line 3 · ⟦의?⟧](../viewer/index.html#lenin_kichi-1952-02-06-3/r11/1) `들중⟦의?⟧ 하나인 라쓰세와트`
+**r15** The first vowel in the repeated expression before 둘러감고 has a very weak right projection.
+
+- [r15 · line 34 · ⟦팅?⟧](../viewer/index.html#lenin_kichi-1952-02-06-3/r15/1) `로 ⟦팅?⟧—탕 둘러감고 휘발유`
+**r16** Scattered points and two short slanting traces occupy a space between 인민군 and 투사들은 in line 30.
+
+- [r16 · line 30 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-06-3/r16/1) `인민군 ⟦?⟧투사들은 미국놈들을`
+**r19** Stray ink touches the first ring in 에서의 near the left margin.
+
+**r21** Patchy loss in 략 of 침략확장을 on the first line, with separated remnants of the bottom angle.
+
+**r25** The first letter has a gap between the right stub under the ring and the baseline.
+
+- [r25 · line 1 · ⟦요?⟧](../viewer/index.html#lenin_kichi-1952-02-06-3/r25/1) `⟦요?⟧사이에 루미니야 인민`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
