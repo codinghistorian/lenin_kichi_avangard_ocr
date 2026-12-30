@@ -6740,6 +6740,22 @@ The baselines slope down to the right. The left margin shows scattered specks an
 **r43** The baseline beneath the second 쓰 survives as separated dots.
 
 
+## Lenin Kichi · 1952-02-26 · file page 2
+
+**r09** The vowel in the block after 엿 on line 5 is crowded with uneven ink. The upright in 진 of 진렬품 has a white break.
+
+- [r09 · line 5 · ⟦댓?⟧](../viewer/index.html#lenin_kichi-1952-02-26-2/r09/1) `엿⟦댓?⟧다. 그 대회에서 윅또르`
+**r20** The right side of the upper ㄹ in 그를 on line 12 is broken.
+
+**r21** After 깃 on line 35 the strokes merge into a dense irregular block with disconnected marks at left.
+
+- [r21 · line 35 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-26-2/r21/1) `는데 대하여 깃⟦?⟧하엿다. 아`
+**r23** The initial after 그렇지 on line 19 has a gap on the left and a faint middle bar.
+
+- [r23 · line 19 · ⟦란?⟧](../viewer/index.html#lenin_kichi-1952-02-26-2/r23/1) `징어줍니다. 그렇지⟦란?⟧ 그는`
+**r24** A thin dark streak trails from the right edge of 대 on line 13 to the page edge.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
