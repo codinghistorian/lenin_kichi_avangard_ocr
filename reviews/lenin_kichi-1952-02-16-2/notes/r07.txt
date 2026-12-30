@@ -1,0 +1,7 @@
+1 The diagonal pair beside ㅣ has a short serif but no separate ㅊ bars.
+5 The two vowel stems reach the baseline with no ㄱ beneath 베.
+8 신 has a plain vertical beside ㅅ and a lower ㄴ.
+20 The first syllable of 련념 has a distinct foot turning right.
+42 The block after 조 has one right arm and a bottom ㄴ.
+47 A closed angular base under 다 gives 담.
+57,60 Neither 시 in 표시점 has an inward vowel arm. Compare the adjacent 점 with a clear arm.

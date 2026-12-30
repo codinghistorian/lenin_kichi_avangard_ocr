@@ -6265,6 +6265,19 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r33** Some rightmost characters have patchy ink, especially around the lines ending in 사업과 and 상임위원회와.
 
 
+## Lenin Kichi · 1952-02-16 · file page 2
+
+**r06** The first block of line 7 has merged and displaced strokes. The two digits before 가 on line 47 touch and the zero is heavily filled.
+
+- [r06 · line 7 · ⟦전?⟧](../viewer/index.html#lenin_kichi-1952-02-16-2/r06/1) `⟦전?⟧부문이 꾸준히 발전되는것`
+- [r06 · line 47 · ⟦50?⟧](../viewer/index.html#lenin_kichi-1952-02-16-2/r06/2) `⟦50?⟧가의 매가에서 19,5쩬뜨`
+**r08** Most of the right side and base of the block before 석자들은 on line 42 have dropped out.
+
+- [r08 · line 42 · ⟦참?⟧](../viewer/index.html#lenin_kichi-1952-02-16-2/r08/1) `들의 주협의회 ⟦참?⟧석자들은 금`
+**r19** On line 32 the middle block of 여⟦트?⟧게 has a detached upper stroke and indistinct lower strokes.
+
+- [r19 · line 32 · ⟦트?⟧](../viewer/index.html#lenin_kichi-1952-02-16-2/r19/1) `또리쓰뜨들은 밭을 여⟦트?⟧게`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
