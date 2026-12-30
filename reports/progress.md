@@ -2,14 +2,14 @@
 
 329 tracked scans across 103 issue dates. 6 scans are in the pilot.
 
-329 source files have released images. 172 of 329 released frames have a current coverage check.
+329 source files have released images. 173 of 329 released frames have a current coverage check.
 
 ## Source coverage
 
 | Newspaper | Year | Files | OCR reviewed | Dates | Dates with page gaps |
 |---|---|---:|---:|---:|---:|
 | Seonbong | 1932 | 68 | 68 | 17 | 0 |
-| Lenin Kichi | 1952 | 235 | 103 | 71 | 30 |
+| Lenin Kichi | 1952 | 235 | 104 | 71 | 30 |
 | Lenin Kichi | 1953 | 26 | 1 | 15 | 13 |
 
 Gaps describe numbers absent from filenames between page 1 and the greater of 4 or the highest supplied page. Actual issue lengths are unverified.
@@ -188,7 +188,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1952-02-08-2 | reviewed | 37 | 37 | 37 | 37 | 11 / 37 | 1 | 1 | 0 |
 | lenin_kichi-1952-02-08-3 | reviewed | 31 | 31 | 31 | 31 | 14 / 31 | 4 | 0 | 0 |
 | lenin_kichi-1952-02-08-4 | reviewed | 31 | 31 | 31 | 31 | 19 / 31 | 3 | 0 | 0 |
-| lenin_kichi-1952-02-09-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
+| lenin_kichi-1952-02-09-1 | reviewed | 22 | 22 | 22 | 22 | 9 / 22 | 2 | 0 | 0 |
 | lenin_kichi-1952-02-09-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-02-09-3 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-02-10-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
@@ -347,8 +347,8 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1953-07-19-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-09-23-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-11-07-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
-| Total | — | 5339 | 5339 | 5339 | 5339 | 2785 / 5339 | 2139 | 123 | 218 |
+| Total | — | 5361 | 5361 | 5361 | 5361 | 2794 / 5361 | 2141 | 123 | 218 |
 
-Readings differ on 52.2% of paired regions. This measures disagreement, not transcription accuracy.
+Readings differ on 52.1% of paired regions. This measures disagreement, not transcription accuracy.
 
 Page files include only reconciled passages. Issue and newspaper text includes only pages with a current coverage check. A changed check requires a new visual review.

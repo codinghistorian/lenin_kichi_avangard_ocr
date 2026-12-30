@@ -5953,6 +5953,21 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r27 · line 7 · ⟦미?⟧](../viewer/index.html#lenin_kichi-1952-02-08-4/r27/1) `동 사령부“를 조직하려는 ⟦미?⟧`
 
+## Lenin Kichi · 1952-02-09 · file page 1
+
+**r02** Speckled patch against the upper left of 레 and white pinholes through the heavy lettering.
+
+**r14** The far right of 맹, 매 and 제 has broken vertical strokes.
+
+**r16** A narrow diagonal streak crosses the left of 정치 on line 35. Ink fills part of 설 on line 45.
+
+**r20** The strokes between the upper bars and final circle in the first block after 빠진 on line 40 run together.
+
+- [r20 · line 40 · ⟦통?⟧](../viewer/index.html#lenin_kichi-1952-02-09-1/r20/1) `빠진 ⟦통?⟧자에 부어넣는 모양`
+**r21** The outer edge is pale and broken in several line endings. The block after 그에 on line 40 is especially mottled.
+
+- [r21 · line 40 · ⟦게?⟧](../viewer/index.html#lenin_kichi-1952-02-09-1/r21/1) `바 실제에 있어서 그에⟦게?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
