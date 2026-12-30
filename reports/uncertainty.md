@@ -6339,6 +6339,15 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r15 · line 29 · ⟦짓?⟧](../viewer/index.html#lenin_kichi-1952-02-17-2/r15/1) `에 따라 그루빠를 ⟦짓?⟧어야`
 
+## Lenin Kichi · 1952-02-17 · file page 3
+
+**r07** Ink breaks and a horizontal smear obscure the initial of the name continued at the left edge of line 51.
+
+- [r07 · line 51 · ⟦메?⟧](../viewer/index.html#lenin_kichi-1952-02-17-3/r07/1) `⟦메?⟧리 박사와 기타 대표단원`
+**r17** Only a fine speck survives at the possible stop after 있다 on line 13. The final block of line 38 and the vertical in 이 on line 73 have broken strokes.
+
+- [r17 · line 13 · ⟦.?⟧](../viewer/index.html#lenin_kichi-1952-02-17-3/r17/1) `식이 있다⟦.?⟧ 일식할때에 달이`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

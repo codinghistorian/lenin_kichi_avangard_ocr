@@ -1,0 +1,8 @@
+13 A tiny low dash after 있다 occupies the stop position but is much weaker than nearby stops.
+16 The opening curve stands clear of 영 with a visible gap, like the space after 자 before the closing curve on the next line.
+33 A horizontal vowel separates ㅊ from ㄱ in 측.
+48 The initial capped diagonals have only a vertical beside them in 치.
+49 The doubled initial has one plain vertical at the right in 찌.
+54 The upper box and upright are over a capped horizontal with spreading legs, giving 및.
+57 One initial ㅅ beside ㅣ sits above the same capped ㅊ foot, giving 싳.
+73 After 이 the upper left shape is open to the right, with a separate ㄴ below and a left vowel arm, 던.
