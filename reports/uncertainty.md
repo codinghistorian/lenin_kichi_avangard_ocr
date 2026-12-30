@@ -6660,6 +6660,16 @@ The baselines slope down to the right. The left margin shows scattered specks an
 **r19** The lower box of 꼽 and the right strokes of 서 in the credit are speckled and thin.
 
 
+## Lenin Kichi · 1952-02-23 · file page 3
+
+**r12** A dark triangular blot crosses 히 in 고히 near the upper left. Ink streaks cross the left edge at 안을 and the opening quote before 볼쉐위크 lower down.
+
+**r23** In line 66 the left curve and far vertical of the type after 뉘 break into fragments.
+
+- [r23 · line 66 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-02-23-3/r23/1) `니다. 이것은 우리 뉘⟦에?⟧ 첫번`
+**r24** Two small patches of broken ink occupy part of the gap between 같이 and 자유로운 in line 22. They do not form a discernible complete sort.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
