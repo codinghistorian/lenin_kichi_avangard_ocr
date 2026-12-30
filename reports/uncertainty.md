@@ -5807,6 +5807,24 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 - [r25 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-05-3/r25/1) `⟦따?⟧스께ㄴ트주 중칠칙구역`
 - [r25 · line 54 · ⟦짛?⟧](../viewer/index.html#lenin_kichi-1952-02-05-3/r25/2) `을 ⟦짛?⟧엇다.`
 
+## Lenin Kichi · 1952-02-05 · file page 4
+
+**r07** The lower diagonal of the doubled consonant meets the vowel upright in the block after 꼴렉 on line 11.
+
+- [r07 · line 11 · ⟦쩌?⟧](../viewer/index.html#lenin_kichi-1952-02-05-4/r07/1) `자 꼴렉⟦쩌?⟧브가 볼쉐위크당,`
+**r17** Heavy ink joins the internal strokes of the first block before 르 on line 26.
+
+- [r17 · line 26 · ⟦쩌?⟧](../viewer/index.html#lenin_kichi-1952-02-05-4/r17/1) `⟦쩌?⟧르 도시와 기타 도시들에`
+**r19** The right upright of the last 제 on line 2 is stippled and broken.
+
+**r21** Several rightmost uprights are pale and fragmented. A thin irregular dark line runs in from the edge through 리 on line 25.
+
+**r22** Ink breaks along the right side of 내 at the end of the first line.
+
+**r24** An irregular mark extends from 것 on line 2 to the right edge. Line 17 has a filled upper shape after 또 and a broken vertical in 치. The outer ends of the last few lines are faint.
+
+- [r24 · line 17 · ⟦불?⟧](../viewer/index.html#lenin_kichi-1952-02-05-4/r24/1) `그 버금으로 또 ⟦불?⟧렴치`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
