@@ -6501,6 +6501,25 @@ Irregular dark trace in the upper left margin below the double rule. Several ver
 **r27** The right edge is faint and speckled around 베 in line 2 and 쟁 in line 8.
 
 
+## Lenin Kichi · 1952-02-20 · file page 2
+
+**r07** Heavy black fill obscures the lower strokes immediately before 은 수리경 on line 67.
+
+- [r07 · line 67 · ⟦굵?⟧](../viewer/index.html#lenin_kichi-1952-02-20-2/r07/1) `죄다 리용할것, ⟦굵?⟧은 수리경`
+**r08** The initial of the name at the right end of line 63 has merged strokes and a broken left outline.
+
+- [r08 · line 56 · ⟦겸?⟧](../viewer/index.html#lenin_kichi-1952-02-20-2/r08/1) `다. ⟦겸?⟧순하게 계산한 재료에`
+- [r08 · line 63 · ⟦석?⟧](../viewer/index.html#lenin_kichi-1952-02-20-2/r08/2) `된 원인을 발로시킨후 ⟦석?⟧이`
+**r09** The first block on line 72 has a ragged left side and joined central strokes compared with the name on line 50.
+
+- [r09 · line 72 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-20-2/r09/1) `⟦따?⟧이베꼬브 동무는 1952`
+**r10** Closely touching horizontal strokes above the small loop obscure the second block on line 49.
+
+- [r10 · line 49 · ⟦놓?⟧](../viewer/index.html#lenin_kichi-1952-02-20-2/r10/1) `워⟦놓?⟧기 위한 설비를 근일로`
+**r11** The block following 류 at the right end of line 18 has superimposed dark strokes. A thin diagonal scratch runs into the margin near 례하 on line 30.
+
+- [r11 · line 18 · ⟦쩨?⟧](../viewer/index.html#lenin_kichi-1952-02-20-2/r11/1) `초, 께ㄴ드르, 께나프, 류⟦쩨?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

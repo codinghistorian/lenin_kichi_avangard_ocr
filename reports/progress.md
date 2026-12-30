@@ -2,14 +2,14 @@
 
 329 tracked scans across 103 issue dates. 6 scans are in the pilot.
 
-329 source files have released images. 200 of 329 released frames have a current coverage check.
+329 source files have released images. 201 of 329 released frames have a current coverage check.
 
 ## Source coverage
 
 | Newspaper | Year | Files | OCR reviewed | Dates | Dates with page gaps |
 |---|---|---:|---:|---:|---:|
 | Seonbong | 1932 | 68 | 68 | 17 | 0 |
-| Lenin Kichi | 1952 | 235 | 131 | 71 | 30 |
+| Lenin Kichi | 1952 | 235 | 132 | 71 | 30 |
 | Lenin Kichi | 1953 | 26 | 1 | 15 | 13 |
 
 Gaps describe numbers absent from filenames between page 1 and the greater of 4 or the highest supplied page. Actual issue lengths are unverified.
@@ -216,7 +216,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1952-02-19-3 | reviewed | 21 | 21 | 21 | 21 | 12 / 21 | 11 | 0 | 0 |
 | lenin_kichi-1952-02-19-4 | reviewed | 45 | 45 | 45 | 45 | 21 / 45 | 4 | 0 | 0 |
 | lenin_kichi-1952-02-20-1 | reviewed | 33 | 33 | 33 | 33 | 11 / 33 | 3 | 0 | 0 |
-| lenin_kichi-1952-02-20-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
+| lenin_kichi-1952-02-20-2 | reviewed | 13 | 13 | 13 | 13 | 6 / 13 | 6 | 0 | 0 |
 | lenin_kichi-1952-02-20-3 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-02-22-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1952-02-22-2 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
@@ -347,7 +347,7 @@ Gaps describe numbers absent from filenames between page 1 and the greater of 4 
 | lenin_kichi-1953-07-19-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-09-23-4 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
 | lenin_kichi-1953-11-07-1 | prepared | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 0 | 0 |
-| Total | — | 6104 | 6104 | 6104 | 6104 | 3109 / 6104 | 2261 | 131 | 218 |
+| Total | — | 6117 | 6117 | 6117 | 6117 | 3115 / 6117 | 2267 | 131 | 218 |
 
 Readings differ on 50.9% of paired regions. This measures disagreement, not transcription accuracy.
 
