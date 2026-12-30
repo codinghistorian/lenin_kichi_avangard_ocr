@@ -5926,6 +5926,19 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r36** The diagonal of the percent sign after 200 is almost entirely missing, leaving two broken loops.
 
 
+## Lenin Kichi · 1952-02-08 · file page 3
+
+**r07** A black wedge coming in from the left crosses the start of line 12 and touches the underside of 인 above it.
+
+- [r07 · line 12 · ⟦적?⟧](../viewer/index.html#lenin_kichi-1952-02-08-3/r07/1) `⟦적?⟧으로 지지할 그것이다.`
+**r11** A thin irregular line from the left margin crosses 학습 at the start of line 9.
+
+- [r15 · line 14 · ⟦운?⟧](../viewer/index.html#lenin_kichi-1952-02-08-3/r15/1) `르 모종 3,5밀리⟦운?⟧대식 들어`
+- [r20 · line 7 · ⟦통?⟧](../viewer/index.html#lenin_kichi-1952-02-08-3/r20/1) `상경험을 ⟦통?⟧속화하엿다.`
+**r26** Dense left-edge speckling and a dark diagonal mark run from beside 외국군대들이 through the first 이 on line 21 toward 완 below.
+
+- [r29 · line 13 · ⟦휼?⟧](../viewer/index.html#lenin_kichi-1952-02-08-3/r29/1) `의 군사—모험적 ⟦휼?⟧책에 그`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
