@@ -6434,6 +6434,34 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r22 · line 28 · ⟦,?⟧](../viewer/index.html#lenin_kichi-1952-02-19-2/r22/1) `고 그대신에 김 안드레이⟦,?⟧동무`
 
+## Lenin Kichi · 1952-02-19 · file page 3
+
+Irregular dark trace in the upper left margin below the double rule. Several vertical rules have short white breaks.
+
+**r07** A dark wedge reaches 집 on line 13. Narrow streaks cross the first blocks 모 on line 29 and 여 on line 48. Scattered voids affect the left ends of several lines.
+
+- [r07 · line 19 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-02-19-3/r07/1) `또 구역쏘베트 집행위원회⟦에?⟧`
+**r08** Thin and broken strokes around 결부 and the following line's 결복포 make the lower components uneven.
+
+- [r08 · line 66 · ⟦복?⟧](../viewer/index.html#lenin_kichi-1952-02-19-3/r08/1) `는바, 노이, 결⟦복?⟧포 및 쇠`
+- [r08 · line 68 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-02-19-3/r08/2) `어가며 또는 제때⟦에?⟧ 꼴호스`
+**r09** The vowel after 차 on line 37 and the left component between 소 and 동 on line 68 have uneven, incomplete strokes.
+
+- [r09 · line 37 · ⟦례?⟧](../viewer/index.html#lenin_kichi-1952-02-19-3/r09/1) `는 제차⟦례?⟧에서 수납하도록`
+- [r09 · line 68 · ⟦비?⟧](../viewer/index.html#lenin_kichi-1952-02-19-3/r09/2) `카스 공화국 소⟦비?⟧동맹`
+- [r10 · line 29 · ⟦제?⟧](../viewer/index.html#lenin_kichi-1952-02-19-3/r10/1) `양의 전모를 제때⟦제?⟧ 조`
+**r11** Light, stippled printing affects 옳 on lines 29, 31 and 32. Small stray marks follow 한 on line 35.
+
+**r13** Ink drops out of the middle of the last place name on line 13.
+
+- [r13 · line 13 · ⟦란?⟧](../viewer/index.html#lenin_kichi-1952-02-19-3/r13/1) `아랄쓰크, 쩨⟦란?⟧우샤크,`
+- [r14 · line 4 · ⟦대?⟧](../viewer/index.html#lenin_kichi-1952-02-19-3/r14/1) `업행정을 ⟦대?⟧부분 최신 기술`
+**r16** The top of the first block is patchy and the two right uprights of the next block are very close.
+
+- [r16 · line 1 · ⟦쫄?⟧](../viewer/index.html#lenin_kichi-1952-02-19-3/r16/1) `—⟦쫄?⟧⟦레?⟧예브—`
+- [r16 · line 1 · ⟦레?⟧](../viewer/index.html#lenin_kichi-1952-02-19-3/r16/2) `—⟦쫄?⟧⟦레?⟧예브—`
+- [r18 · line 1 · ⟦하?⟧](../viewer/index.html#lenin_kichi-1952-02-19-3/r18/1) `따스께ㄴ트주 ⟦하?⟧칠치구`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
