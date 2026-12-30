@@ -1,0 +1,1 @@
+L2 has wide blank intervals after УП01428, Каз.ССР. and №343, much larger than the spaces inside the printer name. Kept these as multiple spaces.

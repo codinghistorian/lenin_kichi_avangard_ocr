@@ -1,0 +1,1 @@
+L6 발표하엿는바, L10 표시하엿다 and L12 언급되엿다 have one angular final under 여. White space separates 다 from the colon on L12 and 라 and 선 from the exclamation marks on L18 and L20.

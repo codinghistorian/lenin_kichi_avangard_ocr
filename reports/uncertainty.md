@@ -5939,6 +5939,20 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r29 · line 13 · ⟦휼?⟧](../viewer/index.html#lenin_kichi-1952-02-08-3/r29/1) `의 군사—모험적 ⟦휼?⟧책에 그`
 
+## Lenin Kichi · 1952-02-08 · file page 4
+
+**r17** Ink thins at the right ends of the lines. A dark angular streak touches the lower right of 루 in 조선으루 on line 15.
+
+**r20** The rightmost characters have broken vertical strokes, especially in the first four lines. A tapering black line runs between the ends of lines 9 and 10 near 기관지 and 그.
+
+**r23** Heavy merged strokes in the first two lines obscure the medial before 소케 and the area above the final circle before 압.
+
+- [r23 · line 1 · ⟦취?⟧](../viewer/index.html#lenin_kichi-1952-02-08-4/r23/1) `정을 ⟦취?⟧소케할 목적으로 그`
+- [r23 · line 2 · ⟦강?⟧](../viewer/index.html#lenin_kichi-1952-02-08-4/r23/2) `를 ⟦강?⟧압하기 위하여 함께 힘`
+**r27** A horizontal mark from the right edge crosses the last character of line 7, with a displaced fragment below. The outer strokes of several other line endings are faint.
+
+- [r27 · line 7 · ⟦미?⟧](../viewer/index.html#lenin_kichi-1952-02-08-4/r27/1) `동 사령부“를 조직하려는 ⟦미?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
