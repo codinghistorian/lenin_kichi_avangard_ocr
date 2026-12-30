@@ -6520,6 +6520,29 @@ Irregular dark trace in the upper left margin below the double rule. Several ver
 
 - [r11 · line 18 · ⟦쩨?⟧](../viewer/index.html#lenin_kichi-1952-02-20-2/r11/1) `초, 께ㄴ드르, 께나프, 류⟦쩨?⟧`
 
+## Lenin Kichi · 1952-02-20 · file page 3
+
+The baselines slope down to the right. The left margin shows scattered specks and several longer ink traces.
+
+**r04** The upper left of the syllable after 3 is mottled and the horizontal strokes merge.
+
+**r06** The left edge of the fourth line has broken strokes and speckling. A forked dark mark reaches the top of 공 below the next paragraph indent.
+
+- [r06 · line 4 · ⟦전?⟧](../viewer/index.html#lenin_kichi-1952-02-20-3/r06/1) `⟦전?⟧념하며 또 이 사업은 당`
+**r07** A thin dark streak crosses 주목을 and a second slanting trace cuts across 공산 near the bottom.
+
+**r08** The left side of the 6 in 60 is ragged and several line starts have trailing horizontal ink.
+
+**r12** The upper strokes of the name after the first 지렉또르 are joined in a dark band.
+
+- [r12 · line 10 · ⟦불?⟧](../viewer/index.html#lenin_kichi-1952-02-20-3/r12/1) `트 지렉또르 ⟦불?⟧랴비꼬, 제화`
+**r19** The last block of 형체 is pale along the outer edge and the vowel after 빛 in line 28 is uneven.
+
+- [r19 · line 28 · ⟦외?⟧](../viewer/index.html#lenin_kichi-1952-02-20-3/r19/1) `갓가운 한울에 늘이 빛⟦외?⟧이`
+**r27** Patchy light printing breaks the strokes in 엘떼쓰 and the name after 판매원 on the next line.
+
+- [r27 · line 8 · ⟦쎈?⟧](../viewer/index.html#lenin_kichi-1952-02-20-3/r27/1) `점 판매원 싸르⟦쎈?⟧바예브 동`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

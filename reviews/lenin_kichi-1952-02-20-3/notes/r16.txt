@@ -1,0 +1,1 @@
+The last block before 비서 has a flat baseline under ㅎ like both instances of 희 in r15, unlike the raised center in r12 line 2. The first block below has a hooked ㄱ, raised medial and stepped ㄹ for 골.
