@@ -1,0 +1,475 @@
+[
+  {
+    "bbox": [
+      177,
+      54,
+      221,
+      72
+    ],
+    "direction": "horizontal-tb",
+    "id": "r01",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      1625,
+      57,
+      315,
+      72
+    ],
+    "direction": "horizontal-tb",
+    "id": "r02",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      2656,
+      55,
+      348,
+      74
+    ],
+    "direction": "horizontal-tb",
+    "id": "r03",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      3607,
+      52,
+      516,
+      74
+    ],
+    "direction": "horizontal-tb",
+    "id": "r04",
+    "kind": "header"
+  },
+  {
+    "bbox": [
+      141,
+      209,
+      1492,
+      141
+    ],
+    "direction": "horizontal-tb",
+    "id": "r05",
+    "kind": "headline"
+  },
+  {
+    "bbox": [
+      36,
+      378,
+      831,
+      757
+    ],
+    "direction": "horizontal-tb",
+    "id": "r06",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      889,
+      378,
+      826,
+      759
+    ],
+    "direction": "horizontal-tb",
+    "id": "r07",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      48,
+      1253,
+      1607,
+      143
+    ],
+    "direction": "horizontal-tb",
+    "id": "r08",
+    "kind": "headline"
+  },
+  {
+    "bbox": [
+      12,
+      1416,
+      837,
+      2167
+    ],
+    "direction": "horizontal-tb",
+    "id": "r09",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      875,
+      1416,
+      824,
+      2169
+    ],
+    "direction": "horizontal-tb",
+    "id": "r10",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      1810,
+      205,
+      672,
+      195
+    ],
+    "direction": "horizontal-tb",
+    "id": "r11",
+    "kind": "headline"
+  },
+  {
+    "bbox": [
+      1740,
+      410,
+      820,
+      580
+    ],
+    "direction": "horizontal-tb",
+    "id": "r12",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      1734,
+      1057,
+      822,
+      292
+    ],
+    "direction": "horizontal-tb",
+    "id": "r13",
+    "kind": "headline"
+  },
+  {
+    "bbox": [
+      1727,
+      1373,
+      828,
+      946
+    ],
+    "direction": "horizontal-tb",
+    "id": "r14",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      1895,
+      2361,
+      462,
+      99
+    ],
+    "direction": "horizontal-tb",
+    "id": "r15",
+    "kind": "headline"
+  },
+  {
+    "bbox": [
+      1721,
+      2473,
+      824,
+      224
+    ],
+    "direction": "horizontal-tb",
+    "id": "r16",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      1721,
+      2701,
+      824,
+      365
+    ],
+    "direction": "horizontal-tb",
+    "id": "r17",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      1721,
+      3073,
+      824,
+      218
+    ],
+    "direction": "horizontal-tb",
+    "id": "r18",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      1721,
+      3297,
+      824,
+      297
+    ],
+    "direction": "horizontal-tb",
+    "id": "r19",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      2654,
+      232,
+      1586,
+      1079
+    ],
+    "direction": "horizontal-tb",
+    "id": "r20",
+    "kind": "nontext"
+  },
+  {
+    "bbox": [
+      2635,
+      1369,
+      1593,
+      300
+    ],
+    "direction": "horizontal-tb",
+    "id": "r21",
+    "kind": "caption"
+  },
+  {
+    "bbox": [
+      3220,
+      1671,
+      825,
+      67
+    ],
+    "direction": "horizontal-tb",
+    "id": "r22",
+    "kind": "credit"
+  },
+  {
+    "bbox": [
+      2898,
+      1760,
+      1024,
+      93
+    ],
+    "direction": "horizontal-tb",
+    "id": "r23",
+    "kind": "headline"
+  },
+  {
+    "bbox": [
+      2575,
+      1863,
+      820,
+      1737
+    ],
+    "direction": "horizontal-tb",
+    "id": "r24",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      3420,
+      1863,
+      832,
+      1742
+    ],
+    "direction": "horizontal-tb",
+    "id": "r25",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      315,
+      3661,
+      1093,
+      145
+    ],
+    "direction": "horizontal-tb",
+    "id": "r26",
+    "kind": "headline"
+  },
+  {
+    "bbox": [
+      209,
+      3865,
+      466,
+      77
+    ],
+    "direction": "horizontal-tb",
+    "id": "r27",
+    "kind": "notice"
+  },
+  {
+    "bbox": [
+      20,
+      3972,
+      835,
+      1855
+    ],
+    "direction": "horizontal-tb",
+    "id": "r28",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      880,
+      3870,
+      821,
+      1950
+    ],
+    "direction": "horizontal-tb",
+    "id": "r29",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      1728,
+      3670,
+      820,
+      1080
+    ],
+    "direction": "horizontal-tb",
+    "id": "r30",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      1727,
+      4756,
+      821,
+      179
+    ],
+    "direction": "horizontal-tb",
+    "id": "r31",
+    "kind": "headline"
+  },
+  {
+    "bbox": [
+      1728,
+      4952,
+      825,
+      868
+    ],
+    "direction": "horizontal-tb",
+    "id": "r32",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      2576,
+      3674,
+      824,
+      2030
+    ],
+    "direction": "horizontal-tb",
+    "id": "r33",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      3423,
+      3683,
+      830,
+      1938
+    ],
+    "direction": "horizontal-tb",
+    "id": "r34",
+    "kind": "body"
+  },
+  {
+    "bbox": [
+      3710,
+      5622,
+      460,
+      85
+    ],
+    "direction": "horizontal-tb",
+    "id": "r35",
+    "kind": "byline"
+  },
+  {
+    "bbox": [
+      2707,
+      5749,
+      613,
+      81
+    ],
+    "direction": "horizontal-tb",
+    "id": "r36",
+    "kind": "imprint"
+  },
+  {
+    "bbox": [
+      3591,
+      5762,
+      569,
+      72
+    ],
+    "direction": "horizontal-tb",
+    "id": "r37",
+    "kind": "imprint"
+  },
+  {
+    "bbox": [
+      368,
+      5848,
+      1735,
+      67
+    ],
+    "direction": "horizontal-tb",
+    "id": "r38",
+    "kind": "imprint"
+  },
+  {
+    "bbox": [
+      2146,
+      5852,
+      1294,
+      73
+    ],
+    "direction": "horizontal-tb",
+    "id": "r39",
+    "kind": "imprint"
+  },
+  {
+    "bbox": [
+      148,
+      5920,
+      259,
+      68
+    ],
+    "direction": "horizontal-tb",
+    "id": "r40",
+    "kind": "imprint"
+  },
+  {
+    "bbox": [
+      626,
+      5915,
+      1784,
+      71
+    ],
+    "direction": "horizontal-tb",
+    "id": "r41",
+    "kind": "imprint"
+  },
+  {
+    "bbox": [
+      2737,
+      5925,
+      383,
+      66
+    ],
+    "direction": "horizontal-tb",
+    "id": "r42",
+    "kind": "imprint"
+  },
+  {
+    "bbox": [
+      3404,
+      5931,
+      382,
+      77
+    ],
+    "direction": "horizontal-tb",
+    "id": "r43",
+    "kind": "imprint"
+  }
+]

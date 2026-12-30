@@ -1,0 +1,641 @@
+{
+  "counts": {
+    "a": 42,
+    "b": 42,
+    "disputed": 15,
+    "final": 42,
+    "nontext": 1,
+    "paired": 42,
+    "tentative": 3,
+    "text": 42
+  },
+  "date": "1952-02-06",
+  "frame": 1,
+  "git_blob": "99de4da96af0eeacea7f18ab00073e0447a7b16b",
+  "height": 6057,
+  "id": "lenin_kichi-1952-02-06-4",
+  "image": "reviewed/lenin_kichi-1952-02-06-4.png",
+  "image_sha256": "16957b97de79708de79ed2cd5726e857276a4836cc81152dc9bd889344aeda0c",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        177,
+        54,
+        221,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1625,
+        57,
+        315,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2656,
+        55,
+        348,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 27(1979)"
+    },
+    {
+      "bbox": [
+        3607,
+        52,
+        516,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 이월 6일"
+    },
+    {
+      "bbox": [
+        141,
+        209,
+        1492,
+        141
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군 총사령부 보도"
+    },
+    {
+      "bbox": [
+        36,
+        378,
+        831,
+        757
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 이월 4일발 따쓰\n통신). 조선인민군 총사령부\n에서 오늘 전한 보도에 의하\n면 인민군 련합부대들은 중\n국인민지원병 부대들과의 긴\n밀한 협동적 작전하에서 적\n군에게 부단적 타격을 주면\n서 각전선을 통하여 방어전\n을 계속하고 있다.\n어제 동부전선에서 인민"
+    },
+    {
+      "bbox": [
+        889,
+        378,
+        826,
+        759
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "군 련합부대들은, 딴크대와\n포병대의 응원하에서 인민군\n진지를 습격하는 적군을 격\n퇴하엿다. 이 전투에서 적군\n장병 270여명을 살상하엿고\n적의 딴크 3대를 소탕하\n엿다.\n오늘 인민군 고사포병\n부대들은 서부해안 구역들을\n공습하던 적의 비행기 2대\n를 추락시키엿다."
+    },
+    {
+      "bbox": [
+        48,
+        1253,
+        1607,
+        143
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "headline",
+      "marks": [],
+      "text": "상급간호부 김정히 이야기에서"
+    },
+    {
+      "bbox": [
+        12,
+        1416,
+        837,
+        2167
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "나는 여슷명의 다른 간\n호부들과 함께 전장에서 중\n상된 투사들을 갓가운 병원\n으루 가져갓다. 그때에 수효\n가 한 소대가량되는 미국놈\n들이 우리한테 달려들엇다.\n우리는 무력간섭자들과 창싸\n홈을 하게되엿는바, 나는 머\n리를 몹시 맞어서 정신을\n잃게되엿다. 내가 정신을 차\n려서 살펴보니 나의 곁에는\n전선으로써 결박한 나의 동\n무들이 누워있엇다. 미국놈들\n은 내가 정신을 차린것을\n보게되자 즉시에 나를 되는\n대로 란타하기 시작하엿다.\n나는 귀가 몹시 앓음을 깨달\n앗으며 또 나의 면상은 피투\n성이 되엿다.\n놈들은 중상된 우리의 투\n사들을 한곧에 동여놓고 우\n리를 거기루 끌어갓다. 미\n국 야수놈들은 우리가 보기\n에 중상된 투사들을 창으로\n찔러 죽이엿다. 우리 동무들\n중 한 사람이 반항하려하엿\n다. 그러나 놈들은 그를 오\n차하여 그의 머리, 팔, 다리\n를 사방에 떼여던지엿다.\n우리들중 한 시약시가 비\n인간적 악행을 보고 소리쳣\n다 : „야만들아 ! 이런 일의 대"
+    },
+    {
+      "bbox": [
+        875,
+        1416,
+        824,
+        2169
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "가로 너이놈들은 복수를 받\n고야 말리라 ! “미국놈들은 시\n약시를 옆에 끌고가서 발가벗\n기고 나무에 동여매여놓고\n여러가지 모욕을 감행한후 그\n의 배를 갈랏다.\n우리를 후방에루 가져갓\n다. 밤사이에 우리는 열두낄\n로메뜨르이상 걸어갓으며 내\n종에 우리를 농민의 오막사\n리에 몰아넣엇다. 미국놈들은\n그 농민에게서 닭과 술을 강\n요하엿으나 자기의 요구에\n응하지 않는다하여 륙십세되\n는 로인 농민을 총살하엿다.\n그다음에는 놈들이 이웃 농\n촌으루 가더니 얼마후에 우리\n가 있는 곧으루 11명의 남\n자들과 수십명의 녀자들을\n몰아왓다. 놈들은 처음 남자\n들을 죄다 총살하고 다음에\n는 어대루인지 전체 녀자들\n과 우리 간호부 3명을 몰아\n갓다. 그중에서 한 사람도 다\n시 돌아오지 못하엿다.\n불시에 우리는 자동총들\n의 절카ㄱ 소리와 같이 „손\n을 들어라 ! “ 하는 우짓는 소\n리를 들엇다. 우리는 우리\n군대의 순찰병들을 보앗다.\n그들은 나와 나의 동무들을\n죽음에서 건져내엿다."
+    },
+    {
+      "bbox": [
+        1810,
+        205,
+        672,
+        195
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "쑤에쯔 운하지대에\n영국 군대를 이송"
+    },
+    {
+      "bbox": [
+        1740,
+        410,
+        820,
+        580
+      ],
+      "damage": "The middle zero in 600 is heavily filled and speckled.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "(론돈, 이월 4일발 따쓰\n통신). 레이떼르 통신사 기자\n가 니꼬시야 (끼쁘르 섬)에\n서 전하는 보도에 의하면 닷\n새동안에 끼쁘르 섬으로부터\n예기뻬트에루 영국군인 600명\n이 이송되엿다. 군인 이송은\n계속될것이다."
+    },
+    {
+      "bbox": [
+        1734,
+        1057,
+        822,
+        292
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "headline",
+      "marks": [],
+      "text": "제국주의자들은 리완을\n침략적 블로크에 인입\n하려고 또다시 시도한다"
+    },
+    {
+      "bbox": [
+        1727,
+        1373,
+        828,
+        946
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "(베이루트, 이월 3일발\n따쓰통신). „알리 아말“지 보\n도에 의하면 중동 사령부 조\n직초안에 대하여 얼마동안 잠\n잠하고 있다가 리완에 있는\n미국, 영국, 불란서 및 뚜르\n치야의 외교가들은 예기뻬트\n내에 조성된 환경이 리완정\n부가 사개국 제안을 접수하\n기에 낫은 형편을 이루어주\n엇다는 그것을 참작하면서\n리완정부앞에 그 문제를 또\n다시 내여세우기에 노력한다"
+    },
+    {
+      "bbox": [
+        1895,
+        2361,
+        462,
+        99
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "headline",
+      "marks": [],
+      "text": "단편 시사"
+    },
+    {
+      "bbox": [
+        1721,
+        2473,
+        824,
+        224
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "○ 1951년 십이월에 이\n르러 이스라일에는 실업자 수\n효가 28.100명에 달하엿다."
+    },
+    {
+      "bbox": [
+        1721,
+        2701,
+        824,
+        365
+      ],
+      "damage": "The top strokes of the first syllable before 레촌 run together.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦쑬?⟧",
+          "offset": 23
+        }
+      ],
+      "text": "○ 노르웨기야 전보통신\n사는, 그렐란지야 ⟦쑬?⟧레촌 부\n근에 미국 항공군 기지 건\n축이 완수되엿다고 보도하\n엿다."
+    },
+    {
+      "bbox": [
+        1721,
+        3073,
+        824,
+        218
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "○ 골란지야 출판물은\n면보가격 15%를 높임에 대\n하여 보도하엿다."
+    },
+    {
+      "bbox": [
+        1721,
+        3297,
+        824,
+        297
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "○ 미국의 이전 루스웰\n트 정부때에 내부상이던 77\n세되는 가롤드 이께쓰가 이\n월 2일에 사망하엿다."
+    },
+    {
+      "bbox": [
+        2635,
+        1369,
+        1593,
+        300
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "caption",
+      "marks": [],
+      "text": "루믜니야 인민공화국. 루믜니야 도시들의 로\n동자 거주구는 장성되며 정비된다. 수천 가정이 새 집\n에 든다.\n그림에는 : 뻬뜨로사니시내 철도종업원들의 새 주택."
+    },
+    {
+      "bbox": [
+        3220,
+        1671,
+        825,
+        67
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "credit",
+      "marks": [],
+      "text": "루믜니야 전보통신사의 사진."
+    },
+    {
+      "bbox": [
+        2898,
+        1760,
+        1024,
+        93
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "뚜니쓰 사변에 관하여"
+    },
+    {
+      "bbox": [
+        2575,
+        1863,
+        820,
+        1737
+      ],
+      "damage": "The upper stroke over the ring before 팍 is indistinct. Ink is faint and broken in 참 of 참가한.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦오?⟧",
+          "offset": 56
+        }
+      ],
+      "text": "(빠리스, 이월 4일발 따쓰\n통신). „유마니떼“지 보도에\n의하면 뚜니쓰내의 파업운동\n은 계속된다. ⟦오?⟧팍쓰에서는\n부두로동자들이 파업한다.\n어제 아츰에 경찰대는 몇백\n명의 시위운동자들을 해산시\n키고 119명을 검거하엿다.\n혹렬한 탄압이 있음에\n불구하고 시위운동에 참가한\n자가 가베쓰시에는 이천명,\n크사르—헬랄시에는 삼천명,\n레데이에프에는 일천오백명에\n달한다. 다른 여러 도시들에\n서와 같이 뚜니쓰시에는 상\n점과 소매점들이 닫기워\n있다\n„프란 찌레르“지는 보도\n하기를, 전반적 파업운동은\n국내 많은 도시와 주민부락\n들, 부분적으로는 비세르싸\n구역에서도 그냥 계속된다고\n하엿다.\n(빠리스, 이월 4일발 따\n쓰통신). „쎄 쑤아르“지 보"
+    },
+    {
+      "bbox": [
+        3420,
+        1863,
+        832,
+        1742
+      ],
+      "damage": "The outer right edge of the column is pale, especially the final characters of lines 1–4 and 20–22.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "도에 의하면 뚜니쓰의 여러\n도시들에서 파업이 그냥 계\n속되고 있다. 오늘 아츰에\n불란서 군대와 경찰대는 비\n세르싸 구역에서 징벌동작을\n새로 시작하엿다. 다른 구역\n들, 부분적으로 보이압구역\n에서 탄압이 심하다.\n„쎄 쑤아르“지 특파기\n자가 뚜니쓰에서 전하는 보\n도에 의하면 이월 2일에 불\n란서 주권당국은 떼블바 소\n도시의 주민들을 회집시키\n고 그들에게 광포하기를,„만\n일 정월 23일 화재사건의\n범인이 나지지않는 경우에는\n6시간내로 이 도시를 모조\n리 태워없이하겟다“고 하엿\n다. 어느 도시에서나 애국자\n들을 계속 검거한다. 일전에\n뚜니쓰 공산당 중앙위원회\n위원 모하메드 하르멜리, 페\n리읠리시 공산당 단체 비서\n로네그르, 직업동맹 활동가\n뻬뜨로 및 기타가 검거되\n엿다."
+    },
+    {
+      "bbox": [
+        315,
+        3661,
+        1093,
+        145
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "국제정세 개관"
+    },
+    {
+      "bbox": [
+        209,
+        3865,
+        466,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "notice",
+      "marks": [],
+      "text": "(제삼면의 계속)"
+    },
+    {
+      "bbox": [
+        20,
+        3972,
+        835,
+        1855
+      ],
+      "damage": "Scattered horizontal ink streaks near the left margin extend into the lines around 1949년.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "근거하여 하엿다. 화페개혁은\n레야를 든든히할것이다. 상품\n및 식료품 가격이 인하되엿\n다. 그래서 주민은 이 결과\n로 시장에서의 가격인하로\n말미아마 받을 정부적 리득을\n계산하지않고도 10밀리아르드\n레야의 리득을 받을것이다.\n1949년 및 1950년도 국정계\n획 실행결과에 루믜니야 산업\n은 1948년도에 비하여 두배반\n이나 장성되여 전쟁전 수준\n을 훨신 초과하엿다. 공업화\n방면에서 두해동안 만들어놓\n은것이 자본주의 제도하에서\n사분의일 세기간 만들어놓은\n것보다 더 많다.\n지난해에 공화국은 새 승\n리를 도득하엿나니 즉 : 오년\n계획 첫해 강령이 성과있게\n실천되엿는데 1200개소 이상\n기업소들이 11개월간에 년간\n계획을 실행하고 또는 계획\n이상 산품 몇백 밀리온 레야\n치를 주엇다. 새 생산기업소"
+    },
+    {
+      "bbox": [
+        880,
+        3870,
+        821,
+        1950
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "들이 시업하엿으며 100여개\n소 제조소와 공장이 확장되\n엿고 개건된 그것은 생산의\n거익 장성에 이르게하엿다.\n최근 수년간에 루믜니야\n에는 자국 기계건조업이 조\n성되엿고 품질좋은 강철, 유\n력한 지셀리, 원유설비품, 뜨\n락또르, 꼼바인, 해양 및 강\n하선박 기타 등등의 생산이\n정돈되엿다. 공화국내 기업소\n들이 지난해동안에만 소득한\n새 공업산품 품종이 100여종\n이다.\n국내에는 블라지미르 일\n리이츠 레닌 이름가진 수력\n발전소,두나이—흑해 운하 및\n기타 대건물들이 건축된다.\n오년간에 생활수준이 훨신 높\n아지엿다. 새 학교, 구락부,\n극장, 병원들이 건축될것이다\n로력자들은 인민경제 발\n전의 오년계획 실행과 아울\n러 국가전기화에 대한 십년\n계획을 실현한다. 이 계획실\n시와 함께 전력 생산은 1950\n년도에 비하여 네배가 장성"
+    },
+    {
+      "bbox": [
+        1728,
+        3670,
+        820,
+        1080
+      ],
+      "damage": "The first block after 조건을 has crowded lower strokes touching the vowel.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦짛?⟧",
+          "offset": 100
+        }
+      ],
+      "text": "될것이다.\n해마다 루믜니야 인민공\n화국은 농업기계를 더욱더\n농촌으루 보낸다. 이것은 점\n차로 대규모농업, 로력의 단\n합적 형태 및 선진 농업기술\n에 근거한 농업으루 과도할\n조건을 ⟦짛?⟧여주는것이다.\n쏘련의 후원에 의탁하여\n가지고 루믜니야 로력자들은\n믿음있게 사회주의 토대를\n조성하며 자기의 물질적 복\n리상태를 제고한다. 이에 대\n한 명백한 증거는 화페개혁\n과 가격인하이다."
+    },
+    {
+      "bbox": [
+        1727,
+        4756,
+        821,
+        179
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "headline",
+      "marks": [],
+      "text": "그레치야에서의 떼로르\n가 계속된다"
+    },
+    {
+      "bbox": [
+        1728,
+        4952,
+        825,
+        868
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "그레치야를 침략적 대서\n양 동맹에 꼬을어넣으려고\n애쓰는 미제국주의자들은 미\n국 침략계획 실시의 도정에서\n진중한 장애로 되여있는 그\n레치야의 민주주의적 력량을\n진압하기 위하여 온갖 방침\n을 다 취하고 있다.\n와싱톤 명령에 의하여 아\n피늬 주권당국은 민주주의자\n들을 계속 검거하며 민주단\n체들을 계속 박해하며 평화"
+    },
+    {
+      "bbox": [
+        2576,
+        3674,
+        824,
+        2030
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "를 위하여, 그레치야의 자유\n독립을 위하여 미국통치를 반\n대하여 대담하게 나선 현시\n제도 반대자들에게 대한 새\n공판사건을 준비하고 있다.\n최근에 쁠라쓰찌라쓰, 웨\n니셀노쓰 정부는 유일민주\n좌익당에 대하여 탄압책을 취\n하엿다. 이 당의 대표인물들\n은 떼로르 정책과 미제국주의\n자들께 나라를 굴복시기는\n정책을 반대하여 국회에서나\n국회밖에서 적극적으로 출연\n하엿다. 유일민주 좌익당, 신\n문 „데모크라찌끼“ 와 평화옹\n호자 청년기관지 „프루리 찌\n쓰 이리니쓰“ 를 페간시킨후\n인차 주권당국은 당수 가\n브릴리지쓰와 임브리오찌쓰를\n검거하엿다. 그레치야 주권\n당국의 시책은 국내 광범한\n사회계의 맹렬한 항의를 환\n기하엿다. 그레치야내 각종\n민주단체들은 국제련합기구,\n전세계 평화리사회, 국제직업\n련맹 및 기타 국제단체들에\n호소문을 보내엿는바 그에\n는, 아피늬 정부는 새 떼로\n르 행위로써 그레치야 인민"
+    },
+    {
+      "bbox": [
+        3423,
+        3683,
+        830,
+        1938
+      ],
+      "damage": "The rightmost type is intermittently broken, particularly at 횡행 and 그레.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "을 겁내우려하며 떼로르, 기\n근 및 전쟁을 반대하는 전\n국민적 반항에 타격을 주려\n고 한다는것이 력설되엿다.\n호소문 작가들은 „미제국주\n의자들의 훈시에 의하여 실\n시되는 쁠나쓰찌라쓰 정부의\n무제한한 새 떼로르“ 를 저\n주하엿고 또는 „그레치야내에\n서의 민주주의적 자유회복“을\n강요하엿다.\n미제국주의자들의 만족을\n위하여 그레치야 지배층은\n인민에게 준 자기네 선거전\n약속을 위반하엿다. 그레치야\n주권당국은 헌법을 위반하여\n민주주의적 대의원 10명, 그\n중에는 가브릴리지쓰와 임브\n리오찌쓰의 선거를 취소하고\n지금 이 인민 선거자들을 엄\n혹하게 박해한다.\n그렇지만 국내에서 횡행\n되는 떼로르를 불구하고 그레\n치야 애국자들은 그레치야를\n파멸의 극단에 처하게한 미\n국점령자들을 반대한, 평화와\n민주주의를 위한 투쟁을 끊\n지지않는다."
+    },
+    {
+      "bbox": [
+        3710,
+        5622,
+        460,
+        85
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "byline",
+      "marks": [],
+      "text": "브. 보차로브"
+    },
+    {
+      "bbox": [
+        2707,
+        5749,
+        613,
+        81
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "imprint",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        3591,
+        5762,
+        569,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕИ"
+    },
+    {
+      "bbox": [
+        368,
+        5848,
+        1735,
+        67
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства: г. Кзыл-Орда, ул. Дзержинского, 8."
+    },
+    {
+      "bbox": [
+        2146,
+        5852,
+        1294,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Телефоны: ответредактор—0-84; издательства—0-89."
+    },
+    {
+      "bbox": [
+        148,
+        5920,
+        259,
+        68
+      ],
+      "damage": "The penultimate digit has a broken diagonal.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01427"
+    },
+    {
+      "bbox": [
+        626,
+        5915,
+        1784,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        2737,
+        5925,
+        383,
+        66
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r42",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ №332"
+    },
+    {
+      "bbox": [
+        3404,
+        5931,
+        382,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r43",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 5150"
+    }
+  ],
+  "sha256": "862b7c1adf6de5b4c0d12211cb38206a82a3ac2afdd91376ed6431cc2b327ce4",
+  "source": "lenin_kichi/1952/1952-02-06-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 4263
+}

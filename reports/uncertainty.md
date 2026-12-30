@@ -5869,6 +5869,28 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r25 · line 1 · ⟦요?⟧](../viewer/index.html#lenin_kichi-1952-02-06-3/r25/1) `⟦요?⟧사이에 루미니야 인민`
 
+## Lenin Kichi · 1952-02-06 · file page 4
+
+**r12** The middle zero in 600 is heavily filled and speckled.
+
+**r17** The top strokes of the first syllable before 레촌 run together.
+
+- [r17 · line 2 · ⟦쑬?⟧](../viewer/index.html#lenin_kichi-1952-02-06-4/r17/1) `사는, 그렐란지야 ⟦쑬?⟧레촌 부`
+**r24** The upper stroke over the ring before 팍 is indistinct. Ink is faint and broken in 참 of 참가한.
+
+- [r24 · line 4 · ⟦오?⟧](../viewer/index.html#lenin_kichi-1952-02-06-4/r24/1) `은 계속된다. ⟦오?⟧팍쓰에서는`
+**r25** The outer right edge of the column is pale, especially the final characters of lines 1–4 and 20–22.
+
+**r28** Scattered horizontal ink streaks near the left margin extend into the lines around 1949년.
+
+**r30** The first block after 조건을 has crowded lower strokes touching the vowel.
+
+- [r30 · line 8 · ⟦짛?⟧](../viewer/index.html#lenin_kichi-1952-02-06-4/r30/1) `조건을 ⟦짛?⟧여주는것이다.`
+**r34** The rightmost type is intermittently broken, particularly at 횡행 and 그레.
+
+**r40** The penultimate digit has a broken diagonal.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
