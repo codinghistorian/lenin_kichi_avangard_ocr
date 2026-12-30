@@ -1,0 +1,559 @@
+{
+  "counts": {
+    "a": 36,
+    "b": 36,
+    "disputed": 13,
+    "final": 36,
+    "nontext": 0,
+    "paired": 36,
+    "tentative": 3,
+    "text": 36
+  },
+  "date": "1952-02-17",
+  "frame": 1,
+  "git_blob": "27bd557ed77548083a79ad4e5625bd79369a1a4e",
+  "height": 4518,
+  "id": "lenin_kichi-1952-02-17-4",
+  "image": "reviewed/lenin_kichi-1952-02-17-4.png",
+  "image_sha256": "c91f4d397c151172194cc84a0e7b9c8104167ae766d86c6d15ff1cb3fcf9d5f9",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        139,
+        36,
+        166,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1228,
+        34,
+        235,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        1998,
+        32,
+        260,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 35(1987)"
+    },
+    {
+      "bbox": [
+        2713,
+        23,
+        387,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 이월 17일"
+    },
+    {
+      "bbox": [
+        194,
+        148,
+        959,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "1952년 이월 25일 일식"
+    },
+    {
+      "bbox": [
+        102,
+        263,
+        368,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "notice",
+      "marks": [],
+      "text": "( 제삼면의 계속 )"
+    },
+    {
+      "bbox": [
+        35,
+        334,
+        623,
+        2481
+      ],
+      "damage": "The branch and bottom stroke before 절한 run together. The upper strokes of 띄 in the place name touch.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦진?⟧",
+          "offset": 122
+        }
+      ],
+      "text": "16시 40분에가서 달이 태양\n을 최대한도로 가리우게됨을\n볼것이다.\n일식은 과학을 위하여\n매우 흥미있는것으로 되어있\n다. 그것은 태양의 여러가지\n물리학상 문제, 그의 구조\n및 분위기, 지구의 분위기\n또는 기타 여러가지 ⟦진?⟧절한\n중요문제들을 해명시키며 확\n정케할수 있도록 방조하는\n것이다.\n카스공화국 지역내에서\n여러 과학기관들이 조직한\n탐구단들이 일하게 될것이\n다. 모인띄에는 공화국 과\n학아까제미야의 천문학자 일\n단이 가게 될것이며 치일리\n에는 레닌그라드로부터 뿔꼽\n쓰크 천문대 학적일단이 벌\n서 와있다.\n일식할때에 해결하여야할\n기본 과업들중 하나는—태양\n을 둘러싸고 있는 발광와사\n를 연구하는 그것이다. 발\n광와사의 물리적 구조를 알\n아내기 위하여 일식할때에\n학자들은 그 발광와사를 사\n진찍으며 태양의 쓰뻬끄뜨르\n를 연구하며 광의 강도를\n측정할것이다. 일식은, 상대\n성 원리의 결과로 되는 가\n장 흥미있고 복잡한 문제에\n대답을 주어야할것이다. 이\n문제는, 별의 광선이 태양곁\n으로 지나갈때에 최초의 방\n향으로부터 일정한 도수의\n변경을 가지게되는 그것과\n련결된것이다. 매번의 일식은\n학자들이 태양과 달의 운동\n에 관한 일람표에 해당한\n개정을 가하도록 함에 리용\n되는것이다.\n일식할때에 분위기 광학\n적 및 기상학적 사업을 병\n함과 특별한 라지오 관찰\n사업을 행함은 높이가 서로"
+    },
+    {
+      "bbox": [
+        674,
+        261,
+        616,
+        2365
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "다른 곳에 있는 지구 분위\n기의 구조와 그의 기상학적\n구조와 라지오 파동의 전파\n및 반영등등에 관한 많은\n문제에 구체적 대답을 주게\n되는것이다.\n일식을 연구하는 사업에\n참가하는 다른 과학연구원\n들중에는 얼마전에 조직된\n카사흐쓰딴 기상학 연구원도\n들어있다. 이 연구원 과학일\n군들은, 개기식이 자지방 시\n간으로 15시 31분으로부터\n시작하여 100낄로메뜨르의 넓\n이를 가진 지대안에서 114초\n동안 계속될 치일리 구역에\n서 관찰사업을 행하게 될것\n이다.\n특히 많은 흥미를 가지\n고 있는것은 분위기 오손의\n여러가지 성질을 연구함과\n관련된, 이번에 수행하기로\n예상한 기상학적 연구가 곳\n그것이다. 이 일은 레닌그라\n드 교수 쓰. 프. 로지오노\n브가 강구한 방법대로 감수\n력이 강한 기계장치의 보조\n를 닙어 진행될것이다.\n이밖에도 카사흐쓰딴 지\n역에서는 개기식이 있게될\n지대나 그 좌우쪽에 놓인\n지대에 있는 112개소의 관\n찰소들에서 군중적으로 기상\n학적 관찰을 행하게 될것\n이다. 이 관찰소들을 위하여\n관찰에 관한 특별 지도서가\n작성되고 배부되엿다. 유일\n한 강령에 의하여 작업하는\n이러한 관찰소망은 세계상\n에 가장 광대한것으로 되어\n있다.\n앞에 있게될 일식의 각\n방면적 연구는 여러가지 흥\n미있는 새 발견들로써 쏘베\n트 과학을 풍부케할것이다."
+    },
+    {
+      "bbox": [
+        714,
+        2627,
+        576,
+        177
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "byline",
+      "marks": [],
+      "text": "예. 베스웨르흐니\n( 카사흐쓰딴 기상학 연구원\n상급 과학일군 )"
+    },
+    {
+      "bbox": [
+        1666,
+        144,
+        1116,
+        104
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군 총사령부 보도"
+    },
+    {
+      "bbox": [
+        1310,
+        261,
+        617,
+        363
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "( 평양, 이월 15일발 따\n쓰통신). 조선 민주주의 인\n민공화국 인민군 총사령부\n는 이월 15일에 다음과 같이\n보도하엿다 :\n조선 인민군 련합부대들\n은 중국 인민지원병 부대들"
+    },
+    {
+      "bbox": [
+        1946,
+        259,
+        616,
+        363
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "과의 협동작전하에서 전선의\n부분적 우차쓰크들에서 적군\n을 대치하여 지방적 의의를\n가진 방어전을 행하엿다. 전\n선에는 아무러한 큰 변동이\n생기지않엇다.\n오늘 적군의 항공대는"
+    },
+    {
+      "bbox": [
+        2582,
+        252,
+        626,
+        364
+      ],
+      "damage": "The right sides of 및 and 격 near the page edge are thin and broken.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "남포, 원산 또는 서해안 및\n동해안 기타 구역들에 폭격\n하려고 계속 시도하엿다.\n인민군 고사포병대의 사\n격으로 적의 비행기 2대가\n추락되엿다."
+    },
+    {
+      "bbox": [
+        1492,
+        656,
+        1518,
+        218
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "국제 경제협의회 소집에 관한\n국제 발기위원회 준비위원단의 보도"
+    },
+    {
+      "bbox": [
+        1310,
+        887,
+        619,
+        1910
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "( 꼬뻬ㄴ가겐, 이월 15일\n발 따쓰통신). 오늘 다니야\n실업계 기관지 „베르쎈“은\n국제 경제협의회 소집에 관\n한 국제 발기위원회 준비위\n원단의 보도를 게재하엿는데\n그에는 다음과 같이 서술되\n엿다 :\n„1952년 사월 3일부터\n동 10일까지 모쓰크와에서\n국제 경제협의회를 소집함에\n관한 국제 발기위원회 준비\n위원단 회의가 1952년 이\n월 10—12일에 진행되엿다.\n위원단은, 경제협의회 소\n집이 여러나라의 상공업계와\n직업동맹, 과학계 및 사회계\n활동가들과 단체들의 다대한\n흥미를 환기시키엿다는것을\n대단히 만족스럽게 지적하\n엿다.\n1951년 십월 27—28일에\n꼬뻬ㄴ가겐에서 조직된 국제\n발기위원회는 국제 경제협의\n회 준비에 관한 책임을 부\n담한 유일한 기관으로 되어\n있다.\n협의회는 정부기관들이\n소집하는것이 아니다. 여기\n에는 산업가, 상업가, 농업\n가, 경제가, 기사, 직업동맹\n및 협동조합 활동가들이 참\n여하게 될것이다.\n준비위원단은, 1951년 십\n월 27—28일에 꼬뻬ㄴ가겐에\n서 소집되엿던 발기위원회"
+    },
+    {
+      "bbox": [
+        1947,
+        881,
+        620,
+        1916
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "의 성명 즉 협의회는 경제\n적 성질을 가진 회의인것이\n며 따라서 각국의 경제제도\n가 상이한것에 불관하고 그\n들의 상업 및 경제상 련락\n을 확대시킬 가능성을 나타\n내며 그 기초우에서 사람들\n의 생활조건을 개선시키는\n방도로써 각국간 협력을 발\n전시키도록 협조할 목적을\n자기앞에 내여세운다는 그\n성명에 대하여 다시 기억시\n킨다. 협의회의 의정순서는\n다음과 같다 :\n„상이한 국가, 상이한 제\n도들 사이의 평화적 협력의\n결과로와 각국간 경제상 련\n락을 발전시키는 방도로써\n사람들의 생활조건을 개선할\n가능성을 찾아낼것“.\n협의회는 국제 무역방면\n의 현시정세를 토의할것이\n며 따라서 이 방면에 있는\n난관을 배제하며 국제 무역\n관계를 확대시키며 또 최근\n에 여러 나라에서 체험하고\n있는 경제상 난관을 감소시\n킬 방도와 수단등을 현발하\n도록 협조할것이다.\n협의회는, 어떻게하면 각\n국간 정상적 통상관계를 발\n전시킬수 있으며 대외무역\n범위를 확장시킬수 있으며\n민족적 생산을 확대시키고\n주민들의 취업자 수효를 증가\n시키고 생활비를 더 눅게하"
+    },
+    {
+      "bbox": [
+        2586,
+        877,
+        624,
+        2137
+      ],
+      "damage": "A vertical band of weak ink affects the last syllables on the right, particularly in the paragraph starting 위원단은. The closing punctuation is fragmentary.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦.?⟧",
+          "offset": 578
+        }
+      ],
+      "text": "도록 협조할수 있겟는가하는\n문제등을 토의할것이다.\n일례로, 협의회는 동서양\n간, 경제적으로 더 발달된 나\n라와 약하게 발달된 나라들\n사이의 통상을 확대시킬 가\n능성에 대하여와 또는 협의\n회 참가자들이 의정순서에\n해당하게 제기할수있을 기타\n임의의 제안들을 토의하게\n될것이다.\n위원단은, 일부 국가들의\n민족 준비위원회 대표들에게\n서 들어온 의견 즉 이왕에\n예상한바와 같은 협의회에 일\n부 국가들의 특별 보고들을\n세우는 그것이 불필요하다는\n것에 류의하엿다. 그리하여\n한 나라의 보고나 혹은 몇몇\n나라의 보고들에 근거할것이\n아니라 협의회에 참여한자들\n중 누구던지 지원하는자들\n전체의 출연에 근거하여 의정\n순서에 나선 문제를 토의함\n이 더욱 타당한것이라고 하\n엿다.\n더 많은 사람들이 자기\n의 의견을 말할수 있게하기\n위하여와 또는 그들의 모든\n문제를 더욱 구체적으로 토\n의할수 있게하기 위하여 총\n회의외에도, 개별적 문제들\n일례로 국제 무역 발전, 경\n제적으로 약하게 발달된 국\n가들과의 통상관계를 발전시\n키도록 협조할것, 사회적 문\n제를 해결할 목적으로서의\n국제 경제적 협력 등등 문제\n에 관한 여러 쎅치야를 조직\n함이 필요하다고 인정한다“⟦.?⟧"
+    },
+    {
+      "bbox": [
+        2586,
+        3052,
+        624,
+        70
+      ],
+      "damage": "The upright on the last syllable of 승리 is broken.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "그레치야 광부들의 승리"
+    },
+    {
+      "bbox": [
+        2586,
+        3134,
+        624,
+        429
+      ],
+      "damage": "The lower curve of 5 in 3—5 and the following line ending 대 are partly faded.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "( 아피늬, 이월 15일발 따\n쓰통신). 조간신문들이 보도\n한바에 의하면 15.000명 광\n부들의 동맹파업이 끝낫다.\n광부들은 자기네가 요구하던\n조건 즉 할흐에 임금 3—5\n천 드라흐마를 인상시킬데 대\n한 그 조건에 만족을 얻엇다."
+    },
+    {
+      "bbox": [
+        2610,
+        3591,
+        551,
+        132
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "오쓸로에서 국제 동기\n올림삐아다 개최"
+    },
+    {
+      "bbox": [
+        2586,
+        3728,
+        624,
+        522
+      ],
+      "damage": "Ink loss along the right edge breaks the line endings 제 and 개.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "( 오쓸로, 이월 15일발 따\n쓰통신). 오늘 오쓸로 중앙\n운동장 „비슬레트“에서는 제\nVI회 동기 올림삐아다가 개\n최되엿다. 여기에는 30개국\n운동가 약 1200명이 참가하엿\n는데 그중에는 뽈사, 체호쓸\n로와끼야, 웬그리야 및 루마\n니야등국 운동가들도 참가하\n엿다."
+    },
+    {
+      "bbox": [
+        46,
+        2864,
+        1190,
+        110
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "장성되는 부죤늬 꼴호스의 살림"
+    },
+    {
+      "bbox": [
+        38,
+        2996,
+        626,
+        1372
+      ],
+      "damage": "Heavy ink joins the upper strokes of 께 at the start of the first line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "따스께ㄴ트주 하칠칙구역\n부죠ㄴ늬 꼴호스원들은 꼴호\n스 경리의 각 분야에서 찬\n연한 생산적 성과로써 지난\n농업경리년도를 끝맞후엇다.\n근자에 진행된 부죠ㄴ늬\n꼴호스의 년종결산 총회는\n꼴호스를 조직—경제적으로\n공고히하기 위한 투쟁에서 남\n녀 꼴호스원들의 과감한 로\n력의 결과를 뚜렷하게 나타\n내엿다.\n부죠ㄴ늬 꼴호스 농장은\n최근에 이르러서 알아볼수없\n이 변하엿다. 즉 모범적 새\n농장을 이루엇다. 이것은 각\n종 농업기계들의 작업상 공\n률을 높이며 선진 쏘베트 영\n농술을 꾸준히 보급시킴으로\n써 경작지면을 확대하며 수\n확고를 높이게하는것이다.\n부죠ㄴ늬 꼴호스는 1951\n년도에 와서 1949년도보다 경\n작지면을 현저히 확대하엿고\n수확고를 높이엿다. 말하자"
+    },
+    {
+      "bbox": [
+        681,
+        2982,
+        617,
+        1372
+      ],
+      "damage": "The upright in 자 of 종자지단 is interrupted below the side stroke.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "면 1949년도에 께나프 매가에\n서 평균 32,8쎈뜨네르, 쥬트\n는 매가에서 평균 29쎈뜨네\n르식 수확하엿다면 1951년도\n에 와서는 께나프 매가에는\n평균 59,5쎈뜨네르, 쥬트는\n매가에서 평균 50쎈뜨네르식\n수확하엿다.\n꼴호스에서 께나프와 쥬\n트 재배 명수들이 배출되엿\n다. 이들중에는 쥬트 15가\n의 매가에서 평균 94쎈뜨네\n르식 수확한 제14호 쥬트재\n배 브리가지르 김 알렉쎄\n이, 쥬트 5가의 매가에서 평\n균 91쎈뜨네르식 수확한 쥬\n트재배 분조장 강 뜨로핌,\n쥬트 종자지단에서 수확고\n계획 200% 이상식 실행한\n분조장 김 니꼴라이, 채 미하\n일 및 기타등이 있다.\n부죠ㄴ늬 꼴호스는 공유\n축산업 발전에 있어서도 적\n지않은 성과를 달성하엿다.\n꼴호스는 1951년도에 양마,"
+    },
+    {
+      "bbox": [
+        1317,
+        2850,
+        618,
+        1499
+      ],
+      "damage": "The lower and left portions of the digit between 1 and 호 are missing on the line beginning 683.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦3?⟧",
+          "offset": 333
+        }
+      ],
+      "text": "양돈, 우유상품 페르마의 가\n축 두수증식 계획을 실행하\n엿을뿐 아니라 각종 가축들의\n생산성을 높이어 각종 축산품\n납부계획을 실행하엿다.\n지난 경리년도에 부죠ㄴ\n늬 꼴호스에서 달성한 이 모\n든 성과들은 꼴호스의 수입\n을 높이엿으며 꼴호스원들의\n물질상 형편을 자못 개선시\n키엿다.\n1950년도에 꼴호스의 총\n수입이 1밀리온 240천 루블리\n엿다면 1951년도에 와서는\n4밀리온 50천 루블리에 달\n한다.\n제3호 브리가다내 여 니\n꼴라이 분조에서는 모도 세사\n람이 일하는데 쥬트 12가의\n매가에서 평균 38쎈뜨네르식\n수확할대신에 73쎈뜨네르식\n수확하여 첨부적 상여금 25천\n683루블리를 받엇으며 제1⟦3?⟧호\n엄시호 동무의 브리가다는\n쥬트 50가의 매가에서 평균\n68쎈뜨네르식 수확하여 첨부\n적 상여금 88천 667루블리를"
+    },
+    {
+      "bbox": [
+        1953,
+        2850,
+        617,
+        1336
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "받엇다. 이 브리가다와 분조\n대원들은 첨부적 상여금을\n받는외에 로력일에 배당되는\n거액의 재정과 다량의 곡물\n을 받을것이다.\n보통 꼴호스원 전기태\n동무의 가정에서는 모도 세\n사람이 일하엿는데, 로력일\n에 차례지는 곡물 5똔 이상\n을 받앗다.\n부죠ㄴ늬 꼴호스원들은\n지난 농업 경리년도에 달성\n한 성과에 안심하지않는다\n지금 그들은 춘기파종 준비\n를 성과적으로 완수하기 위\n한 사회주의 경쟁을 전개하면\n서 각종 종곡들을 준비하여\n파종조건에 합격시키엿고 농\n기, 농구 수선을 필하엿으며\n관개망 수선을 거의 필한다.\n부죠ㄴ늬 꼴호스의 사업\n에서 꼴호스 회장 사회주의\n로력영웅 전창언 동무의 업\n적이 적지않다."
+    },
+    {
+      "bbox": [
+        2128,
+        4190,
+        395,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "byline",
+      "marks": [],
+      "text": "—본사 특파기자—"
+    },
+    {
+      "bbox": [
+        2048,
+        4289,
+        367,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "byline",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        2735,
+        4289,
+        414,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "byline",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        248,
+        4379,
+        594,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства:"
+    },
+    {
+      "bbox": [
+        847,
+        4367,
+        1701,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "imprint",
+      "marks": [],
+      "text": "г. Кзыл- Орда, ул. Дзержинского, 8. Телефоны: ответредактор—0-84; издательства— 0-89."
+    },
+    {
+      "bbox": [
+        136,
+        4432,
+        193,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01435"
+    },
+    {
+      "bbox": [
+        502,
+        4423,
+        417,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10."
+    },
+    {
+      "bbox": [
+        924,
+        4419,
+        929,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Казполиграфиздата при Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        2044,
+        4413,
+        312,
+        50
+      ],
+      "damage": "The top of Заказ and parts of the number sign are very faint.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 454"
+    },
+    {
+      "bbox": [
+        2592,
+        4412,
+        293,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 5150"
+    }
+  ],
+  "sha256": "ca6f3b3c64e9561df1ed17a8f66177e4dd117822da07dd102ff9eff3fd4c0d8c",
+  "source": "lenin_kichi/1952/1952-02-17-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3222
+}

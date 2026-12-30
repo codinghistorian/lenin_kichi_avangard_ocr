@@ -6348,6 +6348,32 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r17 · line 13 · ⟦.?⟧](../viewer/index.html#lenin_kichi-1952-02-17-3/r17/1) `식이 있다⟦.?⟧ 일식할때에 달이`
 
+## Lenin Kichi · 1952-02-17 · file page 4
+
+**r07** The branch and bottom stroke before 절한 run together. The upper strokes of 띄 in the place name touch.
+
+- [r07 · line 9 · ⟦진?⟧](../viewer/index.html#lenin_kichi-1952-02-17-4/r07/1) `또는 기타 여러가지 ⟦진?⟧절한`
+**r13** The right sides of 및 and 격 near the page edge are thin and broken.
+
+**r17** A vertical band of weak ink affects the last syllables on the right, particularly in the paragraph starting 위원단은. The closing punctuation is fragmentary.
+
+- [r17 · line 40 · ⟦.?⟧](../viewer/index.html#lenin_kichi-1952-02-17-4/r17/1) `함이 필요하다고 인정한다“⟦.?⟧`
+**r18** The upright on the last syllable of 승리 is broken.
+
+**r19** The lower curve of 5 in 3—5 and the following line ending 대 are partly faded.
+
+**r21** Ink loss along the right edge breaks the line endings 제 and 개.
+
+**r23** Heavy ink joins the upper strokes of 께 at the start of the first line.
+
+**r24** The upright in 자 of 종자지단 is interrupted below the side stroke.
+
+**r25** The lower and left portions of the digit between 1 and 호 are missing on the line beginning 683.
+
+- [r25 · line 23 · ⟦3?⟧](../viewer/index.html#lenin_kichi-1952-02-17-4/r25/1) `683루블리를 받엇으며 제1⟦3?⟧호`
+**r35** The top of Заказ and parts of the number sign are very faint.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
