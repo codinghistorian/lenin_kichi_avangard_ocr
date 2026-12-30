@@ -6790,6 +6790,26 @@ The baselines slope down to the right. The left margin shows scattered specks an
 - [r24 · line 9 · ⟦징?⟧](../viewer/index.html#lenin_kichi-1952-02-27-1/r24/1) `며 사업상 필요조건을 ⟦징?⟧여`
 - [r24 · line 53 · ⟦창?⟧](../viewer/index.html#lenin_kichi-1952-02-27-1/r24/2) `업의 확고한 사료바사를 ⟦창?⟧`
 
+## Lenin Kichi · 1952-02-27 · file page 2
+
+**r05** Thin horizontal streaks cross the bases of the first words.
+
+**r09** Heavy ink fills much of the first block of 떼쓰 on line 49.
+
+**r14** On line 20 only horizontal fragments remain between 이에 and 기초하여. There are streaks above 꼴 and below 며. The first block of 참작 on line 32 is patchy.
+
+- [r14 · line 20 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-27-2/r14/1) `며 이에⟦?⟧ 기초하여 각개 꼴`
+**r15** The first block on line 29 has broken upper strokes and an indistinct inner vowel.
+
+- [r15 · line 29 · ⟦뻬?⟧](../viewer/index.html#lenin_kichi-1952-02-27-2/r15/1) `⟦뻬?⟧, 세울제르, 까라딸, 치일`
+**r16** A thin mark from the right edge touches 관 on line 49. The initial of the penultimate block on line 57 has very little ink.
+
+- [r16 · line 57 · ⟦체?⟧](../viewer/index.html#lenin_kichi-1952-02-27-2/r16/1) `된 변경을 참작하여 수관⟦체?⟧계`
+**r17** The left strokes of the final 여 are faint and discontinuous.
+
+**r19** The upper right ends of several lines have broken strokes, especially 감 and 획.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

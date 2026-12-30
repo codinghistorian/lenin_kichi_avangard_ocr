@@ -1,0 +1,1 @@
+L2 shows clean white space after 회 before 주 without a baseline comma.
