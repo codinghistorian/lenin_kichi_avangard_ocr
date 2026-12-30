@@ -1,0 +1,1 @@
+Raised small circle on the number sign and 1990 in parentheses.

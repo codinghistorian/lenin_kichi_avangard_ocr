@@ -6562,6 +6562,23 @@ The baselines slope down to the right. The left margin shows scattered specks an
 - [r41 · line 9 · ⟦려?⟧](../viewer/index.html#lenin_kichi-1952-02-22-1/r41/3) `사진에는—쩨흐 교관 브. 그⟦려?⟧우`
 - [r41 · line 10 · ⟦찌?⟧](../viewer/index.html#lenin_kichi-1952-02-22-1/r41/4) `세와가 혁신자 리지야 ⟦찌?⟧갈름쓰까야`
 
+## Lenin Kichi · 1952-02-22 · file page 2
+
+**r08** Parallel streaks cut through 물손실을 and the following two blocks on line 21, and through the lower strokes of 조절 on line 25.
+
+- [r08 · line 19 · ⟦굿?⟧](../viewer/index.html#lenin_kichi-1952-02-22-2/r08/1) `며 점토로 대들 ⟦굿?⟧을 덮어`
+- [r08 · line 21 · ⟦흠썩?⟧](../viewer/index.html#lenin_kichi-1952-02-22-2/r08/2) `물손실을 ⟦흠썩?⟧ 축소시키기에`
+**r09** Horizontal bands cross the middle of 물 리용 질서를 and the base of 이다. The first syllable of the name on line 58 has broken strokes.
+
+- [r09 · line 58 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-22-2/r09/1) `⟦따?⟧이베꼬브 동무는 결론`
+**r10** Thin black lines through 교대하는것은 and the lower part of 163천가 cut across the type. Another crosses the ministry list on line 37.
+
+**r11** Horizontal streaks intersect 비판하엿다 and 의 역할을, with a further band through 목장과 on line 37.
+
+**r12** Lines cut the base of the name before 동무는 출연하여 and pass through 이다 on line 37. The column divider breaks near the start of the second paragraph.
+
+- [r12 · line 5 · ⟦동?⟧](../viewer/index.html#lenin_kichi-1952-02-22-2/r12/1) `짝이들에 림시적 방축과 ⟦동?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
