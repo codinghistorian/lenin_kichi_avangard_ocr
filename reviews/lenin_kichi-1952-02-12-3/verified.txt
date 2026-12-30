@@ -1,0 +1,9 @@
+sha256 f7395cb0092048b576f4cb2bd4c88865c953e6d7f398b8339259d4bb36105494
+lenin_kichi-1952-02-12-3
+I viewed the 4279 by 6049 scan at page scale, compared both readings and checked r01 through r22 against full-resolution crops, using overlapping sections for the long columns and magnification for disagreements. The 22 final files contain 377 printed lines. Each has a matching English note and the same line count as both drafts.
+
+I checked the four running heads above the double rule, the full headline, and all five columns. I followed the breaks at I., II. and III., including 사회 / 주의에서, 로력 / 이 위선, 농업 발전 / 에 대한, 조직력있 / 는 and 꼴호스 / 의 조직. Three spaced crosses precede the closing paragraph and the byline sits below it at right.
+
+I inspected the uncovered mask at 1800 pixels and checked the margins and gutters against the scan. The remaining long strokes are the header rule and four interrupted column rules. The diagonal mark below the date, speckling and dark intrusions at the left edge show no separate type. No additional lettering appears at the right edge or below the last lines. No region or box change was needed.
+
+I distinguished the single final ㅅ in 되엿다, 받엇으며 and 받앗다 from the paired strokes in 있다. The short left-facing vowel stroke in 한겍따르 and the unraised vowel line in 기계화의에 are retained. Tentative marks identify the trace after 이월, the damaged line opening before 공예작물, the faint cap in 춘철밭 and the first syllable after 브. in the byline.

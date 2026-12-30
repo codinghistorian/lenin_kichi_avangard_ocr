@@ -6073,6 +6073,29 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r22 · line 17 · ⟦끼?⟧](../viewer/index.html#lenin_kichi-1952-02-12-1/r22/1) `에서는 47머리 ; 도야지새⟦끼?⟧`
 
+## Lenin Kichi · 1952-02-12 · file page 3
+
+**r01** A low irregular double outline after 월 sits among smaller flecks just above the rule.
+
+- [r01 · line 1 · ⟦,?⟧](../viewer/index.html#lenin_kichi-1952-02-12-3/r01/1) `1952년 이월⟦,?⟧ 12일`
+**r06** A black spur from the left edge obscures most of the first syllable on line 16 and trails down toward 센 on line 17.
+
+- [r06 · line 16 · ⟦며?⟧](../viewer/index.html#lenin_kichi-1952-02-12-3/r06/1) `⟦며?⟧ 공예작물에 있어서는 59파`
+**r07** The vowel stem at the far right of line 11 breaks above its projecting arm.
+
+**r09** A curved dark streak crosses below 엿다 on line 7 toward the start of the next paragraph. Scattered ink affects the leftmost letters.
+
+**r12** A wedge from the left margin and a patch of broken ink cross the lower left of 어 on line 3.
+
+**r14** Pale fragmented horizontal traces appear between 그를 and 옳 on line 19.
+
+**r18** The small top stroke of the first syllable after 시설, on line 23 is very faint.
+
+- [r18 · line 23 · ⟦춘?⟧](../viewer/index.html#lenin_kichi-1952-02-12-3/r18/1) `소택과 저수지 시설, ⟦춘?⟧철밭`
+**r22** Ink joins the left half of the double initial to the vowel line in the first syllable after the initial and stop.
+
+- [r22 · line 1 · ⟦쁠?⟧](../viewer/index.html#lenin_kichi-1952-02-12-3/r22/1) `브. ⟦쁠?⟧랴꼬브`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
