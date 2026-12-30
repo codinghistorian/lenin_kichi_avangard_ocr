@@ -6692,6 +6692,19 @@ The baselines slope down to the right. The left margin shows scattered specks an
 **r34** The small letters just after the initial Г in Гостипография are faint with gaps in their outlines.
 
 
+## Lenin Kichi · 1952-02-24 · file page 2
+
+**r08** Line 6 between 께 and 드리 shows an isolated angled stroke with blank paper beneath where the vowel would be.
+
+- [r08 · line 6 · ⟦느?⟧](../viewer/index.html#lenin_kichi-1952-02-24-2/r08/1) `초, 께⟦느?⟧드리, 피마자, 께나`
+**r10** Line 4 has heavy ink filling the first 꿈 and bridging strokes at the right of 우르.
+
+- [r10 · line 4 · ⟦셔?⟧](../viewer/index.html#lenin_kichi-1952-02-24-2/r10/1) `꿈, 크실—꿈, 우쓰찌—우르⟦셔?⟧`
+**r16** Dark wedges at the right edge beside 정류 and below 기예. A horizontal streak touches the bottom of 작 in 문건작.
+
+**r18** Thin broken strokes on the right of line 3 in 내 and in the following line near 당년.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
