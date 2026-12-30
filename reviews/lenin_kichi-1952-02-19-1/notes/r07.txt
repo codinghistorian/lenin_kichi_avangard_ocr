@@ -1,0 +1,1 @@
+Line 1 has a full-height ㅏ in 사 with clear white space underneath before 흐.

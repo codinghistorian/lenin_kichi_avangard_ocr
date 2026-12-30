@@ -6374,6 +6374,27 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r35** The top of Заказ and parts of the number sign are very faint.
 
 
+## Lenin Kichi · 1952-02-19 · file page 1
+
+**r01** Heavy ink joins the small strokes immediately after 롤 in the slogan.
+
+- [r01 · line 1 · ⟦레?⟧](../viewer/index.html#lenin_kichi-1952-02-19-1/r01/1) `전세계 쁘롤⟦레?⟧따리들은 단합하라!`
+**r02** Fine white fissures run through the broad black masthead strokes.
+
+- [r14 · line 1 · ⟦쑬?⟧](../viewer/index.html#lenin_kichi-1952-02-19-1/r14/1) `⟦쑬?⟧따노브 클리츠바이 동무를 카스공화국 사법상으로 임명할것.`
+**r15** White speckling breaks up the small strokes of 림 in the signature.
+
+**r16** The first block of the surname after 야. has white voids and merged inner strokes.
+
+- [r16 · line 1 · ⟦네?⟧](../viewer/index.html#lenin_kichi-1952-02-19-1/r16/1) `카스공화국 최고쏘베트 상임위원회 대리 비서 야. ⟦네?⟧글류도브`
+**r19** Dark wedge at the left edge touches 호 and 더 near the top. Thin streaks cross 파 and the area below 114%. A second wedge touches 선 near the foot.
+
+- [r23 · line 29 · ⟦게?⟧](../viewer/index.html#lenin_kichi-1952-02-19-1/r23/1) `대한 손실을 내⟦게?⟧하고 또`
+**r25** Ink thins and fragments at the right ends of lines, especially the last block after 실행에. The mark after 대신의회는 has a detached lower fleck.
+
+- [r25 · line 11 · ⟦경?⟧](../viewer/index.html#lenin_kichi-1952-02-19-1/r25/1) `정모물매수 계획 실행에 ⟦경?⟧`
+- [r25 · line 14 · ⟦,?⟧](../viewer/index.html#lenin_kichi-1952-02-19-1/r25/2) `카스공화국 대신의회는⟦,?⟧`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
