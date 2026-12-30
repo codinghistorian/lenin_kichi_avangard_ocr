@@ -5968,6 +5968,19 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r21 · line 40 · ⟦게?⟧](../viewer/index.html#lenin_kichi-1952-02-09-1/r21/1) `바 실제에 있어서 그에⟦게?⟧`
 
+## Lenin Kichi · 1952-02-09 · file page 2
+
+**r07** On line 59 only faint horizontal traces survive in a block between 인 and 미. There is also a dark fleck below the gap after 가장.
+
+- [r07 · line 50 · ⟦영?⟧](../viewer/index.html#lenin_kichi-1952-02-09-2/r07/1) `하여 벌서 어느⟦영?⟧ 말한 그것`
+- [r07 · line 59 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-09-2/r07/2) `서고있는 가장 침략적인⟦?⟧미`
+**r12** A thin rising diagonal mark crosses the gap between 호 and 기사 on line 72.
+
+**r14** Uneven ink obscures the vowel after 젤 on line 9 and the underside of the first block before 섯배가 on line 18. A jagged edge mark approaches the ends of lines 13–14.
+
+- [r14 · line 9 · ⟦녀?⟧](../viewer/index.html#lenin_kichi-1952-02-09-2/r14/1) `젤⟦녀?⟧눕쓰크 구역내 끼로`
+- [r14 · line 18 · ⟦닥?⟧](../viewer/index.html#lenin_kichi-1952-02-09-2/r14/2) `예산한바와 같이 ⟦닥?⟧섯배가`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

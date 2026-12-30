@@ -1,0 +1,1 @@
+The month is printed in Hangul as 이월 between the numeric year and day.
