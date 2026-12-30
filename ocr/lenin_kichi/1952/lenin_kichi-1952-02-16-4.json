@@ -1,0 +1,748 @@
+{
+  "counts": {
+    "a": 48,
+    "b": 48,
+    "disputed": 18,
+    "final": 48,
+    "nontext": 0,
+    "paired": 48,
+    "tentative": 8,
+    "text": 48
+  },
+  "date": "1952-02-16",
+  "frame": 1,
+  "git_blob": "2a7b9d3523d0845ea9a23bba2b256bf409489a50",
+  "height": 4530,
+  "id": "lenin_kichi-1952-02-16-4",
+  "image": "reviewed/lenin_kichi-1952-02-16-4.png",
+  "image_sha256": "6dce13f96b0dfab6795a8ac88540cdbfc328ca9e03eddec2a33bd16e11c70e79",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        144,
+        80,
+        166,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1230,
+        80,
+        240,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2000,
+        80,
+        265,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 34(1986)"
+    },
+    {
+      "bbox": [
+        2710,
+        77,
+        400,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 이월 16일"
+    },
+    {
+      "bbox": [
+        125,
+        194,
+        1110,
+        202
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "철리에서의 민족해방 운동의\n승리를 위하여"
+    },
+    {
+      "bbox": [
+        101,
+        408,
+        371,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "notice",
+      "marks": [],
+      "text": "( 제삼면의 계속 )"
+    },
+    {
+      "bbox": [
+        33,
+        475,
+        624,
+        2949
+      ],
+      "damage": "Several strokes merge in the first column, especially under the first block after 조건을 on line 4 and in the name before 누 on line 22.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦짓?⟧",
+          "offset": 57
+        },
+        {
+          "mark": "⟦닥?⟧",
+          "offset": 139
+        },
+        {
+          "mark": "⟦라?⟧",
+          "offset": 324
+        }
+      ],
+      "text": "설의 지도적 핵심으로 전환\n시키기 위하여 보다 더 확고\n한 기초우에서 인민운동이\n발전될 유리한 조건을 ⟦짓?⟧어\n주는 그러한 장점을 가지고\n있다.\n우리 당이 사회당과 함\n께 달성한, 당면 대통령 선\n거에 대한 상호리해는 이과업\n실현의 광대한 전망을 ⟦닥?⟧개\n한다. 사회당이 영향을 주는\n공업부문에 있어서는 공산당\n원들과 사회당원들이 함께\n출현한다. 그러나 지금은 이\n사업을 우리는 더 넓은 범위\n에서 진행하여야 할것이다.\n과거에 사회당은 많은 경\n우에 있어서 공산당에 적대\n되는 립장으로 동요하엿다.\n오쓰까르 쉬나께, 미제의 유\n급 주구 베르나르도 이바니\n에쓰, 뜨로쯔끼주의자 ⟦라?⟧누\n엘 이달고 같은 놈들은 사\n회당을 반공산주의적 길로\n즉 부르수아지야와 무원칙하\n게 타협하며 미제에 복종하\n는 길로 이끌엇다. 그 결과\n에 사회당은 인민으로부터\n절연되엿던것이며 여러번 내\n부적 위기를 당하엿고 그전\n위신과 영향을 잃엇던것이\n다. 그러나 지금은 사회당이\n반제국주의적, 반과두정치적\n립장에 서있다. 그의 당원들\n과 다수 지도자들중에는 공\n산당을 반대하는 분렬적 투\n쟁을 종단하려는 의향이 있\n다. 사회당 비서장 말리예트\n동무는 1951년 십일월 25일\n대회에서 문제를 바로 이렇\n게 제기하엿던것이다.\n우리 공산당원들과 사회\n당원들은 이태리의 모범을\n받자야 할것이니, 거기에서는\n두 당이 밀접히 협력하는것\n이다. 공산당이 사회당과 함\n께 쌀바도르 상의원 의원\n알리엔제를 대통령 립후보로\n내여세움으로써 두 당의 블\n로크는 선거 운동에서 전국\n주민 다수를 자기앞에 나꾸\n어세울수 있는것이다. 또 사\n실 이 블로크에는 벌서 자\n유 직업인들과 전문가들의\n대집단과 마갈리야네쓰주 당"
+    },
+    {
+      "bbox": [
+        675,
+        405,
+        615,
+        1825
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "( 진보당 )이 가담한것이다.\n우리 나라 민족—해방\n운동의 제일 약점에 대하여\n말할 필요가 있는것이다.\n철리 농촌에는 여러주에 있\n어서 농업 로동자 직업동맹\n이 있다. 그리고 빈농과 중\n농을 련합하는 여러 단체들\n도 있는것이다. 이 단체들은\n엄격한 투쟁을 행한다. 례를\n들면 싼 알폰쏘 ( 까우찐 도 )\n의 토지없는 농민들은 매\n가족을 위하여 토지를 쟁취\n하엿다. 그러나 현계단에 있\n어서 농민투쟁의 조직은 1947\n년 수준에 비하여 대단히\n떨어진것이니, 그때에는 몇\n백개의 농업 로동자 직업동\n맹 단체를 조직하엿던것이\n며 농민 련맹에 수십천명의\n빈농과 중농이 망라되엿으며\n수많은 파업이 진행되엿던\n것이다.\n지금 농민 대중의 생활\n조건과 로력조건은 비상히\n악화되엿다. 우리 공산당원\n들에게는 농촌에서 참된 볼\n쉐위크적 사업을 조직하는\n데 방해될수있는 장애물은\n없으며 또 있을수도 없는것\n이다. 왜 그러냐하면 쓰딸린\n동무가 말한바와 같이 „볼쉐\n위크들이 점령하지못할 요새\n은 없기“때문이다."
+    },
+    {
+      "bbox": [
+        850,
+        2233,
+        235,
+        48
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "separator",
+      "marks": [],
+      "text": "× × ×"
+    },
+    {
+      "bbox": [
+        674,
+        2283,
+        615,
+        1137
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "우리 철리 공산당원들\n은, 외국 제국주의와 전쟁을\n반대하는 부분적 전투만 승\n리로 끝낼수있는것이 아니라\n국가의 독립과 평화를 위\n한 결정전까지도 성공적으로\n수행할수 있다는것을 확신\n한다.\n제국주의적 식민지화의\n정책, 국가를 미국 전쟁방\n화자들게 복종시키는 정책—\n이는 철리에 한해서 그 얼\n마나 치명적인것인지 지금은\n미국 대자본가들과 철리인\n대다수 사이에 있는 모순이\n확연히 보이어준다. 이 사정\n은 계급투쟁을 격화시키며\n철리인들을 민족해방과 민\n주, 진보와 평화를 위한 투\n쟁에 인입시킨다. 이 투쟁에\n서 그들은 승리할것이다."
+    },
+    {
+      "bbox": [
+        191,
+        3452,
+        933,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "독일 민주주의 공화국 대신의회에서"
+    },
+    {
+      "bbox": [
+        31,
+        3540,
+        623,
+        838
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "( 베를린, 이월 14일발\n따쓰통신). 아데엔 통신사는\n다음과 같이 보도한다 :\n이월 13일에 소집된 독\n일 민주주의 인민공화국 대\n신의회 특별회의에서 쏘련,\n미국, 영국 및 불란서등국\n정부에 보내는 호소문을 통\n과시킨 이후 본 련방정부에\n다음과 같은 공함을 전교할\n데 대한 결정을 채결하엿다 :\n본에 있는 독일 련방\n공화국 정부에\n독일 민주주의 공화국\n정부는 오늘 쏘베트 사회주"
+    },
+    {
+      "bbox": [
+        674,
+        3540,
+        614,
+        647
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "의 공화국 련맹정부와 미국,\n영국, 북아틀란지야 및 불란\n서등국 정부에, 대독 강화조\n약 체결을 촉진시킬데 대한\n요청의 내용을 가진, 이에 첨\n부하여보내는바와 같은 호소\n문을 발송하엿다.\n독일 민주주의 공화국\n정부는, 독일인민의 지망과\n리익에 부합되는 이 제안에\n련방공화국 정부가 합동하기\n를 기대한다."
+    },
+    {
+      "bbox": [
+        715,
+        4189,
+        572,
+        117
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "byline",
+      "marks": [],
+      "text": "독일 민주주의 공화국수상\n오. 그로떼월리"
+    },
+    {
+      "bbox": [
+        695,
+        4309,
+        571,
+        61
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "dateline",
+      "marks": [],
+      "text": "베를린, 1952년 이월 13일."
+    },
+    {
+      "bbox": [
+        1978,
+        198,
+        557,
+        100
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "외 국 에 서"
+    },
+    {
+      "bbox": [
+        1388,
+        339,
+        457,
+        139
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군\n총사령부의 보도"
+    },
+    {
+      "bbox": [
+        1311,
+        499,
+        614,
+        808
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "( 평양, 이월 14일발 따\n쓰통신). 조선 민주주의 인\n민공화국 인민군 총사령부는\n이월 14일에 다음과 같이\n보도하엿다 :\n인민군 련합부대들은 중\n국 인민지원병 부대들과의\n협동작전하에서 전체 전선을\n통하여 방어전을 계속한다.\n오늘 적의 비행기를 사\n냥하는 사격수들은 원산, 남\n포, 숙천등 구역에서 공습하\n던 적의 비행기 2대를 추락\n시키엇다."
+    },
+    {
+      "bbox": [
+        1313,
+        1427,
+        612,
+        241
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국 비행기들이 평화적\n조선 주민들을 야만\n적으로 계속 폭격"
+    },
+    {
+      "bbox": [
+        1310,
+        1706,
+        613,
+        2663
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "( 평양, 이월 14일발 따쓰\n통신). 미국 비행기들은 북조\n선내 도시와 농촌들을 계속\n적으로 폭격 포격한다. 이달\n에만 하여도 미국군 야간 폭\n격기들은 남포구역에 이천여\n개의 지뢰폭탄을 나려뿌렷\n다. 양덕구역은 밤이나 낮이\n나 할것없이 계속적으로 폭\n격을 당하고 있다.\n전선으로부터 멀리떠나\n평안남도에 있는 적십자 병\n원은 미국강도들의 폭격 포\n격을 한두번만 당하지 않엇\n다. 원산과 그 근방구역들은\n바다로와 공중으로서의 무력\n간섭자들의 포격을 당한다.\n아모 군용대상물도 없는\n평양구역을 무질서하게 폭격\n포격하는 이것은, 미국군 폭\n격기와 추격기들이 북조선내\n도시와 농촌들을 공습하는\n그 근본목적이 평화적 주민\n들에게 떼로르를 감행하려는\n시도에 불과한것임을 증시한\n다. 이월 13일 낮에 미국 폭\n격기와 추격기들은 평양시의\n동부를 포격하엿고 그리고\n이날 밤에 미국 폭격기들은\n도시부근 미산리, 감분리, 감\n홍리등 평민촌들을 포격하엿\n다. 평양시 인민위원회에 있\n는 대략 계산한 재료에만 의\n하더래도 이월초부터 지금까\n지 시내와 그 부근에 약 2천\n개의 폭탄이 떨어졋다.\n미국 비행기들이 북조선\n내 평화적 도시와 농촌들에\n야만적 폭격을 행한 결과로\n평민 수백명이 살상되엿는데\n그중의 다수는 녀자들과 아\n이들이다.\n이월 10일에 평안남도\n지방에서는 미국 비행기들이\n공습한 결과에 밭에서 일하\n던 농민 15명이 죽엇다."
+    },
+    {
+      "bbox": [
+        2110,
+        335,
+        926,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "headline",
+      "marks": [],
+      "text": "빠리스구역 로력자들의 총동맹파업"
+    },
+    {
+      "bbox": [
+        1943,
+        444,
+        617,
+        597
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "(빠리스, 이월 13일발 따\n쓰통신). „유마니떼“지는 지\n적하기를, 경찰대장 베일노\n가 로동자들의 전통적 반파\n시쓰트 시위운동을 금지함을\n항의하는 표정으로 선언한\n빠리스구역 로력자들의 금번\n동맹파업에 몇백천 로력자들\n이 참가하엿다. 경찰대는 몇\n백명 로력자를 검거하엿다.\n„유마니떼“지는 불란서"
+    },
+    {
+      "bbox": [
+        2579,
+        444,
+        631,
+        597
+      ],
+      "damage": "The upright at the far right of the first line breaks into scattered dots. Several other line ends are lightly inked.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦찌?⟧",
+          "offset": 13
+        }
+      ],
+      "text": "공산당 정치뷰로 위원 에⟦찌?⟧\n엔 파숑의 론문을 기재하엿\n는데 에찌렌은 지적하기를,\n빠리스 로력자들의 작일 파업\n은 제이차 세계전쟁 종료후\n가장 큰 정치적 파업이다라\n하엿다. 빠리스구역 직업련맹\n은 전 로력자들에게 축하를\n보내엿는데, 거기에는 파업\n의 광범한 전개와 조직성을\n말하엿다."
+    },
+    {
+      "bbox": [
+        2050,
+        1110,
+        1090,
+        78
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국 주권하에서 기틀레르 전범자들이 복무"
+    },
+    {
+      "bbox": [
+        1943,
+        1194,
+        617,
+        551
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "( 뉴—욕, 이월 13일발\n따쓰통신). „데일리 미르로\n르“지의 보도에 의하면 기\n틀레르 전범자 알쩨르 스테이\n베르는 지금 떼하쓰내 란돌\n리프—필드 근거지에 있는\n미국 군사항공대에서 복무하\n고있다. 이자의 명령으로 죄\n수수용소에서 실시한 야수\n적 „의학 실험“은 고통스러운"
+    },
+    {
+      "bbox": [
+        2579,
+        1194,
+        631,
+        551
+      ],
+      "damage": "The rightmost strokes of 까지 and the final 사 of 탐구사 are faint and broken.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦러?⟧",
+          "offset": 49
+        }
+      ],
+      "text": "죽음에 이르럿던것이다.\n또 신문은 이렇게 쓰엇\n다 : „스테이베르는, 그가 „남\n몰래 이⟦러?⟧저서“ 그에게 선고\n한 론죄기간이 지나갈때까지\n숨어있엇기때문에 공판에 넘\n어가지 않엇던것이다. 현시\n그는 군사—항공력직속 항공\n의학 학교에서 비밀 탐구사\n업을 행하고 있다“."
+    },
+    {
+      "bbox": [
+        2130,
+        1802,
+        910,
+        148
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "headline",
+      "marks": [],
+      "text": "예비 경찰대 해체에 대한 국회내\n일본 공산당 프락치야의 제의"
+    },
+    {
+      "bbox": [
+        1943,
+        1954,
+        617,
+        521
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "(동경, 이월 14일발 따쓰\n통신). 국회내 일본 공산당\n프락치야 통보에 기재된 보\n도에 의하면 공산당 프락치\n야는 예비 경찰대를 해체시\n킴에 대한 결의초안을 국회\n심의에 제출하엿는데 거기에\n지적하기를, 이것은 평화를\n지망하는 전체 일본인민의\n요구라고 하엿다."
+    },
+    {
+      "bbox": [
+        2579,
+        1954,
+        631,
+        521
+      ],
+      "damage": "Thin broken strokes affect the outer ends of lines, especially 평 on the fourth line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "그 결의초안을 해석함에\n다음과 같이 서술되엿다 : „일\n본은, 쏘련과 중국까지를 다\n편입한 전세계 각국과의 평\n화적 협력의 방향을 취하여\n야 할것이다. 전체 일본인민\n은 평화적 생활을 갈망하며\n재무장과 병역의무를 반대\n한다“."
+    },
+    {
+      "bbox": [
+        2163,
+        2535,
+        823,
+        78
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "headline",
+      "marks": [],
+      "text": "일본 군국주의자들의 권리회복"
+    },
+    {
+      "bbox": [
+        1943,
+        2618,
+        617,
+        283
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "body",
+      "marks": [],
+      "text": "(동경, 이월 14일발 따\n쓰통신). 오늘 일본정부는,\n이왕에 자기의 군국주의적\n행동으로 인하여 청결을 당\n하엿던자 240명의 정치상 권"
+    },
+    {
+      "bbox": [
+        2579,
+        2618,
+        631,
+        283
+      ],
+      "damage": "The right edge of the last block of 고바 breaks up.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "리를 회복시킴에 대하여 반\n포하엿다. 그들중에는 나라\n륙군장관, 오시다 해군장관,\n이전 남만주 철도국장 고바\n야마 및 기타가 있다."
+    },
+    {
+      "bbox": [
+        2216,
+        2941,
+        689,
+        151
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "headline",
+      "marks": [],
+      "text": "임금 인상을 위한 이딸리야\n근로자들의 투쟁"
+    },
+    {
+      "bbox": [
+        1943,
+        3096,
+        617,
+        339
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "( 림, 이월 14일발 따쓰\n통신). 이딸리야 근로자들은\n임금인상을 위하여 계속 투\n쟁한다. 요즈음에 국내 주요\n한 공업중심지 야금공들이\n이 투쟁에 솔선하여나선다."
+    },
+    {
+      "bbox": [
+        2579,
+        3096,
+        631,
+        339
+      ],
+      "damage": "Speckled loss in the penultimate block of line 1 and a thin curved mark crossing the last block toward the right edge.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦페?⟧",
+          "offset": 13
+        }
+      ],
+      "text": "어제 밀란, 볼로니야, ⟦페?⟧라\n라, 모데나등지 야금공들은\n몇시간 파업을 단행하엿다.\n쩨르나에 있는 강철제조\n공장내 14천명 근로자들은\n한시동안 파업하엿다."
+    },
+    {
+      "bbox": [
+        1990,
+        3509,
+        1154,
+        151
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "headline",
+      "marks": [],
+      "text": "북부 이딸리야에 동기간 대학생 야영을\n조직할데 대한 국제대학생동맹 서기국 결정"
+    },
+    {
+      "bbox": [
+        1943,
+        3663,
+        617,
+        311
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "body",
+      "marks": [],
+      "text": "( 쁘라가, 이월 14일발\n따쓰통신). 국제 대학생동맹\n출판—통신부 보도에 의하면\n국제 대학생동맹 서기국은\n동맹의 성원인 이딸리야 대"
+    },
+    {
+      "bbox": [
+        2579,
+        3663,
+        631,
+        311
+      ],
+      "damage": "The rightmost type fades into dots, especially at the ends of lines 1, 2 and 4.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r38",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦에?⟧",
+          "offset": 26
+        }
+      ],
+      "text": "학생 단체와의 협력하에서\n북부 이딸리야 쎄쓰뜨리⟦에?⟧\n르에 국제 대학생 동맹의 동\n기야영을 조직하기로 결정하\n엿다. 야영은 삼월 9일에 개\n시될것이다."
+    },
+    {
+      "bbox": [
+        2448,
+        4059,
+        242,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r39",
+      "kind": "headline",
+      "marks": [],
+      "text": "잡 보"
+    },
+    {
+      "bbox": [
+        1943,
+        4137,
+        617,
+        150
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r40",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦듸?⟧",
+          "offset": 37
+        }
+      ],
+      "text": "카스공화국 최고쏘베트\n상임위원회의 정령에 의하여\n누르바예브 미르사하⟦듸?⟧르 동"
+    },
+    {
+      "bbox": [
+        2579,
+        4137,
+        631,
+        150
+      ],
+      "damage": "The final 직 of the upper line has a very weak right stroke.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "body",
+      "marks": [],
+      "text": "무를 카스공화국 사법상 직\n무에서 면임시키엇다."
+    },
+    {
+      "bbox": [
+        2028,
+        4316,
+        376,
+        62
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r42",
+      "kind": "byline",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        2717,
+        4324,
+        419,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r43",
+      "kind": "byline",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        216,
+        4390,
+        2310,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r44",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства: г. Кзыл- Орда, ул. Дзержинского, 8. Телефоны: ответредактор—0-84; издательства— 0-89."
+    },
+    {
+      "bbox": [
+        128,
+        4442,
+        199,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r45",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01434"
+    },
+    {
+      "bbox": [
+        485,
+        4440,
+        1360,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r46",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        2068,
+        4444,
+        312,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r47",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 447"
+    },
+    {
+      "bbox": [
+        2569,
+        4445,
+        289,
+        62
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r48",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 5150"
+    }
+  ],
+  "sha256": "952ae9e125246fcdf123e58add4de0957dc5336d4a927ae969c2eb7a0e4003d2",
+  "source": "lenin_kichi/1952/1952-02-16-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3210
+}

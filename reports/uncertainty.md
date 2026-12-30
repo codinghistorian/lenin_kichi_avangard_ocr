@@ -6298,6 +6298,33 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 - [r16 · line 70 · ⟦비?⟧](../viewer/index.html#lenin_kichi-1952-02-16-3/r16/1) `층은 ⟦비?⟧렬하게 ⟦변?⟧절하엿다.`
 - [r16 · line 70 · ⟦변?⟧](../viewer/index.html#lenin_kichi-1952-02-16-3/r16/2) `층은 ⟦비?⟧렬하게 ⟦변?⟧절하엿다.`
 
+## Lenin Kichi · 1952-02-16 · file page 4
+
+**r07** Several strokes merge in the first column, especially under the first block after 조건을 on line 4 and in the name before 누 on line 22.
+
+- [r07 · line 4 · ⟦짓?⟧](../viewer/index.html#lenin_kichi-1952-02-16-4/r07/1) `발전될 유리한 조건을 ⟦짓?⟧어`
+- [r07 · line 10 · ⟦닥?⟧](../viewer/index.html#lenin_kichi-1952-02-16-4/r07/2) `실현의 광대한 전망을 ⟦닥?⟧개`
+- [r07 · line 22 · ⟦라?⟧](../viewer/index.html#lenin_kichi-1952-02-16-4/r07/3) `에쓰, 뜨로쯔끼주의자 ⟦라?⟧누`
+**r23** The upright at the far right of the first line breaks into scattered dots. Several other line ends are lightly inked.
+
+- [r23 · line 1 · ⟦찌?⟧](../viewer/index.html#lenin_kichi-1952-02-16-4/r23/1) `공산당 정치뷰로 위원 에⟦찌?⟧`
+**r26** The rightmost strokes of 까지 and the final 사 of 탐구사 are faint and broken.
+
+- [r26 · line 4 · ⟦러?⟧](../viewer/index.html#lenin_kichi-1952-02-16-4/r26/1) `몰래 이⟦러?⟧저서“ 그에게 선고`
+**r29** Thin broken strokes affect the outer ends of lines, especially 평 on the fourth line.
+
+**r32** The right edge of the last block of 고바 breaks up.
+
+**r35** Speckled loss in the penultimate block of line 1 and a thin curved mark crossing the last block toward the right edge.
+
+- [r35 · line 1 · ⟦페?⟧](../viewer/index.html#lenin_kichi-1952-02-16-4/r35/1) `어제 밀란, 볼로니야, ⟦페?⟧라`
+**r38** The rightmost type fades into dots, especially at the ends of lines 1, 2 and 4.
+
+- [r38 · line 2 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-02-16-4/r38/1) `북부 이딸리야 쎄쓰뜨리⟦에?⟧`
+- [r40 · line 3 · ⟦듸?⟧](../viewer/index.html#lenin_kichi-1952-02-16-4/r40/1) `누르바예브 미르사하⟦듸?⟧르 동`
+**r41** The final 직 of the upper line has a very weak right stroke.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
