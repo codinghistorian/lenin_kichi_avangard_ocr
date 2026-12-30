@@ -1,0 +1,1 @@
+L17 the opening parenthesis stands off from 당 by roughly the same white space as the closing one does from 볼. Kept the separation before the parenthesis. Underlines on L4 and L8 are typographic emphasis.

@@ -6961,6 +6961,19 @@ The baselines slope down to the right. The left margin shows scattered specks an
 **r46** Patchy impression across 상반기 and the second line, with part of the percent sign after 250 missing.
 
 
+## Lenin Kichi · 1952-03-01 · file page 2
+
+Other wedge-shaped marks lie above and below the photo and beside the caption near 1951. They remain outside the letters.
+
+- [r07 · line 31 · ⟦、?⟧](../viewer/index.html#lenin_kichi-1952-03-01-2/r07/1) `출연하면서 다음과 같이⟦、?⟧말씀`
+- [r08 · line 35 · ⟦엇?⟧](../viewer/index.html#lenin_kichi-1952-03-01-2/r08/1) `⟦엇?⟧다.`
+**r10** The upper left strokes of the first syllable on line 16 are broken and thickened.
+
+- [r10 · line 16 · ⟦만?⟧](../viewer/index.html#lenin_kichi-1952-03-01-2/r10/1) `⟦만?⟧한 세계관, 철학적 계통`
+- [r13 · line 11 · ⟦운?⟧](../viewer/index.html#lenin_kichi-1952-03-01-2/r13/1) `맑쓰주의적 철학을 새로⟦운?⟧,`
+**r17** A thin black diagonal from the right edge runs through the upper strokes of 승 at the end of line 14. The lower circle remains clear.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

@@ -1,0 +1,1 @@
+L1 has a visible gap of about 29 pixels from the dash to 공, wider than the gap before the dash. The second line has five separately spaced syllables.
