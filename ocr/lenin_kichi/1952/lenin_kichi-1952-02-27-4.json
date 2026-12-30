@@ -1,0 +1,601 @@
+{
+  "counts": {
+    "a": 38,
+    "b": 38,
+    "disputed": 19,
+    "final": 38,
+    "nontext": 0,
+    "paired": 38,
+    "tentative": 6,
+    "text": 38
+  },
+  "date": "1952-02-27",
+  "frame": 1,
+  "git_blob": "bf9da5854a5a6b441d6b7c458cb20c9611ae19fa",
+  "height": 4554,
+  "id": "lenin_kichi-1952-02-27-4",
+  "image": "reviewed/lenin_kichi-1952-02-27-4.png",
+  "image_sha256": "77852c3230db929c138cadd30ada91a38b92ef53bbc93ed7b5e4feba84b33846",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        161,
+        66,
+        163,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1102,
+        77,
+        203,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        1946,
+        82,
+        252,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 42(1994)"
+    },
+    {
+      "bbox": [
+        2766,
+        84,
+        365,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 이월 27일"
+    },
+    {
+      "bbox": [
+        752,
+        187,
+        512,
+        125
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "작 별"
+    },
+    {
+      "bbox": [
+        916,
+        314,
+        207,
+        63
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "subheading",
+      "marks": [],
+      "text": "(이야기)"
+    },
+    {
+      "bbox": [
+        1344,
+        377,
+        282,
+        65
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "byline",
+      "marks": [],
+      "text": "작—한설야"
+    },
+    {
+      "bbox": [
+        50,
+        441,
+        627,
+        1283
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "어린 장수의 쉴새없이\n젓거리는 바람에 영주는 잠을\n깨엿다. 영주는 눈을 감은\n채, 이집에서 어느듯 정든\n그 모든것을 상상하엿다. 엷\n은 간벽을 사이로한 이웃\n협소한 주방에서는 장수가\n온돌에 앉아놀고 있엇다. 그\n애의 어머니는 튀여 갈라진\n부억결에서 주섬—주섬 서둘\n고 있엇다. 아낙네의 샛감안\n두눈에서는 묵성과 슬음의\n정채가 흘럿다. 오직 노름질\n에 취한 아들을 보는 그때\n에야 어머니의 눈에서는 비로\n소 생기가 흘럿다. 최근 수\n개월간 근심과 불안은 그의\n얼굴을 변하게하엿다: 입술\n의 양끝에는 두개의 주름살\n이 지나갓다.\n아낙네는 그릇소리가 나\n지않도록 조심하면서 변변치\n못한 조반을 짓고있엇다.\n어린이는 흥흥거리엿다:"
+    },
+    {
+      "bbox": [
+        33,
+        1724,
+        628,
+        1291
+      ],
+      "damage": "In the line beginning 로 만저보앗다 the upper strokes just after the colon are uneven and broken.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦찬?⟧",
+          "offset": 286
+        }
+      ],
+      "text": "—엄마, 나는 배고프오.\n계란을 먹겟소.\n—내자식, 건 못한다, —\n어머니가 대답하엿다.\n—어째서? 저, 엄마는 계\n란을 삶으면서도…\n—장수, 건 못먹어. 너한\n텐 다른것을 줄테야.\n—아깝소, 그래?\n—너도 들엇지: 아저씨가\n아버지한테루 갈터인데…\n—그러면 계란을 안먹겟\n소, —장수는 흥흥거리기를\n끊치엿다. —엄마도 알지요,\n나는 그것을 좋아허지않소.\n아즈버니한테 주오. 거저 아\n버지가 미국놈들을 빨리 없\n새버리고 집으로 돌아오라고\n얘기를 하라고 아즈버니하고\n말하오.\n영주는 조심스럽게 손으\n로 만저보앗다: ⟦찬?⟧등을 지나\n간, 깊이 패운 허물은 아직도\n다 아물지않엇다. 다음에는"
+    },
+    {
+      "bbox": [
+        18,
+        3015,
+        626,
+        1357
+      ],
+      "damage": "Thin broken outlines in the middle block between 깨 and 고 and at the end of the line containing 흙이.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦듭?⟧",
+          "offset": 24
+        },
+        {
+          "mark": "⟦털?⟧",
+          "offset": 175
+        }
+      ],
+      "text": "영주가, 다리도 차츰 낫아가\n고 이전처럼 깨⟦듭?⟧고 들어간\n상처가 압프지않는가고 왼다\n리를 꾸부려 보앗다.\n섯달의 흐린 아츰날은\n빈약하고도 희미한 광선을\n타고 밀창으로 새여들어왓\n다. 영주는 정성스럽게 싯어\n서 깁은 자기 군복이 잠자\n리결에 놓여있는것을 보앗\n다. 그는 이 군복에 이전에\n는 피묻고 흙이 묻고 진⟦털?⟧에\n서 자라는 풀들에 들어붙엇\n던것을 잘 기억하엿다. „장\n수의 어머니가 적삼과 바지\n를 깁엇구나. 어진 부인이\n야!“—이렇게 영주가 생각\n하엿다.\n그는 이웃방에서 새여들\n어오는 모자간 말소리에 귀를\n기우리엿다. 이 말소리는 깨\n달을수없는 행복으로써 영주\n의 심장을 충만케하엿으며 그\n의 소년시대의 사랑스러운\n노래와같이 들렷다."
+    },
+    {
+      "bbox": [
+        682,
+        444,
+        631,
+        1285
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "오늘은 그가 와서 무한\n히 사랑해주고 고려해주던 이\n집으로부터 떠나가게 된다.\n그는 자기의 부대를 찾아\n떠날것이다: 애국자의 의무\n는 조국강토의 자유를 위하여\n투쟁하는 그들속에 가서 함\n께 있으라고 그를 지배한다.\n그뿐만아니라 그한테는 저주\n스러운 얀끼들과 싸호아볼\n자기 개체의 일도 있엇다.\n영주는 도살자들에게 꼭 원\n쑤를 갚아야 할것이엿다.\n아직도 기약한것을 감촉\n하면서 영주가 출입문을 열\n고 살룩거리면서 밖에 나왓\n을 그때에, 정신을 마취시키\n는 씨헌한 냄새, 겨울의 냄\n새는 그의 온몸에 잦아들엇\n다. 적은 부락의 사면에 둘\n러선, 바위가 우중충한 산들\n이며 그아래 좁은 저지에\n펼치앉은 성긴 고수머리 나\n무들이며 급급히 소리치며"
+    },
+    {
+      "bbox": [
+        666,
+        1729,
+        629,
+        1287
+      ],
+      "damage": "Vertical of 히 at the far right after 어느듯 is interrupted by white gaps.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "돌과 돌사이로 줄기줄기 흐르\n는 강물도 모도 마치 흰보\n로써 덮인듯하엿다. 차디찬\n안개는 부드럽고도 푸실—푸\n실한 눈이 되여 땅위에 당방\n떨어질듯하엿다.\n영주는 씽씽 불어치는\n바람에 거슬려 밧비 걷다가…\n멈추어섯다. 심장은 급하게\n두닥닥거렷고 눈에서는 파\n리새끼같은것들이 언뜰거렷\n고 암청색 환들이 감돌아\n쳣다. 그러나 이것은 오직\n일이분간 계속되엿을뿐이엿\n다. 그래 병사는 어느듯 히\n죽히 웃엇으며 또 원기가\n회복되엿다. 계서 어찌되엿\n던지간에 그는 결국 다리를\n움직이기기 시작하엿는데 완\n쾌하엿으며 먼길을 떠나기에\n준비되엿다. 만일 따뜻한 봄\n태양이 한울에서 방긋—방긋\n웃엇더면 그야말로 그의 심\n정에서는 기쁨이 보담 더 흘"
+    },
+    {
+      "bbox": [
+        648,
+        3016,
+        630,
+        1345
+      ],
+      "damage": "The left side of the first block before 스던 is incompletely inked.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦째?⟧",
+          "offset": 31
+        }
+      ],
+      "text": "럿으리라. 하지만 겨울도 그\n렇게까지는 나쁘지않다: 어\n⟦째?⟧스던 봄은 올것이다.\n영주는 몸을 추끼고 어\n깨를 꼬드꼬드하게 펴ㅅ다.\n그는 몇보쯤 더 걷다가 장\n총에 대하여 생각하엿다. 장\n총—정말 인제는 그것이 그\n한테 없구나! 그런데 그가\n총을 쏘ㄹ수있겟는지? 영주\n는 장총을 빠ㅁ에 올려붙이어\n견우고 방아쇠를 잡아단기는\n듯한 동작을 하여보앗다. 병\n사는 자기에게 대하여 만족\n하게 생각하엿다: 그는 아직\n도 싸홀것이다!\n삼림속에서 거둔 솔가리\n의 묵엄은 짐이 나려눌러 허\n리를 고프린 로파가 마당에\n들어섯다. 그이는 장수의 할\n머니엿다.\n—그래, 인제는 자네가\n완으로 장수가 된셈이네, —\n하고 로파는 병사를 보고 말\n하엿다. —허나 그때에는 자"
+    },
+    {
+      "bbox": [
+        1318,
+        450,
+        631,
+        1304
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "네가 대단 어려웟지. 하마터\n면 황천으로 갈변하엿어!\n사실 한때에는 영주가\n아주 희망이 없는듯하엿섯\n다. 잔등에 크다랗게 갈라진\n더러워진 상처가 곪기고 다\n리가 퉁세나서 몹씨 괴로웟\n다. 어떤때에는 오한이 나다\n가도 몸이 달아나곤해서 헛\n소리를 쳣다.\n어느때ㄴ가 부상자가 정\n신을 차리엿을적에 그의 잠\n자리 결에 앉아있던 로파가\n그를 굽어보며 천천히 말씀\n하엿다:\n—자네 눈길은 이 작란\n쟁이 장수의 아버지, 내아들\n용익의 눈길과 꼭 같네. —잠\n시간 잠잠하엿다가 로파는\n이어 말하엿다: —아니, 자네\n는 죽지않을것이네…\n늙은 농민녀자는 여러날\n밤 눈을 붙이지못하고 부상\n자의 결에서 떠나지않엇다."
+    },
+    {
+      "bbox": [
+        1300,
+        1754,
+        630,
+        1316
+      ],
+      "damage": "A heavy lower stroke runs under the block before 봉 in the child's question.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦미?⟧",
+          "offset": 265
+        }
+      ],
+      "text": "로파는 그의 부운상처에 약\n초를 부치여주기도하고 손으\n로 상처를 조심하여 싯어주\n기도하고 맛이 씁은 침액을\n영주에게 매끼엿다. 내종에\n열기가 떨어저 영주를 좀 진\n정시기엿다.\n부상자를 괴롭게 굴갑아\n념려하는 어머니와 할머니의\n눈을 피하여 작란쟁이 장수\n는 종종 영주한테루 기여들\n엇다. 장수는 영주의 발끝에\n닥가앉은때면 끝없는 이야기\n와 질문이 시작되엿다. 부상\n된 병사와 다섯살먹은 어린\n이는 극진한 친구가 되엿다.\n한번은 장수가 물엇다:\n—아즈버니, 말하오, 아\n즈버니 ⟦미?⟧봉 다리를 마삿소?\n할머니가 이렇게 말하던데…\n병사는 히죽 웃기만하고\n아모 대답도 하지않엇다.\n영주의 건강이 차츰 회\n복되엿다."
+    },
+    {
+      "bbox": [
+        1284,
+        3070,
+        628,
+        1229
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "—저는 당신에게 어떻게\n감사를 표하엿으면 좋을런지\n알수없습니다—하고, 그가 한\n번은 그전처럼 아츰전에 그\n를 방문하러 들어온 장수\n의 할머니더러 낫윽히 말하\n엿다. —당신은 저를 위하여\n그 얼마나 좋은 일을 하셧는\n지! 친정어머니와 같습니다.\n—거, 감사를 드릴것이\n뭐야?—선한 조선 로파는\n도로혀 노하엿다. —여보, 청\n년, 자네 공연한 말을 다\n하네.\n그는 나가다가 방문간에\n멈추어서서 온순하게 말하\n엿다:\n—누워있게, 완쾌할때까\n지 누워있게! 건강한 자네가\n필요되니까…\n영주는 마당에서 안노인\n을 맛낫을적에 이 말을 회\n상하엿다."
+    },
+    {
+      "bbox": [
+        1628,
+        4315,
+        158,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "notice",
+      "marks": [],
+      "text": "( 미완 )"
+    },
+    {
+      "bbox": [
+        2390,
+        225,
+        382,
+        66
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "header",
+      "marks": [],
+      "text": "외 국 에 서"
+    },
+    {
+      "bbox": [
+        2148,
+        357,
+        892,
+        211
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "headline",
+      "marks": [],
+      "text": "조선 인민군 총사령부\n보 도"
+    },
+    {
+      "bbox": [
+        1966,
+        633,
+        618,
+        486
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "( 평양, 이월 25일발 따\n쓰통신). 조선 민주주의 인\n민공화국 인민군 총사령부\n는 이월 25일에 다음과 같\n이 보도하엿다:\n오늘 할흐동안에 모든 전\n선에서 특별한 변동이 없엇다\n어제 동부전선에서 적군\n은 우리 군대의 방어선을"
+    },
+    {
+      "bbox": [
+        2603,
+        636,
+        618,
+        486
+      ],
+      "damage": "Fine strokes break up at the right edge in 대포사격 and above the final consonant before 사 on line 5.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦돌?⟧",
+          "offset": 70
+        }
+      ],
+      "text": "향하여 무질서한 대포사격\n을 계속하엿다. 적군의 일부\n보병부대들과 땅크부대들은\n우리 방어선앞에서 동작하\n엿다. 우리 부대들은 ⟦돌?⟧사\n격으로써 적군을 흐터치우\n고 격퇴하엿는데 이 전투에\n서 적군의 한 중대와 땅크\n3대를 소탕하엿다."
+    },
+    {
+      "bbox": [
+        2174,
+        1230,
+        709,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "불란서에서 평화옹호 운동"
+    },
+    {
+      "bbox": [
+        1942,
+        1338,
+        628,
+        1591
+      ],
+      "damage": "Small gaps in the ink on 참가하 and 개최될 near the column rule.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "( 빠리스, 이월 25일발\n따쓰통신). 리온에서 광범한\n인민대회가 소집되엿는데 이\n회의는 무장해제를 위한,\n쏘련 및 동구라파 국가들과\n의 무역 및 경제상 련락을\n복구시키기 위한 투쟁의 표\n어와 또는 독일군대 갱생을\n반대한 투쟁의 표어하에서\n진행되엿다.\n„유마니떼“지 보도에 의\n하면 이 회의에는 국내 10개\n남부주들에서 리온에루 온\n사람들로 25천명이 참가하\n엿다.\n불란서 평화옹호 리사회\n의장 이브 파르스가 장시\n간 연설하엿다. 그는, 인민\n들사이의 통상관계와 문화련\n락을 확장시키기 위하여 미\n구에 모쓰크와에서 개최될\n국제 경제협의회 의의에 대\n하여 강조하엿다. 이브 파르\n스는, 이 협의회에 불란서\n산업가들이 참가함을 장애\n하는 불란서 정부의 정책을\n저주하엿다.\n꼬르기예 장관, 삐예르\n꼬트, 로력 총동맹 비서 슈ㄹ\n리 쥬사, 쏘르본너 와그네르"
+    },
+    {
+      "bbox": [
+        2579,
+        1343,
+        633,
+        1591
+      ],
+      "damage": "Rightmost characters fade along the edge, especially 역 and 대 at the top and 내 in 보내. A dark streak reaches into the whitespace beside the first 통과되엿다.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "교수 및 기타 연사들도 역\n시 국제 경제협의회의 거대\n한 의의를 력설하엿고 전반\n적 무장해제를 위하여 더\n힘있게 투쟁할것을 강조하엿\n으며 불란서 인민존재에 위\n협으로되는 독일무력 조성을\n반대하여 출연하엿다.\n회의 마즈막에 이르러\n쏘련, 인민민주국 및 기타\n국가들과의 무역관계를 복구\n시킬 필요에 대한 결정서가\n통과되엿다.\n회의 참가자들은, 서부\n독일 무장을 반대하여 나서\n며 또 이 문제에 관하여 민\n족회의에서 채택한 결정을\n재심의하라는 요구를 내포한\n서한을 불란서 국회 대의원\n들에게 발송하기로 결정하\n엿다.\n이 밖에도 무장해제에 관\n한 국제련합기구 위원단내\n불란서 대표단원들에게 보내\n는, 원자무기 금지와 이 결\n정실행의 실효적 감시 설정\n에 대한 요구가 내포된 서\n한 원문이 역시 일치가결로\n통과되엿다."
+    },
+    {
+      "bbox": [
+        2175,
+        3053,
+        760,
+        153
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "headline",
+      "marks": [],
+      "text": "군국화를 반대한 일본\n인민의 항의"
+    },
+    {
+      "bbox": [
+        1934,
+        3262,
+        619,
+        485
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "( 동경, 이월 25일발 따\n쓰통신). 이월 23일에 기오\n도 ( 경도 ) 에서 일본 재무장\n을 반대한 시위운동이 있엇\n는데 거기에 로동자들과 대\n학생들로 수천명이 참가하엿\n다. 경찰대와의 충돌이 있은\n결과에 시위운동자들과 경관\n들 가운데 부상자가 생기엿"
+    },
+    {
+      "bbox": [
+        2563,
+        3267,
+        626,
+        484
+      ],
+      "damage": "Right side of 검 on the first line and 경 on the fourth is faint.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "으며 시위운동자 12명이 검\n거되엿다.\n동경, 대판, 아오모리등\n도시에서는 이월 23일에 경\n찰대의 전횡을 반대한 항의\n시위운동이 있엇다. 나고야\n시내에서 종합대학 학생들은\n이월 23일에 항의 파업을 단\n행하엿다."
+    },
+    {
+      "bbox": [
+        2332,
+        3864,
+        405,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "headline",
+      "marks": [],
+      "text": "리위야 정세"
+    },
+    {
+      "bbox": [
+        1924,
+        3969,
+        612,
+        271
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "( 림, 이월 24일발 따쓰통\n신). 이딸리야 신문들은, 리\n위야에서 경찰대의 처단으로\n인한 희생자가 12명에 달하\n엿다고 보도한다. 어제 할흐"
+    },
+    {
+      "bbox": [
+        2558,
+        3973,
+        616,
+        273
+      ],
+      "damage": "Broken fine strokes along the rightmost ends of 경찰, 경찰적 and 충.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "에 미쑤라트, 알리—아젤라\n트, 아위야등 도시에서 경찰\n대와 시위운동자들 ( 경찰적\n떼로르를 반대한 ) 사이의 충\n돌이 또 일어낫다."
+    },
+    {
+      "bbox": [
+        2078,
+        4317,
+        383,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "byline",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        2697,
+        4326,
+        402,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "byline",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        240,
+        4383,
+        1280,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства: г. Кзыл- Орда, ул. Дзержинского, 8."
+    },
+    {
+      "bbox": [
+        1521,
+        4386,
+        997,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Телефоны: ответредактор—0-84; издательства— 0-89."
+    },
+    {
+      "bbox": [
+        100,
+        4439,
+        189,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01442"
+    },
+    {
+      "bbox": [
+        480,
+        4436,
+        1343,
+        46
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        1972,
+        4440,
+        344,
+        48
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 584"
+    },
+    {
+      "bbox": [
+        2556,
+        4444,
+        275,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 5150"
+    }
+  ],
+  "sha256": "6ae9680d4867dca446b87b79e2be18ace25446f38ee866d5757871ab9c607d6d",
+  "source": "lenin_kichi/1952/1952-02-27-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3222
+}

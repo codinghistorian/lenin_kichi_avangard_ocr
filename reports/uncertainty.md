@@ -6823,6 +6823,35 @@ The baselines slope down to the right. The left margin shows scattered specks an
 
 - [r14 · line 21 · ⟦싸?⟧](../viewer/index.html#lenin_kichi-1952-02-27-3/r14/1) `⟦싸?⟧스께ㄴ트, 아바쓰뚜만등`
 
+## Lenin Kichi · 1952-02-27 · file page 4
+
+**r09** In the line beginning 로 만저보앗다 the upper strokes just after the colon are uneven and broken.
+
+- [r09 · line 22 · ⟦찬?⟧](../viewer/index.html#lenin_kichi-1952-02-27-4/r09/1) `로 만저보앗다: ⟦찬?⟧등을 지나`
+**r10** Thin broken outlines in the middle block between 깨 and 고 and at the end of the line containing 흙이.
+
+- [r10 · line 2 · ⟦듭?⟧](../viewer/index.html#lenin_kichi-1952-02-27-4/r10/1) `고 이전처럼 깨⟦듭?⟧고 들어간`
+- [r10 · line 12 · ⟦털?⟧](../viewer/index.html#lenin_kichi-1952-02-27-4/r10/2) `는 피묻고 흙이 묻고 진⟦털?⟧에`
+**r12** Vertical of 히 at the far right after 어느듯 is interrupted by white gaps.
+
+**r13** The left side of the first block before 스던 is incompletely inked.
+
+- [r13 · line 3 · ⟦째?⟧](../viewer/index.html#lenin_kichi-1952-02-27-4/r13/1) `⟦째?⟧스던 봄은 올것이다.`
+**r15** A heavy lower stroke runs under the block before 봉 in the child's question.
+
+- [r15 · line 19 · ⟦미?⟧](../viewer/index.html#lenin_kichi-1952-02-27-4/r15/1) `즈버니 ⟦미?⟧봉 다리를 마삿소?`
+**r21** Fine strokes break up at the right edge in 대포사격 and above the final consonant before 사 on line 5.
+
+- [r21 · line 5 · ⟦돌?⟧](../viewer/index.html#lenin_kichi-1952-02-27-4/r21/1) `엿다. 우리 부대들은 ⟦돌?⟧사`
+**r23** Small gaps in the ink on 참가하 and 개최될 near the column rule.
+
+**r24** Rightmost characters fade along the edge, especially 역 and 대 at the top and 내 in 보내. A dark streak reaches into the whitespace beside the first 통과되엿다.
+
+**r27** Right side of 검 on the first line and 경 on the fourth is faint.
+
+**r30** Broken fine strokes along the rightmost ends of 경찰, 경찰적 and 충.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
