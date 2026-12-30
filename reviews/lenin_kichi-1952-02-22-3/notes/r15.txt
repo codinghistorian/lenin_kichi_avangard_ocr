@@ -1,0 +1,1 @@
+L1 extra short bar above each ㄷ compared with 든 in r37 gives 튼튼, then barred ㅂ and uncapped ㅅ after 료. L10,12 same uncapped 사 after 카. L14 새 has no top bar.

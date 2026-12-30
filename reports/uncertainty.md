@@ -6579,6 +6579,33 @@ The baselines slope down to the right. The left margin shows scattered specks an
 
 - [r12 · line 5 · ⟦동?⟧](../viewer/index.html#lenin_kichi-1952-02-22-2/r12/1) `짝이들에 림시적 방축과 ⟦동?⟧`
 
+## Lenin Kichi · 1952-02-22 · file page 3
+
+**r05** A fine dark streak enters the first headline syllable 공 from the left.
+
+**r07** Faint horizontal streak through the leading 7 and thin broken strokes on the left edge of 네르.
+
+**r08** A heavy star-shaped black blot crosses 와 in 대와 on line 5 and extends down toward the next line.
+
+**r09** A diagonal dark line cuts through 방축 on line 3.
+
+**r10** A curved dark scratch below 되엿다. runs into the gap above 의무.
+
+**r11** Patchy bottom strokes in the title following 꼴호스의 on line 6.
+
+- [r11 · line 6 · ⟦갑?⟧](../viewer/index.html#lenin_kichi-1952-02-22-3/r11/1) `년“ 꼴호스의 수⟦갑?⟧ 꾸르마노`
+- [r12 · line 17 · ⟦담?⟧](../viewer/index.html#lenin_kichi-1952-02-22-3/r12/1) `설계를 고⟦담?⟧하지않고 관개망`
+**r13** Uneven heavy ink in the lower parts of the repeated syllable before 있는 and 이 on lines 5 and 7.
+
+- [r13 · line 5 · ⟦잠?⟧](../viewer/index.html#lenin_kichi-1952-02-22-3/r13/1) `전파함은 ⟦잠?⟧있는 땅에서 토`
+- [r13 · line 7 · ⟦잠?⟧](../viewer/index.html#lenin_kichi-1952-02-22-3/r13/2) `린까닭이다. 면화밭에 ⟦잠?⟧이`
+- [r16 · line 18 · ⟦녕?⟧](../viewer/index.html#lenin_kichi-1952-02-22-3/r16/1) `상당히 현⟦녕?⟧하지 않는다고`
+**r21** Black blot above 다 in 는다. on line 9 touches the upper stroke.
+
+- [r23 · line 6 · ⟦으?⟧](../viewer/index.html#lenin_kichi-1952-02-22-3/r23/1) `꼴호스를 잦⟦으?⟧ 방문하나 강`
+**r38** Pale broken printing at 많 on line 8, especially the left side.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

@@ -1,0 +1,614 @@
+{
+  "counts": {
+    "a": 39,
+    "b": 39,
+    "disputed": 22,
+    "final": 39,
+    "nontext": 1,
+    "paired": 39,
+    "tentative": 6,
+    "text": 39
+  },
+  "date": "1952-02-22",
+  "frame": 1,
+  "git_blob": "118be50b2f77bafb1f74e5fd4690b907f65493bc",
+  "height": 6084,
+  "id": "lenin_kichi-1952-02-22-3",
+  "image": "reviewed/lenin_kichi-1952-02-22-3.png",
+  "image_sha256": "74628eed0e5be47bd5f6ad7beb20e0e6b28aa816de160e7d3d87f909dc535274",
+  "page": 3,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        125,
+        82,
+        590,
+        76
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 이월 22일"
+    },
+    {
+      "bbox": [
+        1640,
+        82,
+        305,
+        73
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2620,
+        67,
+        372,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 38 (1990)"
+    },
+    {
+      "bbox": [
+        3878,
+        50,
+        216,
+        72
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "제 3 면"
+    },
+    {
+      "bbox": [
+        54,
+        226,
+        2386,
+        146
+      ],
+      "damage": "A fine dark streak enters the first headline syllable 공 from the left.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "공화국내 관개수 자원을 농업에 복역케하자"
+    },
+    {
+      "bbox": [
+        196,
+        394,
+        463,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "header",
+      "marks": [],
+      "text": "(제이면의 계속)"
+    },
+    {
+      "bbox": [
+        5,
+        508,
+        853,
+        792
+      ],
+      "damage": "Faint horizontal streak through the leading 7 and thin broken strokes on the left edge of 네르.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "70쩬트네르 대신에 224쩬트\n네르, 뽀미도르 283쩬트네르,\n물외 124쩬트네르식 수확하\n엿다. 채소재배 로력의 기계\n화에 대한 방책이 지정되\n엿다“.\n위스네와 산—까쓰삐 해\n국영 삼림대 조림 지방관리\n국장 대리 도슬레또브 동무\n는 출연하여 초원에 삼림을\n조림하는 문제를 제기하엿다."
+    },
+    {
+      "bbox": [
+        24,
+        1300,
+        854,
+        1288
+      ],
+      "damage": "A heavy star-shaped black blot crosses 와 in 대와 on line 5 and extends down toward the next line.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "—공화국내 수리경리의\n거익발전 문제를 토의하면서\n식목과같은 그러한 방책을\n도의시 할수없는것이다. 삼림\n대와 수풀은 곡식을 열풍으\n로부터 방위하며 눈을 중지\n시키며 유익없는 눈물과 빗\n물이 적게 흐르게하여 지하\n수의 수준을 높이며 열도의\n변동을 축소시킨다. 위스네\n와 산—까쓰삐해 국영 삼림\n대에 삼년동안에 파종하고\n식목한 나무가 2885가이다.\n이것은 계획에 예정된것보\n다 훨신 더 많은것이다. 소\n택 및 저수지 창설을 식목\n과 부합시키는 경험이 저축\n되엿다. 서부 카사흐쓰딴주"
+    },
+    {
+      "bbox": [
+        48,
+        2588,
+        854,
+        853
+      ],
+      "damage": "A diagonal dark line cuts through 방축 on line 3.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "내 셉첸꼬 꼴호스는 1938년\n도에 장이 400메뜨르가 되\n는 방축을 건축하엿다. 골짝\n이 자리에는 큰 호수가 이\n루어졋다. 젊은 꼴호스원들\n의 창의에 의하여 그 호수\n주위에는 나무 100가를 심\n엇던것이다. 지금 꼴호스는\n립곡작물 관개우차쓰크, 가\n축을 위한 급수장, 건축목재\n를 령유하엿으며 또는 양어\n업을 하고있다."
+    },
+    {
+      "bbox": [
+        62,
+        3441,
+        856,
+        1443
+      ],
+      "damage": "A curved dark scratch below 되엿다. runs into the gap above 의무.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "회의 참석자들은 사흐껠\n레쓰 관개체계 관리국장 와\n르따사리얀 동무의 토론을\n매우 주의하여 들엇다. 이\n관개체계 관리국내에서는 관\n개체계 개조와 새 관개체계\n루 전환함에 대한 계획을\n기한전에 실행하기 위한 사\n회주의 경쟁이 광범히 전개\n되엿다. 종업원 일동은 자기\n네 의무를 영예롭게 실행하\n엿다. 카스공화국 대신의회\n와 카사흐쓰딴 볼셰위크 공\n산당 중앙위원회의 붉은 우\n승기를 그들이 받앗다. 관리\n국 종업원 일동은 토역공사\n의 기계화 수준을 높이엿다.\n관개망의 개조는 벌서 지난\n해에 관개우차쓰크 수효를\n퍽 축소시키도록 하엿다. 관"
+    },
+    {
+      "bbox": [
+        870,
+        390,
+        842,
+        1603
+      ],
+      "damage": "Patchy bottom strokes in the title following 꼴호스의 on line 6.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦갑?⟧",
+          "offset": 80
+        }
+      ],
+      "text": "개망의 연장선은 200낄로메\n뜨르가 축소되엿다. 경작지\n700가가 생겨낫다.\n알마—아따주내 알마—\n아따구역 „카사흐쓰딴 30주\n년“ 꼴호스의 수⟦갑?⟧ 꾸르마노\n브 동무는 수리경리 기관들\n의 불족점을 말하면서 알마\n—아따 주농업관리국의 사업\n을 비판하엿다.\n남부 카사흐쓰딴주 면화\n재배 관리국 농학기사장 네ㅁ\n꼬와 동무는 주내 면화재배\n구역들에서 관개망 개건사업\n조직에 있는 결점들을 말\n하엿다. 관개망 개건계획은\n56,7파센트박게 실행되지못\n하엿다. 이것은 무엇보다도\n굴착기들을 나쁘게 사용하엿\n고 그의 생산능률을 나추엇\n고 기계수 인재들의 재능이\n불족한 결과인것이다."
+    },
+    {
+      "bbox": [
+        894,
+        1993,
+        848,
+        1292
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦담?⟧",
+          "offset": 250
+        }
+      ],
+      "text": "공화국 수리경리 대신성\n과 면화재배 대신성은 관개\n망 개건문제를 나쁘게 취급\n한다. 주들은 토역공사에 필\n요한 기계들을 퍽 많이 채\n워받지못하엿다. 황야 관개우\n차쓰크들의 고착은 결코 기\n본 설계와 병행되어야 할것\n이니, 웨그러냐하면 고르지못\n한 지면은 관개의 질을 낮후\n는 때문이다. 1951년도에 제\n띄싸이구역 꼴호스들에서 그\n렇게 되엿던것이다. 제띄싸\n이 건축 일꾼들이 간혹 개\n건문제에 형식적 관계를 취\n하는것이니, 말하자면 기본\n설계를 고⟦담?⟧하지않고 관개망\n개건계획을 작성하는것이다."
+    },
+    {
+      "bbox": [
+        923,
+        3285,
+        839,
+        1151
+      ],
+      "damage": "Uneven heavy ink in the lower parts of the repeated syllable before 있는 and 이 on lines 5 and 7.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦잠?⟧",
+          "offset": 60
+        },
+        {
+          "mark": "⟦잠?⟧",
+          "offset": 100
+        }
+      ],
+      "text": "황야토지에 대한 기본\n설계 작성은 제일착의 의\n의를 가지엇다. 웨그러냐하\n면 면화관개의 새 방식을\n전파함은 ⟦잠?⟧있는 땅에서 토\n지개량 사업을 실천함에 딸\n린까닭이다. 면화밭에 ⟦잠?⟧이\n피는 결과에 해마다 많은\n면화가 떠러진다. 허종 면\n화의 수확을 저락시키어서\n꼴호스와 국가에 손해를 준\n다. 만일 우리가 매 겍따르\n파종지면에서 20천폭이를 채\n건우지못한다면 매년 손실되\n는 면화는 몇천똔이 될것\n이다."
+    },
+    {
+      "bbox": [
+        943,
+        4436,
+        830,
+        436
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "body",
+      "marks": [],
+      "text": "전련맹 사료연구원 박사\n차쩬쓰끼 동무는 이렇게 말\n하엿다 : „카사흐쓰딴에서 전\n개된 범람수 관개 건설 운동\n은 의심할것없이 꼴호스와\n쏩호스들의 장성되는 공유축"
+    },
+    {
+      "bbox": [
+        1721,
+        380,
+        839,
+        1431
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "산업에 튼튼한 사료바사를\n보장함에 있어 필경 큰 전환\n을 이르킬것이다. 그러나 과\n학기관들은 아직도 그러한\n대건설에 참가할 준비를 하지\n않엇다. 실상인즉 그들은 범\n람수 리용 관개에 관한 계획\n을 하나도 작성하지않엇다.\n범람수 리용 관개와 관련된\n일부 사업이 카사흐쓰딴의\n까라간다 실험장에 있을따름\n이다. 카사흐쓰딴 과학탐구\n기관 학자들은 결코 초원 및\n반사막지대들에서 목장과 새\n판에 범람수를 리용하여 관\n개할 기술을 강구하지않으\n면 안된다. 이 사업진행에\n자지방 농학사, 토지개량 기\n술자, 축산업자들을 끌어드리\n어야된다."
+    },
+    {
+      "bbox": [
+        1746,
+        1811,
+        843,
+        1339
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦녕?⟧",
+          "offset": 249
+        }
+      ],
+      "text": "차쩬쓰끼 박사는 사초재\n배에서 쓰따하노브 운동을\n백방으로 전개시킬 필요를\n말하엿다.\n잠불주 딸나쓰구역내 „붉\n은 십월“ 꼴호스 회장 바이\n사꼬브 동무는 공화국내 수\n리경리를 간단없이 향상시킴\n에 있어, 축산업 발전에 있\n어, 립곡 및 공예작물의 수\n확고 향상에 있어 이 회의\n의 거대한 의의를 지적하엿\n다. 물대기꾼들의 역할을 말\n하면서 바이사꼬브 동무는,\n여러 꼴호스 집행부들과 수\n리경리 기관들과 상업기관\n들은 물대기꾼들에게 대하여\n상당히 현⟦녕?⟧하지 않는다고\n지적하엿다."
+    },
+    {
+      "bbox": [
+        1771,
+        3150,
+        837,
+        1003
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r17",
+      "kind": "body",
+      "marks": [],
+      "text": "까라딸 관개체계 관리국\n장 네쓰쩨렌꼬 동무, 아만겔\n디 구역수리부 주임 쏘힌\n동무, 토지개량 및 농업의\n기계화 따스께ㄴ트 연구원\n조교수 랴뻰 동무, 전련\n맹레닌 농업 과학 연구원\n소속 농촌경리기계화 및 전기\n화 연구원 카사흐 지부총장\n니꼴나예브 동무, 꾸쓰따나\n이 주수리국 국장 추이낀 동\n무, 쏘련 쏩호스성 부상 꼬\n르네브 동무등 모도 45명이\n토론하엿다."
+    },
+    {
+      "bbox": [
+        1788,
+        4153,
+        831,
+        704
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "회의 끝에 카사흐쓰딴\n볼셰위크 공산당 중앙위원\n회 비서 스. 사야흐메또브 동\n무가 공화국내 수리경리 일\n꾼들의 과업에 대하여 말\n하엿다.\n회의 참석자들은 대성\n황리에서 이. 위. 쓰딸린 동\n무에게 보내는 서한을 통과\n하엿다."
+    },
+    {
+      "bbox": [
+        484,
+        4973,
+        319,
+        81
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "header",
+      "marks": [],
+      "text": "독자 편지"
+    },
+    {
+      "bbox": [
+        821,
+        5060,
+        1099,
+        105
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "일홈만 가진 영농—축산술 강습"
+    },
+    {
+      "bbox": [
+        95,
+        5179,
+        839,
+        871
+      ],
+      "damage": "Black blot above 다 in 는다. on line 9 touches the upper stroke.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "꼴호스원들의 영농—축\n산술 강습은 금후 농업향상\n을 위한 중요한 방책중 하\n나이다.\n그런데 잘라가스구역 깔\n리닌 꼴호스 집행부는 꼴호\n스원들의 영농—축산술 강습\n에 하등의 주목을 돌리지않\n는다. 농학기사 안춘길 동무\n가 지도하는 영농술반에서\n는 꼴호스원 21명이 강습하\n는데 그들중 다수가 학과시"
+    },
+    {
+      "bbox": [
+        953,
+        5163,
+        834,
+        870
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "body",
+      "marks": [],
+      "text": "간에 출석하지않으며 또 그\n들에게 교과서와 기타 학용품\n을 보장하지 아니하엿다.\n특히 축산술 강습이 아\n조 불만족하게 진행된다. 구\n역농업부는 수의 최 미하일\n및 김 천금 동무들을 축산\n술 강습교원으로 지정하엿는\n바,그들은 상금까지도 한시간\n도 츠리지않엇다.\n꼴호스 지도당국은 꼴호\n스원들이 영농—축산술 강습"
+    },
+    {
+      "bbox": [
+        1804,
+        5150,
+        826,
+        785
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦으?⟧",
+          "offset": 81
+        }
+      ],
+      "text": "과정에 아모 리유도 없이 출\n석하지않는데 대하여 엄격한\n대책을 취하지않으며 구역농\n업부 농업기사장 김 알렉싼\n드르 동무와 상급축산수는\n꼴호스를 잦⟦으?⟧ 방문하나 강\n습진행에 대하여는 전혀 감\n시하지않는다.\n꼴호스 집행부와 구역농\n업부는 영농—축산술 강습\n지도를 급격히 개선하여야"
+    },
+    {
+      "bbox": [
+        1817,
+        5935,
+        293,
+        79
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "할것이다."
+    },
+    {
+      "bbox": [
+        2175,
+        5935,
+        320,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "byline",
+      "marks": [],
+      "text": "—리창호—"
+    },
+    {
+      "bbox": [
+        2647,
+        1281,
+        1546,
+        523
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "caption",
+      "marks": [],
+      "text": "20년전 꼬쓰뜨롬 시가지에는 직조대학이 설립되\n엿섯다. 그는 이 시기에 기술자 1200명을 양성시키\n엿다. 대학에는 현대식 기계를 장치한 전문화된 실\n험소와 실험실이 있다. 여기에서 대학생들은 능숙한 교\n수들의 지도하에서 실습한다.\n사진은 : 전기기술 실험소이다. 기술과학 후보자\n조교수 아. 크. 쑤호츠끼가 제삼학년 대학생들과 학과"
+    },
+    {
+      "bbox": [
+        2647,
+        1804,
+        471,
+        74
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "caption",
+      "marks": [],
+      "text": "를 치리는 광경."
+    },
+    {
+      "bbox": [
+        2820,
+        1878,
+        350,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "byline",
+      "marks": [],
+      "text": "사진수 므."
+    },
+    {
+      "bbox": [
+        3170,
+        1855,
+        940,
+        93
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "byline",
+      "marks": [],
+      "text": "알리베르트 따쓰쁘레쓰글리세."
+    },
+    {
+      "bbox": [
+        2870,
+        2040,
+        600,
+        112
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "header",
+      "marks": [],
+      "text": "농업 기사의 권고"
+    },
+    {
+      "bbox": [
+        2780,
+        2166,
+        1285,
+        284
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "headline",
+      "marks": [],
+      "text": "감자 웃부우리를 어떻게\n준 비 할 가"
+    },
+    {
+      "bbox": [
+        2600,
+        2485,
+        844,
+        432
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "금년도에 주내 농업일꾼\n들의 앞에는 립곡작물의 파\n종지를 확대하며 그의 수확\n고를 제고시키는 동시에 감\n자파종지단을 현저히 확대시\n킬 과업이 제기되엿다."
+    },
+    {
+      "bbox": [
+        2608,
+        2917,
+        845,
+        1190
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "그렇지만 지금까지 주내\n다수 꼴호스 지도자들은 감\n자를 부차적 작물로 인정하\n고 그의 재배에 신중한 주\n목을 돌리지않는다. 그러기\n때문에 지난해에 전 주를\n통하여 감자파종계획 59파\n센트를 실행하엿다. 특히 잘\n라가스, 까르막치 및 씨르다\n리야구역들에서는 33—35%를\n겨우 실행하엿던것이다. 그\n뿐만아니라 감자를 제때에\n질적으로 간호하지않엇던까닭\n에 감자파종지의 근 40여가\n가 죽어버리엿으며 매가의\n평균 수확은 35쩬뜨네르에\n불과하엿다."
+    },
+    {
+      "bbox": [
+        2630,
+        4107,
+        840,
+        974
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "결과에 지난해에 여느 구\n역을 물론하고 감자납부계획\n을 실행하지못하엿을뿐만 아\n니라 감자씨를 원만히 저장\n하지못한것이다.\n금년도에는 감자파종 계획\n을 절대 실행하기 위하여 위\n선 각 꼴호스들에서는 감자씨\n를 원만히 보장하는데 주목을\n돌리어야 할것이다. 아래에\n소개하는바, 감자 웃부우리를\n준비하는 방식은 부족되는 감\n자씨 보충에 있어서 큰 의\n의를 가진다."
+    },
+    {
+      "bbox": [
+        2650,
+        5081,
+        832,
+        924
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "body",
+      "marks": [],
+      "text": "감자 웃부우리를 심으는\n방식은 아까제미크 리쎈꼬가\n제의하엿는데,이 방식을 1941\n년도부터 국내에서 광범히\n실시한다.\n실제가 보이어주는바와\n같이 굵고 건전한 감자에서\n떼여낸 감자 웃부우리는 잔\n감자를 파종한것보다 수확고\n가 현저히 더 높은것이다.\n때문에 감자를 식료 혹은 사\n료로 리용할때에 반드시 감\n자 웃부우리를 버히여두는"
+    },
+    {
+      "bbox": [
+        3458,
+        2477,
+        822,
+        795
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "body",
+      "marks": [],
+      "text": "일을 실시하여야 할것이다.\n감자 웃부우리는 감자를\n싯지말고 버히여내여야 할\n것인데 웃부우리는 감자중량\n의 십분의 일이되어야 할것\n이다. 보통 감자에서 버히여\n내는 감자 웃부우리의 두껍\n이는 1싼찌메뜨르가 되여야\n한다. 그런데 주의할것은 병\n든 감자에서 웃부우리를 떼\n지말어야할 그것이다."
+    },
+    {
+      "bbox": [
+        3472,
+        3272,
+        830,
+        1174
+      ],
+      "damage": "Pale broken printing at 많 on line 8, especially the left side.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r38",
+      "kind": "body",
+      "marks": [],
+      "text": "떼여낸 웃부우리를 방안\n에 4—5일간 두어둘것인데\n이기간에 버히여낸 자리가 말\n라서 껍질이 앉는다. 그후 그\n것을 온도 1—3도가 되는 저장\n소에 간수하여야 할것이다.\n그러나 감자 웃부우리를\n단거번에 많이 버히여낼때에\n는 비록 2—3일간이라도 덥\n은 장소에 두어두지말어야\n할것이다. 이런 경우에는 반\n드시 감자 웃부우리를 직접\n저장소에 옮겨간후 5—10싼\n찌메뜨르 두껍이로 펴놓고 잦\n우 섞어놓으면서 5—10일간\n말리우여야 할것이다. 그후"
+    },
+    {
+      "bbox": [
+        3487,
+        4446,
+        831,
+        1390
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r39",
+      "kind": "body",
+      "marks": [],
+      "text": "마른 모래와 흙을 섞어서\n30—40싼찌메뜨르 두껍이로\n두어야 할것이다. 감자 저장\n소에는 습기가 없어야할것이\n며 온도는 1—3도가 되여야\n할것이다.\n감자 웃부우리를 심으기\n전 두주일전에 온도 12—16\n도되는 밝은 방에 습기있는\n모래나 흙을 펴고 2—5싼찌\n메뜨르 두껍이로 펴서 싹을\n내우여야 할것이다. 10—12일\n후이면 감자 웃부우리에는 새\n파란 싹이 돋아난다. 한겍\n따르에 평균 감자 웃부우리\n45—50천개식 심은다. 한북게\n웃부우리 하나식 깊이 6—8\n싼찌메뜨르가 되게 심을것\n이다."
+    },
+    {
+      "bbox": [
+        3625,
+        5836,
+        707,
+        155
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "byline",
+      "marks": [],
+      "text": "주농무국 농업기사\n마하노브, 김 크."
+    }
+  ],
+  "sha256": "922f9cb9f4d434e0d24f04531a3db028944fc51bc4b767294f7d51d314f15475",
+  "source": "lenin_kichi/1952/1952-02-22-03.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 4348
+}
