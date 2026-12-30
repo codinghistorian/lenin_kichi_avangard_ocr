@@ -1,0 +1,1 @@
+The two phone strings end in 84 and 89 with a semicolon separating the entries.

@@ -6224,6 +6224,25 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r41** The right edge of 베 on line 2 is faint and stippled.
 
 
+## Lenin Kichi · 1952-02-15 · file page 4
+
+**r06** Crowded strokes in the agency name on line 4 and broken ink in 침략자들은 on the bottom line.
+
+- [r06 · line 4 · ⟦통?⟧](../viewer/index.html#lenin_kichi-1952-02-15-4/r06/1) `국제련합기구 ⟦통?⟧신국에서 주`
+- [r06 · line 34 · ⟦번?⟧](../viewer/index.html#lenin_kichi-1952-02-15-4/r06/2) `한 전투가 끓어⟦번?⟧지엿다.`
+**r07** The middle zero after the point in 60.000 is missing most of its lower loop.
+
+- [r07 · line 28 · ⟦0?⟧](../viewer/index.html#lenin_kichi-1952-02-15-4/r07/1) `실한 장병이 60.0⟦0?⟧0명 이상이`
+**r09** Small scattered ink remnants to the right of 상다. on line 13.
+
+**r10** Faint outer stems along the right edge. Dark branching marks below 확 and 요구 and across the base of 든든히. A horizontal break obscures the block immediately before 름 near the foot.
+
+- [r10 · line 41 · ⟦즐?⟧](../viewer/index.html#lenin_kichi-1952-02-15-4/r10/1) `새 군대들과 무기가, 피 ⟦즐?⟧⟦벅?⟧`
+- [r10 · line 41 · ⟦벅?⟧](../viewer/index.html#lenin_kichi-1952-02-15-4/r10/2) `새 군대들과 무기가, 피 ⟦즐?⟧⟦벅?⟧`
+- [r10 · line 71 · ⟦셔?⟧](../viewer/index.html#lenin_kichi-1952-02-15-4/r10/3) `망에 이르게할수 있을⟦셔?⟧름`
+**r11** Small dark spur beyond the last block of the byline.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
