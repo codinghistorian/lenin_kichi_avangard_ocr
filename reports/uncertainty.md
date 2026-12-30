@@ -6243,6 +6243,28 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r11** Small dark spur beyond the last block of the byline.
 
 
+## Lenin Kichi · 1952-02-16 · file page 1
+
+**r02** The left edge intersects a small ink projection beside 레. White streaks run through the large brush strokes.
+
+**r13** The last four blocks of line 3 have merged interior strokes and a partly faded right edge.
+
+- [r13 · line 3 · ⟦심?⟧](../viewer/index.html#lenin_kichi-1952-02-16-1/r13/1) `독일 민주주의 공화국 대⟦심?⟧⟦역?⟧회`
+- [r13 · line 3 · ⟦역?⟧](../viewer/index.html#lenin_kichi-1952-02-16-1/r13/2) `독일 민주주의 공화국 대⟦심?⟧⟦역?⟧회`
+**r15** A dark patch touches 서 and 영 near the top left. Narrow streaks cross 중적으로 and the area around 80명, with another diagonal mark near 들의 at the foot.
+
+**r18** The penultimate syllable of the last name has merged horizontal strokes above the final ㄹ.
+
+- [r18 · line 9 · ⟦술?⟧](../viewer/index.html#lenin_kichi-1952-02-16-1/r18/1) `는 검열기사 시나⟦술?⟧린.`
+**r23** A broken top bar and flecks remain before 봄 on the opening line. One block after 당장 on line 8 is almost entirely white.
+
+- [r23 · line 1 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-16-1/r23/1) `⟦?⟧ 봄은 림박하엿다. 주내`
+- [r23 · line 8 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-16-1/r23/2) `는바, 꼴호스에는 당장⟦?⟧심어`
+**r24** Ink thins at the right ends of several lines around 400가 and 편성되엿, with broken strokes in 평.
+
+**r33** Some rightmost characters have patchy ink, especially around the lines ending in 사업과 and 상임위원회와.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

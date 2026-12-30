@@ -1,0 +1,509 @@
+{
+  "counts": {
+    "a": 32,
+    "b": 32,
+    "disputed": 18,
+    "final": 32,
+    "nontext": 1,
+    "paired": 32,
+    "tentative": 3,
+    "text": 32,
+    "unreadable": 2
+  },
+  "date": "1952-02-16",
+  "frame": 1,
+  "git_blob": "6d49894ea24c47fea012e9f2c4ee39bdeda7ee41",
+  "height": 6033,
+  "id": "lenin_kichi-1952-02-16-1",
+  "image": "reviewed/lenin_kichi-1952-02-16-1.png",
+  "image_sha256": "4176a6f5c31e3eb573cc852aa77efa5bf63dd3347c7dab1ba1aa4a6de16af432",
+  "page": 1,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        420,
+        40,
+        1020,
+        69
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계 쁘롤레따리들은 단합하라!"
+    },
+    {
+      "bbox": [
+        0,
+        132,
+        1470,
+        423
+      ],
+      "damage": "The left edge intersects a small ink projection beside 레. White streaks run through the large brush strokes.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌기치"
+    },
+    {
+      "bbox": [
+        290,
+        569,
+        945,
+        99
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "ЛЕНИН КИЧИ"
+    },
+    {
+      "bbox": [
+        1600,
+        35,
+        392,
+        71
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "발행 제 15년"
+    },
+    {
+      "bbox": [
+        1593,
+        160,
+        370,
+        452
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№34(1986)\n1952년\n이월 16 일\n토요일"
+    },
+    {
+      "bbox": [
+        55,
+        704,
+        889,
+        218
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "imprint",
+      "marks": [],
+      "text": "까작흐쓰딴 공산당(볼) 크슬오\n르다 주위원회 및 시위원회, 로\n력자 대의원 주쏘베트 기관지"
+    },
+    {
+      "bbox": [
+        1030,
+        704,
+        940,
+        217
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Орган Кзыл-Ординского обкома,\nгоркома КП(б)К и облсовета депутатов\nтрудящихся"
+    },
+    {
+      "bbox": [
+        47,
+        933,
+        406,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "header",
+      "marks": [],
+      "text": "15-й год издания"
+    },
+    {
+      "bbox": [
+        716,
+        939,
+        721,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r09",
+      "kind": "header",
+      "marks": [],
+      "text": "16 февраля 1952 г. суббота"
+    },
+    {
+      "bbox": [
+        1664,
+        939,
+        301,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "header",
+      "marks": [],
+      "text": "цена 20 коп."
+    },
+    {
+      "bbox": [
+        2718,
+        87,
+        858,
+        124
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "오 늘 호 에 는:"
+    },
+    {
+      "bbox": [
+        2124,
+        276,
+        1026,
+        449
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "파종준비가 더디다; „꼴호스\n싀“ 운동회 주회역 (제일면).\n아. 까이싸까노브——농업 근로\n자들의 사회주의 경쟁; 이브라여\n사하예브——벼재배업을 더욱 발전\n시키기 위하여 (제이면)."
+    },
+    {
+      "bbox": [
+        3180,
+        269,
+        1025,
+        443
+      ],
+      "damage": "The last four blocks of line 3 have merged interior strokes and a partly faded right edge.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦심?⟧",
+          "offset": 46
+        },
+        {
+          "mark": "⟦역?⟧",
+          "offset": 50
+        }
+      ],
+      "text": "칠리에서의 민족해방 운동의 승\n리를 위하여 (제삼—사면).\n독일 민주주의 공화국 대⟦심?⟧⟦역?⟧회\n에서; 조선 인민군 총사령부 보도:\n미국 비행기들이 평화적 조선주민\n들을 야만적으로 계속폭격(제사면)."
+    },
+    {
+      "bbox": [
+        98,
+        1080,
+        1442,
+        320
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "영농-축산술 강습소 학과의\n질 을 높 이 라"
+    },
+    {
+      "bbox": [
+        0,
+        1471,
+        859,
+        4520
+      ],
+      "damage": "A dark patch touches 서 and 영 near the top left. Narrow streaks cross 중적으로 and the area around 80명, with another diagonal mark near 들의 at the foot.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [],
+      "text": "주내、 꼴호스들에서는 벌\n서 사개월채 꼴호스원들의\n영농—축산술 강습이 진행된\n다. 지금 수천명의 남녀 꼴\n호스원들은 농작업과 축산업\n의 기본 지식을 배호고있다.\n대중적 꼴호스원 인재양\n성 문제는 농업발전의 현계단\n에 있어 가장 적절한 문제\n로 나서고 있다. 사회주의적\n농업은 해마다 점점 더 과학\n적 궤도에루 넘어가며 또한\n그의 기술적 장비는 해마다\n높아간다. 이러한 조건하에서\n선진농학과 기술을 상당히\n소유한 꼴호스원 인재를 대\n중적으로 양성하지않고는 꼴\n호스 생산을 앞으로 더 급\n속히 발전시킬수 없다.\n그런데 주내、 일부 구역\n농업부들은 꼴호스원들의 영\n농—축산술 강습에 심중한 주\n목을 돌리지않기때문에 청강생\n들을 계획대로 모집하지못하\n엿으며 강습을 정상적으로 진\n행하지못하며 강습생들의 출\n근률이 대단 낮다.\n실례를 들면 잘라가스구\n역에서는 제일학년 영농술반\n에 청강생 150명을 모집할\n대신에 겨우 45명을 모집한\n우중 강습에 출석하는 청강생\n수는 22—23명에 불과하며 축\n산술반에 꼴호스원 130명을\n모집하엿는데, 그중에서 70—\n80명 미만이 강습에 출석\n한다.\n동구역 깔리닌 꼴호스에\n는 지난해 십월말에 축산술\n반이 조직되엿는데, 구역농업\n부는 축산술 강습교원으로\n축산기수 최 미하일 및 김천\n금 동무들을 지정하엿다. 그\n러나 그들은 벌서 넉달채 강\n습에서 한시간도 가르치지않\n엿다. 그렇지만 구역농업부와\n꼴호스 집행부는 이에 있어\n하등의 대책도 취하지않고\n있다.\n꼴호스원들의 학과의 질\n을 높이기 위하여 구역농업\n부, 특히 구역농업부내 농학\n선전 그루빠는 강습생들에게\n교과서 및 기타 학용품들을\n충분히 보장하며 강습소 교원\n들의 쎄미나르를 적어도 일\n개월에 일차식 소집하며 또한\n교원들에게 일상적 방조를\n주어야 할것이다."
+    },
+    {
+      "bbox": [
+        860,
+        1477,
+        850,
+        4498
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "그런데 까르막치구역 서\n점 창고에는 지금 수다한 강\n습용 교과서들이 적치되어있\n다 그러나 구역농업부는 구\n역내 꼴호스들에서 강습용 교\n과서가 부족되여 적지않은\n란관을 당하고있음에도 불구\n하고 강습생들에게 교과서를\n보장함에 무관심하고 있다.\n강습소 학과강령에 의하\n여 영농술반에서는 매주일에\n한번식 8시간, 축산술반에서\n는 매주일에 두번 4시간식\n의 과정을 초리어야 할것이\n다. 그런데 꼴호스들에서는\n이 규정을 준수치않고 흔히\n는 저녁 8시나 9시에 공부를\n시작하여 2—3시간후에 공부\n를 끝내는 사실이 적지않다.\n그뿐만 아니라 강습소 강\n령에 의하여 강습시간의 반\n부는 실습에 리용하여야 할\n것이다. 그러나 지금 다수\n꼴호스들에서는 리론적 시간\n만 초리고 실습시간은 전혀\n초리지않는 사실이 있다.\n지금 주내 꼴호스들에서\n는 춘기파종 준비와 가축분\n만 깜빠니야 준비사업이 광\n범히 전개된다. 아직까지도\n주내에서 아주 불만족하게\n리용하는 립상비료를 맨드는\n일, 종자선택, 종곡을 싹내우\n는 일등을 성과있게 실습할\n수있으며 또한 실습시간이\n지난후 그들을 직접 이 작업\n에 배속시킬수 있는것이다.\n축산술 강습에서는 유축들을\n받어 사양하는일, 젖짜는일\n및 기타등 작업을 성과있게\n실습할수 있는것이다.\n꼴호스 집행부는 농작\n브리가다, 축산페르마 및 기\n타 어떠한 꼴호스 생산부문\n을 물론하고 농학의 기본지식\n이 없이는 그것을 성과적으\n로 지도할수없다는것을 잘 알\n어야할것이다\n주내 꼴호스들에서 삼월\n25일에가서 강습이 끝나게되며\n사월 1일부터는 시험이 시작\n될것이다. 농업기관과 꼴호스\n집행부는 남아지 기간내 영\n농—축산술 강습 학과 강령을\n성과있게 완수하며 전체 청강\n생들로 하여금 최우등 및 우\n등 성적으로 시험을 초리도\n록할 제반 방책을 취하여야\n할것이다."
+    },
+    {
+      "bbox": [
+        1768,
+        2398,
+        708,
+        661
+      ],
+      "damage": "The penultimate syllable of the last name has merged horizontal strokes above the final ㄹ.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "caption",
+      "marks": [
+        {
+          "mark": "⟦술?⟧",
+          "offset": 115
+        }
+      ],
+      "text": "우스베크 공화국.\n부하라주 제2호 기수두완\n엠떼쓰 꼴렉찌브는 뜨락\n또르와 련접농기의 수선\n을 분업방식으로 행한다.\n그림에는 : 우수한 뜨락\n또리쓰트 공청동맹원 싸\n파로브 (오른쪽), 왼쪽에\n는 검열기사 시나⟦술?⟧린."
+    },
+    {
+      "bbox": [
+        1838,
+        3115,
+        552,
+        98
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "headline",
+      "marks": [],
+      "text": "운전수들의 경쟁"
+    },
+    {
+      "bbox": [
+        1720,
+        3228,
+        820,
+        876
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "크슬오르다 제방건축소내\n자동차 빠르크 일꾼들은 자\n동차를 잘 간호하며 도유와\n연료를 절약하며 년간운반\n계획의 기한전 실행을 위한\n사회주의 경쟁을 전개한다.\n경쟁자들중 자동차 운전\n수 한국손은 38천 낄로메뜨\n르를 운행하엿다. 그는 자동\n차를 수선하지않고 70천 낄\n로메뜨르가량 운행할 새 의\n무를 자담하엿다."
+    },
+    {
+      "bbox": [
+        2053,
+        4107,
+        375,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r21",
+      "kind": "byline",
+      "marks": [],
+      "text": "—이와노브—"
+    },
+    {
+      "bbox": [
+        2970,
+        1074,
+        880,
+        96
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "농 사 준 비 가 더 디 다"
+    },
+    {
+      "bbox": [
+        2555,
+        1232,
+        827,
+        1673
+      ],
+      "damage": "A broken top bar and flecks remain before 봄 on the opening line. One block after 당장 on line 8 is almost entirely white.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 0
+        },
+        {
+          "mark": "⟦?⟧",
+          "offset": 109
+        }
+      ],
+      "text": "⟦?⟧ 봄은 림박하엿다. 주내\n남부 구역들에서는 갓가운\n시일내에 춘기파종에 착수하\n게될것이다.\n그러나 야녀꾸르간구역\n„붉은 별“ 꼴호스는 파종준비\n를 대단히 지연시킨다. 보\n는바, 꼴호스에는 당장⟦?⟧심어\n야할 채밀종곡 80쩬뜨네르,\n보리씨 13쩬뜨네르, 귀밀씨\n20쩬뜨네르가 부족된다. 뿐만\n아니라 지방비료 한수레도\n밭에 재운하지않엇다. 그러\n나 꼴호스 지도자들은 긴급\n대책을 취하지않는다.\n꼴호스는 지난해에 관개\n망을 완전히 설비하지않엇던\n까닭에 관개수가 부족되여\n농작업에서 큰 손해를 당하엿\n던것이다. 이럼에도 불구하고\n꼴호스는 금년도에도 관개망\n시설에 등한하다. 금년에 수"
+    },
+    {
+      "bbox": [
+        3392,
+        1230,
+        838,
+        1569
+      ],
+      "damage": "Ink thins at the right ends of several lines around 400가 and 편성되엿, with broken strokes in 평.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "선할 관개망의 장은 30낄로\n메뜨르이며 그의 로력용적은\n30천립방메뜨르인데 아직 그\n에 착수하지 않엇다.\n금년에 이 꼴호스는 처\n녀지 400가를 개간할 계획인\n데 아직 한평방메뜨르의 지\n단도 서리하지 않엇다. 전\n원 브리가다들은 편성되엿\n으나 아직까지도 그들에게\n지단, 농구, 역축들을 배속하\n지않엇다.\n꼴호스 집행부는 지난해\n의 오류를 경륜삼아 꼴호스\n원들의 로력을 동원하여 관\n개망 수선에 시급히 착수하\n며 처녀지를 개간함에 힘쓰\n며 부족되는 종곡을 시급히\n보충함으로써 제때에 파종에\n착수할것이다."
+    },
+    {
+      "bbox": [
+        3730,
+        2816,
+        378,
+        78
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r25",
+      "kind": "byline",
+      "marks": [],
+      "text": "—본사기자—"
+    },
+    {
+      "bbox": [
+        2875,
+        3055,
+        1001,
+        105
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "headline",
+      "marks": [],
+      "text": "파 종 준 비 에 주 력 한 다"
+    },
+    {
+      "bbox": [
+        2566,
+        3204,
+        824,
+        975
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "쩨렌우샤크구역 „광동꼼\n무나“ 꼴호스원들은 까사흐\n쓰딴 볼셰위크 공산당 제V\n차 대회의 결정을 토의하고\n금년도에 전 파종지면의 수\n확고를 지난해보다 한배반을\n더 높일 의무를 자담하엿다.\n꼴호스원들은 자기의 사\n회주의적 의무를 실제사업\n으로써 확보한다. 이들은 채\n밀종자 200쩬뜨네르, 벼종자\n450쩬뜨네르를 세정하여 파\n종조건에 합격시키엿으며 말"
+    },
+    {
+      "bbox": [
+        3420,
+        3204,
+        834,
+        867
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "가닥이 12채, 걸기 24개,\n수레 17채를 수선하엿다.\n전체 역축을 다 휴식시키며\n또한 잘 사양한다.\n토양의 비옥성 제고에\n심중한 주목을 돌리는바,\n전 파종지단의 50%이상에 광\n물비료와 지방비료를 내기로\n한다. 지금 수레 12채가\n꼴호스 전원에 비료를 운반\n한다."
+    },
+    {
+      "bbox": [
+        3683,
+        4086,
+        433,
+        81
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "byline",
+      "marks": [],
+      "text": "—아흐메또브—"
+    },
+    {
+      "bbox": [
+        2190,
+        4277,
+        1657,
+        193
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "headline",
+      "marks": [],
+      "text": "„꼴호스싀“ 의용 운동회 주회의"
+    },
+    {
+      "bbox": [
+        1735,
+        4520,
+        828,
+        1449
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r31",
+      "kind": "body",
+      "marks": [],
+      "text": "금월 14일에 주쏘베트 회\n의실에서 „꼴호스싀“ 의용\n운동회 제일차 쁠레눔이 진\n행되엿는데 그에는 당, 쏘베\n트, 문화기관 지도자들이 참\n석하엿다. 쁠레눔에서는, „꼴\n호스싀“ 의용운동회 주 조직\n뷰로 부회장 도쓰마하노와\n동무가 조직뷰로의 사업총결\n에 대하여 보고하엿다.\n보고자는 „꼴호스싀“ 의\n용운동회 조직사업에 대하여\n말하면서 주내 구역들에서의\n„꼴호스싀“ 의용운동회 구역\n꼰페렌찌야들이 끝낫다고 하엿\n다. 그는, 현재 주내에는 82\n개의 „꼴호스싀“ 운동회가 조\n직되엿는데, 그에는 82개의\n꼴호스와 3700명의 개인 꼴호\n스원들이 가입하엿다고 하면"
+    },
+    {
+      "bbox": [
+        2583,
+        4518,
+        829,
+        1447
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "서 특히 아랄, 카살리구역내\n일부 „꼴호스싀“ 운동회와 치\n일리구역 „선봉“꼴호스내 „꼴\n호스싀“ 운동회의 사업을 찬\n성하엿다.\n그러나 이 반면에 주내\n에서 „꼴호스싀“ 운동회들의\n조직상 심중한 결점들이 있\n음을 보고자는 지적하엿다.\n그는, 주내에서 아직 25개소\n의 꼴호스들이 „꼴호스싀“운\n동회에 가입치 않엇으며 또\n한 그에 이미 가입한 수다\n한 꼴호스들과 개인 꼴호스원\n들이 입회금과 월연금 납부\n에 매우등한함을 지적하면서\n이제 앞으로 „꼴호스싀“ 의\n용운동회를 조직, 공고히함에\n있어 당, 공청동맹 단체들의\n지도가 더욱더 높이어야 할"
+    },
+    {
+      "bbox": [
+        3425,
+        4515,
+        839,
+        1445
+      ],
+      "damage": "Some rightmost characters have patchy ink, especially around the lines ending in 사업과 and 상임위원회와.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r33",
+      "kind": "body",
+      "marks": [],
+      "text": "것을 말하엿다.\n여러 사람들이 토론하엿\n는데, 그들은 „꼴호스싀“ 의용\n운동회에 대한 꼴호스들의\n후원과 지방당, 공청동맹 단\n체들의 실무적 지도가 약하\n며 꼴호스 청년들 속에서\n의 „꼴호스싀“ 의용운동회 역\n의에 대한 군중해석 사업과\n꼴호스 운동선수들의 양성사\n업이 거이 전무 없으며 더욱\n히 주 및 구역 체육, 운동\n위원회들의 방조가 아직 불\n만족하다고 하엿다.\n쁠레눔에서는 9명을 성원\n으로한 „꼴호스싀“ 의용운동\n회 주쏘베트 상임위원회와\n또는 „꼴호스싀“ 의용 운동회\n공화국 쏘베트 위원 5명을\n선거하엿다."
+    }
+  ],
+  "sha256": "91bd82b6654ce7f10f10a0136684741598b62326b4fcc9e83d114f90b4ab691b",
+  "source": "lenin_kichi/1952/1952-02-16-01.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 4287
+}

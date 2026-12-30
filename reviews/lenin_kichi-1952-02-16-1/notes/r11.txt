@@ -1,0 +1,1 @@
+Each of the five blocks has nearly a full block of white space after it except 는 beside the colon.
