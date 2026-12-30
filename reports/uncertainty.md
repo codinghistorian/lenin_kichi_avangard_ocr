@@ -6211,6 +6211,19 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r36** The final stop after САИР is reduced to a tiny fleck.
 
 
+## Lenin Kichi · 1952-02-15 · file page 1
+
+**r13** Pale broken strokes at the right of the contents column, especially 경험, the closing parenthesis on line 2 and 래두. The second dash before 조선 is interrupted.
+
+**r15** Thin diagonal marks enter from the left at 파종지면 and 브리가지르. Ink joins the lower and right strokes before 의를 and 득함에.
+
+- [r15 · line 15 · ⟦역?⟧](../viewer/index.html#lenin_kichi-1952-02-15-1/r15/1) `한 ⟦역?⟧의를 부여한다.`
+- [r15 · line 44 · ⟦획?⟧](../viewer/index.html#lenin_kichi-1952-02-15-1/r15/2) `며 ⟦획?⟧득함에 열중한다.`
+**r23** Pitted outlines in the large 에게 at the right of the second line.
+
+**r41** The right edge of 베 on line 2 is faint and stippled.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

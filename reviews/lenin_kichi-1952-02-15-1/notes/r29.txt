@@ -1,0 +1,1 @@
+The two dateline blocks have a gap over half the width of 북, matching the spaced dateline in r19.

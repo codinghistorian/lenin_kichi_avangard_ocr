@@ -1,0 +1,631 @@
+{
+  "counts": {
+    "a": 42,
+    "b": 42,
+    "disputed": 15,
+    "final": 42,
+    "nontext": 0,
+    "paired": 42,
+    "tentative": 2,
+    "text": 42
+  },
+  "date": "1952-02-15",
+  "frame": 1,
+  "git_blob": "a396f13fc02158d56da9f23a8f1332c507723af8",
+  "height": 4548,
+  "id": "lenin_kichi-1952-02-15-1",
+  "image": "reviewed/lenin_kichi-1952-02-15-1.png",
+  "image_sha256": "7cfe08e18b8db2b6b0e8414b1f9b95545c34142bd1f15773128a41552ed86a88",
+  "page": 1,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        340,
+        46,
+        760,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "전세계 쁘롤레따리들은 단합하라 !"
+    },
+    {
+      "bbox": [
+        26,
+        112,
+        1104,
+        324
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌기치"
+    },
+    {
+      "bbox": [
+        242,
+        444,
+        709,
+        75
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "ЛЕНИН КИЧИ"
+    },
+    {
+      "bbox": [
+        1228,
+        46,
+        264,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "발행 제 15년"
+    },
+    {
+      "bbox": [
+        1223,
+        140,
+        274,
+        345
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "header",
+      "marks": [],
+      "text": "№33(1985)\n1952년\n이월 15 일\n금 요 일"
+    },
+    {
+      "bbox": [
+        68,
+        543,
+        663,
+        163
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "imprint",
+      "marks": [],
+      "text": "카자흐쓰딴 공산당(볼) 크슬오\n르다 주위원회 및 시위원회, 로\n력자 대의원 주쏘베트 기관지"
+    },
+    {
+      "bbox": [
+        800,
+        551,
+        706,
+        161
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r07",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Орган Кзыл-Ординского обкома,\nгоркома КП(б)К и облсовета депутатов\nтрудящихся"
+    },
+    {
+      "bbox": [
+        60,
+        715,
+        304,
+        38
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "imprint",
+      "marks": [],
+      "text": "15-й год издания"
+    },
+    {
+      "bbox": [
+        562,
+        722,
+        544,
+        42
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "imprint",
+      "marks": [],
+      "text": "15 февраля 1952 г.    пятница"
+    },
+    {
+      "bbox": [
+        1278,
+        730,
+        225,
+        37
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "imprint",
+      "marks": [],
+      "text": "цена 20 коп."
+    },
+    {
+      "bbox": [
+        2067,
+        99,
+        647,
+        95
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r11",
+      "kind": "headline",
+      "marks": [],
+      "text": "오 늘 호 에 는:"
+    },
+    {
+      "bbox": [
+        1618,
+        236,
+        772,
+        435
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "중화 인민공화국 중앙인민정부\n주석 마오 제둥 동무에게 ; 쏘련 대\n신의회 의장 이. 위. 쓰딸린 동무\n에게 ; 중화 인민공화국 정무원 총\n리 겸 외무상 주 엔라이 동무에게 ;\n쏘련 외무상 아. 야. 위신쓰끼 동\n무에게 (제일면).\n공청동맹 사업수준을 제고하라"
+    },
+    {
+      "bbox": [
+        2410,
+        233,
+        774,
+        438
+      ],
+      "damage": "Pale broken strokes at the right of the contents column, especially 경험, the closing parenthesis on line 2 and 래두. The second dash before 조선 is interrupted.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "(제이면) ; 농업 혁신자들의 경험을\n능숙하게 전파하라 (제이—삼면).\n남——과거실책을 거울삼아 래두\n사업을 바로잡자 ; 조선 인민군 총사\n령부의 보도 (제삼면).\n이. 크랍초브——조선 정세에 대\n하여 (제사면)."
+    },
+    {
+      "bbox": [
+        180,
+        829,
+        965,
+        212
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "headline",
+      "marks": [],
+      "text": "공예작물의 금후 향상을\n위 하 여"
+    },
+    {
+      "bbox": [
+        17,
+        1063,
+        633,
+        3462
+      ],
+      "damage": "Thin diagonal marks enter from the left at 파종지면 and 브리가지르. Ink joins the lower and right strokes before 의를 and 득함에.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r15",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦역?⟧",
+          "offset": 197
+        },
+        {
+          "mark": "⟦획?⟧",
+          "offset": 613
+        }
+      ],
+      "text": "당과 정부의 일상적 현\n념하에서 우리 사회주의적\n농업은 전쟁후 년도들간에\n새 성과를 달성하엿다. 농업\n의 기계화 수준이 제고되엿고\n로동생산능률이 향상되엿으\n며 수확고가 현저히 증가되\n엿다.\n그런데 농작업에서 공예\n작물은 중요한 농작물이다.\n그는 우리 인민경제에 가장\n필요되는 공업원료중 하나인\n것이다. 까닭에 당과 정부는\n국내 공예작물 발전에 심원\n한 ⟦역?⟧의를 부여한다.\n근년에 와서 공예작물\n파종지면이 확장되엿고 수확\n고가 향상되엿다. 면화만하\n더라도 우리 나라는 면화재\n배업에 유명한 인도, 빠끼쓰\n딴 및 애급등 삼개 국가에\n서 총히 생산하는것보다 더\n생산한다.\n본주에 있어 중요 공예\n작물은 께ㄴ드르와 면화이\n다. 이 작물들은 본주 꼴호\n스들에서 처음 경작하는 새\n작물이오 또 꼴호스와 국가\n에 거대한 리익을 줄 필요한\n작물이다.\n본주 선진 꼴호스원들은\n께ㄴ드르 재배업에서 벌서\n첫 결과를 얻엇다. 쩨렌우샤\n크구역 „광동 꼼무나“ 꼴호스\n의 께ㄴ드르 재배 브리가다\n브리가지르 박용석, 잘라가\n스구역 깔리닌 꼴호스의 께ㄴ\n드르 재배 브리가다 브리가\n지르 리정학, 까르막치구역\n„제삼 인떼르나치오날“ 꼴호\n스 회장 채정학등 동무들은\n벌서 새 작물재배경험을 얻\n엇고 지금 영농술을 연구하\n며 ⟦획?⟧득함에 열중한다.\n그렇지만 주내 일부 꼴\n호스들은 께ㄴ드르 재배업을\n과소평가하고 그에 상당한\n주목을 돌리지아니한다. 씨\n르다리야구역 쓰딸린 꼴호스\n와 쩨렌우샤크구역 까가노\n위츠 꼴호스들은 작년에 고\n정적 께ㄴ드르재배 브리가\n다를 조직하지아니하엿으며\n께ㄴ드르를 제때네 간호하\n지아니하엿고 시비하지 아니\n하엿으며 때맞후어 관개하지\n아니하엿던 결과에 께ㄴ드\n르 종묘 절반이상이 죽어없\n어지엿다.\n금년에 본주 북부구역\n꼴호스들은 께ㄴ드르 재배\n장 2500가와 종묘장 30가를\n경작하게된다. 이것은 중대한\n국가적 일이다. 과업은 께ㄴ"
+    },
+    {
+      "bbox": [
+        665,
+        1066,
+        627,
+        3448
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "드르의 영농술을 완전히 소\n유하며 재배계획을 반드시\n실행하며 종묘장과 재배장\n간호를 개선할 그것이다.\n금년에 야늬—꾸르간구\n역과 치일리구역내 11개 꼴\n호스에서 면화 700겍따르\n를 경작할것이며 적어도 매\n가 평균 10쩬뜨네르식 수확\n해야할것이다. 그런데 여러\n꼴호스들에서 면화파종 준비\n는 여전히 지연된다.\n치일리구역 „선봉“꼴호스\n는 면화 70가를 경작하게 된\n다. 그런데 꼴호스는 아직까\n지 비료를 원만히 장만하지\n아니하엿고 파종지단을 준비\n하지못하엿다.\n공예작물은 로력을 가장\n많이 요구하는 작물이다. 이\n에 있어 엠떼쓰가 결정적\n역할을 리행해야 할것이다.\n밭가리, 판을 고루는 일, 이\n랑 짓는일, 기타 관개시설\n등 힘든 작업은 거이 엠떼\n쓰에 부담되엿다.\n본주 엠떼쓰들은 이 작\n업을 제때에 또 질적으로\n수행할 원만한 가능을 가지\n엿다. 그것은 위선 본주 엠\n떼쓰들이 금년에 수다한 새\n뜨락또르들과 토양처리기들을\n받앗으므로 기술적 토대가\n더욱 공고하여진 까닭이다.\n과업은 우리 엠떼쓰 지\n렉또르들이 일을 알고 능숙\n하게 지도할줄 아는 거기에\n있다.\n그런데 일부 꼴호스 지\n도자들은 새 작물에 대하여\n동요하는 경향을 가지고 있\n다. 혹자는, 경험없는 작물,\n로력이 많이 요구되는 이\n새 작물이 필경 좋은 결과를\n가져오지못하리라고 생각한\n다. 이것은 전혀 옳지못한\n망상인것이다. 쏘베트 선진과\n학의 성취, 수백 수천명 선\n진자들의 경험은 국내 공예\n작물 재배업에서 훌륭한 성\n과를 보장하엿다. „광동 꼼\n무나“ 꼴호스의 꼴호스원들\n은 량년간 얻은 경험에 근\n거하여 벌서 새 작물에 대\n하여 든든한 신념을 가지엇\n고 장래 전망을 보고 있다.\n주내 근로자들은 쏘베트\n농학의 성취와 선진자들의\n경험을 실생활에 적용하며\n사회주의 경쟁을 광범히 전\n개하는 기초우에서 공예작\n물 재배업상 새 성과를 달성\n하기 위하여 줄기차게 로력\n하며 굳세게 투쟁해야할것\n이다."
+    },
+    {
+      "bbox": [
+        2800,
+        846,
+        146,
+        69
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "header",
+      "marks": [],
+      "text": "전 보"
+    },
+    {
+      "bbox": [
+        1493,
+        930,
+        1505,
+        217
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "headline",
+      "marks": [],
+      "text": "중화 인민공화국 중앙 인민정부 주석\n마오 제둥 동무에게"
+    },
+    {
+      "bbox": [
+        2607,
+        1160,
+        175,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r19",
+      "kind": "dateline",
+      "marks": [],
+      "text": "북 경."
+    },
+    {
+      "bbox": [
+        1342,
+        1233,
+        866,
+        172
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "주석 동무, 친선, 동맹 및 호상원조\n에 대한 쏘—중 조약체결 이주년을\n당하여, 각국 평화사업의 리익을 위"
+    },
+    {
+      "bbox": [
+        2281,
+        1228,
+        867,
+        172
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "한 중화 인민공화국과 쏘련간의 동맹 및\n합작의 거익 공고에 대한 나의 심절한\n축하와 지망을 들이나이다."
+    },
+    {
+      "bbox": [
+        2467,
+        1405,
+        281,
+        65
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "byline",
+      "marks": [],
+      "text": "이. 쓰딸린"
+    },
+    {
+      "bbox": [
+        1602,
+        1549,
+        1278,
+        206
+      ],
+      "damage": "Pitted outlines in the large 에게 at the right of the second line.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "headline",
+      "marks": [],
+      "text": "쏘련 대신의회 의장\n이. 위. 쓰딸린 동무에게"
+    },
+    {
+      "bbox": [
+        1335,
+        1777,
+        874,
+        564
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "중화 인민공화국과 쏘련간의 친선,\n동맹 및 호상원조에 대한 조약서명 이\n주년을 당하여, 위대한 쏘베트 인민, 쏘\n베트 정부 또는 친히 당신에게 중화 인\n민공화국과 중국 인민의 명의로 심절한\n감사와 열렬한 축하를 드립니다.\n중화 인민공화국과 쏘련간 친선, 동\n맹 및 호상원조 조약과 또는 그 조약에\n관련된 협정들의 정신하에서 쏘베트 정\n부와 쏘베트 인민은 중국 정부와 중국\n인민에게 열정적이며 사욕없는 원조를 준"
+    },
+    {
+      "bbox": [
+        2280,
+        1776,
+        873,
+        560
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "데 대하여, 새 중국의 복구, 인민경제\n발전 및 국가 공고에 다대한 방조를 주\n엇음에 대하여 우리는 감사를 드립니다.\n우리는 날로 든든하여지는 중—쏘\n인민들의 위대한 친선을 환영합니다. 중\n—쏘간 유력한 동맹은 제국주의 침략\n을 대치하는 투쟁에서, 원동에서의 평화\n와 안전을 위한 확고한 담보로 되여있\n으며 또는 전세계 평화위업 옹호에서 승\n리의 담보로 되는것입니다."
+    },
+    {
+      "bbox": [
+        1700,
+        2341,
+        1274,
+        68
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "byline",
+      "marks": [],
+      "text": "중화 인민공화국 인민중앙정부 주석 마오 제둥"
+    },
+    {
+      "bbox": [
+        1482,
+        2410,
+        654,
+        62
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "dateline",
+      "marks": [],
+      "text": "1952년 이월 11일, 북경시."
+    },
+    {
+      "bbox": [
+        1667,
+        2545,
+        1192,
+        321
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r28",
+      "kind": "headline",
+      "marks": [],
+      "text": "중화 인민공화국 정무원 총리\n겸 외무상\n주 엔라이 동무에게"
+    },
+    {
+      "bbox": [
+        2740,
+        2869,
+        175,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "dateline",
+      "marks": [],
+      "text": "북 경."
+    },
+    {
+      "bbox": [
+        1350,
+        2946,
+        864,
+        139
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "전세계에서 평화와 민주주의 공고위\n업에서의 위대한 보감으로 되여있는 쏘"
+    },
+    {
+      "bbox": [
+        2285,
+        2930,
+        871,
+        146
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "body",
+      "marks": [],
+      "text": "—중 친선, 동맹 및 호상원조에 대한 조\n약체결 이주년을 당하여 당신을 열렬히\n축하합니다."
+    },
+    {
+      "bbox": [
+        2367,
+        3077,
+        341,
+        65
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r32",
+      "kind": "byline",
+      "marks": [],
+      "text": "아. 위신쓰끼"
+    },
+    {
+      "bbox": [
+        1665,
+        3242,
+        1148,
+        214
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "headline",
+      "marks": [],
+      "text": "쏘련 외무상\n아. 야. 위신쓰끼 동무에게"
+    },
+    {
+      "bbox": [
+        1353,
+        3471,
+        865,
+        197
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "중화 인민공화국과 쏘련간 친선, 동\n맹 및 호상원조에 대한 조약서명 이주\n년을 당하여, 제국주의를 대치하는 투쟁\n에서, 원동과 전세계 평화위업 옹호에"
+    },
+    {
+      "bbox": [
+        2292,
+        3474,
+        867,
+        186
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "서 중국과 쏘련간의 위대한 친선이 날로\n공고하여지기를 바라는 나의 심절한 축\n하와 지원을 들이나이다."
+    },
+    {
+      "bbox": [
+        1690,
+        3668,
+        1340,
+        137
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "byline",
+      "marks": [],
+      "text": "중화 인민공화국 중앙인민정부 정무원 총리 겸 외상\n주 엔라이"
+    },
+    {
+      "bbox": [
+        1450,
+        3816,
+        570,
+        64
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "dateline",
+      "marks": [],
+      "text": "1952년 이월 11일, 북경."
+    },
+    {
+      "bbox": [
+        1869,
+        3968,
+        676,
+        99
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r38",
+      "kind": "headline",
+      "marks": [],
+      "text": "영 화 상 영"
+    },
+    {
+      "bbox": [
+        1315,
+        4080,
+        615,
+        429
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r39",
+      "kind": "body",
+      "marks": [],
+      "text": "잘라가스 정거장 기계공장\n구락부에서 „유명한 사람들의\n생애“란 제재하에서 „아까제\n미크 이완 빠블로브“, „수꼽\n쓰끼“, „레르몬또브“, „꾸뚜\n소브“ 및 „따라쓰 셉첸꼬“등\n영화를 상영하엿다."
+    },
+    {
+      "bbox": [
+        1952,
+        4081,
+        613,
+        424
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r40",
+      "kind": "body",
+      "marks": [],
+      "text": "상기 영화들은 관중의\n큰 흥미를 끄은다.\n크슬오르다주내 영화극장\n및 구락부들에서는 쏘련 륙\n해군 창립 34주년을 경축하\n여 일정한 제재하에서 영화\n축전이 진행된다."
+    },
+    {
+      "bbox": [
+        2585,
+        4076,
+        612,
+        371
+      ],
+      "damage": "The right edge of 베 on line 2 is faint and stippled.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r41",
+      "kind": "body",
+      "marks": [],
+      "text": "시내 아만겔디 영화극장\n에서는 „대조국전에서 쏘베\n트 인민의 승리“란 제재하\n에서 영화축전이 진행된다.\n„세번채 타격“, „대전환“,\n„베를린의 함락“ 및 기타 영\n화들을 상영한다."
+    },
+    {
+      "bbox": [
+        2699,
+        4448,
+        460,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r42",
+      "kind": "byline",
+      "marks": [],
+      "text": "—르. 이브라기모브—"
+    }
+  ],
+  "sha256": "417a3d58931038c7ff6c445d43de7235e92ca9f7cdd767afcada5c2faa70cb88",
+  "source": "lenin_kichi/1952/1952-02-15-01.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3228
+}
