@@ -1,0 +1,567 @@
+{
+  "counts": {
+    "a": 37,
+    "b": 37,
+    "disputed": 11,
+    "final": 37,
+    "nontext": 0,
+    "paired": 37,
+    "tentative": 1,
+    "text": 37,
+    "unreadable": 1
+  },
+  "date": "1952-02-08",
+  "frame": 1,
+  "git_blob": "4d915d6e83a6752705509a89b10b0b5fb84ef0e7",
+  "height": 4572,
+  "id": "lenin_kichi-1952-02-08-2",
+  "image": "reviewed/lenin_kichi-1952-02-08-2.png",
+  "image_sha256": "d75e50f089b404e74a8c7fa132ac4d0ccc7a275c5e6d21b2fd27883381b1e852",
+  "page": 2,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        128,
+        58,
+        214,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 2 면"
+    },
+    {
+      "bbox": [
+        1138,
+        57,
+        230,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2015,
+        48,
+        255,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 28(1980)"
+    },
+    {
+      "bbox": [
+        2724,
+        35,
+        369,
+        56
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 이월 8일"
+    },
+    {
+      "bbox": [
+        90,
+        169,
+        1780,
+        101
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "1951년도 카스공화국 인민경제 계획실행총결"
+    },
+    {
+      "bbox": [
+        405,
+        276,
+        1142,
+        66
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r06",
+      "kind": "byline",
+      "marks": [],
+      "text": "카 스 공 화 국 통 계 국 보 도"
+    },
+    {
+      "bbox": [
+        36,
+        365,
+        612,
+        169
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "1951년도에 공업,농업 및\n상품류통 전개는 다음과 같\n은 재료로써 판정된다 :"
+    },
+    {
+      "bbox": [
+        288,
+        543,
+        58,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r08",
+      "kind": "headline",
+      "marks": [],
+      "text": "I."
+    },
+    {
+      "bbox": [
+        35,
+        605,
+        620,
+        1071
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "카스공화국 지역내에 있\n는 공업의 총생산고는 1950\n년도에 비하여 1951년도에는\n113%에 달하엿다.\n1951년도 공업의 총생산\n고 년간계획은 106,3%로 실\n행되엿다.\n1951년도에 석탄, 원유,\n벤신, 강철, 강철압연품,\n흐로미트 및 백동, 광석, 페\n르로흐롬, 수육, 마까론 및\n과자제품, 꼴바싸품, 연초,\n맥주, 술 및 주정품, 찐크칠\n한 그릇, 가구, 편직물 거ㅊ\n옷 및 편직물 내복등을 계획\n이상 현저히 더 생산하엿다.\n카스공화국 일부 대신성\n들과 기관들은 1951년도 총생\n산고 계획을 다음과 같이\n실행하엿다 :"
+    },
+    {
+      "bbox": [
+        57,
+        1660,
+        559,
+        710
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r10",
+      "kind": "table",
+      "marks": [],
+      "text": "년간계획\n실행 %\n건축재료 공업성 91\n림업성 41\n경공업성 106\n면화재배성 102\n어업성 98\n수육 및 우유공업성 106\n식료공업성 104\n지방산업성 109\n지방 연료 공업성 103\n카스 산업쏘베트 105\n카스 꼬뻬ㄴ쏘유스 112"
+    },
+    {
+      "bbox": [
+        40,
+        2352,
+        631,
+        1667
+      ],
+      "damage": "Two fine horizontal lines cross the join between 양복등 생산 and 계획을, touching the next line of type.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "총생산고 계획 실행 및\n초과실행과 함께 일부 대신성\n들과 기관들은 몇몇 종류의\n주요산품 생산계획을 현물상\n표현으로 보아 실행치못하\n엿다.\n례하면 카스공화국 경공\n업성은 유포찌, 왈렌까, 털만\n또와 털 쎄께트, 아동 털 외\n투, 녀복, 세루 양복등 생산\n계획을 실행하지 못하엿고,\n카스공화국 수육 및 우유공\n업성은 지방질 브린자 및 전\n유 산품계획, 카스공화국 식\n료공업성은 통조림, 식물성\n기름 청량음료수 생산계획,\n지방산업성은 연와, 석회, 쇠\n못, 침대, 가죽신발 및 털\n신발, 딴딴한 가죽 및 풍력\n발동기 생산계획, 카스 산업\n쏘베트는 연와, 석회, 설화\n석고, 쓸리, 수레, 양말제품,\n목면방사, 가죽신발, 부드럽\n고 또는 딴딴한 가죽 생산계\n획, 카스 꼬뻬ㄴ쏘유스는 딴\n딴한 가죽, 아동 가죽신발과\n털신발, 양말제품 생산계획,\n지방연료 공업성은 싹싸울\n준비 및 운반계획, 니탄 채\n굴 및 건조 계획들을 실행\n하지못하엿다."
+    },
+    {
+      "bbox": [
+        319,
+        4021,
+        77,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r12",
+      "kind": "headline",
+      "marks": [],
+      "text": "II."
+    },
+    {
+      "bbox": [
+        53,
+        4088,
+        615,
+        163
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "1951년도에 중요한 공업\n품의 생산은 다음과 같은 수\n자로 판정된다 :"
+    },
+    {
+      "bbox": [
+        100,
+        4242,
+        570,
+        235
+      ],
+      "damage": "Fragmented ink immediately to the right of 108 leaves the mark without a clear outline.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r14",
+      "kind": "table",
+      "marks": [
+        {
+          "mark": "⟦?⟧",
+          "offset": 28
+        }
+      ],
+      "text": "1950년도에 대한\n1951년도 팍센트\n석탄 108⟦?⟧\n원유 120"
+    },
+    {
+      "bbox": [
+        705,
+        361,
+        587,
+        3290
+      ],
+      "damage": "Two horizontal streaks cross the table at the break between 128 and 115.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "table",
+      "marks": [],
+      "text": "벤신 162\n강철 121\n강철 압연품 126\n정련한 연 125\n미정제 구리 106\n찐크 109\n유색 압연품 103\n구리 광석 127\n여러가지 금속을 함\n유한 광석 130\n백동 광석 111\n아연 정선광 116\n찐크 정선광 115\n흐롬철 105\n린소가루 158\n보라트 111\n류산 176\n과린산 석회 381\n유산염 58\n벽돌 132\n석회 105\n야금공업 설비품 101\n수레 136\n란로 및 경리용 주\n조품 131\n쇠 침대 160\n알류미니 그릇 52\n찐크칠한 그릇 175\n면화—섬유 142\n세탁한 털 92\n털 방사 109\n면화 방사 111\n모직물 113\n면직물 114\n편직물 거ㅊ옷 129\n편직물 내복 130\n양말제품 116\n딴딴한 가죽 115\n부드러운 가죽 127\n가죽신발 126\n털신발 118\n수육 122\n고기잡이 95\n꼴바싸 제품 130\n식물성 기름 123\n동물성 기름 98\n빵제품 100,6\n과자제품 128\n마까론 제품 115\n각종 통조림 96\n권연 111\n연초 136\n마호르까 87\n청량음료수 125\n위노 114\n술 및 주정제품 122\n불정선 주정 84\n차봉지 만드는일 116\n가루 117\n쌀 75\n채염 98\n빨래 비누 83"
+    },
+    {
+      "bbox": [
+        693,
+        3650,
+        611,
+        466
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "body",
+      "marks": [],
+      "text": "1950년도에 비하여 1951년\n도 생산이 퍽 장성되엿음\n에도 불구하고 1951년도에\n벽돌, 석회, 수레, 란로 및\n경리용 주조품, 부드러운 가\n죽과 딴딴한 가죽, 가죽신\n발, 린소가루, 류산, 과린산\n석회, 청량음료수 생산계획등\n을 채 실행치못하엿다."
+    },
+    {
+      "bbox": [
+        939,
+        4113,
+        94,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "III."
+    },
+    {
+      "bbox": [
+        693,
+        4184,
+        613,
+        274
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r18",
+      "kind": "body",
+      "marks": [],
+      "text": "경공업성, 식료공업성,\n지방산업성, 지방연료 공업\n성, 수육 및 우유 공업성\n및 면화재배성 기업소들의\n다수는 공업품 원가 인하에"
+    },
+    {
+      "bbox": [
+        1300,
+        360,
+        615,
+        261
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "대한 1951년도 계획을 실행\n및 초과실행하엿다. 건축재\n료 공업성, 림업성에서는 원\n가인하 일년계획을 실행치못\n하엿다."
+    },
+    {
+      "bbox": [
+        1540,
+        621,
+        93,
+        59
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "headline",
+      "marks": [],
+      "text": "IV."
+    },
+    {
+      "bbox": [
+        1300,
+        689,
+        633,
+        2353
+      ],
+      "damage": "Parallel lines pass through the upper strokes of 꼴호스들은 추경 및 호.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [],
+      "text": "1951년도에 꼴호스와 쏩\n호스들은 공화국 농촌경리의\n거익 향상을 달성하엿다.\n공화국내에서 전체 작물\n파종지면이 1950년도에 비하\n여 10%가 확대되엿다.\n공예작물 파종지면이 퍽\n확대된중 특히 면화파종지면\n은 16%가 더 확대되엿다\n다년생 및 일년생초, 사\n료 괴근작물 및 씰로쓰 작\n물 파종지면은 34%가 확대\n되엿다.\n공화국내 꼴호스들은 춘\n파작물, 특히 채밀과 사초\n파종계획을 초과실행하엿다.\n추파작물 계획은 94%만 실\n행되엿다.\n농촌경리의 기술적 장비\n수준이 제고되며 기계—뜨락\n또르 빠르크의 생산능률 향\n상은 농촌경리 작업을 더욱\n기계화 시키엿다 공화국내\n엠떼쓰들은 1951년도에 뜨락\n또르로 전체 작업을 실행한\n것이 1950년도에 비하면 16%\n가 더 많은것이다. 꼴호스들\n에서 전체 밭가리가 거이\n기계화되엿고 파종의 약 사\n분의삼을 뜨락또르 파종기로\n진행하엿고 립곡작물 전체 지\n면의 87%를 꼼바인으로 추\n수하엿다.\n여러 엠떼쓰들에서 뜨락\n또르와 꼼바인 수선을 1950\n년도보다 더욱 성과있게 진\n행되엿다. 그렇지만 일부 뜨\n락또르 련접농기 수선속도\n는 그전해보다 낮은 수준에\n있다.\n꼴호스들에서 농구수선은\n지난해보다 더 더듸ㄴ 속도\n로 나간다.\n꼴호스들은 추경 및 호\n전림 식목 계획을 실행하지\n못하엿다."
+    },
+    {
+      "bbox": [
+        1584,
+        3048,
+        52,
+        54
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "V"
+    },
+    {
+      "bbox": [
+        1324,
+        3127,
+        614,
+        467
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "1951년간 산매 상품류통\n계획을 공화국적으로 98%를\n실행하엿는데 그중 상업망의\n산매류통에 있어 97%, 공동\n식사 류통에 있어 104%이\n엿다.\n상업계에서의 산매 상품\n류통 년간계획 실행은 다음\n과 같은 재료로 판명된다 :"
+    },
+    {
+      "bbox": [
+        1364,
+        3593,
+        550,
+        161
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "table",
+      "marks": [],
+      "text": "국가상업 98%\n공리조합 상업 99,6%\n그중 소비조합련합 99,2%"
+    },
+    {
+      "bbox": [
+        1326,
+        3751,
+        621,
+        701
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [],
+      "text": "쏘베트 정부와 전련맹\n볼셰위크 공산당 중앙위원\n회의 결정으로 1951년 삼월\n1일부터 식료품과 대중적 수\n요의 공업품 산매가격을 제\n4차, 새로 인하시킨 결과에\n로동자, 사무원 및 인쩰리겐\n치야들의 실제임금이 높아지\n엿으며 공업품 구매에 대한\n주민의 소비가 축소되엿다.\n1951년도에 꼴호스 시장\n들에서 판매한 농산물이 1950\n년도에 비하여 증가되엿다."
+    },
+    {
+      "bbox": [
+        904,
+        4459,
+        836,
+        70
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r26",
+      "kind": "byline",
+      "marks": [],
+      "text": "카스공화국 통계국에서"
+    },
+    {
+      "bbox": [
+        1947,
+        150,
+        1239,
+        218
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r27",
+      "kind": "headline",
+      "marks": [],
+      "text": "초이발싼 원수의 시체를 모신\n행상차는 울란—바또르에 도착"
+    },
+    {
+      "bbox": [
+        1938,
+        377,
+        630,
+        2201
+      ],
+      "damage": "Ink drops out across 차 in 기차를 near the left column rule break.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦씨?⟧",
+          "offset": 245
+        }
+      ],
+      "text": "(울란—바또르, 이월 5일\n발 따쓰통신). 울란—바또르\n로력자들은 몽고인민의 위대\n한 아들 초이발싼 원수의 관\n곽을 영봉하엿다. 이른 아츰\n부터 시민 몇백천명이 상례\n기들과 초이발싼의 초상을\n들고 철도역 앞 광장과 그에\n인접한 거리들에 모이엿다.\n몽고 인민혁명당 중앙위\n원회 정치뷰로 위원들인 부\n마쩬제, 담바, 정부 각원들,\n대인민 후랄의 상임위원회 위\n원들, 대인민 후랄 대의원들,\n쏘베트 대사관 대표들, 중화\n인민공화국 특명전권대사 ⟦씨?⟧\n야—싸이, 조선 민주주의 인\n민공화국 특명전권대사 김영\n진, 중국 및 조선대사관 직\n원들은 기차를 영접하려고 역\n두에 모이엿다.\n아츰 9시에 기차는 천천\n히 정거장으로 드러온다. 추\n도곡이 울린다. 위장병은 군\n식경례를 드린다. 상례 기폭\n을 숙인다.\n몽고 인민혁명당 중앙위\n원회 비서장 쩨젠발을 수위\n로한 몽고 정부대표단 (초이\n발싼 원수의 시체를 영접 및\n안내하기 위하여 떠나간) 단\n원들, 쏘베트 정부 대표단 단\n원들인 므. 쁘. 싸라쏘브,\n쓰. 므. 부죠ㄴ늬 원수, 쁘.\n이. 레오노브, 드. 쁘. 꼬렘\n삘논, 유. 크. 쁘리호도브,\n몽고 인민공화국 주재 특명\n전권대사 그. 이. 이완니꼬브\n등 동무들은 기차에서 나와\n서 초이발싼 원수의 관곽이\n있는 차량으로 향한다."
+    },
+    {
+      "bbox": [
+        2576,
+        368,
+        634,
+        2202
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r29",
+      "kind": "body",
+      "marks": [],
+      "text": "모쓰크와에서와 행차 도\n정에서 초이발싼 관곽에 놓\n은 무수한 화환들을 차량에\n서 내여온다. 몽고 인민혁명\n당 중앙위원회 정치뷰로 위\n원인 부마쩬제, 담바 및 기\n타 또는 쏘베트 정부대표단\n단원들은 초이발싼 원수의\n관곽을 조심스레 드러내다\n가 행상자동차에 모신다. 상\n례 기빨이 숙어진다. 위\n장병은 군식 경례를 드\n린다.\n추도행렬은 서서히 철도\n관구 중앙거리를 통하여 시가\n큰 거리로부터 쑤헤—바또르\n광장을 지나서 몽고 인민공\n화국 정부실루 향한다. 몽고\n인민혁명당 중앙위원회 정치\n뷰로 위원들과 쏘베트 대표\n단 단원들은 초이발싼 원수\n의 시체를 모신 관곽을 정부\n실내 대회실에 드려놓는다.\n관곽을 높은 각대에 올려놓\n앗다. 상례식으로 장식한 대\n회실루 무수한 화환을 드려\n간다.\n정부실 앞에는 수부주민\n몇천명이 집중하엿다. 애통\n의 침묵에 잠긴 그들은, 초\n이발싼 원수가 몽고 인민의\n복리를 위하여 굳세게 노력\n하던 그 정부실곁에 모혀\n섯다.\n행상렬차가 쑤헤—바또\n르시로부터 수부에 이르는\n도정에서 수다한 인민대중은\n초이발싼 원수를 영별하려고\n정거장마다 모히엿섯다. 큰\n정거장들에서는 추도회가 열\n리엿고 초이발싼 관곽에 화\n환들을 올려놓앗다."
+    },
+    {
+      "bbox": [
+        2218,
+        2614,
+        716,
+        102
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r30",
+      "kind": "headline",
+      "marks": [],
+      "text": "새 학교에서 개학"
+    },
+    {
+      "bbox": [
+        1953,
+        2721,
+        622,
+        755
+      ],
+      "damage": "Two thin streaks run through the counts and room names on line 4.",
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "body",
+      "marks": [],
+      "text": "크슬—오르다시 서북 정\n외에 이층집—학교를 새로\n건축하엿다. 신축된 학교에는\n8개의 강실, 6개의 부속실들\n이 있다.\n정월 28일에 새학교 락\n성식이 진행되엿다. 이에서\n시학무부 부장 크리크바예브\n동무가 연설하엿는바 그는,\n학생들이 공부와 사회사업\n에서 량호한 성과를 달성할\n것을 축원하엿다.\n버금으로 새 학교 총장\n움베또브, 학감 바진쓰끼 동\n무들이 출연하엿는바 학교"
+    },
+    {
+      "bbox": [
+        2591,
+        2721,
+        648,
+        699
+      ],
+      "damage": "The same two streaks cut through 다음으로 시 당위원회 선동.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [],
+      "text": "교원 꼴렉찌브에 부담된 중\n대한 책임적 과업을 성과있\n게 실행할것을 맹약하엿다.\n다음으로 시 당위원회 선동\n—선전부장 세블다쏘와 동무\n가 아동들에게 열열한 축하\n를 드리엿다.\n이날에 500명 아동들은\n신축된 강실에서 첫 공부를\n시작하엿다.\n이것은 아동들의 교양에\n대한 당과 정부 현념의 일\n대 표현이다."
+    },
+    {
+      "bbox": [
+        2866,
+        3419,
+        259,
+        57
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "byline",
+      "marks": [],
+      "text": "—리 와짐—"
+    },
+    {
+      "bbox": [
+        2202,
+        3507,
+        738,
+        69
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "headline",
+      "marks": [],
+      "text": "기 계 공 들 의 경 쟁"
+    },
+    {
+      "bbox": [
+        1956,
+        3581,
+        631,
+        945
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "잘라가스구역 까라께드\n께ㄴ 엠떼쓰 꼴렉찌브는 쏘베\n트 군대 창립 34주년을 맞\n으면서 뜨락또르, 련접농기\n기타 농구등을 완전무결히 준\n비하겟다고 자담하엿다. 자담\n한 맹약이 성실히 실행된다.\n단축한 시기에 23대의 뜨락\n또르, 38개의 가닥이, 7개의\n파종기, 4개의 꿀찌와또르,\n6개의 로보그레이까, 1개의\n꼼바인, 3개의 예초기를 수선\n하엿다.\n수선작업에 교착된 기계\n공들은 분구방법으로 수선하\n는바, 그라피크를 어기지 않\n는다. 이 분구방법은 량호한\n결과를 준다. 수선공들은 기"
+    },
+    {
+      "bbox": [
+        2600,
+        3581,
+        623,
+        895
+      ],
+      "damage": "The diagonal of the percent sign after 200 is almost entirely missing, leaving two broken loops.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r36",
+      "kind": "body",
+      "marks": [],
+      "text": "계부속품들과 재정을 적지않\n게 절약하엿다. 뜨락또르 조\n립작업에서 카스공화국 최고\n쏘베트 대의원인 깔르바예브\n동무의 브리가다는 매일 수\n선작업정량 2—3배식 실행한\n다. 그의 경험은 전체 브리\n가다들에 전파된다. 선반공\n한 동무, 철공 아놉쓰끼, 최\n영삼, 막뜨바예브, 동공 아빌\n다예브, 베께또브등 동무들은\n교번작업 정량 170—200%식\n실행한다.\n현금 공작소에서는 뜨락\n또르와 농기를 기한전에 질\n적으로 수선하기 위한 사회주\n의 경쟁이 넓이 전개된다."
+    },
+    {
+      "bbox": [
+        2896,
+        4475,
+        328,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r37",
+      "kind": "byline",
+      "marks": [],
+      "text": "—알리바예브—"
+    }
+  ],
+  "sha256": "25c75ffd31f52115ab5f0f8eee1425d0d661a176520d54bb0989f9586d427b34",
+  "source": "lenin_kichi/1952/1952-02-08-02.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3240
+}

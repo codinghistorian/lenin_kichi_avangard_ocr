@@ -5905,6 +5905,27 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 
 - [r29 · line 10 · ⟦당?⟧](../viewer/index.html#lenin_kichi-1952-02-08-1/r29/1) `하기 위하여 백방수단을 ⟦당?⟧`
 
+## Lenin Kichi · 1952-02-08 · file page 2
+
+**r11** Two fine horizontal lines cross the join between 양복등 생산 and 계획을, touching the next line of type.
+
+**r14** Fragmented ink immediately to the right of 108 leaves the mark without a clear outline.
+
+- [r14 · line 3 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-08-2/r14/1) `석탄 108⟦?⟧`
+**r15** Two horizontal streaks cross the table at the break between 128 and 115.
+
+**r21** Parallel lines pass through the upper strokes of 꼴호스들은 추경 및 호.
+
+**r28** Ink drops out across 차 in 기차를 near the left column rule break.
+
+- [r28 · line 16 · ⟦씨?⟧](../viewer/index.html#lenin_kichi-1952-02-08-2/r28/1) `인민공화국 특명전권대사 ⟦씨?⟧`
+**r31** Two thin streaks run through the counts and room names on line 4.
+
+**r32** The same two streaks cut through 다음으로 시 당위원회 선동.
+
+**r36** The diagonal of the percent sign after 200 is almost entirely missing, leaving two broken loops.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
