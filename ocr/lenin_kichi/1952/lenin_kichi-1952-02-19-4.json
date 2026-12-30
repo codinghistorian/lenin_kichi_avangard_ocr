@@ -1,0 +1,688 @@
+{
+  "counts": {
+    "a": 45,
+    "b": 45,
+    "disputed": 21,
+    "final": 45,
+    "nontext": 0,
+    "paired": 45,
+    "tentative": 4,
+    "text": 45
+  },
+  "date": "1952-02-19",
+  "frame": 1,
+  "git_blob": "49cd0580a17feb246311bff7ea3104c48effa21e",
+  "height": 4542,
+  "id": "lenin_kichi-1952-02-19-4",
+  "image": "reviewed/lenin_kichi-1952-02-19-4.png",
+  "image_sha256": "5730fe06a733f5cebb2fb8391a8597eb563ba8b01c67126cdafced43b5ce8bb3",
+  "page": 4,
+  "page_note": "",
+  "paper": "lenin_kichi",
+  "pilot": false,
+  "regions": [
+    {
+      "bbox": [
+        178,
+        34,
+        165,
+        50
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r01",
+      "kind": "header",
+      "marks": [],
+      "text": "제 4 면"
+    },
+    {
+      "bbox": [
+        1268,
+        50,
+        233,
+        53
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r02",
+      "kind": "header",
+      "marks": [],
+      "text": "레닌 기치"
+    },
+    {
+      "bbox": [
+        2040,
+        63,
+        260,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r03",
+      "kind": "header",
+      "marks": [],
+      "text": "№ 36(1988)"
+    },
+    {
+      "bbox": [
+        2750,
+        70,
+        387,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r04",
+      "kind": "header",
+      "marks": [],
+      "text": "1952년 이월 19일"
+    },
+    {
+      "bbox": [
+        190,
+        150,
+        1020,
+        227
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r05",
+      "kind": "headline",
+      "marks": [],
+      "text": "가축종 개량업과 가축의\n생산성 제고에 주목하라"
+    },
+    {
+      "bbox": [
+        65,
+        405,
+        628,
+        935
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r06",
+      "kind": "body",
+      "marks": [],
+      "text": "주내 꼴호스들은 최근 수\n년간 가축종 개량업과 가축\n의 생산성 제고에 있어 적지\n않은 성과를 달성하엿다.\n실례를 들면 치일리구역 꼴\n호스들에서의 까라꿀리종 양\n의 비중은 전체 양두수의\n95,5%가되며 소에 있어서\n백대가리 카사흐 소종이 100\n퍼센트가 된다.\n그렇지만 주내 다수 꼴\n호스들에서는 종축구역화 계\n획을 실행치못하며 가축종 개\n량사업을 불만족하게 잘시하\n는까닭에 축산업의 생산성이\n계속 낮은 수준에 처하여\n있다."
+    },
+    {
+      "bbox": [
+        43,
+        1347,
+        638,
+        889
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r07",
+      "kind": "body",
+      "marks": [],
+      "text": "우리 주의 조건하에서\n목양업이 축산업의 주요 부문\n으로 된다. 주내에서의 양의\n생산성이 아주 낮은 지금에\n도 주내 꼴호스들은 목양업\n에서 총재정 수입의 35%가량\n을 받는다. 주지하는바, 목양\n업은 인민경제에 아조 값있\n는 원료를 주는것이다. 때문\n에 양의 생산성을 제고하는\n것이 아조 중요한 의의를 가\n진것이다.\n그런데 주내에서 지난해\n에 국정 가축두수계획을 아주\n많이 실행하지못한 부문이 곧\n목양업이엿다."
+    },
+    {
+      "bbox": [
+        34,
+        2241,
+        632,
+        1008
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r08",
+      "kind": "body",
+      "marks": [],
+      "text": "그런데 목양업이 이와같\n이 뒤떨어지는 원인이 어대\n에 있는가?\n종축구역화 계획에 의하\n여 까라꿀리종 양의 수효가\n주내에서 92%가 되어야할것\n이다. 이 목적하에서 벌서\n1938년도에 우량종 숳양들과\n순혈종 까라꿀리 암양들을\n원만히 가져오앗다.\n다년간에 주내 다수 꼴\n호스들은 종축구역화 계획을\n실행하지못하엿다. 실례를 들\n면 1952년 정월 1일에 이르\n러 아랄구역에서는 까라꿀리\n종 양의 비중이 총 양두수의\n46,6%가되며 잘라가스구역에\n서는 57,7%가 된다."
+    },
+    {
+      "bbox": [
+        20,
+        3251,
+        632,
+        1117
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r09",
+      "kind": "body",
+      "marks": [],
+      "text": "일부 꼴호스 및 농업기\n관 지도자들은 가축종 개량\n업을 과소평가하며 순혈종\n가축두수를 증식시키는것이\n축산업의 생산성을 급격히\n제고시킬것이라는것을 알지못\n한다. 농업기관 전문가들은\n가축종 개량사업을 아조 불\n만족하게 진행한다.\n주내에는 15개소의 양\n의 종축페르마와 5개소의 소\n의 종축페르마가 있지만 가\n축종 개량사업을 아조 불만\n족하게 설정하엿으며 축산학\n상 통계가 없기때문에 이러\n한 페르마의 가축종은 생산성\n으로 보아 그 남아지 상품페\n르마의 가축종보다 다른점이\n적다.\n씨르다리야구역에 창설한"
+    },
+    {
+      "bbox": [
+        702,
+        408,
+        622,
+        886
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r10",
+      "kind": "body",
+      "marks": [],
+      "text": "국영종축 개량장은 현시의 요\n구에 적합되지못한다. 그는\n지금까지 한가지 종류의 생\n산성 높은 가축종을 받아내\n지못하엿으며 또한 개량장\n가축의 생산성은 계속 낮은\n상태에 처하여있다.\n주내 다수 꼴호스들에서\n는 가축종 개량사업이 가축\n의 사양 및 간호를 개선하\n는 일과 병행되지않는다. 필요\n한 이 조건을 준수하지 않기\n때문에 주내에서 진행되는\n가축혼혈사업은 가축의 생산\n성 제고에서 긍정적 결과를\n주지못한다."
+    },
+    {
+      "bbox": [
+        684,
+        1297,
+        625,
+        1112
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r11",
+      "kind": "body",
+      "marks": [],
+      "text": "가축종 개량업에 이와같\n이 무관심하기때문에 주내 꼴\n호스들은 년년히 계속하여\n축산품 산출계획을 실행하지\n못한다. 특히 지난해에 축산\n품을 아조 적게 받아내엿다.\n지난해에 주내 꼴호스들\n은 평균 양 매 머리에게서\n계획 2,4낄로그람에 반하여\n1,430낄로그람식 털을 깎아내\n엿고 씨르다리야구역에서는\n1,150낄로그람, 쩨렌우샤크구\n역에서는 1,2낄로그람식 깎아\n내엿다. 대체적 계산에 의하\n여서래도 모물을 계획대로\n받지못하엿으며 또한 아양피\n의 품질이 낮은것으로 인하\n여 지난해에 주내 꼴호스들에\n서는 막대한 금액의 재정수\n입을 채 받지못하엿다."
+    },
+    {
+      "bbox": [
+        664,
+        2413,
+        632,
+        772
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r12",
+      "kind": "body",
+      "marks": [],
+      "text": "암소의 착유량이 낮은\n것으로 인하여 주내 꼴호스\n들은 지난해에 많은 우유를\n채 받지못하엿는데, 이것은\n꼴호스들에 적지않은 손해를\n준것이다.\n가축수를 증식시키며 그\n의 생산성을 제고시킴에 있\n어 가축의 종비사육이 큰 의\n의를 가지엿다. 그러나 다수\n꼴호스들에서는 가축의 종비\n사육에 주목하지않음으로 비\n육정도가 아조 낮은 가축을\n수육납부쪼로 납부한다."
+    },
+    {
+      "bbox": [
+        654,
+        3188,
+        625,
+        1069
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r13",
+      "kind": "body",
+      "marks": [],
+      "text": "지방 쏘베트 및 농업기\n관들은 가축종 개량업을 개\n선할 결정적 대책을 취하여\n야 할것이다. 가축종 개량업\n을 개선함에 있어서의 중요\n한 조건중 하나는 꼴호스의\n종축개량 페르마의 상태를\n개선하는 그것이다.\n가축종을 개량하며 그의\n생산성을 높이는 문제는 반\n드시 농업기관들의 일상적\n사업의 중심적 문제로 되어\n야할것이다. 가축종을 개량하\n는 문제는 확고한 사료바사\n를 창설하는 문제와 밀접히\n련쇄되엿다. 때문에 각개 꼴\n호스에서는 확고한 사료바사\n창설에 특별한 주목을 돌리\n어야 할것이다."
+    },
+    {
+      "bbox": [
+        790,
+        4259,
+        431,
+        107
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r14",
+      "kind": "byline",
+      "marks": [],
+      "text": "주농무국 부국장\n김 알렉싼드르"
+    },
+    {
+      "bbox": [
+        2010,
+        177,
+        560,
+        100
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r15",
+      "kind": "header",
+      "marks": [],
+      "text": "외 국 에 서"
+    },
+    {
+      "bbox": [
+        1958,
+        363,
+        617,
+        92
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r16",
+      "kind": "headline",
+      "marks": [],
+      "text": "조 선 사 변"
+    },
+    {
+      "bbox": [
+        1825,
+        475,
+        980,
+        77
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r17",
+      "kind": "headline",
+      "marks": [],
+      "text": "인 민 군 총 사 령 부 보 도"
+    },
+    {
+      "bbox": [
+        1335,
+        555,
+        624,
+        610
+      ],
+      "damage": "The last glyph on the first line has joined upper strokes and an offset protrusion on the right.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r18",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦써?⟧",
+          "offset": 13
+        }
+      ],
+      "text": "(평양, 이월 16일발 ⟦써?⟧\n쓰통신). 오늘 조선 민주주\n의 인민공화국 인민군 총사령\n부는 보도하기를, 인민군 련\n합부대들은 중국 인민지원병\n부대들과의 긴밀한 협동작전\n하에서 각 전선을 통하여 미\n영 무장침공자들 및 리승만\n군대와 방어전을 행하면서\n그들의 유생력량과 기술에 손\n실을 기친다 하엿다."
+    },
+    {
+      "bbox": [
+        1335,
+        1168,
+        624,
+        116
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r19",
+      "kind": "body",
+      "marks": [],
+      "text": "(평양, 이월 17일발 따쓰\n통신). 오늘 조선 민주주의"
+    },
+    {
+      "bbox": [
+        1972,
+        559,
+        622,
+        730
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r20",
+      "kind": "body",
+      "marks": [],
+      "text": "인민공화국 인민군 총사령부\n에서 전해준 통신에 언급된\n바, 인민군 련합부대들은 중\n국 인민지원병 부대들과의\n긴밀한 협동작전하에서 지난\n한달동안 전투, 정월 1일로부\n터 31일까지의 전투에서 미영\n침략군과 리승만군의 침공을\n파탄시키고 그들에게 막대한\n유생력량 및 기술상 손실을\n주엇다.\n살상 및 포로된 적의 장\n병이 11721명이다. 압수된 각"
+    },
+    {
+      "bbox": [
+        2608,
+        566,
+        632,
+        733
+      ],
+      "damage": "Ink fades along the right edge through the equipment list. The tail after 15개 is reduced to flecks and the last digits of 1076 have broken outlines.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r21",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦,?⟧",
+          "offset": 85
+        }
+      ],
+      "text": "종 장총 530병, 자동총\n351병, 경기관총 74병, 중\n기관총 14병, 각종 구경 대포\n32문, 화렴방사기 4개, 무선\n전신기 33개, 전화기 15개⟦,?⟧\n탄환 115974발, 수류탄 1076\n개, 각종 지뢰 118개이다.\n파상 혹은 손상된 딴크\n57대, 자동차 35대, 각종 구\n경대포 12문, 침몰된 군함이\n64척이오 압수된 목선이 20척\n이오 두 군함은 몹시 상하\n엿다. 격추된 비행기 174대오\n몹시 상한것은 165대이다."
+    },
+    {
+      "bbox": [
+        1895,
+        1392,
+        832,
+        103
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r22",
+      "kind": "headline",
+      "marks": [],
+      "text": "조 선 정 전 담 판"
+    },
+    {
+      "bbox": [
+        1316,
+        1519,
+        629,
+        697
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r23",
+      "kind": "body",
+      "marks": [],
+      "text": "(북경, 이월 17일발 따\n쓰통신). 신화통신사 기자가\n이월 16일에 개성에서 전한\n통신에는 이렇게 언급되엿\n다:\n조선 정전담판 의정순서\n제오항의 합리적 조절을 급\n속히 달성할 목적으로 조선\n인민군 및 중국 인민지원병\n대표단은 이 조항에 관한\n공동 제의의 재심의안을 량측\n대표단 성원이 다 집회한\n오늘 회의에 제기하엿다."
+    },
+    {
+      "bbox": [
+        1299,
+        2218,
+        636,
+        809
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r24",
+      "kind": "body",
+      "marks": [],
+      "text": "재심의안에 다음과 같이\n서술되엿다: „조선문제의 평\n화적 해결을 보장할 목적하\n에서 량측 사령부 대표들이\n호상관계된 량정부에 소개\n하는바는 정전담판의 조인\n및 효력을 가진후 삼개월 기\n간내에, 조선에서 모든 외국\n군대 철거문제, 조선 문제의\n평화적 조정 및 기타 문제\n들의 담판 해결을 위하여 해\n당하게 임명된 대표성원으로\n더 높은 수준에 의거한 정치\n회의를 소집하라는것이다“.\n의정순서 제삼항을 심의"
+    },
+    {
+      "bbox": [
+        1945,
+        1524,
+        631,
+        915
+      ],
+      "damage": "The initial ring immediately following 청래함 on line four lacks its left side.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r25",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦에?⟧",
+          "offset": 51
+        }
+      ],
+      "text": "하는 참모장교들 회의에서\n우리 측은 중립국 관찰위원\n회 조성을 위하여 삼개 중\n립국을 청래함⟦에?⟧ 있어 쏘련,\n파란 및 체호쓸로와끼야를\n제의하엿고 대편은 스웨차리\n야, 스웨치야 및 노르웨기야\n를 제의하엿다.\n우리 측에서 공식으로\n제의한것은 각 대편은 타대\n편이 제의한 중립국 후보자\n들을 일시에 승락하자는것\n이다. 그러나 대편에서는 아\n무런 리유도 지적하지않고\n우리 측이 쏘련 대표를 중\n립국 위원회에 보내달라고\n그에게 요청함을 반대하엿다."
+    },
+    {
+      "bbox": [
+        1938,
+        2440,
+        626,
+        596
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r26",
+      "kind": "body",
+      "marks": [],
+      "text": "조선 및 중국측 참모장\n교는 지적하기를, 대편은 다\n른 대편이 제의하는 후보중\n에서 어떠한 후보던지를 물\n론하고 그를 거절할 아모\n근거도 가지지못하엿으므로\n대편은 이 문제를 심중히\n강구한후 대답을 달라하엿다.\n의정순서의 제삼항을 조\n절하기 위하여 우리 측은 완\n전무결하고 합리적인 의견을"
+    },
+    {
+      "bbox": [
+        2583,
+        1530,
+        644,
+        967
+      ],
+      "damage": "The two blocks after 얼 are speckled and a diagonal edge mark reaches toward 한 in 제기한.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r27",
+      "kind": "body",
+      "marks": [],
+      "text": "제출하엿다고 우리의 참모장\n교는 력설하엿다. 그래서 제\n삼항에 관한 합의의 신속달\n성은 전부로 미국측에 달린\n것이다.\n의정순서 제사항을 토의\n하는 참모장교들의 회의에서\n미국측은 량수보기인 얼빵빵\n한 정의를 내리우고서는 우\n리측이 이월 14일에 제기한\n의안 심의행정에서 발생된\n문제에 있어 합리적 태도를\n취하지않는다. 그는 되지도\n않을것이 증명된지 이미 오\n랜, 소위 „자원적 귀국“이란\n자기네 원칙을 고집하면서\n또한 각종 간책을 끄집어\n낸다."
+    },
+    {
+      "bbox": [
+        2575,
+        2499,
+        631,
+        542
+      ],
+      "damage": "Rightmost strokes grow thin around 제사 and 성사. A diagonal mark crosses the blank margin below.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r28",
+      "kind": "body",
+      "marks": [],
+      "text": "조선 및 중국측 참모장\n교가 대편에 성명한것은 그\n네들의 사업이란 길게 끄을고\n나가는 론쟁이되고마는것이,\n만약 타방이 의정순서 제사\n항에 관계되며 또는 아측도\n해결을 받아야될 그 문제들\n을 모조리 조절함에 힘을\n드리지않는다면 아모런 성사\n도 없을것이다."
+    },
+    {
+      "bbox": [
+        1361,
+        3116,
+        495,
+        144
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r29",
+      "kind": "headline",
+      "marks": [],
+      "text": "인도 공산당 중앙\n위원회의 성명"
+    },
+    {
+      "bbox": [
+        1300,
+        3272,
+        616,
+        455
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r30",
+      "kind": "body",
+      "marks": [],
+      "text": "(데ㄹ리, 이월 16일발 따\n쓰통신). 인도 공산당 중앙\n위원회에서 발표한 성명에\n언급된바, 하이제라바드 주내\n국회선거에서 가장 많은 투\n표를 받은자는 공산당 립후\n보 라바나라이안 레드지라고\n하엿다."
+    },
+    {
+      "bbox": [
+        1323,
+        3800,
+        560,
+        144
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r31",
+      "kind": "headline",
+      "marks": [],
+      "text": "일본에서 미국 비행기\n두대 상충"
+    },
+    {
+      "bbox": [
+        1292,
+        3966,
+        618,
+        400
+      ],
+      "damage": "The last glyph of the first line has the same joined top and displaced right stroke as the first Pyongyang dateline.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r32",
+      "kind": "body",
+      "marks": [
+        {
+          "mark": "⟦써?⟧",
+          "offset": 13
+        }
+      ],
+      "text": "(상해, 이월 16일발 ⟦써?⟧\n쓰통신). 동경통신에 의하면\n이월 14일 북해도 우천공\n또마꼬마이 도시 구역에서\n미군 비행기—추격기 두대가\n상충되어 마사지엿다고 하\n엿다."
+    },
+    {
+      "bbox": [
+        2108,
+        3123,
+        931,
+        84
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r33",
+      "kind": "headline",
+      "marks": [],
+      "text": "미국은 일본을 무기고로 변환시킨다"
+    },
+    {
+      "bbox": [
+        1936,
+        3240,
+        623,
+        240
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r34",
+      "kind": "body",
+      "marks": [],
+      "text": "(동경, 이월 16일발 따\n쓰통신). 미국 점령군 참모\n부의 재료에 의거한 께오도\n추신 통신사의 보도에 의하면"
+    },
+    {
+      "bbox": [
+        2572,
+        3249,
+        628,
+        237
+      ],
+      "damage": "The right edges of 1952 and 625 are pale with interrupted curves.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r35",
+      "kind": "body",
+      "marks": [],
+      "text": "조선전쟁의 시초로부터 1952\n년 정월 22일까지에 일본에\n서 미국 군사주문은 566.625\n천돌라르에 달한다하엿다."
+    },
+    {
+      "bbox": [
+        2100,
+        3580,
+        869,
+        82
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r36",
+      "kind": "headline",
+      "marks": [],
+      "text": "벨기야에 미국 군사 근거지 창설"
+    },
+    {
+      "bbox": [
+        1926,
+        3689,
+        624,
+        523
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r37",
+      "kind": "body",
+      "marks": [],
+      "text": "(부류쎌리, 이월 16일발\n따쓰통신). „드라뽀루스“지는\n벨기야 해안에 미국함대 근\n거지 창설에 대하여 보도하\n엿다. 오쓰쩬데 항구는 미국\n함대 근거지로 변환된다. 여\n기에서는 벌서 항구확장공\n사가 진행되며 군용설비와\n포탄 및 탄약고 건축이 시"
+    },
+    {
+      "bbox": [
+        2564,
+        3693,
+        626,
+        519
+      ],
+      "damage": "Outer column ends are abraded, especially at 북대서 and 근거. One short vowel stroke in 료 is interrupted.",
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r38",
+      "kind": "body",
+      "marks": [],
+      "text": "작된다. 신문기사에 의하면\n벨기야 정부는 이 건물에\n85674천 브란크를 지불한다.\n사브류게 항구는 북대서\n양련맹 함대의 후비근거지\n로 변환된다. 해안 료양소\n꼭씨제에는 비행장이 확장되\n엿다. 이것은 군사항공 근거\n지이다."
+    },
+    {
+      "bbox": [
+        2019,
+        4304,
+        370,
+        58
+      ],
+      "direction": "horizontal-tb",
+      "disputed": true,
+      "id": "r39",
+      "kind": "byline",
+      "marks": [],
+      "text": "주 필 남 해 룡"
+    },
+    {
+      "bbox": [
+        2705,
+        4307,
+        411,
+        55
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r40",
+      "kind": "byline",
+      "marks": [],
+      "text": "Редактор НАМ ХАРЕН"
+    },
+    {
+      "bbox": [
+        227,
+        4384,
+        2297,
+        52
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r41",
+      "kind": "imprint",
+      "marks": [],
+      "text": "АДРЕС редакции и издательства: г. Кзыл- Орда, ул. Дзержинского, 8. Телефоны: ответредактор—0-84; издательства— 0-89."
+    },
+    {
+      "bbox": [
+        112,
+        4438,
+        194,
+        51
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r42",
+      "kind": "imprint",
+      "marks": [],
+      "text": "УП01436"
+    },
+    {
+      "bbox": [
+        483,
+        4436,
+        1353,
+        49
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r43",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Гостипография № 10. Казполиграфиздата при Совете Министров Каз.ССР."
+    },
+    {
+      "bbox": [
+        2024,
+        4436,
+        302,
+        45
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r44",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Заказ № 461"
+    },
+    {
+      "bbox": [
+        2568,
+        4429,
+        282,
+        60
+      ],
+      "direction": "horizontal-tb",
+      "disputed": false,
+      "id": "r45",
+      "kind": "imprint",
+      "marks": [],
+      "text": "Тираж 5150"
+    }
+  ],
+  "sha256": "380d44072d981394f4b8c7bf76844227e90048c4228b71a7a6215fdf9de2e03a",
+  "source": "lenin_kichi/1952/1952-02-19-04.tif",
+  "stale": false,
+  "status": "reviewed",
+  "width": 3240
+}

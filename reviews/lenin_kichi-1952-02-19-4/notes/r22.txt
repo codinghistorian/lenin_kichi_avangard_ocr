@@ -1,0 +1,1 @@
+Six large characters with extra space after 선 and 전.

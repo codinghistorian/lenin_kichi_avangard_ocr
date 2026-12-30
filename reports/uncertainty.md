@@ -6462,6 +6462,29 @@ Irregular dark trace in the upper left margin below the double rule. Several ver
 - [r16 · line 1 · ⟦레?⟧](../viewer/index.html#lenin_kichi-1952-02-19-3/r16/2) `—⟦쫄?⟧⟦레?⟧예브—`
 - [r18 · line 1 · ⟦하?⟧](../viewer/index.html#lenin_kichi-1952-02-19-3/r18/1) `따스께ㄴ트주 ⟦하?⟧칠치구`
 
+## Lenin Kichi · 1952-02-19 · file page 4
+
+**r18** The last glyph on the first line has joined upper strokes and an offset protrusion on the right.
+
+- [r18 · line 1 · ⟦써?⟧](../viewer/index.html#lenin_kichi-1952-02-19-4/r18/1) `(평양, 이월 16일발 ⟦써?⟧`
+**r21** Ink fades along the right edge through the equipment list. The tail after 15개 is reduced to flecks and the last digits of 1076 have broken outlines.
+
+- [r21 · line 5 · ⟦,?⟧](../viewer/index.html#lenin_kichi-1952-02-19-4/r21/1) `전신기 33개, 전화기 15개⟦,?⟧`
+**r25** The initial ring immediately following 청래함 on line four lacks its left side.
+
+- [r25 · line 4 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-02-19-4/r25/1) `립국을 청래함⟦에?⟧ 있어 쏘련,`
+**r27** The two blocks after 얼 are speckled and a diagonal edge mark reaches toward 한 in 제기한.
+
+**r28** Rightmost strokes grow thin around 제사 and 성사. A diagonal mark crosses the blank margin below.
+
+**r32** The last glyph of the first line has the same joined top and displaced right stroke as the first Pyongyang dateline.
+
+- [r32 · line 1 · ⟦써?⟧](../viewer/index.html#lenin_kichi-1952-02-19-4/r32/1) `(상해, 이월 16일발 ⟦써?⟧`
+**r35** The right edges of 1952 and 625 are pale with interrupted curves.
+
+**r38** Outer column ends are abraded, especially at 북대서 and 근거. One short vowel stroke in 료 is interrupted.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
