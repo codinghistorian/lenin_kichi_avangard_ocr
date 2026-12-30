@@ -6325,6 +6325,20 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r41** The final 직 of the upper line has a very weak right stroke.
 
 
+## Lenin Kichi · 1952-02-17 · file page 2
+
+**r07** Line 68 has pooled ink across the first syllable before 모. The two lower strokes are partly joined.
+
+- [r07 · line 68 · ⟦슈?⟧](../viewer/index.html#lenin_kichi-1952-02-17-2/r07/1) `⟦슈?⟧모(빠리스 부근)에서 브.`
+**r10** On line 1 only a fragmentary upper horizontal and isolated flecks remain in one character space between 정월 and 18일부터.
+
+- [r10 · line 1 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-17-2/r10/1) `1912년 정월 ⟦?⟧ 18일부터`
+**r11** The stop after 다 on line 6 survives as a very small fleck.
+
+**r15** Dark streaks cross 알어야 on line 14 and the lower strokes before 어야 on line 29. Another curved mark runs from 분만깜빠 to the top of 일부 on lines 48–49.
+
+- [r15 · line 29 · ⟦짓?⟧](../viewer/index.html#lenin_kichi-1952-02-17-2/r15/1) `에 따라 그루빠를 ⟦짓?⟧어야`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

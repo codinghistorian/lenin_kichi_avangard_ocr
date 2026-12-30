@@ -1,0 +1,5 @@
+6 A pinpoint survives at stop height just after 다, before the wide space preceding 당. Retained the faint period.
+9 The vowel beside ㅇ has one connected middle arm and a head serif, as in 세우엇다 in the preceding column. Read 맡기엇다.
+10 Crossed paired strokes over a horizontal bar give 쓰. There are no vertical vowel stems before the stop.
+34 There is a visible gap of about 20 pixels between 를 and the two stacked dots, then a low opening quotation mark.
+62 The peak over ㅡ and ㅁ has no top bar, giving 슴 in 파시슴.
