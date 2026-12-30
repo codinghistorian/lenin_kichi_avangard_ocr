@@ -1,0 +1,5 @@
+6 Two right arms and a stepped initial give 랴 before the exclamation.
+11 The ellipsis ends about 40 pixels before the raised quote, which is close to 고.
+25 The block after 문 has a bottom ㄱ under 하, giving 학.
+31 The initial has a left side and lower bar, and the vowel has two uprights, giving 댓.
+41 A dot above a capped fork matches final ㅊ in 및 at r08 line 19. Both drafts tentatively gave 밋.

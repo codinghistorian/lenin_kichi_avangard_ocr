@@ -6020,6 +6020,22 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r25** The right ends of the lines around 일체, 판정된다 and 무급 have thin, interrupted strokes.
 
 
+## Lenin Kichi · 1952-02-10 · file page 3
+
+**r01** Scattered dark flecks and a heavy ink patch immediately below and to the right of 월 above the horizontal rule.
+
+**r06** Speckling and dark streaks along the left edge touch the first letters near 영한 and 력사의. A diagonal streak runs above 보앗다 and a black wedge intrudes beside the last indented paragraph.
+
+**r08** Broken ink on the upright immediately after 들 in line 6 leaves two short ragged projections.
+
+- [r08 · line 6 · ⟦이?⟧](../viewer/index.html#lenin_kichi-1952-02-10-3/r08/1) `들⟦이?⟧ 호상분쟁`
+**r17** The diagonal in the block preceding the separate ㄴ on line 30 is interrupted. The link above the baseline of the second name block on line 18 is almost absent.
+
+- [r17 · line 18 · ⟦로?⟧](../viewer/index.html#lenin_kichi-1952-02-10-3/r17/1) `뜨락또리쓰트 미⟦로?⟧스니꼬브는`
+- [r17 · line 30 · ⟦케?⟧](../viewer/index.html#lenin_kichi-1952-02-10-3/r17/2) `의는 만⟦케?⟧ㄴ트 엠떼쓰의 기`
+- [r19 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-10-3/r19/1) `(카스⟦따?⟧그)`
+- [r22 · line 1 · ⟦따?⟧](../viewer/index.html#lenin_kichi-1952-02-10-3/r22/1) `(카스⟦따?⟧그)`
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
