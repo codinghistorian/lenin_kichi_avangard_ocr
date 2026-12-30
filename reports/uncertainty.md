@@ -6117,6 +6117,25 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r32** The isolated УП01431 at lower left has broken, light verticals.
 
 
+## Lenin Kichi · 1952-02-13 · file page 1
+
+**r15** Fine lines intrude from the left beside 원들의 and across the start of 수 꼴호스들에서는. Both lines remain legible.
+
+**r19** The left edge of 쓰 on line 4 is broken and the caption's 브 in 사울로브나 has patchy fill.
+
+**r25** Short bands of fragmentary ink appear before 로력영웅 on line 3, before 시 on line 9 and after 위한 on line 12. The mark before 시 has separated upper and lower traces without a legible centre.
+
+- [r25 · line 9 · ⟦?⟧](../viewer/index.html#lenin_kichi-1952-02-13-1/r25/1) `전들에 걸기놓는 일이 ⟦?⟧시`
+**r26** Several rightmost letters have porous or merged strokes, especially the final block of line 19 before 골양.
+
+- [r26 · line 19 · ⟦밭?⟧](../viewer/index.html#lenin_kichi-1952-02-13-1/r26/1) `식을 채용하는데 이것은 ⟦밭?⟧`
+- [r29 · line 1 · ⟦ᄯᅳᆯ?⟧](../viewer/index.html#lenin_kichi-1952-02-13-1/r29/1) `무들은 ⟦ᄯᅳᆯ?⟧라쓰크 구역 꼴호`
+**r31** Ink joins the horizontal strokes and onset of the penultimate block on line 14.
+
+- [r31 · line 14 · ⟦셔?⟧](../viewer/index.html#lenin_kichi-1952-02-13-1/r31/1) `를 자담하엿다. 그의 호⟦셔?⟧르`
+**r32** Thin broken strokes along the right edge affect the ends of lines 9 and 10, especially 배.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`

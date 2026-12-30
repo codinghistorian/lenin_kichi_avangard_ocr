@@ -1,0 +1,1 @@
+The blank after г. spans about 75 pixels, roughly five of the smaller spaces in the date.
