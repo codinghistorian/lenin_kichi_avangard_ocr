@@ -6004,6 +6004,22 @@ Irregular dark contours enter from the right below the top rule, beside the divi
 **r26** Punctuation after 조직원들 is broken. The digits 250 and 40 near the right edge have patchy outlines.
 
 
+## Lenin Kichi · 1952-02-10 · file page 2
+
+**r07** A dark line crosses 쓰따하노브적으로 and broken bands run through 기타 여러 동무들이 and across the quotation ending 개선책.
+
+**r08** Several closely spaced streaks cross 친선, 쏘베트 애국주의 and the baseline of 수행할것이다.
+
+**r12** A line touches the bottom of 골젠베르그. Multiple bands cross 실행하면서 and the line ending in 84.
+
+**r13** A broken streak cuts the base of 심 in 주심치않. Lower bands cross the lines about supervision of students.
+
+**r14** Horizontal streaks pass through 20주년 학교 and 교원 17명. Only traces of a possible stop remain after 말하엿다.
+
+- [r14 · line 39 · ⟦.?⟧](../viewer/index.html#lenin_kichi-1952-02-10-2/r14/1) `말하엿다⟦.?⟧`
+**r25** The right ends of the lines around 일체, 판정된다 and 무급 have thin, interrupted strokes.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
