@@ -6877,6 +6877,35 @@ The baselines slope down to the right. The left margin shows scattered specks an
 
 - [r41 · line 15 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-02-29-1/r41/1) `호 및 기타등 문제하⟦에?⟧서`
 
+## Lenin Kichi · 1952-02-29 · file page 2
+
+**r06** Two horizontal bands cross the car caption through lines 2 and 3.
+
+**r08** Broken ink after 브 in line 7. Closely spaced stripes cross the 1947 date, the Paris name and the vote in line 54.
+
+- [r08 · line 7 · ⟦씨?⟧](../viewer/index.html#lenin_kichi-1952-02-29-2/r08/1) `브⟦씨?⟧게 전교하엿다.`
+- [r08 · line 40 · ⟦스?⟧](../viewer/index.html#lenin_kichi-1952-02-29-2/r08/2) `이월 10일에 빠리⟦스?⟧에서 강화`
+**r09** Dense parallel stripes cut through 부담 and the next syllables in line 38 and through the later passage on treaty implementation.
+
+- [r09 · line 38 · ⟦지?⟧](../viewer/index.html#lenin_kichi-1952-02-29-2/r09/1) `이딸리야에 부담⟦지?⟧⟦킨?⟧바인 쏘`
+- [r09 · line 38 · ⟦킨?⟧](../viewer/index.html#lenin_kichi-1952-02-29-2/r09/2) `이딸리야에 부담⟦지?⟧⟦킨?⟧바인 쏘`
+**r10** Ink drops out between horizontal streaks through the words before 나섯다는것과 and across 못한다.
+
+- [r10 · line 36 · ⟦그?⟧](../viewer/index.html#lenin_kichi-1952-02-29-2/r10/1) `는 ⟦그?⟧ 길⟦에?⟧ 나섯다는것과`
+- [r10 · line 36 · ⟦에?⟧](../viewer/index.html#lenin_kichi-1952-02-29-2/r10/2) `는 ⟦그?⟧ 길⟦에?⟧ 나섯다는것과`
+**r11** A fine horizontal line touches the top of the second display line.
+
+**r12** Stacked dark lines pass through the December date and across the numbered production targets.
+
+**r13** Horizontal bands cut across the quoted name after 지금 and the upper strokes of the following line.
+
+**r15** Thin broken lines graze the top of the headline above 택.
+
+**r16** Horizontal streaks run through 보로 and the lower edge of the fifth line.
+
+**r17** Thin horizontal lines cross the second line and the top of 엠떼쓰 농업기수.
+
+
 ## Lenin Kichi · 1952-03-05 · file page 3
 
 - [r06 · line 7 · ⟦익?⟧](../viewer/index.html#lenin_kichi-1952-03-05-3/r06/1) `업의 거⟦익?⟧ 발전을 위하여,`
